@@ -9,7 +9,7 @@ A working handbook for Czech public decision makers. The national policy review 
 - Research inputs are in `evidence/`. The text is in `manuscript/`. Keep working notes separate from publishable findings.
 - Keep the research history on main. A new draft must preserve contrary evidence, acknowledge missing tests and document changed recommendations.
 
-OpenAI Codex (AI) prepared the research, calculations and text. This publication is hosted at josefurban.eu from JUrban/czechia-can-change. The research section includes a case about Josef Urban. An external reader commented on a previous draft. Independent expert review is outstanding.
+OpenAI Codex (AI) prepared the research, calculations and text. This publication is hosted at josefurban.eu from JUrban/czechia-can-change. A second AI assistant commented on earlier drafts. Independent expert review is outstanding.
 
 ## Working edition 0.20.0
 

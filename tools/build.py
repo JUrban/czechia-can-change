@@ -266,8 +266,8 @@ pages.append(f'''<article id="guide" class="sheet guide" lang="cs"><div class="r
 <h2>Příloha &nbsp; / &nbsp; Evidence annex</h2>
 <p><a href="#contents">{len(annex)} krátkých kapitol / short chapters · {3+len(review)}</a> &nbsp; · &nbsp; <a href="#sdata">Data</a> &nbsp; · &nbsp; <a href="#snotes0">Prameny / References</a></p>
 <h2>Autorství a kontrola &nbsp; / &nbsp; Authorship and review</h2>
-<p>Výzkum, výpočty a text připravil OpenAI Codex (AI). Vydání je na josefurban.eu z repozitáře JUrban/czechia-can-change. Část o vědě zahrnuje <a href="#s16i">případ Josefa Urbana</a>. K dřívější verzi se vyjádřil externí čtenář. Nezávislé odborné posouzení dosud chybí.</p>
-<p lang="en">OpenAI Codex (AI) prepared the research, calculations and text. This publication is hosted at josefurban.eu from JUrban/czechia-can-change. The research section includes a <a href="#s16i">case about Josef Urban</a>. An external reader commented on a previous draft. Independent expert review is outstanding.</p></div>
+<p>Výzkum, výpočty a text připravil OpenAI Codex (AI). Vydání je na josefurban.eu z repozitáře JUrban/czechia-can-change. K dřívějším verzím poskytl připomínky další asistent využívající umělou inteligenci. Nezávislé odborné posouzení dosud chybí.</p>
+<p lang="en">OpenAI Codex (AI) prepared the research, calculations and text. This publication is hosted at josefurban.eu from JUrban/czechia-can-change. A second AI assistant commented on earlier drafts. Independent expert review is outstanding.</p></div>
 <div class="foot"><a href="#s00c01">Doporučení →</a><a href="#s00e01">English →</a><span>02</span></div></article>''')
 entries=[(k,cat,title) for k,cat,_,title,_ in annex]
 entries.append(('data','Evidence','Data, methods and source notes'))

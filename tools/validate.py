@@ -43,6 +43,8 @@ from check_defence import validate as validate_defence
 validate_defence(read,"--raw" in sys.argv)
 from check_longcare import validate as validate_longcare
 validate_longcare(read,"--raw" in sys.argv)
+from check_reach import validate as validate_reach
+validate_reach(read,"--raw" in sys.argv)
 from check_sequence import validate as validate_sequence
 validate_sequence(read,"--raw" in sys.argv)
 from check_care import validate as validate_care
@@ -145,6 +147,8 @@ for n,a in enumerate(front):
 for k in ('start','guide','s16b','s16i','s16j','s16k'):
     note=tree.getroot().get_element_by_id(k).text_content()
     assert all(word in note for word in ('josefurban.eu','JUrban/czechia-can-change','OpenAI Codex (AI)','expert review'))
+assert 'second AI assistant' in guide.text_content() and not guide.xpath('.//a[@href="#s16i"]')
+assert all('Josef Urban' not in a.text_content() and 'Josefa Urbana' not in a.text_content() for a in front)
 print('Bilingual outline, language pairs and disclosure locations verified.')
 for a in tree.xpath('//div[@class="toc"]/a'):
     target=tree.getroot().get_element_by_id(a.get('href')[1:])
