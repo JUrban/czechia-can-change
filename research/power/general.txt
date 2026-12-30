@@ -1,0 +1,8 @@
+PWRULE https://apiagentura.gov.cz/metodika-op-tak/
+PWPAY https://apiagentura.gov.cz/metodika-op-tak/zadost-o-platbu-a-zpravy-o-realizaci/
+PWOPT https://optak.gov.cz/metodika/
+PWDT https://www.dotaceeu.cz/cs/statistiky-a-analyzy/seznamy-prijemcu
+PWCEC https://www.cezdistribuce.cz/cs/pro-odberatele
+PWFORM https://www.cezdistribuce.cz/cs/inovace-tarifni-struktury
+PWCN https://www.cezdistribuce.cz/cs/pro-odberatele/hladina-vn-a-vvn
+PWDU https://www.rvo.nl/subsidies-financiering/flex-e/flexibiliteitsscan

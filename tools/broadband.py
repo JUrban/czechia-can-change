@@ -11,7 +11,7 @@ prefix='CZ.01.03.01/01/23_034/'
 cols='H I L R S T U V AA AB AC AD AE AF AG AH AI'.split()
 labels='project title status legal_act actual_start planned_end actual_end nuts3 total eligible eu national_public private eligible_in_claims eu_in_claims public_in_claims private_in_claims'.split()
 
-def subset(key):
+def subset(key,prefix=prefix):
     # Filter by the project identifier before parsing rows with long public descriptions.
     # The source workbook uses a shared string dictionary for every project number.
     with zipfile.ZipFile(Path('.cache')/key) as z:
@@ -46,9 +46,9 @@ def subset(key):
         yield number,tuple(cells.get(c,'') for c in cols)
     assert found==wanted
 
-def projects(key):
+def projects(key,prefix=prefix):
     grouped=defaultdict(list)
-    for n,item in subset(key):
+    for n,item in subset(key,prefix):
         grouped[item[0]].append((n,item))
     for k,g in sorted(grouped.items()):
         assert len(set(it for n,it in g))==1,k

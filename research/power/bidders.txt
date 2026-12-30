@@ -1,0 +1,17 @@
+PWMPDF https://eru.gov.cz/sites/default/files/obsah/prilohy/monitoringpripojovanivyroben06112026.pdf
+PWII https://apiagentura.gov.cz/podporovane-aktivity-optak/uspory-energie-optak/uspory-energie-vyzva-ii/
+PWALL https://apiagentura.gov.cz/radce/vsechny-vyzvy/
+PWLH https://mpsv.gov.cz/cms/documents/47ea428a-9834-0637-45a6-9f27d37d4a3f/Sd%C4%9Blen%C3%AD%20MPSV%20%C4%8D.%201692026%20Sb.%20%E2%80%93%20normativn%C3%AD%20n%C3%A1jemn%C3%A9%20od%201.%2010.%202026.pdf
+PWGA7 https://eru.gov.cz/aktualni-sdeleni?page=7
+PWGA8 https://eru.gov.cz/aktualni-sdeleni?page=8
+PWGA9 https://eru.gov.cz/aktualni-sdeleni?page=9
+PWGA10 https://eru.gov.cz/aktualni-sdeleni?page=10
+PWGA11 https://eru.gov.cz/aktualni-sdeleni?page=11
+PWGA12 https://eru.gov.cz/aktualni-sdeleni?page=12
+PWNLE https://www.rvo.nl/subsidies-financiering/veki
+PWEAP https://www.rvo.nl/onderwerpen/energiebesparingsplicht
+PWENV https://www.nccs.gov.sg/singapores-climate-action/mitigation-efforts/power/
+PWCS https://www.mpo.gov.cz/cz/energetika/elektroenergetika/
+PWOS https://www.mpo.gov.cz/cz/energetika/elektroenergetika/informace/
+PWPS https://www.mpsv.cz/superdavka
+PWZERO https://eru.gov.cz/eru-vydal-zmenovy-cenovy-vymer-kterym-upravuje-regulovane-ceny-na-rok-2026

@@ -1,0 +1,7 @@
+PWACT https://www.psp.cz/sqw/tisky.sqw?idsb=7597&all=1
+PWACT1 https://www.psp.cz/sqw/tisky.sqw?idsb=7597&je=1
+PWLAWB https://www.sagit.cz/info/sb26295
+PWLAWS https://www.sagit.cz/info/sbirka-zakonu
+PWOV https://www.psp.cz/sqw/tisky.sqw?o=10
+PWVL https://vlada.gov.cz/
+PWNJP https://mpo.gov.cz/cz/podnikani/regulace-podnikani-a-snizovani-administrativni-zateze/zmeny-pro-podnikatele-od-1--ledna-2027--295740/

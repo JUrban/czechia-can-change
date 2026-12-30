@@ -1,0 +1,13 @@
+PWNEW https://eru.gov.cz/eru-vydal-cenove-vymery-k-regulovanym-cenam-elektriny-plynu-na-rok-2027
+PWMON https://eru.gov.cz/monitoring-pripojovani-vyroben-elektriny-do-distribucni-soustavy-v-ceske-republice-aktualizace-k-30
+PWINN https://eru.gov.cz/inovace-tarifni-struktury-na-hladinach-vn-vvn-na-zmenu-smlouvy-o-pripojeni-zbyvaji-podnikum-necele
+PWCQ https://eru.gov.cz/domacnosti-ve-tretim-ctvrtleti-spotrebovaly-vice-elektriny-ale-mene-plynu
+PWGF https://opst.cz/nabidka-dotaci/
+PWAPI https://apiagentura.gov.cz/cs/podporovane-aktivity-optak/uspory-energie-optak/
+PWSUB https://www.sfzp.cz/dotace-a-pujcky/modernizacni-fond/
+PWGMF https://www.sfzp.cz/dotace-a-pujcky/modernizacni-fond/vyzvy-modernizacniho-fondu/
+PWEMS https://www.mzp.gov.cz/cz/modernizacni_fond
+PWRO https://eru.gov.cz/aktualni-sdeleni?page=14
+PWRP https://eru.gov.cz/aktualni-sdeleni?page=15
+PWRQ https://eru.gov.cz/aktualni-sdeleni?page=16
+PWRR https://eru.gov.cz/aktualni-sdeleni?page=17

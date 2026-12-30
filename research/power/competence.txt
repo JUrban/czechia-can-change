@@ -1,0 +1,10 @@
+PWFED https://www.psp.cz/sqw/sbirka.sqw?cz=2&r=1969
+PWVM https://vlada.gov.cz/cz/clenove-vlady/
+PWMH https://www.mpo.gov.cz/
+PWMD https://md.gov.cz/
+PWV https://vlada.gov.cz/cz/
+PWMB https://mmr.gov.cz/cs/ministerstvo
+PWB https://www.psp.cz/sqw/hp.sqw?k=1300
+PWCFS https://www.mfcr.cz/cs/ministerstvo/media/tiskove-zpravy
+PWOPS https://optak.gov.cz/
+PWRES https://www.psp.cz/sqw/sbirka.sqw?cz=151&r=2025
