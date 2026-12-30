@@ -1,0 +1,11 @@
+row,fund,opening_thousand,additions_thousand,use_thousand,closing_thousand,closing_minus_calculated_thousand
+1,total,3531579,2090381,1779983,3841976,-1
+2,reserve,253001,16065,13405,255660,-1
+3,capital,598632,596858,552742,642748,0
+4,scholarship,58857,66327,43867,81317,0
+5,remuneration,93538,9657,5720,97475,0
+6,designated,753561,632426,492359,893628,0
+6a,of_which_research,37593,75153,37593,75153,0
+6b,of_which_other_public,27650,43572,25773,45449,0
+7,social,33518,40818,33204,41132,0
+8,operating,1740472,728230,638686,1830016,0
