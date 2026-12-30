@@ -6,7 +6,7 @@ from decimal import Decimal as D, ROUND_HALF_UP
 from collections import defaultdict
 escape=html.escape
 date='30 December 2026'
-version='0.4.0'
+version='0.5.0'
 def rows(name):
     with open('evidence/'+name+'.csv') as f:return list(csv.DictReader(f))
 def f(value,places=2):
@@ -63,6 +63,10 @@ from home_tables import tables as housing_tables
 extras.update(housing_tables(rows,f,table))
 from mobility_tables import tables as mobility_tables
 extras.update(mobility_tables(rows,f,table))
+from road_tables import tables as road_tables
+extras.update(road_tables(rows,f,table))
+portfolio=rows('portfolio')
+extras['portfolio']=table(['Work','Units','CZK','At +25%'],[[r['activity'],f(r['units'],0)+' '+r['unit']+'s',f(r['amount_czk'],0),f(r['price_stress_czk'],2)] for r in portfolio]+[['Total','',f(sum(D(r['amount_czk']) for r in portfolio),0),f(sum(D(r['price_stress_czk']) for r in portfolio),2)]],'budget')
 sources=rows('sources')
 references={r['id']:str(i) for i,r in enumerate(sources,1)}
 references['WDI']='W'
@@ -94,12 +98,16 @@ shutil.copy('evidence/README.md',out/'evidence/README.md')
 shutil.copy('research/finance/README.md',out/'research/finance-notes.md')
 shutil.copy('research/places/README.md',out/'research/housing-notes.md')
 shutil.copy('research/networks/README.md',out/'research/transport-notes.md')
+shutil.copy('research/roads/README.md',out/'research/road-notes.md')
 pages=[]
 def page(key,category,label,title,contents,cls=''):
     num=len(pages)+1
-    lang='cs' if key in ['02','05c','09m','09ra','09wa'] else 'en'
+    lang='cs' if key in ['02','05c','09m','09ra','09wa','09yg','09yn'] else 'en'
     back=index_by_key.get(key,index_by_key['data'])
     tool=''
+    if key in ['09yf','09yg']:
+        title_link='Stáhnout kontrolní list pro 88 úseků' if key=='09yg' else 'Download the Czech review sheet for 88 sections'
+        tool=f'<a class="tool" href="evidence/kontrola-useku.csv" download>{title_link} ↓</a>'
     if key in ['09w','09wa']:
         action='Vyzkoušet cestu do Kladna a zpět' if key=='09wa' else 'Test the journey to Kladno and back'
         link='clinic.html#cs' if key=='09wa' else 'clinic.html'
@@ -140,6 +148,7 @@ for code,r in series.items():
     codes.append([f'<a href="{link}">{code}</a>',r['indicator'].replace('between exact ages','between ages'),r['year']])
 page('data','Evidence','Comparative data','How to check the numbers','<p id="ref-WDI"><b>[W] World Bank, World Development Indicators.</b> The table gives each series, its original unit and our last common year. The archive contains the full panel from 2000, where available. Country codes are CZE, NLD and SGP. Release field 16 December 2026.</p>'+table(['Series','Measure','Year'],codes,'codes')+'<p>For each series select the latest year in which all three countries have non-missing values. Calculate gaps before rounding. Never fill gaps using a neighbouring year. Click a series code for its data page. Original queries and snapshot identifiers are in the data files.</p>')
 contracts={r['reviewed_source']:escape(r['official_record'],quote=True) for r in rows('transport-contracts')}
+contracts.update({r['source']:escape(r['official_record'],quote=True) for r in rows('road-orders')})
 groups=ceil(len(sources)/10)
 for n in range(groups):
     start=n*len(sources)//groups

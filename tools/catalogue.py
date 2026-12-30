@@ -11,7 +11,8 @@ with open('evidence/sources.csv','w') as f:
     for line in Path('research/sources.txt').read_text().splitlines():
         key,title,loc=line.split('|')
         item=meta(key)
-        address=item['final'] if key!='FIT3' else 'https://doi.org/10.1007/s10620-019-05587-6'
+        address={'FIT3':'https://doi.org/10.1007/s10620-019-05587-6',
+                 'CZ30SCI':'https://doi.org/10.1016/j.aap.2026.108547'}.get(key,item['final'])
         out.writerow([key,title,loc,address,item['date'],item['sha256'],item['url']])
 with open('evidence/raw-inputs.csv','w') as f:
     out=csv.writer(f,lineterminator='\n')

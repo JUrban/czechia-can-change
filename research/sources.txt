@@ -196,3 +196,51 @@ GTFREF|MobilityData · GTFS Schedule Reference|stops, trips, stop_times, calenda
 CZPHL|PID Haló · Poptávková doprava|How to order, virtual stops and PID fares. See coverage and operating times before recommending.
 SGCONN|Singapore MOT · Bus Connectivity Enhancement Programme|Tampines North remarks, paras 3–7. Plans for services, vehicles, depots and staffing.
 CZZNO|Hlídač státu · Znojemsko 102, version 40429469|Register metadata, contract ID 38029357. Agreement date 5 November 2026. Operating date follows from the attachment.
+ECFIN|European Commission · Final 2025 road deaths|27 October 2026. Table and country notes. Czech and Dutch police figures, Dutch undercount and provisional 2026 scope.
+NLR25|Statistics Netherlands · More road traffic deaths in 2025|9 April 2026. First chart, 2000–25. Cyclist breakdown, head injuries and age. Count one chart view only.
+NLDDEF|Statistics Netherlands · Road traffic deaths|Definition and exclusions. Visitors, doctors’ certificates, prosecutors’ files and police data.
+SGCAS|Singapore Police Force via SingStat · M651281|30-day definition. Fatalities and injuries by road user, 2019–25. Vans and lorries have subgroups.
+SGDEATH|Singapore Police Force via SingStat · M651421|Death rate per 100,000 population through 2025. Unit and 30-day footnote.
+CZCOR|Transport Ministry · Yearbook, 6.2.2|Deaths within 30 days and injuries, 2020–25. By location and type of crash. Component differences retained.
+CZ19R|Transport Ministry · Yearbook 2020, 6.2.2|30-day series including 2019. Compare with the 2020 overlap in the latest yearbook.
+CZBETP|Kadula et al. · Midpoint of BESIP 2021–30|Silniční obzor, April 2026, PDF p. 1. Deaths within 24 hours and five-year performance against plan.
+CZCOSTD|CDV · Social losses from Czech road crashes in 2025|9 November 2026. Comparison of 24 hours and 30 days. Social cost, injury categories, non-market share and GDP caveat.
+CZNL26|CDV · Bezpečná doprava 3/2026 overview|First-half and cumulative comparison against the strategy trajectory, plus changes to indicators.
+CZ130|Act 130/2025 Sb. · Text via Sagit|Art. VIII point 35 amends §47(4) of Act 361/2000. Art. XVIII gives commencement and exceptions.
+CZSPD2|Act 361/2000 Sb. · Road Traffic Act|Práce a mzda consolidation. §§18(6), 47(4–5), 77 and 78. Local measures, police consultation and necessity. Check current law.
+EUSITE|Eurostat · tran_sf_roadro|CARE deaths by road type. CZ and NL, 2019–24. Distinguish built-up area from road ownership.
+EUPERF|Eurostat · road_tf_veh|Total vehicles and energy, TERNAT_REG for traffic on national territory, MIO_VKM. Preserve the alternatives.
+EUPLAT|Eurostat · road_tf_road|Total traffic and motorways, MIO_VKM. Separate table, last reported year differs by country.
+EUPERFM|Eurostat · Road traffic metadata|Sections 3 and 15. Registration, territory, collection basis, definitions, units and comparability.
+CZCITY|Transport Ministry · Yearbook, 6.2.1|2020–25 crashes resulting in injury or death. The population differs from all police crash reports.
+CZREGCR|Transport Ministry · Yearbook, 6.5.1|Regional and national crashes with injury or death, 2020–25.
+CZREGIN|Transport Ministry · Yearbook, 6.5.2|Regional and national people injured in road crashes, 2020–25.
+CZCORR|Transport Ministry · Yearbook, 6.5.3|Regional and national road deaths within 30 days, 2020–25.
+CZROADACT|Act 13/1997 Sb. · Roads Act|Consolidation via Práce a mzda. §§9, 18g, 18m–n, 24 and 40. Use Act 178/2022 to check the transitional citation.
+CZOP178|Chamber of Deputies · Act 178/2022 Sb.|Collection part 83, 27 June 2022. Identifies the amendment to the Roads Act.
+CZROAD178|Act 178/2022 Sb. · Text via Sagit|Art. I points 14–16 and Art. II point 3. Assessment, detailed inspection, reporting cycle and first assessment in 2024.
+CZPROCED|Act 500/2004 Sb. · Administrative Procedure Code|Consolidation via Práce a mzda. §§171–173. Notice, consultation, objections, reasons and effect. Check special rules.
+RMSKP1|Správa silnic Moravskoslezského kraje · Inspections|198/OI-Sl/25-Zah. PDF pp. 2–7, 11–12. District schedules, deadline, staffing, price ceiling and chainage.
+ROLOP1|ŘSD · Olomouc, 14PU-002217|PDF pp. 2–4 and 11. Deliverables, night visits, price, alternative works and indicative costs.
+RJIHP1|ŘSD · South Moravia, 03PU-003880|PDF pp. 2, 4–5. Four locations, call to perform, quoted total, rounded order amount and analytical tasks.
+RVYST1|ŘSD · Vysočina, 12PU-003350|Text mirror. Scope, draft from effective date, final after discussion, order value. Check original.
+RCBT1|ŘSD · České Budějovice, 05PU-003508|Text mirror. Scope and completion. Compare VAT in offer and order. Confirm originals.
+RZLKT1|ŘSD · Zlín, 15PU-002157|Text mirror. Time from delivery of written call, maximum amount. Confirm original.
+RMOSTT1|ŘSD · Ústí, 08PU-004199|Text mirror. Terms of delivery, effective date and draft. Confirm original.
+NLSPVR|Aanpak SPV · Blauwdruk risicoanalyse|PDF pp. 9–10, 19, 24–25. Network risks, speed and recorded collisions in local prioritisation.
+NLSPVC|Aanpak SPV · Ambulance data and road safety|Report of 17 November 2026 session. MOVE, access agreement, regional coverage and comparisons.
+EUPL|Eurostat · tran_sf_roadus|CARE deaths by sex, age and road user. Persons, both sexes, all ages and 65 or older. 2024 comparison.
+EUMODES|Eurostat · tran_sf_roadve|CARE vehicle categories. CAR, BIKE and EPAC in 2024. Preserve residuals and unknowns.
+SGXING|Singapore MOT · Older pedestrians|6 May 2026, reply paras 1–3. Earlier counts, signal timings, Green Man+ and enforcement.
+SGSURV|Singapore MOT · Friendly Streets and Silver Zones|9 September 2024, reply paras 1–2. Accident rate claim and resident perceptions. No comparison design given.
+SGRESP|Singapore MOT · Emergency access in Silver Zones|28 November 2022, reply paras 1–2. Civil Defence involvement and lower dividers.
+SGSPRO|Singapore MOT · How Silver Zones changed|28 November 2022, reply para. 3. Design engagement, footway width and resting space.
+CZMCUR|CDV · Drž stopu and motorcycle curves|2021–25 deaths on bends and main cause. I/44 pilot and I/9 extension. No verified local counterfactual.
+SGMC|Singapore MOT · Motorcycle lanes|8 May 2024, reply paras 1–3. Skid resistance, lane markings and limits on dedicated lanes.
+NLAMS12|City of Amsterdam · One year at 30 km/h|2023–24 motor-vehicle crashes on changed roads. Citywide trend, public transport, emergency response and enforcement.
+CZ30SCI|Ambros et al. · Speed interventions at 30 km/h|Accident Analysis & Prevention 232 (2026), 108547. Abstract via Europe PMC. Random effects and subgroup patterns.
+LON20|Grundy et al. · London 20 mph zones|BMJ 339 (2009), b4469. Methods, adjusted casualties, adjacent segments and sensitivity to prior peaks.
+NLSCH|City of Amsterdam · A safe school environment|Schoolstraat, applications and supporting measures. Half-hour windows, trials, staffing and emergency access.
+RPILSP1|Plzeň · Design for a 30 km/h zone|Order 2026/007145, PDF pp. 1, 3. Construction documentation and schedule of works.
+RHODP1|Hodonín · Permanent signing for a 30 km/h zone|Order OD/2026/0674/150, PDF pp. 1–2. Net amount, VAT and stated total. Reconcile before using.
+RBENEP1|Benešov · Červené Vršky, contract 2611438|PDF pp. 2–3. Roads and pavements in an existing zone. Maximum scope and price in the base contract.
