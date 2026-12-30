@@ -1,0 +1,9 @@
+MECM2 https://www.psp.cz/sqw/text/orig2.sqw?idd=284091
+ME201D https://www.psp.cz/sqw/text/orig2.sqw?idd=277545
+METV25 https://www.psp.cz/sqw/text/orig2.sqw?idd=271705
+MERAD25 https://www.psp.cz/sqw/text/orig2.sqw?idd=279223
+MESGQ https://www.singaporebudget.gov.sg/assets/ef4cd711-6fd3-46c1-9d08-0d546c363994
+METVB https://www.ceskatelevize.cz/vse-o-ct/api/media/documents/Rozpocet_Ceske_televize_na_rok_2027.pdf/
+METVB2 https://www.ceskatelevize.cz/vse-o-ct/api/media/documents/Rozpocet_Ceske_televize_na_rok_2026.pdf/
+MEUMON https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/upholding-rule-law/rule-law/annual-rule-law-cycle/2026-rule-law-report_en
+MEUEUR https://www.europarl.europa.eu/doceo/document/TA-9-2024-0137_EN.html
