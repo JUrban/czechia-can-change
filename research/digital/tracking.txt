@@ -1,0 +1,17 @@
+DGWH https://apiagentura.gov.cz/wp-content/uploads/2024/06/1718005002p-loha-7b-pokyny-pro-velkoobchodn-nab-dku-vhcn.pdf
+DGWB https://apiagentura.gov.cz/wp-content/uploads/2024/06/1718005002p-loha-7a-pokyny-pro-velkoobchodn-nab-dku-backhaul.pdf
+DGSM https://apiagentura.gov.cz/wp-content/uploads/2024/08/priloha-1-model-hodnoceni.pdf
+DGVIA1 https://www.verejnakonzultace.cz/i-vyzva-op-tak/prilohy/
+DGDOT https://www.dotaceeu.cz/cs/statistiky-a-analyzy/seznam-operaci-(prijemcu)
+DGDOT2 https://dotaceeu.cz/cs/statistiky-a-analyzy/seznam-operaci-(prijemcu)
+DGDOT3 https://www.dotaceeu.cz/cs/statistiky-a-analyzy
+DGDOT4 https://www.dotaceeu.cz/cs/statistiky-a-analyzy/seznam-operaci-(prijemcu)/seznam-operaci-(prijemcu)-v-programovem-obdobi-2021
+DGKB https://www.bibliotheeknetwerk.nl/onderzoek/publicaties/dienstverlening-voor-volwassenen-2025/informatiedienstverlening
+DGKBM https://www.bibliotheeknetwerk.nl/onderzoek/publicaties/dienstverlening-voor-volwassenen-2025/over-het-onderzoek
+DGKBA https://www.bibliotheeknetwerk.nl/onderzoek/publicaties/dienstverlening-voor-volwassenen-2025
+DGAOC https://www.acm.nl/en/publications/telecom-monitor
+DGNLA https://www.acm.nl/sitemap.xml
+DGMPO https://mpo.gov.cz/cz/e-komunikace-a-posta/elektronicke-komunikace/
+DGCTM https://ctu.gov.cz/zpravy-o-vyvoji-trhu
+DGCENA https://ctu.gov.cz/srovnavaci-nastroj
+DG100 https://www.digitalinioffice.cz/

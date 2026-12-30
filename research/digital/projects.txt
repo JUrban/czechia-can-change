@@ -1,0 +1,5 @@
+DGDEC https://www.dotaceeu.cz/getmedia/babc74ea-92ea-47e4-92e1-366681395497/2026_12_SO21.xlsx.aspx?ext=.xlsx
+DGJUN https://www.dotaceeu.cz/getmedia/14c7d294-3700-4281-a950-8414bcbd6095/2026_06_Seznam-operaci_List-of-Operations_21.xlsx.aspx?ext=.xlsx
+DGCEN https://ctu.gov.cz/zpravy-o-vyvoji-cen
+DGSRO https://ctu.gov.cz/srovnavaci-prehled-cen-podminek
+DGTEST https://www.verejnakonzultace.cz/web/soubory/2024/10/Priloha-8-Seznam-podporovanych-oblasti_IO1.xlsx

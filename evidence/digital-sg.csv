@@ -1,0 +1,73 @@
+row,measure,group,year,pct
+9,internet_household,Households with full-time school-going children,2020,100
+9,internet_household,Households with full-time school-going children,2021,100
+9,internet_household,Households with full-time school-going children,2022,100
+9,internet_household,Households with full-time school-going children,2023,99.77
+9,internet_household,Households with full-time school-going children,2024,99.79
+9,internet_household,Households with full-time school-going children,2025,99.79
+10,internet_household,Households with seniors only,2020,89.82
+10,internet_household,Households with seniors only,2021,93.4
+10,internet_household,Households with seniors only,2022,92.75
+10,internet_household,Households with seniors only,2023,92.19
+10,internet_household,Households with seniors only,2024,93.9
+10,internet_household,Households with seniors only,2025,92.04
+11,internet_household,All resident households,2020,98.44
+11,internet_household,All resident households,2021,99.32
+11,internet_household,All resident households,2022,98.68
+11,internet_household,All resident households,2023,98.46
+11,internet_household,All resident households,2024,98.52
+11,internet_household,All resident households,2025,98.16
+27,smartphone,Age 18 - 39,2020,100
+27,smartphone,Age 18 - 39,2021,99.91
+27,smartphone,Age 18 - 39,2022,99.91
+27,smartphone,Age 18 - 39,2023,99.79
+27,smartphone,Age 18 - 39,2024,99.79
+27,smartphone,Age 18 - 39,2025,99.93
+28,smartphone,Age 40 - 59,2020,99.44
+28,smartphone,Age 40 - 59,2021,99.37
+28,smartphone,Age 40 - 59,2022,99.62
+28,smartphone,Age 40 - 59,2023,99.57
+28,smartphone,Age 40 - 59,2024,99.54
+28,smartphone,Age 40 - 59,2025,99.88
+29,smartphone,Age 60 and over,2020,86.57
+29,smartphone,Age 60 and over,2021,86.64
+29,smartphone,Age 60 and over,2022,89.46
+29,smartphone,Age 60 and over,2023,87.15
+29,smartphone,Age 60 and over,2024,88.93
+29,smartphone,Age 60 and over,2025,93.52
+30,smartphone,All residents (Age 18 and over),2020,96.29
+30,smartphone,All residents (Age 18 and over),2021,96.03
+30,smartphone,All residents (Age 18 and over),2022,96.84
+30,smartphone,All residents (Age 18 and over),2023,96.17
+30,smartphone,All residents (Age 18 and over),2024,96.47
+30,smartphone,All residents (Age 18 and over),2025,98.06
+39,internet_3m,Age 18 - 39,2020,99.57
+39,internet_3m,Age 18 - 39,2021,99.74
+39,internet_3m,Age 18 - 39,2022,99.11
+39,internet_3m,Age 18 - 39,2023,98.46
+39,internet_3m,Age 18 - 39,2024,97.84
+39,internet_3m,Age 18 - 39,2025,98.69
+40,internet_3m,Age 40 - 59,2020,97.63
+40,internet_3m,Age 40 - 59,2021,97.98
+40,internet_3m,Age 40 - 59,2022,98.33
+40,internet_3m,Age 40 - 59,2023,95.56
+40,internet_3m,Age 40 - 59,2024,95.95
+40,internet_3m,Age 40 - 59,2025,98.36
+41,internet_3m,Age 60 and over,2020,73.14
+41,internet_3m,Age 60 and over,2021,80.94
+41,internet_3m,Age 60 and over,2022,77.93
+41,internet_3m,Age 60 and over,2023,76.46
+41,internet_3m,Age 60 and over,2024,77.28
+41,internet_3m,Age 60 and over,2025,85.31
+42,internet_3m,All residents (Age 18 and over),2020,91.96
+42,internet_3m,All residents (Age 18 and over),2021,93.89
+42,internet_3m,All residents (Age 18 and over),2022,92.82
+42,internet_3m,All residents (Age 18 and over),2023,91.25
+42,internet_3m,All residents (Age 18 and over),2024,91.06
+42,internet_3m,All residents (Age 18 and over),2025,94.71
+48,government_activity,Interacting with government organisations/ public authorities,2020,79.89
+48,government_activity,Interacting with government organisations/ public authorities,2021,86.59
+48,government_activity,Interacting with government organisations/ public authorities,2022,85.66
+48,government_activity,Interacting with government organisations/ public authorities,2023,87.99
+48,government_activity,Interacting with government organisations/ public authorities,2024,90.92
+48,government_activity,Interacting with government organisations/ public authorities,2025,92.06

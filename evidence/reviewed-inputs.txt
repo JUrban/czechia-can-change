@@ -281,3 +281,17 @@ RMOST https://www.hlidacstatu.cz/Detail/37014945
 RPILS https://www.hlidacstatu.cz/Detail/39065742
 RHOD https://www.hlidacstatu.cz/Detail/38573048
 RBENE https://www.hlidacstatu.cz/Detail/39829069
+DGACC https://data.ctu.gov.cz/sites/default/files/ukazatele_o_trhu_elektronickych_komunikaci_v_cr-pocet_sirokopasmovych_pristupu2025_0.csv
+DGDEC https://www.dotaceeu.cz/getmedia/babc74ea-92ea-47e4-92e1-366681395497/2026_12_SO21.xlsx.aspx?ext=.xlsx
+DGECZ https://ec.europa.eu/newsroom/dae/redirection/document/128640
+DGENL https://ec.europa.eu/newsroom/dae/redirection/document/128656
+DGIMDA https://www.imda.gov.sg/assets/d04588fd-9f42-45fd-bdb9-e3355397aaf0.xlsx
+DGJUN https://www.dotaceeu.cz/getmedia/14c7d294-3700-4281-a950-8414bcbd6095/2026_06_Seznam-operaci_List-of-Operations_21.xlsx.aspx?ext=.xlsx
+DGSCIX https://csu.gov.cz/docs/107508/05e84fb5-8716-6bc4-c1a2-68d56d0fe9b9/06200426_data.zip?version=1.1
+DGSGD https://www.imda.gov.sg/how-we-can-help/digital-access-at-home/scheme-details
+DGSGT https://www.imda.gov.sg/about-imda/research-and-statistics/telecommunications/statistics-on-telecom-services/statistics-on-telecom-services-for-2025-jul
+DGST0 https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_ciegi_ac?lang=en&geo=CZ&geo=NL&sinceTimePeriod=2021
+DGST1 https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_ciegi_rtx?lang=en&geo=CZ&geo=NL&sinceTimePeriod=2021
+DGST2 https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_ci_in_h?lang=en&geo=CZ&geo=NL&sinceTimePeriod=2021
+DGST3 https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_ci_ifp_iu?lang=en&geo=CZ&geo=NL&sinceTimePeriod=2021
+DGST5 https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_sk_dskl_i21?lang=en&geo=CZ&geo=NL&sinceTimePeriod=2021
