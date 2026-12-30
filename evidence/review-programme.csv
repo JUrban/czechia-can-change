@@ -1,0 +1,35 @@
+pdf_page,portfolio,period,total,completed,in_progress,unstarted
+3,Ministerstvo financí,June,82,13,69,0
+3,Ministerstvo financí,December,82,41,41,0
+5,Ministerstvo vnitra,June,38,1,37,0
+5,Ministerstvo vnitra,December,38,3,35,0
+7,Ministerstvo obrany,June,94,32,62,0
+7,Ministerstvo obrany,December,103,45,58,0
+9,Ministerstvo zahraničních věcí,June,21,13,8,0
+9,Ministerstvo zahraničních věcí,December,21,13,8,0
+11,Ministerstvo spravedlnosti,June,60,6,52,2
+11,Ministerstvo spravedlnosti,December,63,18,45,0
+13,Ministerstvo průmyslu a obchodu,June,70,20,48,2
+13,Ministerstvo průmyslu a obchodu,December,69,26,43,0
+15,Ministerstvo dopravy,June,50,4,46,0
+15,Ministerstvo dopravy,December,50,9,41,0
+17,"Ministerstvo školství, mládeže a tělovýchovy",June,49,0,49,0
+17,"Ministerstvo školství, mládeže a tělovýchovy",December,50,13,37,0
+19,Ministerstvo práce a sociálních věcí,June,83,8,75,0
+19,Ministerstvo práce a sociálních věcí,December,83,39,44,0
+21,Ministerstvo zdravotnictví,June,119,22,97,0
+21,Ministerstvo zdravotnictví,December,137,31,106,0
+23,Ministerstvo zemědělství,June,90,21,69,0
+23,Ministerstvo zemědělství,December,94,26,67,1
+25,Ministerstvo životního prostředí,June,24,1,23,0
+25,Ministerstvo životního prostředí,December,29,9,20,0
+27,Ministerstvo kultury,June,32,16,15,1
+27,Ministerstvo kultury,December,32,16,15,1
+29,Ministerstvo pro místní rozvoj,June,49,12,36,1
+29,Ministerstvo pro místní rozvoj,December,48,18,30,0
+31,"Sport, prevence a zdraví",June,65,18,47,0
+31,"Sport, prevence a zdraví",December,70,23,47,0
+33,"Věda, výzkum a inovace",June,16,3,13,0
+33,"Věda, výzkum a inovace",December,16,3,13,0
+35,Digitalizace,June,32,2,27,3
+35,Digitalizace,December,31,8,23,0

@@ -12,6 +12,9 @@ with open('evidence/sources.csv','w') as f:
         key,title,loc=line.split('|')
         item=meta(key)
         address={'FIT3':'https://doi.org/10.1007/s10620-019-05587-6',
+                 'RVT1':'https://doi.org/10.7326/ANNALS-24-01885',
+                 'RVT2':'https://doi.org/10.1158/1055-9965.EPI-20-1793',
+                 'RVT3':'https://doi.org/10.7326/M17-1361',
                  'CZ30SCI':'https://doi.org/10.1016/j.aap.2026.108547'}.get(key,item['final'])
         out.writerow([key,title,loc,address,item['date'],item['sha256'],item['url']])
 with open('evidence/raw-inputs.csv','w') as f:

@@ -27,6 +27,8 @@ from check_water import validate as validate_water
 validate_water(read,'--raw' in sys.argv)
 from check_refuse import validate as validate_refuse
 validate_refuse(read,'--raw' in sys.argv)
+from check_policy import validate as validate_policy
+validate_policy(read,'--raw' in sys.argv)
 wdi=defaultdict(dict)
 for r in read('wdi'):
     k=r['country'],r['year']
@@ -60,7 +62,7 @@ if '--raw' in sys.argv:
     with gzip.open('.cache/CZFOLLOWD','rt') as f:
         reader=csv.reader(f)
         next(reader)
-        db.executemany('insert into events values(?,?,?,?,?)',((r[0],r[9],r[7],r[1],int(r[12]) if r[1]=='K' else None) for r in reader if int(r[9])>=2019))
+        db.executemany('insert into events values(?,?,?,?,?)',((r[0],r[9],r[7],r[1],int(r[12]) if r[1]=='K' else None) for r in reader if int(r[9])>=2010))
     db.execute("""create temp table cases as
     select k,y,max(case when event='T' then region end) as home,
            sum(event='T') as positive, min(week) as firstweek
@@ -68,9 +70,9 @@ if '--raw' in sys.argv:
     assert db.execute('select count(*) from cases where positive<>1').fetchone()[0]==0
     rates={(str(y),code):(n,done) for y,code,n,done in db.execute('select y,home,count(*),count(firstweek) from cases group by y,home')}
     for row in read('screening-followup'):
-        if int(row['year'])>=2019 and row['code']!='CZ':
+        if int(row['year'])>=2010 and row['code']!='CZ':
             assert rates[row['year'],row['code']]==(int(row['positive']),int(row['linked_colonoscopy']))
-    print("Independent SQL replication for all residence groups, 2019-24, passed.")
+    print("Independent SQL replication for all residence groups, 2010-24, passed.")
     print("Year / positive / linked by week 4, 8, 13, six months / latest week")
     for result in db.execute('select y,count(*),sum(firstweek<=4),sum(firstweek<=8),sum(firstweek<=13),count(firstweek),max(firstweek) from cases group by y order by y'):
         entry=next(r for r in read('screening-timing') if int(r['year'])==result[0])

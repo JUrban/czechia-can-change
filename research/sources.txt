@@ -16,7 +16,7 @@ SGP|Parliament of Singapore · Functions|Readings, Question Time and financial s
 SGJC|Singapore Courts · Community Justice and Tribunals System|Covered tribunals, pre-filing assessment and guided applications.
 SGA|Auditor-General’s Office Singapore · Annual report|FY2025/26 report submission and tabling dates on the home page.
 SGCU|Parliament of Singapore · Public Accounts Committee|Terms of reference for examination of appropriations and accounts.
-CZE|OECD · Economic Surveys, Czechia (2025)|pp. 33-35, Table 1.7, Box 4.3 p. 96, pp. 103, 115, 117. Municipalities and education.
+CZE|OECD · Economic Surveys, Czechia (2025)|pp. 15, 28, 33–35, 41, Table 1.7, Box 4.3 p. 96, pp. 103, 115, 117. Pensions, tax mix, municipalities and education.
 CZSO|Interior Ministry · Přehled společenství|Opening totals and association list. Live page without a clear statistical reference date.
 CZLU|Interior Ministry · Sdílený úředník|§53e, Act 128/2000 Sb., expanded scope from 2025, agreement and direction of staff.
 CZLE|Interior Ministry · Školství|Shared services and the Kvalitní Místní školská správa project description.
@@ -607,3 +607,22 @@ MAPV193|Cabinet opinion · Print 193/1|8 June 2026. Support with reservations in
 MAPPI193|Parliamentary Institute · Opinion 0193|EU competition, market entry and proportionality risks. Check subsequent developments.
 MAPRES|Environment Committee · Resolution 36, print 193/2|30 September 2026, I–II. Recommendation to approve as submitted.
 MAPEURD|European Commission · Packaging and Packaging Waste Regulation FAQ|pp. 62–64, XIX–XX, especially XX questions 1, 4 and 5. Guidance on separate targets, exemptions and denominators.
+RVGOVP|Vláda ČR · Programové prohlášení vlády|January 2026. Důchody. Age cap, real wage component and demanding occupations.
+RVGOVD|Vláda ČR · První rok v úřadu|15 December 2026. Government assessment, accompanying report and reference period.
+RVGOVR|Vláda ČR · Plnění programového prohlášení za rok 2026|PDF spreads 3–35, odd pages, Srovnání. Spread 20, printed pp. 38–39 on the second pension amendment.
+RVBH|Poslanecká sněmovna · Tisk 270, 10. období|History through 30 December 2026. Chamber approval and return with Senate amendments.
+RVBT4|Poslanecká sněmovna · Tisk 270/4|Chamber text referred to Senate. Part I, §2(2), proposed one-time CZK 2,000 payment.
+RVBT5|Senát · Usnesení 60, tisk 270/5|16 December 2026. Annex, amendments 1–2 on deletion of Part I and renumbering.
+RVCZD|ČSSZ · Důchodová reforma|Retirement schedule, table by birth year and children, category IV risk and shifts.
+RVPR|ČSSZ · Starobní důchod podrobně|Normal age, formula for 1974–88 and cohorts after 1988, eligibility conditions.
+RVNLR|Rijksoverheid · Wanneer gaat mijn AOW in?|Link to life expectancy and date of certainty for the Dutch state pension age.
+RVMOM|Singapore Ministry of Manpower · Retirement|Retirement protection and qualification conditions. Change on 1 July 2026.
+RVMRE|Singapore Ministry of Manpower · Responsible re-employment|Eligibility, applicable birth dates and change in the upper age from 1 July 2026.
+RVCCI|Council of the EU · European Semester 2026|10 July 2026. Adoption notice and links to national recommendations.
+RVCCZ|Council of the EU · Czechia, ST 11115/26|Recital 17 p. 9. Recommendations 1 and 3 p. 25, 6 p. 27. Employment, administration, housing, care and schools.
+RVRPT|European Commission · 2026 Country Report, Czechia|Printed p. 28, ageing and full implementation of pension reforms. Distinguish the Council wording.
+RVPAQP|PAQ Research · Daňový ráj Evropy|Property and capital taxation. Czech property revenue, 2024. Definitions matter for any tax shift.
+RVITP|Zorzi et al. · Mortality after a positive FIT|Gut 2022, 71, 561–567. Veneto cohort, ten-year cumulative mortality and limitations. Full text via PMC.
+RVT1|Coronado et al. · Patient navigation after an abnormal stool test|Ann Intern Med 2025. Randomised trial, one year, 967 analysed. Abstract via Europe PMC.
+RVT2|Coronado et al. · Precision patient navigation|Cancer Epidemiol Biomarkers Prev 2021. Randomised study of selected patients. Six months. Abstract via Europe PMC.
+RVT3|Selby et al. · Improving follow-up of positive faecal blood tests|Ann Intern Med 2017. Systematic review. Risk of bias and heterogeneity. Abstract via Europe PMC.

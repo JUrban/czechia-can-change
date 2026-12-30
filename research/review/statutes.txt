@@ -1,0 +1,7 @@
+RVPPWR https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202500040
+RVPPWC https://eur-lex.europa.eu/legal-content/CS/TXT/PDF/?uri=CELEX:32025R0040
+RVPPWA https://eur-lex.europa.eu/eli/reg/2025/40/oj/eng
+RVZAK https://www.e-sbirka.cz/sb/1995/155
+RVPZAK https://www.zakonyprolidi.cz/cs/1995-155
+RVNZAK https://www.e-sbirka.cz/sb/1997/48
+RVZPO https://www.zakonyprolidi.cz/cs/1997-48

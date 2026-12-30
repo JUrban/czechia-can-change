@@ -1,0 +1,5 @@
+RVEPR https://commission.europa.eu/topics/economy-and-euro/european-semester/european-semester-your-country/european-semester-documents-czechia_en
+RVCEP https://reforms-investments.ec.europa.eu/european-semester-your-country/european-semester-documents-czechia_en
+RVEFC https://www.consilium.europa.eu/en/policies/european-semester/2026/
+RVCOU https://www.consilium.europa.eu/en/press/press-releases/2026/07/14/european-semester-2026-council-adopts-country-specific-recommendations-and-conclusions/
+RVYEAR https://www.vlada.cz/cz/media-centrum/aktualne/

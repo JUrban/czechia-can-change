@@ -1,0 +1,17 @@
+RVGOVR https://vlada.gov.cz/assets/media-centrum/aktualne/Plneni-programoveho-prohlaseni-vlady-za-rok-2026.pdf
+RVFISC https://economy-finance.ec.europa.eu/economic-surveillance-eu-member-states/country-pages-including-country-reports/czechia/fiscal-surveillance-czechia_en
+RVPAQT https://www.paqresearch.cz/tema/chytrejsi-dane/
+RVBH https://www.psp.cz/sqw/historie.sqw?o=10&t=270
+RVBT https://www.psp.cz/sqw/text/tiskt.sqw?O=10&CT=270&CT1=4
+RVEUF https://reforms-investments.ec.europa.eu/european-semester_en
+RVEUC https://reforms-investments.ec.europa.eu/european-semester/european-semester-your-country/czechia_en
+RVEUC1 https://economy-finance.ec.europa.eu/publications/2026-european-semester-country-reports_en
+RVN https://www.consilium.europa.eu/en/press/press-releases/2026/07/14/european-semester-2026-council-adopts-country-specific-recommendations/
+RVMPD https://mpsv.gov.cz/tiskove-zpravy
+RVPR https://www.cssz.gov.cz/web/cz/starobni-duchod-podrobne
+RVMEDI https://mpsv.gov.cz/sitemap.xml
+RVV https://www.psp.cz/sqw/text/tiskt.sqw?O=10&CT=270&CT1=5
+RVT1 https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40163863%20AND%20SRC:MED&resultType=core&format=json
+RVT2 https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:34583969%20AND%20SRC:MED&resultType=core&format=json
+RVT3 https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:29049756%20AND%20SRC:MED&resultType=core&format=json
+RVT4 https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41639370%20AND%20SRC:MED&resultType=core&format=json
