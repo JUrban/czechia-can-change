@@ -1,15 +1,15 @@
-# Editorial status after volume I, revision 1
+# Editorial status after the public money review, edition 0.2.0
 
 This is a work record. It distinguishes evidence already in the handbook from work still owed. No workstream has passed final legal, cost and editorial review.
 
 |Register|Draft to inspect|Next substantive investigation|
 |---|---|---|
-|01|04, 05|Elections, financing, conflict rules and EU mandate scrutiny. Sample actual amendments.|
-|02|05, 06|Map central analytical units, career and pay rules, turnover, recruitment and oversight of appointments.|
+|01|04–05c|Elections, financing, conflict rules and EU mandate scrutiny. Check statutory schedules and defeated amendments against the adopted crosswalk.|
+|02|05, 06–06b|Map central analytical units, career and pay rules, turnover, recruitment and oversight of appointments.|
 |03|07|Compare legal aid, prosecutors, case ageing, prison outcomes and probation with local evidence.|
 |04|06, 09|Audit follow-through, whistleblowing, access to information, remedies and ombuds institutions.|
-|05|17, 19|Reconcile budget baseline, tax sharing, pensions and independent fiscal, monetary and supervisory functions.|
-|06|08, 09, 09a|Verify school coefficient by host town, regional registers, Prague, rural reach and delegated functions.|
+|05|05a–05c, 06c–06k, 09b, 17, 19a|Verify April follow-through. Add the revenue system, state ownership register, tax expenditures, distribution and municipal tax formula.|
+|06|08–09b|Verify school coefficient by host town, regional registers, Prague, rural reach and delegated functions.|
 |07|07, 12|Check digital service completion, assisted channels, agency responsibilities and actual duplication.|
 |08|10-13|Confirm 2024 maturity, 2026 policy and insurer practices. Add mental health, dentistry, medicine access and workforce.|
 |09|13, 18|Investigate home care, residential alternatives, disability benefits, child protection and informal care.|
@@ -25,8 +25,8 @@ This is a work record. It distinguishes evidence already in the handbook from wo
 |19|Open|Police, rescue, emergency continuity, accountability and household readiness.|
 |20|Open|EU obligations, diplomacy, defence budgets, alliances, aid and economic resilience.|
 |21|Open|Media independence, civil society and public participation. Then culture, libraries, sport and religion.|
-|22|01, 02, 19, 20|Consolidate actions, remove overlaps, price the critical path and test scale-up against staff supply.|
+|22|01, 02, 19–20|Consolidate actions, remove overlaps, price the critical path and test scale-up against staff supply.|
 
 ## Sequence for subsequent iterations
 
-Start the next pass with public money and implementation capacity, then housing, energy and infrastructure. Follow with the safeguards and wider public sphere, then deepen education, care, research and public safety. Keep a separate account of enacted reforms versus proposals. Before publication revisit every numbered source, legal date and headline calculation and run a Czech-language terminology and accessibility check. Keep a dated, versioned record of rejected recommendations.
+Start the next pass with housing, energy and infrastructure. Trace the fare compensation decision into contracts and connect housing costs to the retirement scenarios. Follow with the safeguards and wider public sphere, then deepen education, care, research and public safety. Keep a separate account of enacted reforms versus proposals. Before publication revisit every numbered source, legal date and headline calculation and run a Czech-language terminology and accessibility check. Keep a dated, versioned record of rejected recommendations.

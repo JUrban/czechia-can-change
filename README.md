@@ -7,9 +7,9 @@ A working handbook for Czech public decision makers. Written in English, with Cz
 - Research inputs are in `evidence/`. The text is in `manuscript/`. Keep working notes separate from publishable findings.
 - Maintain a local history. A new draft must preserve contrary evidence, acknowledge missing tests and document changed recommendations.
 
-## Working edition 0.1.1
+## Working edition 0.2.0
 
-The first volume includes a Czech briefing, 22 short chapters and decision notes, the comparative baseline and source notes. See [coverage and outstanding work](research/coverage.md), the [evidence guide](evidence/README.md) and the [reviewed source register](evidence/sources.csv). It is too early to treat this as comprehensive or legally cleared.
+The working edition includes 39 short chapters and decision notes, two Czech briefings, the comparative baseline and 101 reviewed references plus World Bank series. The [budget analysis](research/finance/README.md) traces ten approved numerical amendments through the 2027 budget and explains the limits of the fiscal comparisons. See [coverage and outstanding work](research/coverage.md), the [evidence guide](evidence/README.md) and the [reviewed source register](evidence/sources.csv). It is too early to treat this as comprehensive or legally cleared.
 
 ### Build and verify
 
@@ -29,4 +29,6 @@ Open `site/index.html` in a browser. The printable edition is `output/pdf/handbo
 
 Each manuscript file starts with a section and short label separated by a vertical bar, then the main heading. Cite a source by its bracketed key. Include a matching source in research/sources.txt and the register. Use a new file, rather than crowding the page, if the build detects a footer collision. The data tables are generated in tools/build.py. To prepare only the HTML text for an editorial check, use `python3 tools/build.py --html-only`.
 
-`python3 tools/validate.py --raw` additionally checks the full local acquisition cache against the supplied digests, independently aggregates the recent screening cohorts in memory and checks PISA against the source PDF. Populate this cache with `python3 tools/collect.py evidence/reviewed-inputs.txt` if needed. This is a vintage check. Any changed source must be inspected before updating hashes. Use `tools/catalogue.py` only when intentionally freezing a new reviewed vintage. Keep raw research downloads and rendered files outside Git. Only publish data you have the right to redistribute and retain all source attribution.
+`python3 tools/validate.py --raw` additionally checks the full local acquisition cache against the supplied digests, independently aggregates recent screening cohorts in memory, checks PISA against the source PDF, confirms fiscal observations against the raw Eurostat indices and checks key amendment and staffing documents. Populate this cache with `python3 tools/collect.py evidence/reviewed-inputs.txt` if needed. This is a vintage check. Any changed source must be inspected before updating hashes. Use `tools/catalogue.py` only when intentionally freezing a new reviewed vintage. Keep raw research downloads and rendered files outside Git. Only publish data you have the right to redistribute and retain all source attribution.
+
+For a tagged local edition, rebuild in a clean checkout, run the validation, commit any source revisions and tag the release as v followed by the version in tools/build.py. Run `python3 tools/package.py` from the main branch. This checks the bundle using a temporary clone, verifies the rebuilt reader and writes a new output directory with checksums. No hosting provider is contacted.
