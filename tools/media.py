@@ -159,3 +159,10 @@ def local():
         yield [name,len(towns)," / ".join(towns),bp,amount,equal,amount-equal]
 save("areas","area members municipalities printed_share_bp printed_eur equal_component_eur balance_eur",local())
 print("Local service-area ratio and total",max(x[4] for x in local())/min(x[4] for x in local()),sum(x[4] for x in local()))
+# Sponsors' rounded household counts. Effective share combines current payment of both
+# fees and exit, with no younger successor. Constant rates and no other exemptions priced.
+src=pages("ME201")[5]
+assert "450 tisíc seniorů" in src and "150 000 až 170 000 párů" in src
+save("relief","single_households pair_households effective_pct months dual_households tv_czk radio_czk total_czk",
+     ([450000,pairs,pct,m,h,h*m*150,h*m*55,h*m*205] for pairs in (150000,170000)
+      for pct in (0,10,25,50,75,100) for m in (1,3,6,9,12) for h in [(450000+pairs)*pct//100]))

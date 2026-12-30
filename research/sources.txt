@@ -54,7 +54,7 @@ CZMF|MŠMT · Školský koeficient v RUD pro obce|Municipality lookup for 2027, 
 CZLNEWS|Interior Ministry · Aktuální informace|Reminder to beneficiaries of the 2026 municipal community grant. Items 1-3 and individual grant decisions.
 CZMP|ÚZIS, National Screening Centre · Czech pilot analysis (7 April 2022)|Version 1.0, pp. 5, 28 and 44. VZP mailing arm, historical comparator and broader response.
 CZPS27|Chamber of Deputies · Print 324, 2027 budget|History, dates, promulgation and 157 filings. Descriptions are optional metadata in this analysis.
-CZPACKD|Chamber of Deputies · Print 324/4|Numerical proposals. PDF pp. 5, 22–23, 38, 52 and 56–57. Match chapters, IDs and amounts.
+CZPACKD|Chamber of Deputies · Print 324/4|Numerical proposals. PDF pp. 5, 22–23, 38, 52 and 56–57. Match chapters, IDs and amounts. Also p. 43, part 2B item 83, filing 2461 for foreign broadcasting.
 CZ371D|Chamber of Deputies · Resolution 371|Third reading, 2 December 2026. Incorporates the attached changes to 2027 schedules.
 CZ371A|Chamber of Deputies · Adopted annex|Items 1–10. In particular pp. 1, 4–5 for lines on sport, fares and education.
 CZ371X|Chamber of Deputies · Annex workbook|Sheet z 3. cteni, rows 11–37. Positive and negative amounts including the revenue transfer.
@@ -331,7 +331,7 @@ PWNLT|Belastingdienst · Energiebelasting|Belasting op elektriciteit and Belasti
 PWZERO|ERÚ · Change of 2026 regulated prices|29 Dec 2025, updated 6 Jan 2026. POZE, government resolution, original and revised financing.
 PWB26|ERÚ · Cenový výměr 15/2025|Amends 13/2025. POZE and commencement. Do not rely on the original schedule alone.
 PWNEW|ERÚ · Regulated prices for 2027|30 Nov 2026. POZE funding, coal, low-voltage average, change of tariff structure and differing effects.
-PWFIN|Act 295/2026 Sb. · Annex 4 to the budget, via Sagit|Chapter 322, printed p. 26, PDF p. 20. Six expenditure headings and nested nuclear subitem. Scanned table.
+PWFIN|Act 295/2026 Sb. · Annex 4 to the budget, via Sagit|Chapter 322, printed p. 26, PDF p. 20. Six expenditure headings and nested nuclear subitem. Scanned table. Chapters 306, 334 and 398, PDF pp. 6, 28–29 and 58. Foreign broadcasting, media contributions and reserve.
 PW215|Act 215/2026 Sb. · Promulgated text via Sagit|Art I pts 10, 12, 79, 689, Arts II–IV, LXXXIV–V. Competence, transition, renaming and effective dates.
 PWLX26|ERÚ · 2026 low-voltage distribution workbook|Distribuce, rows 274–307. D01d and D02d. Pre-tax. Separate from the price of electricity.
 PWLX|ERÚ · 2027 low-voltage distribution workbook|First three sheets. Rows 5, 7 and 11–18. Category D, monthly and energy-linked charges, before VAT.
@@ -607,7 +607,7 @@ MAPV193|Cabinet opinion · Print 193/1|8 June 2026. Support with reservations in
 MAPPI193|Parliamentary Institute · Opinion 0193|EU competition, market entry and proportionality risks. Check subsequent developments.
 MAPRES|Environment Committee · Resolution 36, print 193/2|30 September 2026, I–II. Recommendation to approve as submitted.
 MAPEURD|European Commission · Packaging and Packaging Waste Regulation FAQ|pp. 62–64, XIX–XX, especially XX questions 1, 4 and 5. Guidance on separate targets, exemptions and denominators.
-RVGOVP|Vláda ČR · Programové prohlášení vlády|January 2026. Důchody. Age cap, real wage component and demanding occupations.
+RVGOVP|Vláda ČR · Programové prohlášení vlády|January 2026. Důchody. Age cap, real wage component and demanding occupations. Veřejnoprávní média, fees, independence and NKÚ.
 RVGOVD|Vláda ČR · První rok v úřadu|15 December 2026. Government assessment, accompanying report and reference period.
 RVGOVR|Vláda ČR · Plnění programového prohlášení za rok 2026|PDF spreads 3–35, odd pages, Srovnání. Spread 20, printed pp. 38–39 on the second pension amendment.
 RVBH|Poslanecká sněmovna · Tisk 270, 10. období|History through 30 December 2026. Chamber approval and return with Senate amendments.
@@ -774,3 +774,55 @@ HHD1B|Brno · Hálkova, amendment 1 via Hlídač státu|PDF p. 2, price revision
 HHA1|Czech Register of Contracts · Brno, version 26220355|Amendment 1 to Hálkova. Contract number, date and price.
 HHD2|Brno · Hálkova, amendment 2|PDF p. 2, net amount and VAT by taxable date.
 HHD3|Brno · Hálkova, amendment 3|PDF p. 2. Latest net price examined and VAT treatment.
+MEHP201|Chamber of Deputies · Print 201, member proposal|History at 30 December 2026. Filing, cabinet opinion and proposed 41st meeting.
+ME201|Chamber of Deputies · Print 201/0|Articles I–III, PDF pp. 1–3 and 6. Sponsor estimates, age, new classes, notification, transitional and commencement clauses.
+ME201D|Czech government · Opinion 201/1|22 June 2026. Agreement and reference to the government alternative.
+MEHP231|Chamber of Deputies · Print 231, government proposal|History at 30 December 2026. First reading, committee and proposed 41st meeting.
+ME231|Chamber of Deputies · Print 231/0, bill and reasons|Articles I–V on pp. 1–3. Sum on p. 7, State aid on pp. 8 and 16, rationale and payments on pp. 20–21.
+ME2312|Ministry of Culture · Regulatory impact assessment for 231|PDF pp. 21, 33–34 and 44–45. Receipts, variants, historical example, inflation and annual cap wording.
+MECM2|Media and Culture Committee · Resolution 94|10 December 2026, print 231/2. Adjournment in general debate.
+MEFEEL|ČT · Act 348/2005 Sb., dated consolidation|1 May–31 December 2025 only. §§4–7, income, liability, rates, adjustment and overpayments. Read with later law.
+MEACT5|Act 152/2025 Sb. · via Sagit|Part 30, Article XLV. Change to the authority named in §4(3) of the fee law.
+MEEXCTV|ČT · Osvobození od platby|Households, scope, CZK 150, income test, time limit and form.
+MEEXCR|ČRo · Osvobození|Social grounds, 2.15 multiplier, repeat application and income definitions.
+MERHH|ČRo · Domácnosti|Household rule, example, CZK 55 and devices.
+MECZBD|Act 218/2000 Sb. · via Práce a mzda|Budget rules §§23, 24 and 27. Changes, thresholds, reserve exception and reporting. Check operative consolidation.
+MECZEXP3|Chamber of Deputies · Budget print 324/0, t0324l0|Report on proposed 2027 budget, PDF p. 68. Government reserve and health insurance payment.
+MECTF|ČT · Financial indicators|Table of receipts from television fees, 2024–25. Thousands of CZK.
+METV25|ČT · Annual report 2025|PDF pp. 70–71, 128–29, 138 and 149. Reach, accessibility, complaint outcomes and fee receipts.
+METVB2|ČT · Budget for 2026|PDF p. 5. Planned television fee receipts, thousands of CZK.
+METVB|ČT · Budget for 2027|PDF pp. 3, 5, 9 and 20. No legislative change in plan, liquidity, fund release and collection costs.
+MERN27|ČRo · Approval of the 2027 budget|16 December 2026. 25 stations, approved income, fees and investment.
+MERZ12|Czech Radio Council · Minutes|16 December 2026. Resolutions 83/26 on the budget and 87/26 on complaints.
+MERA27|ČRo · Proposed budget for 2027|PDF pp. 4, 6, 8–10 and 13. Fees, overseas service, collection and updated 2026 comparator.
+MERAD25|ČRo · Annual report 2025, Chamber copy|PDF pp. 172–74, 192–94, 301. Ombudsman, fee income, cash collection and enforcement. Large file.
+MECTAC|ČT · Act 483/1991 Sb., published consolidation|From 1 May 2025. §§3, 4 and 7–9. Access obligations, Council, appointment, removal, reasons and audit.
+MECTPOL|ČT · Stížnosti a podněty|Council guidance points 1–3. Viewer centre, appeal, Council, exceptions and publication.
+MECTCP|ČT Council · Complaint procedure|Articles 1–4, especially 4(4)–(7). First contact, deadlines, length and exceptions.
+MERA|Czech Radio Council · Role and powers|Council explanation of programme boundaries and controls.
+MEROMB|ČRo · Rozhlasový ombudsman|Listener contact channel and scope. No inference of adjudicatory powers.
+MECZNK|NKÚ · Remit|Description of auditing state assets and the execution of the state budget.
+MEEUXB|EU · Regulation 2024/1083, Official Journal|Articles 5(1)–(4) and 29. Independence, management, resources, monitoring and application dates.
+MEECST|European Commission · State aid overview|Prior notification of new aid, exceptions, implementation and recovery.
+MEUNLB|Dutch Ministry of Finance · 2027 draft budget VIII|Article 15, table 71, EUR thousands. Partial reversal of national reduction and separate regional spending.
+MENLVC|Tweede Kamer · 37020-VIII|Lower-house voting result on the 2027 education, culture and science budget. Documents include letter 135.
+MENLDO|Dutch OCW · Mediabegrotingsbrief 2027|17 November 2026, 37020-VIII-135, DOCX. §§1.1–1.6 and chapters 2–4. Resources, reserve, remit and local transition.
+MENLLO|Dutch government · Local public broadcasting reform|Transition overview and appointments. Check commencement against Stb. 355 and funding against Stcrt. 39959.
+MEDL354|Netherlands · Staatsblad 2026, 354|28 October. Local public media law, one designation per area, applications and commencement by decree.
+MEDL355|Netherlands · Staatsblad 2026, 355|Issued 30 October. Articles 4c–4f, annex 1 and Article II. Areas, shares, statutory definitions and commencement.
+MEDLPNG|Netherlands · Decree 355, Article 4e(1)|Official equation image. Read variables with Article 4e(2).
+MEDL39959|Netherlands · Staatscourant 2026, 39959|13 November. Sections A–B and annex. Local annual minimum, 2026 price level and 80 shares for 2028–32.
+MENLFO|Dutch government · National broadcasting consultation|11 September 2026. Proposed four houses, governance and status.
+MENLNPST|Stichting NPO · Articles of association|25 February 2021 text, PDF pp. 3 and 6–8. Management, supervision and advice. Historical corporate document.
+MENDOC|Dutch national public broadcasters · Ombuds statute|13 March 2025, p. 1. Appointment, renewal, reporting and independence.
+MENLCP|Omroepombudsman · Complaints procedure|English version. Scope, deadlines, escalation, investigation and editorial response.
+MENLCD|Omroepombudsman · After an investigation|Distinguishes findings from sanctions and other routes.
+MENLCQ|Commissariaat voor de Media · Journalistic quality|Q&A on supervision, editorial autonomy and process.
+MENLO25|Omroepombudsman · Annual report 2025|PDF pp. 2–3. Emails, web articles and two investigations.
+MESGQ|Singapore FY2026 budget · Head Q|PDF pp. 5 and 9. Information Programme and public satisfaction with PSB, note 4 on scope and revisions.
+MEPSBOLD|Singapore MCI · PSB funding reply|Parliament, 6 January 2020. Prior five years, TV provision, digital and radio.
+MEPSBF|Singapore MDDI · PSB funding and viewership|Parliament, 15 October 2025. Mediacorp operations, previous five financial years and changes in reach measures.
+MESGSB|Singapore MCI · News subtitles reply|Parliament, 2 November 2020. Prime-time news across four channels, historical scope only.
+MESGBP|Singapore Statutes Online · Broadcasting Act 1994|Informal consolidation from 25 September 2024. PDF pp. 27–29 and 86, §§13–18 and 59.
+MEIMCC|IMDA · Linear television content code|Clauses 8.18–8.21 on errors, reply, government, private parties and free-to-air news.
+MEIMRC|IMDA · Free-to-air radio programme code|Clauses 6.2–6.4, response and correction of significant factual errors.

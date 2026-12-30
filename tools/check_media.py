@@ -84,6 +84,13 @@ def validate(read,raw=False):
         assert int(r["equal_component_eur"])==159500==int(r["printed_eur"])-int(r["balance_eur"])
     assert len(names)==sum(int(x["members"]) for x in areas)==342
     assert "Nuenen, Gerwen en Nederwetten" in names
+    relief=data("relief")
+    assert len(relief)==60
+    for row in relief:
+        a,b,p,m,h,t,r,s=map(int,row.values())
+        assert a==450000 and b in (150000,170000) and (a+b)*p==100*h
+        assert t==150*m*h and r==55*m*h and s==t+r
+    assert max(int(row["total_czk"]) for row in relief)==1525200000
     if raw:
         table=" ".join(Path(".cache/MEDL39959.txt").read_text().split())
         for row in areas:

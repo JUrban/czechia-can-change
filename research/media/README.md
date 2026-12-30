@@ -61,3 +61,11 @@ The timeline on MENLLO says 1 November. Use Article II of Stb. 355, issued 30 Oc
 ### Reproduce
 
 Run `python3 tools/media_first.py`, then `python3 tools/media.py` from the project root using the reviewed cache. The PDFs, XML tables in the Dutch letter and printed shares have separate checks in `tools/check_media.py`. The annex 4 scans and the equation image require visual review again if the source hash changes. Local calculations use printed area totals, without independently rebuilding the density weights from CBS address files.
+
+### What the headline household count misses
+
+Print 201 p. 6 offers approximate numbers of older singles and older couples. Test sponsors' assumptions without adopting them as official counts. For 450,000 plus 150,000–170,000 households paying both fees, cessation for half the group for six months would remove CZK 369m–381.3m. The effective fraction combines liability, absence of another payer and cessation. The 850,000 older residents mentioned imply that singles plus both partners already account for 750,000–790,000 people. Require an age-by-living-arrangement cross-tabulation, not an extrapolation from persons. The model excludes single-service accounts and other exemptions. Keep gross relief separate from annual contributions. For sequential enactments, count only the months before the switch.
+
+### Singapore scope and remedy
+
+The decisive denominator appears in the ministry's October 2025 reply MEPSBF. About S$380m annually over five financial years to support Mediacorp's operations. The older 2020 programme reply MEPSBOLD gives about S$310m with different coverage. Do not divide by the TV hours as radio and development were also funded. The total for the 2026 Information Programme cannot complete this series. The reply acknowledges a change in audience reach measurement. Separately, MEIMCC 8.20 gives government a different reply position on television, while MEIMRC 6.2 asks for assessment on the merits. Section 59 of the dated Broadcasting Act concerns appeals by specified providers. No general audience appeal is established by that section. Check later amendments, contracts, payments, corrections and evidence of effectiveness before extending the comparison.
