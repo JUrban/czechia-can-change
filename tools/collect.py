@@ -35,6 +35,13 @@ def extract(key, url):
             article=payload[record.end():record.end()+int(record[1],16)].decode()
             if 'accordion' in article.lower():
                 tree=html.fragment_fromstring(article,create_parent='div')
+    # MOE renders these student guidance tables from one length-delimited HTML block.
+    if key=='EDSGEXP':
+        data=b''.join(json.loads(s[19:-1])[1].encode() for s in tree.xpath('//script/text()')
+                      if s.startswith('self.__next_f.push([1,'))
+        items=[data[m.end():m.end()+int(m[1],16)].decode() for m in re.finditer(rb'\n[0-9a-f]+:T([0-9a-f]+),',data)]
+        body=next(t for t in items if 'more-demanding-2024' in t)
+        tree=html.fragment_fromstring(body,create_parent='div')
     def clean(e):
         return " ".join(e.text_content().split())
     for item in tree.xpath('//script|//style|//svg|//footer|//noscript'):

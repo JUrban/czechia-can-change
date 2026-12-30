@@ -1,0 +1,3 @@
+EDPATCR https://www.gpjp.cz/wp-content/uploads/2026/01/Kriteria-prijimaciho-rizeni-pro-ctyrlete-studium-na-GPJP_2026.pdf
+EDCZ25 https://data.cermat.gov.cz/files/files/JPZ/agregovana_data_skoly/PZ2025_kolo1_skolobory_vysledky.xlsx
+EDCZ24 https://data.cermat.gov.cz/files/files/JPZ/agregovana_data_skoly/PZ2024_kolo1_skolobory_vysledky.xlsx

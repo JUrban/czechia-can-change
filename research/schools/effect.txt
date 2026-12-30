@@ -1,0 +1,11 @@
+EDCZSAP https://sreview.soc.cas.cz/pdfs/csr/2010/02/01.pdf
+EDCZSTP https://journals.phil.muni.cz/studia-paedagogica/article/view/18961/15017
+EDCZSTDF https://journals.phil.muni.cz/studia-paedagogica/article/download/18961/15017
+EDNLTA https://doi.org/10.1016/j.econedurev.2011.04.014
+EDNLTRN https://www.cpb.nl/en/publication/does-early-tracking-reduce-participation-higher-education
+EDNLTRPDF https://www.cpb.nl/sites/default/files/publicaties/download/does-early-tracking-reduce-participation-higher-education.pdf
+EDNLELA https://ideas.repec.org/a/eee/ecoedu/v30y2011i5p1009-1021.html
+EDNLT https://ideas.repec.org/p/cpb/discus/138.html
+EDNLQW https://api.openalex.org/works/https://doi.org/10.1016/j.econedurev.2011.04.014
+EDCZVRAM https://www.edu.cz/rvp-ramcove-vzdelavaci-programy/
+EDCZ2027 https://prihlaskynastredni.cz/rodice-zaci.html

@@ -16,7 +16,7 @@ SGP|Parliament of Singapore · Functions|Readings, Question Time and financial s
 SGJC|Singapore Courts · Community Justice and Tribunals System|Covered tribunals, pre-filing assessment and guided applications.
 SGA|Auditor-General’s Office Singapore · Annual report|FY2025/26 report submission and tabling dates on the home page.
 SGCU|Parliament of Singapore · Public Accounts Committee|Terms of reference for examination of appropriations and accounts.
-CZE|OECD · Economic Surveys, Czechia (2025)|pp. 15, 28, 33–35, 41, 87–88, Table 1.7, Box 4.3 p. 96, pp. 103, 115, 117. Pensions, tax mix, municipalities and education.
+CZE|OECD · Economic Surveys, Czechia (2025)|pp. 15, 28, 33–35, 41, 87–88, 93–97, Table 1.7, Box 4.3 p. 96, pp. 103, 115, 117. Pensions, tax mix, municipalities and education.
 CZSO|Interior Ministry · Přehled společenství|Opening totals and association list. Live page without a clear statistical reference date.
 CZLU|Interior Ministry · Sdílený úředník|§53e, Act 128/2000 Sb., expanded scope from 2025, agreement and direction of staff.
 CZLE|Interior Ministry · Školství|Shared services and the Kvalitní Místní školská správa project description.
@@ -667,7 +667,7 @@ KIRAGE|MŠMT · Preschool applications by age, B1.19.1|2025/26 yearbook. Select 
 KIRGIRL|MŠMT · Preschool applications by age, girls, B1.19.1a|2025/26 yearbook. Select B, then B1.19.1a. Use with B1.18.1 for bounds by region and sex.
 KIRFIN|MŠMT · Preschool applications and catchment, B1.18.1|2025/26 yearbook. Select B, then B1.18.1. All settings and the two school types. Outcome columns include discontinued proceedings.
 KIRTYPE|MŠMT · Preschool applications by founder, B1.19.2|2025/26 yearbook. Select B, then B1.19.2. Compare six founder types and national totals by age.
-KICZED|Act 561/2004 Sb. · Schools|Consolidation via Práce a mzda. §§34(1)–(3) and 179, local enrolment date and school responsibility.
+KICZED|Act 561/2004 Sb. · Schools|Consolidation via Práce a mzda. §§17, 26, 34, 60–61, 63, 66, 70, 123, 143–149, 164–165, 179 and 181. Enrolment, transfers, capacity and powers.
 KICZL|Act 247/2014 Sb. · Children’s groups|Via Práce a mzda. §§5, 7–8, 11, 13b–c and 20a–e. Coverage, group capacity, staffing, municipal duty and finance.
 KICZMD|MPSV · Metodika k nové povinnosti obcí zajistit výchovnou péči|2026. Birth cohorts p. 8, payments pp. 12–13 and note 14, decision p. 21, moves p. 27, full-week offer and fallback pp. 28–29.
 KICZOA|MPSV · Povinnost obce zajistit výchovnou péči o dítě|20 April 2026. Compare opening dates with the reference to May in the example. Cross-check the school’s local notice.
@@ -697,3 +697,38 @@ KISGFA|ECDA · Fixed points of subsidy assessment|Enrolment, programme transitio
 KISGP|ECDA · Childminding pilot for infants|Eligibility, 2024–27 pilot dates, training, settings, hours and fees before GST. No effectiveness finding.
 KISGNR|Singapore · National Day Rally 2026 family measures|Section 4. Government-supported fees, workforce and intended 2028–30 changes. Check later implementation details.
 KICZFAQ|MPSV · Dětské skupiny a sousedské dětské skupiny, dotazy a odpovědi|August 2026. Qualifications for older children, optional fee uplift and regular versus flexible bookings, PDF pp. 34–35 for attendance.
+EDP25|OECD · PISA 2025 Results, Volume I|Printed pp. 17, 28, 31 and 38. Dutch non-response and Tables I.1, I.2 and I.6. Bold marks significant changes. Check subject and year.
+EDP25CZ|OECD · PISA 2025, Czechia|Changes since 2022 and ten-year science comparison. Disadvantage, teacher shortages and reported use of AI.
+EDP25NL|OECD · PISA 2025, Netherlands|Country note, trends in the three core subjects. Sampling warning in the notes and Reader’s Guide.
+EDP25SG|OECD · PISA 2025, Singapore|Performance since 2022. Reported use of chatbots, classroom conditions and digital distraction.
+EDCZIRP|Česká školní inspekce · Výroční zpráva 2025/2026|Basic education chapter. Printed pp. 50–51, Table 5. Classes in 801 schools p. 54 and criterion 4.3 on p. 60.
+EDCZPAQ|PAQ Research · Osmiletá gymnázia si vybírají z necelé pětiny páťáků|18 May 2026. Size of potential applicant pool and examples by region and founder.
+EDCZSAP|Straková · Přidaná hodnota studia na víceletých gymnáziích|Czech Sociological Review 46(2), 2010. Data and methods p. 187. Interpretation and limits pp. 205–206.
+EDCZSTDF|Sucháček · Spor o víceletá gymnázia|Studia paedagogica 19(3), 2014. Discussion and limitations of older evidence on background and achievement, pp. 151–152.
+EDCZAG|Cermat · Agregovaná data JPZ|Publication and reference dates of capacity, applications and admissions. Programmes by school, field, form and focus.
+EDCZRE|Cermat · Regionální a oborové agregace|13 May 2026 snapshot. Check against the later results by school and programme.
+EDCZAPPREG|Cermat · Kapacity a přihlášky 2024–26|T1.1 Typ školy. All forms, rows 15 and 18–21 for selected May totals. Includes non-day study.
+EDCZ24|Cermat · First round results 2024|PZ2024_kolo1, school programmes. Data listing dated 23 January 2026. Compare like forms of study.
+EDCZ25|Cermat · First round results 2025|PZ2025_kolo1, school programmes. Data listing dated 23 January 2026. Keep ordinary daytime admissions separate.
+EDCZCAP1|Cermat · First round capacity 2026|13 May. ID_SOF, capacity in AF. Reconcile with August results before aggregation.
+EDCZAPP1|Cermat · First round applications 2026|13 May. Compare total and first priority in AH and AI. Positions in the results workbook differ.
+EDCZRES1|Cermat · First round results 2026|17 August. Sheet pz2026_kolo1. AF, AH to AS and CJ to CM. Check vysvetlivky rows 10–23 and 66–69.
+EDCZCAP2|Cermat · Second round capacity 2026|18 June. Three extra records have duplicate programme keys and empty capacity cells.
+EDCZAPP2|Cermat · Second round applications 2026|18 June. Total and priority before results, by school and field.
+EDCZRES2|Cermat · Second round results 2026|17 August, first sheet. August outcomes and June stock. Applicants can recur across rounds.
+EDAMZF|Anglicko-české gymnázium AMAZON · Školné|2026/27 entrants. Worldwide Education tuition, instalments, activity fund and additional charges.
+EDPATCR|Gymnázium prof. Jana Patočky · Kritéria pro čtyřleté studium|2026/27 entry. First two pages, maximum number, exam minima, previous school performance and competitions.
+EDCZ48|Decree 48/2005 Sb. · Basic education|Via Práce a mzda. §§5(3)–(6) and 9. School curriculum, group size, assessment, consent and reassignment.
+EDCZPDP|Act 563/2004 Sb. · Education staff|Via Práce a mzda. §§7a–9a. Subject, type of school and routes to qualification.
+EDCZ75|Government Regulation 75/2005 Sb. · Teaching load|Via Práce a mzda. Annex 1, items 2.1 and 4.1. Check other roles and exceptions.
+EDCZUC|ČSÚ · Pracovníci a mzdy ve vzdělávání|2025 gross monthly teacher pay in the table for 2018–25. Secondary includes conservatories. Use as a historical cost anchor.
+EDNLSA|Rijksoverheid · Schooladvies toelating voortgezet onderwijs|Advice, double advice, upward revision after testing, exceptions and reasons.
+EDNLTIM|Rijksoverheid · Tijdlijn schooladvies 2027|Dates for provisional advice, transition test, final advice, applications, early applications and late decisions.
+EDNLS26|Inspectie van het Onderwijs · De Staat van het Onderwijs 2026|Printed pp. 69–72, section 4.1.3 and following. Advice revisions by location, mixed classes and movement to another diploma.
+EDNLELA|Van Elk, van der Steeg and Webbink · Does the timing of tracking affect higher education completion?|Economics of Education Review 30, 2011. RePEc abstract. Regional supply instrument and students near a track boundary.
+EDNLH|Rijksoverheid · Hoe zit de havo in elkaar?|Duration, admission, first three years and upper years of general secondary education.
+EDNLAI|Rijksoverheid · Afspraken over AI en technologie op school|7 December 2026. Policy ambitions, staff support and school leadership. No outcome estimate.
+EDSGEXP|Singapore MOE · Secondary school experience under Full SBB|Posting table, groupings, change of level, subject eligibility at entry and later, common curriculum and SEC.
+EDSGPUB|Singapore MOE · Education Statistics Digest 2026|Table 23, p. 34. Secondary 1 totals, break in course labels and note 4. See also system description.
+EDSGDEY|Schoolbag · A day at Deyi Secondary School|13 February 2023. Form class, movement to subject classes and time with friends. Illustration from early implementation.
+EDSG3Y|Schoolbag · Three years on, Full Subject-Based Banding|8 February 2023. Preparation at Deyi, mixed classes and staff experience. School account, before national rollout.
