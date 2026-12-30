@@ -124,7 +124,7 @@ assert destinations==set(ids)
 for link in tree.xpath('//a/@href'):
     if link.startswith('#'):assert link[1:] in destinations, link
     elif not link.startswith('https://'): assert (site/link.split('#')[0]).is_file()
-for extra_file in ['cash-model.html','clinic.html','grants.html','power.html','selection.html','flood.html','water.html','waste.html','pay.html','care.html','schools.html','housing.html','media.html','defence.html','homecare.html','plan.html','find.html']:
+for extra_file in ['cash-model.html','clinic.html','grants.html','power.html','selection.html','flood.html','water.html','waste.html','pay.html','care.html','schools.html','housing.html','media.html','defence.html','homecare.html','plan.html','porada.html','find.html']:
     calculator=html.parse(str(site/extra_file))
     for link in calculator.xpath('//a/@href'):
         if link.startswith('https://'):continue
@@ -139,15 +139,21 @@ for extra_file in ['cash-model.html','clinic.html','grants.html','power.html','s
 articles=tree.xpath('//article')
 # Every opening section must be reachable in both languages and numbered correctly.
 guide=elements['guide']
-assert len(guide.xpath('.//div[@class="outline"]//a'))==36
+assert len(guide.xpath('.//div[@class="outline"]//a'))==38
 for link in guide.xpath('.//div[@class="outline"]//a'):
     assert articles[int(link.xpath('./b')[0].text)-1].get('id')==link.get('href')[1:]
 front=[a for a in articles if a.get('id').startswith('s00')]
-assert len(front)==210
+assert len(front)==242
 for lang in 'ce':
     spread=[elements['s00'+lang+'01'+suffix] for suffix in 'ab']
     assert [len(a.xpath('.//tbody/tr')) for a in spread]==[7,7]
     assert all(len(tr.xpath('./td'))==4 and tr.xpath('./td[1]/a') for a in spread for tr in a.xpath('.//tbody/tr'))
+for lang in 'ce':
+    numbers=[(8*12*4,8*12*4*750),(4*12,4*12*750),(4*8,4*8*750),(96,96*750)]
+    numbers.append(tuple(map(sum,zip(*numbers))))
+    rows=elements['s00'+lang+'04a1n'].xpath('.//tbody/tr')
+    assert [tuple(int(re.sub('[^0-9]','',cell.text_content())) for cell in row.xpath('./td')[1:]) for row in rows]==numbers
+    assert len(elements['s00'+lang+'04a1j'].xpath('.//blockquote'))==1
 for n,a in enumerate(front):
     k=a.get('id')
     expected=front[(n+len(front)//2)%len(front)]
@@ -175,7 +181,9 @@ for p,article in zip(pdf.pages,articles):
     assert norm(article.xpath('./div[@class="copy"]')[0].text_content())[-32:] in t
     assert not any(c in t for c in ['�','{{','}}'])
 from briefs import root
-for lang,name in [('c','proc-cesko.pdf'),('e','why-czechia.pdf')]:
+for lang,name in [('c','proc-cesko.pdf'),('e','why-czechia.pdf'),('c','lide.pdf'),('e','leaders.pdf')]:
+    is_leadership=name in ('lide.pdf','leaders.pdf')
+    keys=(['04a1']+['04a1'+x for x in 'abcdefghijklmno']) if is_leadership else (['01']+['010'+x for x in 'abcdefghi'])
     assert sha(site/name)==sha(Path('output/pdf')/name)
     for landing in pdf.pages[:2]:
         assert root+name in {r.get_object().get('/A',{}).get('/URI') for r in landing['/Annots']}
@@ -184,9 +192,9 @@ for lang,name in [('c','proc-cesko.pdf'),('e','why-czechia.pdf')]:
     for suffix in 'bdf':
         assert elements['s00'+lang+'010'+suffix].xpath('.//h2')
     short=PdfReader(site/name)
-    assert len(short.pages)==10
-    for page,suf in zip(short.pages,['']+['0'+x for x in 'abcdefghi']):
-        a=elements['s00'+lang+'01'+suf]
+    assert len(short.pages)==len(keys)
+    for page,suf in zip(short.pages,keys):
+        a=elements['s00'+lang+suf]
         t=norm(page.extract_text())
         assert norm(a.xpath('.//h1')[0].text_content()) in t
         assert norm(a.xpath('./div[@class="copy"]')[0].text_content())[-32:] in t
@@ -199,7 +207,7 @@ assert sha(site/'handbook.pdf')==sha('output/pdf/handbook.pdf')
 for zfile in ['output/github-pages.zip','site/data.zip']:
     with zipfile.ZipFile(zfile) as z:
         assert z.testzip()==None
-        for path in [*Path('research/defence').iterdir(),*Path('research/longcare').iterdir(),*Path('research/sequence').iterdir(),*Path('research/officials').iterdir(),*Path('research/causes').iterdir()]:
+        for path in [*Path('research/defence').iterdir(),*Path('research/longcare').iterdir(),*Path('research/sequence').iterdir(),*Path('research/officials').iterdir(),*Path('research/causes').iterdir(),*Path('research/leadership').iterdir(),Path('research/mechanisms.md')]:
             if path.is_file():assert z.read(str(path))==path.read_bytes()
         for file in z.namelist():
             assert z.read(file)==(site/file).read_bytes()

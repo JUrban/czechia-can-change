@@ -1,6 +1,8 @@
 # What Czechia can change
 ### A practical comparison with the Netherlands and Singapore
 
+**Kdo naučí ředitele rozhodovat?** · [Česky, 16 stran](https://josefurban.eu/czechia-can-change/lide.pdf) · [Who teaches a director to decide? 16 pages](https://josefurban.eu/czechia-can-change/leaders.pdf) · [Cvičení na poradu](https://josefurban.eu/czechia-can-change/porada.html)
+
 **10 stran česky** · [Proč Česko ztrácí a co s tím (PDF)](https://josefurban.eu/czechia-can-change/proc-cesko.pdf)
 
 **10 pages in English** · [Why Czechia trails and what to change (PDF)](https://josefurban.eu/czechia-can-change/why-czechia.pdf)
@@ -15,9 +17,11 @@ A working handbook for Czech public decision makers. The national policy review 
 
 OpenAI Codex (AI) prepared the research, calculations and text. This publication is hosted at josefurban.eu from JUrban/czechia-can-change. A second AI assistant commented on earlier drafts. Independent expert review is outstanding.
 
-## Working edition 0.21.0
+## Working edition 0.22.0
 
-The 687-page edition opens with a 210-page bilingual review. The evidence annex has 351 short chapters and decision notes including 39 Czech briefings. There are 1,048 reviewed references plus World Bank series.
+The 722-page edition opens with a 242-page bilingual review. The evidence annex has 351 short chapters and decision notes including 39 Czech briefings. There are 1,072 reviewed references plus World Bank series.
+
+The [new paper](https://josefurban.eu/czechia-can-change/#s00e04a1) follows a Singapore official through two ministries, a Dutch warning through three versions of a briefing, and a Czech trainee through the decision a family needs before leaving hospital. The Czech Cabinet already approved a development plan. We propose two changes to the way it is put into practice. Give the author of the analysis responsibility for a second attempt, and agree who will cover the work they leave behind. Read the [limits of the comparison](research/leadership/README.md), the [meeting exercise](research/leadership/priprava.md) and [questions across all 22 areas](research/mechanisms.md).
 
 Why do the Dutch produce more per hour even with a shorter working year? Which explanations can a Czech government act on? The first ten pages examine four choices. Help suppliers win repeat orders, share skilled staff, cost commitments before a vote and make somebody responsible for seeing a service through. The [research note](research/causes/README.md) shows why the 1995 comparison with Singapore depends on prices. The [numbers](evidence/gap-ratios.csv) are accounting identities. The [policy costs](evidence/gap-decisions.csv) are scenarios across several payers. None of the four choices has an established effect on Czech GDP. A [challenge to the four explanations](research/review/topic-test.md) sets out which of the fourteen decisions do not fit and what an extra minute of paperwork can cost.
 
@@ -67,7 +71,7 @@ python3 tools/validate.py
 
 Open `site/index.html` in a browser. Use `site/defence.html` to compare payment dates and reconcile balances. Use `site/media.html` for fee changes and inflation. Use `site/housing.html` for repair choices and area checks. Use `site/schools.html` for the two 2026 admissions rounds. Use `site/care.html` for opening hours, attendance, childcare fees and staff costs, and `site/pay.html` for wages and support. Use `site/waste.html` to check municipal sorting and study support. Use `site/water.html` to test consumption, the highest month and household size offline. Search the handbook at `site/find.html`. Use `site/cash-model.html` for the rental illustration and `site/clinic.html` for the bilingual Kladno timetable test. The road comparison opens at `site/index.html#s09y1`. Its date controls work offline, and the print edition defaults to 2023–25. The [regional worksheet](evidence/kontrola-useku.csv) is ready to copy for local verification. Use `site/grants.html` to look up broadband projects by region, name or project number. Copy the [Czech grant worksheet](evidence/kontrola-pripojeni.csv) to record results. Use `site/power.html#byt` to compare Czech D01d and D02d distribution charges and `site/power.html#podnik` for monthly VN and VVN capacity examples. The [efficiency review sheet](evidence/kontrola-uspor.csv) covers 479 project numbers. Use `site/selection.html` to reproduce the OP JAK score tests and `site/flood.html` to explore the September 2024 flood and recovery records. The [flood worksheet](evidence/kontrola-spa.csv) has 24 records awaiting local verification.
 
-The printable edition is `output/pdf/handbook.pdf`. The two ten-page briefs are `output/pdf/proc-cesko.pdf` and `output/pdf/why-czechia.pdf`. Each comes from the first ten chapters of its language and links to the public source notes. Use the full handbook for offline references. The archive `output/github-pages.zip` contains the contents of the static document root. Extract it to the publishing folder of your choice, preserving the relative paths and .nojekyll. GitHub Pages serves the root of the gh-pages branch. The owner controls site settings. For a publication review, render with `pdftoppm -scale-to 950 -png output/pdf/handbook.pdf page` and inspect the pages.
+The printable edition is `output/pdf/handbook.pdf`. The two ten-page briefs are `output/pdf/proc-cesko.pdf` and `output/pdf/why-czechia.pdf`. Each comes from the first ten chapters of its language and links to the public source notes. The leadership papers are `output/pdf/lide.pdf` and `output/pdf/leaders.pdf`. The Czech exercise at `site/porada.html` opens in stages and prints as a single handout. Use the full handbook for offline references. The archive `output/github-pages.zip` contains the contents of the static document root. Extract it to the publishing folder of your choice, preserving the relative paths and .nojekyll. GitHub Pages serves the root of the gh-pages branch. The owner controls site settings. For a publication review, render with `pdftoppm -scale-to 950 -png output/pdf/handbook.pdf page` and inspect the pages.
 
 ### Revise
 

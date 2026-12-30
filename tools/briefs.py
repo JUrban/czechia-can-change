@@ -1,4 +1,4 @@
-"""Typeset the same ten chapters separately. Use absolute evidence destinations outside each brief."""
+"""Typeset selected papers separately. Use absolute evidence destinations outside each brief."""
 from pathlib import Path
 import shutil
 from lxml import html
@@ -6,19 +6,21 @@ from lxml import html
 root='https://josefurban.eu/czechia-can-change/'
 def render(browser,doc,style,out,version):
     book=html.fromstring(doc)
-    for code,lang,heading,site,review,name in [
-        ('c','cs','Proč Česko ztrácí a co s tím','Co může Česko změnit','Text vytvořil OpenAI Codex (AI). Nezávislé odborné posouzení chybí.','proc-cesko.pdf'),
-        ('e','en','Why Czechia trails and what to change','What Czechia can change','Written by OpenAI Codex (AI). Independent expert review is outstanding.','why-czechia.pdf')]:
+    for code,lang,heading,site,review,name,keys in [
+        ('c','cs','Proč Česko ztrácí a co s tím','Co může Česko změnit','Text vytvořil OpenAI Codex (AI). Nezávislé odborné posouzení chybí.','proc-cesko.pdf',['01']+['010'+s for s in 'abcdefghi']),
+        ('c','cs','Kdo naučí ředitele rozhodovat?','Co může Česko změnit','Text vytvořil OpenAI Codex (AI). Nezávislé odborné posouzení chybí.','lide.pdf',['04a1']+['04a1'+s for s in 'abcdefghijklmno']),
+        ('e','en','Who teaches a director to decide?','What Czechia can change','Written by OpenAI Codex (AI). Independent expert review is outstanding.','leaders.pdf',['04a1']+['04a1'+s for s in 'abcdefghijklmno']),
+        ('e','en','Why Czechia trails and what to change','What Czechia can change','Written by OpenAI Codex (AI). Independent expert review is outstanding.','why-czechia.pdf',['01']+['010'+s for s in 'abcdefghi'])]:
         pages=[]
-        for i,suf in enumerate(['']+['0'+s for s in 'abcdefghi'],1):
-            k='s00'+code+'01'+suf
+        for i,suf in enumerate(keys,1):
+            k='s00'+code+suf
             art=book.get_element_by_id(k)
             contents=html.tostring(art.xpath('./div[@class="copy"]')[0],encoding='unicode')
             contents=contents.replace('href="#','href="'+root+'#')
             pages.append(f"""<article id="{k}" lang="{lang}" class="sheet paper">
 <div class="running"><a href="{root}">{site}</a><span>30. 12. 2026 · {version}</span></div>
 {contents}
-<div class="foot"><a href="{root}#guide">{review}</a><span>{i} / 10</span></div></article>""")
+<div class="foot"><a href="{root}#guide">{review}</a><span>{i} / {len(keys)}</span></div></article>""")
         css='.paper .foot a:last-of-type{margin-left:0;color:#526675}.paper .foot{font-size:9pt}'
         text=f'<!doctype html><html lang="{lang}"><head><meta charset="utf-8"><title>{heading}</title><style>{style}{css}</style></head><body><main>{"".join(pages)}</main></body></html>'
         p=browser.new_page()
@@ -27,7 +29,7 @@ def render(browser,doc,style,out,version):
         p.emulate_media(media='print')
         p.evaluate('document.fonts.ready')
         gaps=p.evaluate("""() => [...document.querySelectorAll("article")].map(s=>s.querySelector(".foot").getBoundingClientRect().top-s.querySelector(".copy").getBoundingClientRect().bottom)""")
-        assert len(gaps)==10 and min(gaps)>12,gaps
+        assert len(gaps)==len(keys) and min(gaps)>12,gaps
         dest=Path('output/pdf')/name
         dest.parent.mkdir(parents=True,exist_ok=True)
         p.pdf(path=dest,prefer_css_page_size=True,print_background=True,tagged=True,outline=True)

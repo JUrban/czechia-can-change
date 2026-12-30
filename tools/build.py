@@ -6,7 +6,7 @@ from decimal import Decimal as D, ROUND_HALF_UP
 from collections import defaultdict
 escape=html.escape
 date='30 December 2026'
-version='0.21.0'
+version='0.22.0'
 def rows(name):
     with open('evidence/'+name+'.csv') as f:return list(csv.DictReader(f))
 def f(value,places=2):
@@ -160,6 +160,10 @@ shutil.copy('research/care/README.md',out/'research/care-notes.md')
 shutil.copy('research/schools/README.md',out/'research/school-notes.md')
 shutil.copy('research/homes/README.md',out/'research/supply-notes.md')
 shutil.copy('research/media/README.md',out/'research/media-notes.md')
+shutil.copytree('research/leadership',out/'research/leadership',dirs_exist_ok=True)
+from practice import render as practice_case
+practice_doc=practice_case(markdown)
+(out/'porada.html').write_text(practice_doc)
 shutil.copytree('research/causes',out/'research/causes',dirs_exist_ok=True)
 shutil.copytree('research/officials',out/'research/officials',dirs_exist_ok=True)
 shutil.copytree('research/sequence',out/'research/sequence',dirs_exist_ok=True)
@@ -176,6 +180,9 @@ def page(key,category,label,title,contents,cls=''):
         name='English' if lang=='cs' else 'Česky'
         alternate=f'<a href="#s{pair}">{name} · {locations[pair]} →</a>'
     tool=''
+    if key[3:] in ('04a1','04a1m','04a1n','06l1a') and key.startswith('00'):
+        action='Porada nad spisem · cvičení na 45 minut' if lang=='cs' else 'Run the 45-minute exercise in Czech'
+        tool=f'<a class="tool" href="porada.html">{action} →</a>'
     if key.startswith(('00c01p1','00e01p1','19d1')) and key.endswith(('1','b','f','x')):
         action='Přepočítat platby' if lang=='cs' else 'Test the payment calendar in Czech'
         tool=f'<a class="tool" href="plan.html">{action} →</a>'
@@ -260,7 +267,7 @@ pages.append(f'''<article id="start" lang="cs" class="sheet cover"><div class="r
 <p class="subtitle" lang="en">What Czechia can change</p>
 <p class="choices"><a href="#s00c01">Čtyři rozhodnutí →</a><a href="#s00e01" lang="en">Four decisions →</a></p>
 {graphic()}
-<p class="covernote"><a href="proc-cesko.pdf">10 stran PDF ↓</a> &nbsp; / &nbsp; <a href="why-czechia.pdf" lang="en">10-page PDF ↓</a> &nbsp; / &nbsp; <a href="#guide">Obsah · Guide</a></p>
+<p class="covernote"><a href="proc-cesko.pdf">10 stran PDF ↓</a> &nbsp; / &nbsp; <a href="why-czechia.pdf" lang="en">10-page PDF ↓</a> &nbsp; / &nbsp; <a href="#guide">Obsah · Guide</a><br><a href="lide.pdf">Jak vychovat ředitele ↓</a> &nbsp; / &nbsp; <a href="leaders.pdf" lang="en">Developing directors ↓</a></p>
 <p class="credit">Text a výpočty vytvořil OpenAI Codex (AI). Nezávislé odborné posouzení dosud chybí.<br><span lang="en">Written by OpenAI Codex (AI). Independent expert review is outstanding.</span><br>josefurban.eu &nbsp; · &nbsp; JUrban/czechia-can-change</p></div>
 <div class="foot"><a href="#contents">Příloha &nbsp; / &nbsp; Evidence annex →</a><span>30. 12. 2026</span></div></article>''')
 from math import ceil
@@ -276,7 +283,7 @@ for k,cat,label,title,body in review:
     outline+=f'<div><a lang="cs" href="#s{k}">{label.split(" · ")[0]} <b>{locations[k]}</b></a><a lang="en" href="#s{partner}">{english.split(" · ")[0]} <b>{locations[partner]}</b></a></div>'
 pages.append(f'''<article id="guide" class="sheet guide" lang="cs"><div class="running"><a href="#start">Co může Česko změnit</a><span>{version} &nbsp; · &nbsp; 30. 12. 2026</span></div>
 <div class="copy"><h1>Obsah &nbsp; / &nbsp; Reader’s guide</h1>
-<p><a href="proc-cesko.pdf">Proč Česko ztrácí · PDF na 10 stran</a> &nbsp; / &nbsp; <a href="#s00c01a">14 rozhodnutí v kostce</a><br><span lang="en"><a href="why-czechia.pdf">Explaining the gap · 10-page PDF</a> &nbsp; / &nbsp; <a href="#s00e01a">14 decisions at a glance</a></span></p>
+<p><a href="proc-cesko.pdf">Proč Česko ztrácí · PDF na 10 stran</a> &nbsp; / &nbsp; <a href="#s00c01a">14 rozhodnutí v kostce</a><br><span lang="en"><a href="why-czechia.pdf">Explaining the gap · 10-page PDF</a> &nbsp; / &nbsp; <a href="#s00e01a">14 decisions at a glance</a></span><br><a href="lide.pdf">Jak vychovat ředitele · 16 stran</a> &nbsp; / &nbsp; <a href="leaders.pdf" lang="en">Developing directors · 16-page PDF</a></p>
 <div class="outline"><div><strong>Česky</strong><strong lang="en">English</strong></div>{outline}</div>
 <h2>Příloha &nbsp; / &nbsp; Evidence annex</h2>
 <p><a href="#contents">{len(annex)} krátkých kapitol / short chapters · {3+len(review)}</a> &nbsp; · &nbsp; <a href="#sdata">Data</a> &nbsp; · &nbsp; <a href="#snotes0">Prameny / References</a></p>
@@ -523,6 +530,8 @@ with sync_playwright() as pw:
     p.fill('#q','xyz_no_matches')
     assert p.locator('#results a').count()==0
     print('Chapter and reference search checked.')
+    from practice import verify as test_practice
+    test_practice(browser,practice_doc)
     from check_calculator import verify
     verify(browser,power,rows)
     from science_tables import verify as test_selection
@@ -551,7 +560,7 @@ with sync_playwright() as pw:
     test_schools(browser.new_page(),schools_page,rows)
     browser.close()
 from zipfile import ZipFile, ZIP_DEFLATED
-for name,files in [('site/data.zip',list(out.glob('evidence/*'))+list(out.glob('research/*.md'))+list(out.glob('research/defence/*'))+list(out.glob('research/longcare/*'))+list(out.glob('research/sequence/*'))+list(out.glob('research/officials/*'))+list(out.glob('research/causes/*'))),('output/github-pages.zip',list(out.rglob('*')))]:
+for name,files in [('site/data.zip',list(out.glob('evidence/*'))+list(out.glob('research/*.md'))+list(out.glob('research/defence/*'))+list(out.glob('research/longcare/*'))+list(out.glob('research/sequence/*'))+list(out.glob('research/officials/*'))+list(out.glob('research/causes/*'))+list(out.glob('research/leadership/*'))),('output/github-pages.zip',list(out.rglob('*')))]:
     with ZipFile(name,'w',compression=ZIP_DEFLATED) as z:
         for file in files:
             if file.is_file():z.write(file,file.relative_to(out))

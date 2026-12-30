@@ -163,10 +163,11 @@ nav{display:none}
 .outline b{flex:none;white-space:nowrap}
 @media print{
 .paper .copy{font-size:11.7pt;line-height:1.5}
+.paper:is([id^="s00c04a1"],[id^="s00e04a1"]) .copy{font-size:12.4pt;line-height:1.53}
 .paper .copy h1{font-size:2.22em}
 .paper .copy table{font-size:.865em}
 .guide .copy{font-size:1.02em}
-.guide .outline>div{padding:.23em 0}
+.guide .outline>div{padding:.16em 0}
 }
 @media screen and (max-width:365px){
 :is(#s00c02,#s00e02) table{font-size:.71em}
