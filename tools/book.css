@@ -172,3 +172,11 @@ nav{display:none}
 :is(#s00c02,#s00e02) table{font-size:.71em}
 :is(#s00c02,#s00e02) :is(td,th){padding:.55em .2em}
 }
+.gain{padding:.75em 1em;font-size:.965em;line-height:1.55}
+.gain figcaption{font-size:.96em;margin-bottom:.3em}
+.gain div{display:flex;align-items:center;justify-content:space-between;font-size:.9em;font-variant-numeric:tabular-nums}
+.gain div span,.gain div b{flex:0 0 17%}
+.gain div b:last-child{text-align:right}
+.gain div:first-of-type b{flex:1}
+.gain svg{flex:1;min-width:0}
+@media screen and (max-width:480px){.gain div span,.gain div b{flex-basis:22%}}

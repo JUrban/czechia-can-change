@@ -112,19 +112,28 @@ def distribution():
         high=points[-1] if nr!=42 else None
         bands.append([nr,low,high,*map(num,r[3:6])])
     save('pay-distribution','row low high total_pct male_pct female_pct',bands)
-    amounts=[]
-    for growth in [0,5,10]:
-        for nr,l,h,pct,_,_ in bands:
-            scale=D(100+growth)/100
-            a,b=l*scale,(h or l)*scale
-            # Open top band is entirely above the credit range at all three growth rates.
-            points=[a,b]+[D(k) for k in (12000,26000,38000) if a<k<b]
-            money=[credit(v) for v in points]
-            monthly=[min(money),credit((a+b)/2),max(money)]
-            total=[round(v*count*pct*12/100) for v in monthly]
-            amounts.append([growth,nr,*monthly,*total])
-    save('pay-cost','pay_growth_pct row low_czk midpoint_czk high_czk annual_low_czk annual_midpoint_czk annual_high_czk',amounts)
-    for pct in [0,5,10]:print('Annual cost at',pct,[sum(r[j] for r in amounts if r[0]==pct) for j in [5,6,7]])
+    all_costs=[]
+    for maximum,start,end in [(600,26000,38000),(600,30000,54000),(300,30000,54000)]:
+        def payment(gross):
+            if start==26000:return credit(gross)
+            return min(D(maximum),D(maximum)*gross/12000,D(maximum)*max(0,end-gross)/(end-start))
+        amounts=[]
+        for growth in [0,5,10]:
+            for nr,l,h,pct,_,_ in bands:
+                scale=D(100+growth)/100
+                a,b=l*scale,(h or l)*scale
+                # Open top band is entirely above the credit range at all three growth rates.
+                points=[a,b]+[D(k) for k in (12000,start,end) if a<k<b]
+                money=[payment(v) for v in points]
+                monthly=[min(money),payment((a+b)/2),max(money)]
+                total=[round(v*count*pct*12/100) for v in monthly]
+                amounts.append([growth,nr,*monthly,*total])
+        if start==26000:
+            save('pay-cost','pay_growth_pct row low_czk midpoint_czk high_czk annual_low_czk annual_midpoint_czk annual_high_czk',amounts)
+        for pct in [0,5,10]:
+            total=[sum(r[j] for r in amounts if r[0]==pct) for j in [5,6,7]]
+            all_costs.append([maximum,start,end,pct,*total])
+    save('pay-options','max_czk taper_from taper_end pay_growth_pct annual_low_czk annual_midpoint_czk annual_high_czk',all_costs)
 
 def international():
     save('pay-wedge','year percent_own_average cz_pct nl_pct eu27_simple_pct cz_minus_nl_pp cz_minus_eu_pp',compare())

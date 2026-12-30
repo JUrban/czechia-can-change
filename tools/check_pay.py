@@ -91,6 +91,22 @@ def validate(read,raw=False):
         for key,t in zip(['low','midpoint','high'],[lo,mid,hi]):
             assert t==Q(r[key+'_czk'])
             assert round(3694100*12*Q(b['total_pct'])/100*t)==int(r['annual_'+key+'_czk'])
+    opts=read('pay-options')
+    assert len(opts)==9
+    for r in opts:
+        full,x,y,factor=[int(r[k]) for k in ('max_czk','taper_from','taper_end','pay_growth_pct')]
+        def value(gross):
+            if gross<=12000: return full*gross/12000
+            if gross<=x: return full
+            if gross>=y:return Q(0)
+            return full*(y-gross)/(y-x)
+        expected=[0,0,0]
+        for band in bands:
+            lo,hi=[Q(v)*(100+factor)/100 for v in (band['low'],band['high'] or '150000')]
+            a,b=value(lo),value(hi)
+            for i,rate in enumerate((min(a,b),value((lo+hi)/2),full if hi>=12000 and lo<=x else max(a,b))):
+                expected[i]+=round(rate*443292*Q(band['total_pct']))
+        assert expected==[int(r[k]) for k in ('annual_low_czk','annual_midpoint_czk','annual_high_czk')]
     dutch={int(v['annual_eur']):v for v in read('pay-dutch')}
     for g,c,d in [(24000,95259,95259),(30000,59802,45402),(32000,59802,45402),(35000,59802,45402),(46000,49532,49532)]:
         for field,target in [('net_annual',c),('with_health_annual_approx',d)]:

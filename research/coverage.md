@@ -1,4 +1,4 @@
-# Editorial status after the first national policy review, edition 0.12.0
+# Editorial status after the income paper, edition 0.13.0
 
 This is a work record. It distinguishes evidence already in the handbook from work still owed. No workstream has passed final legal, cost and editorial review.
 
@@ -10,7 +10,7 @@ The paired review files 00c and 00e cover decisions 01, the government programme
 |02|05, 06–06b|Map central analytical units, career and pay rules, turnover, recruitment and oversight of appointments.|
 |03|07|Compare legal aid, prosecutors, case ageing, prison outcomes and probation with local evidence.|
 |04|06, 09|Audit follow-through, whistleblowing, access to information, remedies and ombuds institutions.|
-|05|05a–05c, 06c–06k, 09b, 09q–09ra, 09zu–09zv, 17, 19a|Verify April follow-through, the source of electricity support and the ultimate beneficiaries. Add the revenue system, state ownership register, tax expenditures, distribution and municipal tax formula.|
+|05|05a–05c, 06c–06k, 09b, 09q–09ra, 09zu–09zv, 17–17x, 19a|Verify April follow-through, the source of electricity support and the ultimate beneficiaries. Price recurring offsets from self-employment rules, analyse state ownership, tax expenditures and the municipal allocation formula.|
 |06|08–09b, 09w–09x, 09ye–09yh, 09z–09zj|Verify school coefficient by host town, regional registers, Prague, rural reach and delegated functions.|
 |07|07, 09z–09zj, 09zs, 12|Verify the live ID and address procedures, statutory consolidation, catalogue decisions, failed alerts and post-login accessibility. Seek evidence of completion and repeat visits.|
 |08|10-13|Confirm 2024 maturity, 2026 policy and insurer practices. Add mental health, dentistry, medicine access and workforce.|
@@ -18,9 +18,9 @@ The paired review files 00c and 00e cover decisions 01, the government programme
 |10|09a, 14|Quantify enrolment, staff workload, geography, inequality, segregation and child care provision.|
 |11|09zzo–09zzp, 09zzr, 15|Verify the regional confirmation, binding aid limits, training starts and retained jobs. Trace transition cohorts to original sources. Add adult learning results and employer contributions.|
 |12|16–16y|Obtain itemised review files, reasons for five changes, the ministry judgment, final EXPRO settlement and any ERC amendments. Test reviewer fit, staff continuity and compute access. Study public university autonomy, governance, doctoral training, research outputs and applied routes.|
-|13|09zx–09zza, 09zzo–09zzp, 17, 18|Recalculate fictitious housing cases under current law, including changes in household circumstances. Quantify distribution, childcare interaction, benefits, migration, inclusion and marginal tax rates.|
+|13|09zx–09zza, 09zzo–09zzp, 17–17x, 18|Refresh the Q4 examples for 2027. Verify §32 and §40 interpretations and counts including lost claims. Model short hours, multiple employers, self-employment, care, effective marginal rates and joint household income. Add migration and inclusion.|
 |14|03, 09zzg–09zzr|Verify signed deadlines, supported replacement investments, engineering comparisons and employment. Investigate entry barriers, scale-up, market competition and productivity, trade and investment.|
-|15|09c–09n, 09zw–09zza, 19b|Check operative transition clauses for individual building cases, waiting lists, rents by location, local cash flows and the implementation of new support rules. Verify status before any application.|
+|15|09c–09n, 09zw–09zza, 17c–17f, 19b|Check operative transition clauses for individual building cases, waiting lists, rents by location, local cash flows and the implementation of new support rules. Verify status before any application.|
 |16|09q–09yo, 09zk–09zs, 09zzd–09zzg|Reconcile grid refusals with local connection offers and interruption terms. Bridge risk and broadband grant implementation. Verify the December export definitions, grant terms, launches, wholesale offers, connection tests and RCR53 returns. Obtain the safety plan, annual owner returns and accepted inspection reports. Explain national and road-type discrepancies. Check the operative price ruling, signed amendments, settlement statements and railway residuals. Test a second region and actual accessibility.|
 |17|03, 09o–09p, 09zt–09zzy|Check actual household incidence and January plant bills. Reconcile available firm capacity, emissions and local transition schedules. Investigate heat networks, buildings, carbon commitments, air quality and adaptation.|
 |18|18a–18zzza|Check Ostrava tickets, municipal returns, packaging clauses and study outcomes. Follow grants, renewals and price filings to settlement. Resolve VAT basis, utility and zone linkage, notice duration, treatment compliance and drought. Add farming, forestry, industrial and hazardous waste and biodiversity.|
@@ -31,4 +31,4 @@ The paired review files 00c and 00e cover decisions 01, the government programme
 
 ## Sequence for subsequent iterations
 
-Prioritise distribution of tax and contribution changes, household care constraints, housing supply, school selection and a funded plan through 2030. Continue the recorded work on farm policy and protection of soil, forests and species. Revisit municipal waste after the announced 2027 decisions. Revisit open civic institutions, police and defence, education, courts, public health, media and culture. Earlier material needs more three-country tests and an integrated fiscal and legislative review.
+Extend the income paper with household care constraints, housing supply, school selection and a funded plan through 2030. Continue the recorded work on farm policy and protection of soil, forests and species. Revisit municipal waste after the announced 2027 decisions. Revisit open civic institutions, police and defence, education, courts, public health, media and culture. Earlier material needs more three-country tests and an integrated fiscal and legislative review.
