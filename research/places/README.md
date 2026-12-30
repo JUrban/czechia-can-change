@@ -1,0 +1,15 @@
+# Homes, heat and connections
+
+## Acquisition on 30 December 2026
+
+The text files log leads, direct data and failures. The reviewed source manifest defines the research build. Keys in this directory beginning with CZBR refer to the Czech Brno trial. CZOPMAN and CZOP3 are two links to the same SFPI manual, CZSF2D and CZOP2 to the programme. Only count each publication once. Singapore HDB pages refused direct downloads. Use the Ministry of National Development’s published articles, SingStat aggregates and parliamentary answers. The public MND accordion text comes as embedded HTML. tools/collect.py extracts its article from the snapshot, without executing scripts. Government pages with only navigation, maintenance notices or empty shells are not sources.
+
+## Four checks that changed the working hypothesis
+
+**Tenure.** Eurostat’s 2025 national overburden rates are 8.2% and 6.5% for Czechia and the Netherlands. Only 5.5% of the Dutch population is reported in the market-rate rental category versus 18.8% in Czechia. Compare each rate within its own survey category and reweight as a sensitivity exercise. The categories are not the same as the legal rent bands or a register of social homes. Check which population is left out by a household survey. Singapore's resident-household shares must remain separate from Eurostat's person-weighted indicators.
+
+**Brno trial.** CZBR1 is the 2018 twelve-month evaluation and CZBR5 follows families through May 2022. In CZBR5 physical PDF page 3, the summary gives 46 intervention and 85 control interviews. Page 8 reports 131 of 150. The housing outcome on PDF page 10 (printed pp. 18–19, footnote 14) has 45 in the intervention denominator, 25 of those still in the original home, 4 more in suitable private flats and 4 in suitable municipal flats. The note records one death and four unreachable families. Use 33/45 and the reported 42% in controls, without silently reconciling the two intervention counts. Do not equate retention of a particular flat with staying suitably housed. No fiscal return is inferred.
+
+**Financing.** A first call under Dostupné nájemní bydlení 2.0 was announced on 18 December for only three regions. The headline support percentage includes debt. Check §§2.5–2.7 and the rent schedule in the OPST manual, the state-aid model and the energy test. A 99% ceiling in a low-rent market leaves hardly any discount if used in full. Display the difference between cash solvency and what residents can pay. Separate this capital programme from the housing support law and assistance with benefit claims.
+
+**Construction.** Czech monthly sheets in the new releases are cumulative. Never sum their monthly rows. The completions workbook has separate tables by permit office and by physical site. The municipal file flags a change to RÚIAN from 2025. Verify the annual sum independently across files. The 2024 OECD account of permitting predates Act 215/2026. A change to agency names in January does not on its own establish a change of legal jurisdiction over every file.

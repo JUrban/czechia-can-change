@@ -19,6 +19,20 @@ def extract(key, url):
         tree=html.fromstring(body.decode('utf8'))
     except (UnicodeDecodeError,ValueError):
         tree=html.fromstring(body.decode('cp1250')) if 'psp.cz' in url else html.fromstring(body)
+    # The MND site distributes its public accordion article as length-prefixed HTML.
+    # Limit extraction to the article for the three reviewed pages.
+    if key in {'SGMH','SGNFC','SGHEAT'}:
+        parts=[]
+        for t in tree.xpath('//script/text()'):
+            if t.startswith('self.__next_f.push('):
+                block=json.loads(t[len('self.__next_f.push('):-1])
+                if len(block)>1 and isinstance(block[1],str):parts.append(block[1])
+        payload=''.join(parts).encode()
+        record=re.search(rb'\n28:T([a-f0-9]+),',payload)
+        if record:
+            article=payload[record.end():record.end()+int(record[1],16)].decode()
+            if 'accordion' in article.lower():
+                tree=html.fragment_fromstring(article,create_parent='div')
     def clean(e):
         return " ".join(e.text_content().split())
     for item in tree.xpath('//script|//style|//svg|//footer|//noscript'):
