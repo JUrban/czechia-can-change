@@ -1,0 +1,15 @@
+EDSGB https://www.moe.gov.sg/psle-fsbb/index
+EDNLADV https://www.rijksoverheid.nl/onderwerpen/schooladvies-en-doorstroomtoets-basisschool
+EDNLSEC https://www.rijksoverheid.nl/onderwerpen/voortgezet-onderwijs
+EDNLNUM https://www.onderwijsincijfers.nl/kengetallen/voortgezet-onderwijs
+EDNLINS https://www.onderwijsinspectie.nl/onderwerpen/staat-van-het-onderwijs
+EDPISA https://www.oecd.org/en/about/programmes/pisa.html
+EDPI25 https://www.oecd.org/en/about/programmes/pisa/pisa-2025.html
+EDCZC https://data.cermat.cz/
+EDCZJ https://data.cermat.cz/menu/jednotna-prijimaci-zkouska
+EDCZP https://prijimacky.cermat.cz/
+EDCZIN https://www.csicr.cz/cz/Mezinarodni-setreni/PISA
+EDCZIDEA https://idea.cerge-ei.cz/studie
+EDCZERC https://www.paqresearch.cz/tema/vzdelavani/
+EDSGPQ https://www.moe.gov.sg/news/parliamentary-replies
+EDSGEST https://www.moe.gov.sg/about-us/publications/education-statistics-digest

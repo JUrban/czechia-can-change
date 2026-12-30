@@ -1,0 +1,13 @@
+EDP25A https://www.oecd.org/en/publications/pisa-2025-results-volume-i_73451bc5-en.html
+EDCZJP https://data.cermat.gov.cz/data-a-analyticke-vystupy-jednotna-prijimaci-zkouska.html
+EDCZK2 https://data.cermat.gov.cz/aktuality/vysledky-2-kola-prijimacich-zkousek-2026.html
+EDNLS https://www.onderwijsinspectie.nl/documenten/2026/04/15/rapport-de-staat-van-het-onderwijs-2026
+EDNLPO https://www.onderwijsinspectie.nl/documenten/2026/04/15/sectorbeeld-de-staat-van-het-primair-onderwijs
+EDNLVO https://www.onderwijsinspectie.nl/documenten/2026/04/15/sectorbeeld-de-staat-van-het-voortgezet-onderwijs
+EDNLSA https://www.rijksoverheid.nl/themas/onderwijs/schooladvies-en-doorstroomtoets-basisschool/toelating-voortgezet-onderwijs-gebaseerd-op-definitief-schooladvies
+EDNLTIM https://www.rijksoverheid.nl/themas/onderwijs/schooladvies-en-doorstroomtoets-basisschool/tijdlijn-schooladvies-2027
+EDSGPUB https://www.moe.gov.sg/media/files/about-us/a43c4537-f4b9-47c2-bfe5-d43125a94973.pdf
+EDSGFULL https://www.moe.gov.sg/psle-fsbb/full-subject-based-banding/main
+EDSGFULL2 https://www.moe.gov.sg/psle-fsbb/resources/full-subject-based-banding
+EDSGPOST https://www.moe.gov.sg/psle-fsbb/posting-to-secondary-school/main
+EDSGPOST2 https://www.moe.gov.sg/psle-fsbb/resources/transition-to-secondary-school

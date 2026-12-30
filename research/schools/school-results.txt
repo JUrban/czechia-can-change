@@ -1,0 +1,10 @@
+EDP25 https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/09/pisa-2025-results-volume-i_5265bfb1/73451bc5-en.pdf
+EDP25CZ https://www.oecd.org/en/publications/pisa-2025-results-volume-i-country-notes_2d4ff9ea-en/czechia_da39e131-en.html
+EDP25NL https://www.oecd.org/en/publications/pisa-2025-results-volume-i-country-notes_2d4ff9ea-en/netherlands_1c998a42-en.html
+EDP25SG https://www.oecd.org/en/publications/pisa-2025-results-volume-i-country-notes_2d4ff9ea-en/singapore_80497e2f-en.html
+EDCZAG https://data.cermat.gov.cz/data-a-analyticke-vystupy-jednotna-prijimaci-zkouska/agregovana-data-jpz.html
+EDCZAN https://data.cermat.gov.cz/data-a-analyticke-vystupy-jednotna-prijimaci-zkouska/analyticke-vystupy.html
+EDCZRE https://data.cermat.gov.cz/data-a-analyticke-vystupy-jednotna-prijimaci-zkouska/agregovana-data-jpz/regionalni-a-oborove-agregace.html
+EDNLS26 https://www.onderwijsinspectie.nl/site/binaries/site-content/collections/documents/2026/04/15/rapport-de-staat-van-het-onderwijs-2026/84125-ivho-de-staat-van-het-onderwijs-2026-tg.pdf
+EDNLPO26 https://www.onderwijsinspectie.nl/site/binaries/site-content/collections/documents/2026/04/15/sectorbeeld-de-staat-van-het-primair-onderwijs/84125-ivho-sectorspread-po-wcag.pdf
+EDNLVO26 https://www.onderwijsinspectie.nl/site/binaries/site-content/collections/documents/2026/04/15/sectorbeeld-de-staat-van-het-voortgezet-onderwijs/84125-ivho-sectorspread-vo-wcag.pdf

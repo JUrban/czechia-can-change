@@ -1,0 +1,5 @@
+route,may_capacity,may_applications,may_first,programmes,capacity,applications,first,admitted,first_admitted,higher,capacity_refusals,conditions,waived,inconsistent,extra,priority_errors,day_programmes,first_excess,first_shortfall,below_capacity,above_capacity
+GY8,9194,41271,19058,273,9194,41269,19057,8819,7208,8726,17632,5888,224,13,20,0,273,10170,307,385,10
+GY6,2458,15370,6824,71,2458,15370,6824,2310,1866,2098,7123,3717,127,3,5,0,71,4426,60,148,0
+GY4,17566,44823,18892,446,17566,44823,18892,15110,12713,19589,7987,2044,118,6,25,0,437,4648,3322,2478,22
+LYC,9245,26970,8040,293,9245,26968,8040,7091,5152,14193,3772,1867,56,5,11,0,288,1829,3034,2162,8

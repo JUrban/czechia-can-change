@@ -1,0 +1,8 @@
+EDCZCAP1 https://data.cermat.gov.cz/files/files/JPZ/agregovana_data_skoly/PZ2026_kolo1_skolobory_kapacity.xlsx
+EDCZCAP2 https://data.cermat.gov.cz/files/files/JPZ/agregovana_data_skoly/PZ2026_kolo2_skolobory_kapacity.xlsx
+EDCZRES1 https://data.cermat.gov.cz/files/files/JPZ/agregovana_data_skoly/PZ2026_kolo1_skolobory_vysledky.xlsx
+EDCZRES2 https://data.cermat.gov.cz/files/files/JPZ/agregovana_data_skoly/PZ2026_kolo2_skolobory_vysledky.xlsx
+EDCZAPP1 https://data.cermat.gov.cz/files/files/JPZ/agregovana_data_skoly/PZ2026_kolo1_skolobory_prihlasky.xlsx
+EDCZAPP2 https://data.cermat.gov.cz/files/files/JPZ/agregovana_data_skoly/PZ2026_kolo2_skolobory_prihlasky.xlsx
+EDCZCAPREG https://data.cermat.gov.cz/files/files/JPZ/regionalni_oborove_agregace/PZ2024-2026_agregace_typskoly_region_kapacity.xlsx
+EDCZAPPREG https://data.cermat.gov.cz/files/files/JPZ/regionalni_oborove_agregace/PZ2024-2026_agregace_typskoly_region_prihlasky.xlsx
