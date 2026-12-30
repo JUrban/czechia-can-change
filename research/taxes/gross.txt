@@ -1,0 +1,10 @@
+TXISMX https://www.ispv.cz/archiv/CR_254_MZS.xlsx
+TXISPX https://www.ispv.cz/archiv/CR_254_PLS.xlsx
+TXISMD https://www.ispv.cz/archiv/CR_254_MZS.pdf
+TXISPD https://www.ispv.cz/archiv/CR_254_PLS.pdf
+TXWMD https://csu.gov.cz/docs/107516/60a38704-8aa7-624d-912f-c1bd594e7723/struktura_mezd_metodika.docx?version=1.0
+TXCSU25 https://csu.gov.cz/produkty/struktura-mezd-zamestnancu-2025
+TXMFC https://www.mfcr.cz/cs/rozpoctova-politika/uzemni-rozpocty/rozpoctove-urceni-dani
+TXRS https://financnisprava.gov.cz/cs/dane/kraje-a-obce/danove-prijmy-kraju-a-obci/rozpoctove-urceni-dani
+TXMUF https://financnisprava.gov.cz/cs/dane/kraje-a-obce/danove-prijmy-kraju-a-obci
+TXPR https://www.praceamzda.cz/predpisy/155-1995-sb

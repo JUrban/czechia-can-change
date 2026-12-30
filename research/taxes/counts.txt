@@ -1,0 +1,4 @@
+TXA25 https://csu.gov.cz/docs/107508/a8d5e215-9be5-e49e-0ee7-590a7d78d0c5/11002626a25.xlsx?version=1.1
+TXA24 https://csu.gov.cz/docs/107508/23b22656-31e2-344a-ce9e-2fa2deeb9133/11002626a24.xlsx?version=1.0
+TXA25P https://csu.gov.cz/docs/107508/3d6afa74-9d69-7279-69c2-95d4a080ff19/11002626a25.pdf?version=1.1
+TXA24P https://csu.gov.cz/docs/107508/aa4ef057-dbbd-d560-02ce-7d916edc6e6c/11002626a24.pdf?version=1.0

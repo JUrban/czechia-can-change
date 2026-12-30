@@ -1,0 +1,17 @@
+TXMIN https://mpsv.gov.cz/prehled-o-vyvoji-castek-minimalni-mzdy
+TXIRQ https://www.iras.gov.sg/taxes/individual-income-tax/basics-of-individual-income-tax/tax-reliefs-rebates-and-deductions
+TXIRQC https://www.iras.gov.sg/taxes/individual-income-tax/employees/tax-reliefs-rebates-deductions
+TXFAQ https://financnisprava.gov.cz/cs/dane/dane/dan-z-prijmu/zamestnanci-zamestnavatele/dotazy-a-odpovedi
+TXNLL https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/prive/inkomstenbelasting/heffingskortingen_boxen_tarieven/boxen_en_tarieven
+TXSGST https://tablebuilder.singstat.gov.sg/api/table/resourceid?keyword=CPF&searchOption=title
+TXSGSTW https://tablebuilder.singstat.gov.sg/api/table/resourceid?keyword=Workfare&searchOption=title
+TXSGMOF https://www.mof.gov.sg/singaporebudget
+TXSGMFO https://www.mof.gov.sg/
+TXSGBU https://www.singaporebudget.gov.sg/
+TXSGWORK https://www.mom.gov.sg/employment-practices/progressive-wage-model/local-qualifying-salary
+TXSGAW https://www.mom.gov.sg/employment-practices/schemes-for-employers-and-employees/workfare
+TXSL https://sso.agc.gov.sg/Act/CPFA1953?ProvIds=Sc1-
+TXCPF1 https://www.cpf.gov.sg/content/dam/web/employer/employer-obligations/documents/CPF%20contribution%20rates%20from%201%20January%202026.pdf
+TXSGAG https://www.gov.sg/
+TXNLP https://www.belastingdienst.nl/wps/wcm/connect/nl/werk-en-inkomen/content/hoeveel-inkomstenbelasting-betalen
+TXCZMF https://financnisprava.gov.cz/cs/dane/dane/dan-z-prijmu/zamestnanci-zamestnavatele/obecne-informace

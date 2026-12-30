@@ -1,0 +1,7 @@
+TXA12 https://csu.gov.cz/docs/107508/a2cce99b-828e-f6f0-1694-a1a4715aeb89/11002626a12.xlsx?version=1.0
+TXA14 https://csu.gov.cz/docs/107508/cc20c89d-68f8-9f12-c541-d00a249cf44d/11002626a14.xlsx?version=1.0
+TXA17 https://csu.gov.cz/docs/107508/6c72595b-9c5d-e3d5-beaf-cee0281c6294/11002626a17.xlsx?version=1.0
+TXB1 https://csu.gov.cz/docs/107508/01f34a97-cacc-6024-0864-99a9ab82fed2/11002626b01.xlsx?version=1.0
+TXB3P https://csu.gov.cz/docs/107508/d978b8e4-fae2-9bc4-b038-3940487d008a/11002626b03.pdf?version=1.0
+TXA1 https://csu.gov.cz/docs/107508/abc32dfb-c95c-2aab-f013-23fa62dc4f82/11002626a01.xlsx?version=1.0
+TXA26P https://csu.gov.cz/docs/107508/8f577ef3-ad71-c5ac-0a48-48d9fd58aa57/11002626a26.pdf?version=1.0

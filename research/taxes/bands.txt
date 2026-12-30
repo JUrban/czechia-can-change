@@ -1,0 +1,6 @@
+TXA11 https://csu.gov.cz/docs/107508/4942ca11-58d9-7709-f86a-9cc98775ae6f/11002626a11.xlsx?version=1.0
+TXA26 https://csu.gov.cz/docs/107508/014fa175-d6ce-d2d9-1102-243e573bfa9a/11002626a26.xlsx?version=1.0
+TXB3 https://csu.gov.cz/docs/107508/2e199a11-1f46-07d2-b582-bf18ef7e6158/11002626b03.xlsx?version=1.0
+TXA11P https://csu.gov.cz/docs/107508/0cf6a29a-81c1-47cf-92cd-27db5db93762/11002626a11.pdf?version=1.0
+TXWT https://csu.gov.cz/docs/107508/e70251b1-4319-fc5b-bb72-d9dae0d3b72f/11002626u.docx?version=1.0
+TXBD https://financnisprava.gov.cz/assets/cs/prilohy/d-kraje-a-obce/Schema_rozpoctoveho_urceni_dani_2026.pdf

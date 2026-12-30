@@ -1,0 +1,16 @@
+TXARC https://www.mof.gov.sg/budget-archives
+TXARC2 https://www.mof.gov.sg/budget-archives/
+TXBUD24 https://www.mof.gov.sg/budget-archives/budget-2024/
+TXSEM https://www.mom.gov.sg/employment-practices/schemes-for-employers-and-employees
+TXSSO https://sso.agc.gov.sg/Act/CPFA1953
+TXCPC https://www.cpf.gov.sg/member/tools-and-services/calculators/workfare-income-supplement-calculator
+TXJEN https://mpsv.gov.cz/davka-statni-socialni-pomoci
+TXKAL https://mpsv.gov.cz/davka-statni-socialni-pomoci-kalkulacka
+TXKALC https://mpsv.gov.cz/kalkulacka-davky-statni-socialni-pomoci
+TXMPSA https://mpsv.gov.cz/superdavka
+TXJSD https://www.uradprace.cz/davka-statni-socialni-pomoci
+TXMAT https://www.praceamzda.cz/predpisy/110-2006-sb
+TXCZSUP https://www.praceamzda.cz/predpisy/152-2026-sb
+TXMDB https://www.sagit.cz/info/sb26152
+TXRJ https://www.rozpoctovarada.cz/
+TXNAR https://www.belastingdienst.nl/wps/wcm/connect/nl/toeslagen/content/hulpmiddel-proefberekening-toeslagen

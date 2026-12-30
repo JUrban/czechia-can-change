@@ -1,0 +1,13 @@
+TXSGSP https://isomer-user-content.by.gov.sg/153/ba1b1554-123d-4e2b-b98f-cc3551c3d6e3/fy2024_budget_statement.pdf
+TXSGAN https://isomer-user-content.by.gov.sg/153/3a19f284-c1fe-4b6a-95ab-0c1276100646/annexd1.pdf
+TXSGAN2 https://isomer-user-content.by.gov.sg/153/cec5a7c1-e039-4f58-a2df-7ee903a200c4/annexe1.pdf
+TXSGAN3 https://isomer-user-content.by.gov.sg/153/1057bfa7-f990-46e2-adde-9e8303fd3617/annexe2.pdf
+TXSGAN4 https://isomer-user-content.by.gov.sg/153/ca3d7b03-af9d-406b-a049-04b13e14e35d/annexf1.pdf
+TXSGAN5 https://isomer-user-content.by.gov.sg/153/928276f9-1dfb-4845-9b07-d99960dbf73f/annexf2.pdf
+TXSGAN6 https://isomer-user-content.by.gov.sg/153/f08dd7df-051a-4816-b04b-dc5fd66def95/annexf3.pdf
+TXSGAN7 https://isomer-user-content.by.gov.sg/153/e36684c6-7a69-4642-a0f7-054f44415c95/annexf4.pdf
+TXKALT https://mpsv.gov.cz/dssp-kalkulacka
+TXBUD25 https://www.mof.gov.sg/budget-archives/budget-2025/
+TXBUD26 https://www.singaporebudget.gov.sg/budget-2026/budget-statement/
+TXBA26 https://www.mof.gov.sg/budget-archives/budget-2026/
+TXMF26 https://www.mof.gov.sg/budget-2026/

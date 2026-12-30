@@ -1,0 +1,14 @@
+TXNLINC https://www.belastingdienst.nl/wps/wcm/connect/nl/toeslagen/content/wat-is-mijn-toetsingsinkomen
+TXISPV https://www.ispv.cz/cz/Vysledky-setreni/Aktualni.aspx
+TXISV https://www.ispv.cz/cz/Vysledky-setreni.aspx
+TXIS https://www.ispv.cz/
+TXMPSI https://mpsv.gov.cz/informacni-system-o-prumernem-vydelku
+TXCSU https://csu.gov.cz/prumerne-mzdy
+TXCSUH https://csu.gov.cz/struktura-mezd-zamestnancu
+TXISIN https://www.ispv.cz/cz/Metodicke-centrum.aspx
+TXCZBUD https://www.mfcr.cz/cs/rozpoctova-politika/statni-rozpocet
+TXBDL https://www.praceamzda.cz/predpisy/243-2000-sb
+TXCP https://www.praceamzda.cz/predpisy/262-2006-sb
+TXSS https://statistiky.cssz.cz/
+TXSGN https://www.mom.gov.sg/employment-practices/schemes-for-employers-and-employees/workfare
+TXNLZD https://www.belastingdienst.nl/wps/wcm/connect/nl/zorgtoeslag/content/kan-ik-zorgtoeslag-krijgen

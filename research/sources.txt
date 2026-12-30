@@ -620,9 +620,45 @@ RVMOM|Singapore Ministry of Manpower · Retirement|Retirement protection and qua
 RVMRE|Singapore Ministry of Manpower · Responsible re-employment|Eligibility, applicable birth dates and change in the upper age from 1 July 2026.
 RVCCI|Council of the EU · European Semester 2026|10 July 2026. Adoption notice and links to national recommendations.
 RVCCZ|Council of the EU · Czechia, ST 11115/26|Recital 17 p. 9. Recommendations 1 and 3 p. 25, 6 p. 27. Employment, administration, housing, care and schools.
-RVRPT|European Commission · 2026 Country Report, Czechia|Printed p. 28, ageing and full implementation of pension reforms. Distinguish the Council wording.
+RVRPT|European Commission · 2026 Country Report, Czechia|Printed p. 28, pension reforms. Table A3.1 p. 46 and note 57. Single-earner labour tax wedge and EUROMOD.
 RVPAQP|PAQ Research · Daňový ráj Evropy|Property and capital taxation. Czech property revenue, 2024. Definitions matter for any tax shift.
 RVITP|Zorzi et al. · Mortality after a positive FIT|Gut 2022, 71, 561–567. Veneto cohort, ten-year cumulative mortality and limitations. Full text via PMC.
 RVT1|Coronado et al. · Patient navigation after an abnormal stool test|Ann Intern Med 2025. Randomised trial, one year, 967 analysed. Abstract via Europe PMC.
 RVT2|Coronado et al. · Precision patient navigation|Cancer Epidemiol Biomarkers Prev 2021. Randomised study of selected patients. Six months. Abstract via Europe PMC.
 RVT3|Selby et al. · Improving follow-up of positive faecal blood tests|Ann Intern Med 2017. Systematic review. Risk of bias and heterogeneity. Abstract via Europe PMC.
+TXNLEN|European Commission · 2026 Country Report, Netherlands|SWD(2026) 219, Table A3.1 p. 37 and note on EUROMOD. Compare single earners at half and full average wage.
+TXNERV|NERV · Návrhy k vyššímu dlouhodobě udržitelnému růstu|Working paper, pp. 11–12. Low wages, contributions, pension credit and possible revenue offsets.
+TXIDEA|Kalíšková & Šoltés · Dopady zrušení superhrubé mzdy|IDEA at CERGE-EI, study 4/2022, p. 1. Counterfactual for 2022 and distribution of estimated savings.
+TXPAQD|Vilím, Prokop & Šoltés · Chytřejší zdanění zaměstnanců|PAQ Research, November 2024, p. 7 and policy schedules. Two packages against the 2024 baseline.
+RVPAQL|PAQ Research · Rozdělení daňového zatížení|19 May 2025. Economically active population, quintile estimates, survey methods and imputed rent.
+TXCZMF|Finanční správa · Zaměstnanci, obecné informace|13 March 2026. Monthly advance, signed declaration, ordinary and child relief, CZK 45,810 example.
+TXCZTX|Act 586/1992 Sb. · Income taxes|Text via Práce a mzda. §§35ba, 35c–d, 38h and 38k. Check effective version and annual settlement.
+TXCSS|ČSSZ · Sazby pojistného|Ordinary employees 7.1% and employers 24.8%. Separate rates apply to specified occupations.
+TXCZS|Act 589/1992 Sb. · Social insurance|Text via Práce a mzda. §7, especially para. 3 on rounding. Employer and employee bases.
+TXCZHP|Act 48/1997 Sb. · Public health insurance|Text via Práce a mzda. §9(2), employee and employer division of premium.
+TXCZH|Act 592/1992 Sb. · Public health insurance contributions|Text via Práce a mzda. §§2–3, especially §3(6), (8)–(10). Minimum, exceptions and employer obstacles.
+TXVZY|VZP · Vyměřovací základ a výpočet pojistného|Premium rounding, minimum and exemptions. The updated example refers to January 2027.
+TXMIN|MPSV · Přehled o vývoji částek minimální mzdy|2026 and 2027 monthly and hourly minima. Updated 18 December 2026.
+TXMPS|MPSV · Minimální mzda|2027 and notification 171/2026. Standard 40-hour week. Check reduced hours and special regimes.
+TXCZLAW|Act 151/2025 Sb. · Dávka státní sociální pomoci|Consolidation via Práce a mzda through 152/2026. §§2–4, 7, 14–19, 23, 26, 32, 34–41, 44 and 46.
+TXZIV2|MPSV · Životní a existenční minimum|Updated 1 October 2026. Single adult, first adult, children aged 6–15. Verify date of assessment.
+TXCZBD|MPSV · Sdělení 169/2026 Sb.|Via Sagit. Part a, 77 district rows, ordinary ceilings. Part b, all members vulnerable. October–December 2026 only.
+TXKALT|MPSV · Orientační kalkulačka pro dávku státní sociální pomoci|Ministry labels this tool indicative and refers to 2026 rents. Verify period and inputs with Úřad práce.
+TXCSU25|ČSÚ · Struktura mezd zaměstnanců 2025|Publication and table index for 2025. A26 carries a correction notice. Use A24 and A25 for the full count.
+TXWT|ČSÚ · Úvod ke struktuře mezd za rok 2025|Methodology. Paid time and exclusions below 30 weekly hours. Different final weights in parts A and B.
+TXA11|ČSÚ · Earnings bands by sex, A11|2025 workbook, D11:F42. Percentage shares within columns, full precision.
+TXA11P|ČSÚ · Earnings bands, A11 printed table|2025 PDF, 32 bands. Rounded publication check against workbook.
+TXA24|ČSÚ · Employment by activity and education, A24|2025, cell E11. National total in thousands checked against A25.
+TXA25|ČSÚ · Employment by activity and age, A25|2025, cells E11–12. Population in thousands and average monthly earnings.
+TXA25P|ČSÚ · Employment count, A25 printed table|2025 PDF. Total row A–S. Thousands and mean gross pay.
+TXB3|ČSÚ · Earnings bands by cohesion area, B3|2025 workbook, rows 11–18, D:M. Divide each area’s low bands by its own row sum.
+TXBD|Finanční správa · Schéma rozpočtového určení daní|1 January 2026. Ordinary employment income tax, regional and municipal shares and local property tax destination.
+TXNLB1|Belastingdienst · Box 1, uitleg en tarieven|2026, below AOW age. First two brackets, including national insurance.
+TXNLA|Belastingdienst · Tabel arbeidskorting 2026|Before AOW age. Employment credit slopes, thresholds and note on payroll calculation.
+TXNLB|Belastingdienst · Tabel algemene heffingskorting 2026|Before AOW age. Income threshold, maximum and 6.398% phase-out.
+TXNLZ|Dienst Toeslagen · Hoeveel zorgtoeslag krijg ik?|2026 table without toeslagpartner. Monthly points for illustrative annual comparisons.
+TXNLZD|Dienst Toeslagen · Voorwaarden voor zorgtoeslag|Insurance, age, residence, income and asset conditions. Use 2026 values.
+TXSL|Singapore Statutes Online · Central Provident Fund Act 1953|First Schedule, effective 1 January 2026, paras. 1(a) and 5. Ordinary pay, full rates, age 55 or below and rounding.
+TXSGT|IRAS · Individual income tax rates|Resident rates from year of assessment 2024. First S$20,000 chargeable income at zero.
+TXSG|Singapore Ministry of Manpower · Workfare|Income Supplement. Citizenship, age, payment frequency, cash and CPF. Separate Skills Support rules.
+TXSGAN2|Singapore Ministry of Finance · Budget 2024, Annex E-1|Page 1, table 1 and footnote 1. Workfare enhancements from 1 January 2025. Wage ceiling, 12-month test and maxima.
