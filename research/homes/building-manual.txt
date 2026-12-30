@@ -1,0 +1,12 @@
+HMMRT https://novystavebnizakon.gov.cz/media/bikddige/metodicke-sdeleni-k-ucinnosti-a-prechodnym-ustanovenim.pdf
+HMMRH https://novystavebnizakon.gov.cz/media/xn2bcawh/podlahova_plocha_metodika_kombinovana_4_12_2026-hl.pdf
+HMMRD https://novystavebnizakon.gov.cz/media/oodppxec/metodika-p%C5%99edkl%C3%A1d%C3%A1n%C3%AD-pdd.pdf
+HMMRE https://novystavebnizakon.gov.cz/media/f00llw2b/metodika-jednoduch%C3%A9-stavby_26112026.pdf
+HMMRS https://novystavebnizakon.gov.cz/media/s4pfebla/metodika_spisove_rozluky.pdf
+HMMRL https://novystavebnizakon.gov.cz/media/gadkicq2/p2_predavaci_seznam_nevyrizene_dokumenty.xlsx
+HMMRP https://novystavebnizakon.gov.cz/media/ey3na5q3/p5_katalog_evidenci_a_identifikacni_analyza.xlsx
+HMMRF https://novystavebnizakon.gov.cz/media/vvede2sk/mmr_a4_brozura_v4.pdf
+HMMRI https://novystavebnizakon.gov.cz/media/2mmjrvjt/prezentace_1_co_se_m%C4%9Bn%C3%AD_doss.pdf
+HMMRI2 https://novystavebnizakon.gov.cz/media/wredu0em/prezentace_2_identifikace_zamestnanc%C5%AF.pdf
+HMMRI3 https://novystavebnizakon.gov.cz/media/wxkhp14i/prezentace_1_co_se_m%C4%9Bn%C3%AD_doss_ku.pdf
+HMMRI4 https://novystavebnizakon.gov.cz/media/sfelty5x/prezentace_2_identifikace_zamestnanc%C5%AF_ku.pdf

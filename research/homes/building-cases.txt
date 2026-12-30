@@ -1,0 +1,6 @@
+HNLREP1 https://www.volkshuisvestingnederland.nl/site/binaries/site-content/collections/documents/2026/06/12/rapportage-thematische-doorbraak-verbetering-en-versnelling-vergunningverlening-woningbouw-via-omgevingsdiensten/rapportage-thematische-doorbraak-verbetering-en-versnelling-vergunningverlening-woningbouw-via-omgevingsdiensten.pdf
+HNLREG https://iplo.nl/regelgeving/overzicht-procedures/procedure-aanvraag-omgevingsvergunning-regulier/
+HNLEXT https://iplo.nl/regelgeving/overzicht-procedures/procedure-aanvraag-omgevingsvergunning-uitgebreid/
+HNLHA https://rvth.nl/rapportages/
+HNLHW https://rvth.nl/onze-werkwijze/
+HNLHG https://rvth.nl/agenda/

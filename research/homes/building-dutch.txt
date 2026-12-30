@@ -1,0 +1,8 @@
+HNLREP https://www.volkshuisvestingnederland.nl/documenten/2026/06/12/rapportage-thematische-doorbraak-verbetering-en-versnelling-vergunningverlening-woningbouw-via-omgevingsdiensten
+HNLREV https://www.volkshuisvestingnederland.nl/documenten/2025/08/26/adviesgesprekken-over-rvs-procedures-een-uurtje-sparren-levert-altijd-meer-op-dan-een-half-jaar-niets-doen
+HNLCA https://rvth.nl/casus/
+HNLFM https://rvth.nl/projectformulier/
+HNLOW https://iplo.nl/regelgeving/instrumenten/omgevingsvergunning/
+HNLOB https://iplo.nl/regelgeving/instrumenten/vergunningverlening-toezicht-handhaving/bevoegd-gezag-omgevingswet/
+HNLPD https://iplo.nl/regelgeving/regels-voor-activiteiten/technische-bouwactiviteit/plichten/
+HNLNB https://iplo.nl/regelgeving/regels-voor-activiteiten/technische-bouwactiviteit/nieuwbouw/

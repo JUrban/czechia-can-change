@@ -1,0 +1,10 @@
+HMETH https://novystavebnizakon.gov.cz/sekce-nejen-pro-uredniky/metodiky-a-materialy/metodiky/
+HFORMS https://novystavebnizakon.gov.cz/sekce-nejen-pro-uredniky/metodiky-a-materialy/vzory-a-sablony/
+HFILE https://novystavebnizakon.gov.cz/sekce-nejen-pro-uredniky/metodiky-a-materialy/spisova-rozluka/
+HINT https://novystavebnizakon.gov.cz/sekce-nejen-pro-uredniky/metodiky-a-materialy/integrace-agend/
+HMORE https://novystavebnizakon.gov.cz/sekce-nejen-pro-uredniky/metodiky-a-materialy/dalsi-materialy/
+HESB https://e-sbirka.cz/sb/2026/215
+HLAW https://www.praceamzda.cz/predpisy/283-2021-sb
+HLAW2 https://www.praceamzda.cz/predpisy/215-2026-sb
+HARC https://www.praceamzda.cz/predpisy/499-2004-sb
+HADM https://www.praceamzda.cz/predpisy/500-2004-sb

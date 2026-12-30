@@ -1,0 +1,12 @@
+HNLR https://hollandrijnland.nl/ruimte/regionale-versnellingstafel-holland-rijnland/
+HNLR2 https://rvth.nl/
+HNLC https://www.volkshuisvestingnederland.nl/onderwerpen/aanpak-woningnood/versnellingstafels
+HSGF https://info.corenet.gov.sg/resources/faq
+HSGC https://info.corenet.gov.sg/resources/circulars
+HSGD https://info.corenet.gov.sg/regulatory-process/about-the-new-submission-process/direct-submission-process-%28dsp%29
+HSGW https://info.corenet.gov.sg/regulatory-process/about-the-new-submission-process/submission-workflows
+HSGP https://info.corenet.gov.sg/regulatory-process/by-key-gateways?id=fc4a85ea-24d1-4b7a-b2f7-3ac619e6a63a
+HNLP https://iplo.nl/regelgeving/regels-voor-activiteiten/technische-bouwactiviteit/
+HNLW https://iplo.nl/regelgeving/instrumenten/vergunningverlening-toezicht-handhaving/
+HNLA https://iplo.nl/regelgeving/instrumenten/vergunningverlening-toezicht-handhaving/omgevingsvergunning/
+HNLQ https://iplo.nl/regelgeving/regels-voor-activiteiten/bouwen/
