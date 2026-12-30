@@ -1,5 +1,5 @@
 CZP|Chamber of Deputies · Ústava České republiky|Arts 15-18, 39-42, 45-50, 54, 67-68, 80-83, 87, 97-105. Constitutional allocation of powers.
-CZPS|Chamber of Deputies · Act 90/1995 Sb.|Rules of procedure, §§86, 91-92, 94, 94a and 95. Check consolidated law before tabling.
+CZPS|Chamber of Deputies · Act 90/1995 Sb.|Rules of procedure, §§86, 91-92, 94, 94a and 95. Check consolidated law before tabling. Also §§36–43, committee procedure and joint meetings.
 CZV|OECD · Public Governance Reviews, Czech Republic (2023)|pp. 26-27, ch. 3. Historical diagnosis of impact assessment and review.
 CZRL|European Commission · Czechia (17 July 2026)|Rule of Law Report, SWD(2026) 903, pp. 1–2, 5–6, 9, 14. Justice, integrity and consultation.
 CZRX|Office of the Government · Ex post RIA|Opening explanation and annual review plan. Change effective January 2025.
@@ -68,7 +68,7 @@ CZ30|Czech Finance Ministry · Fiscal Outlook, November 2026|Summary, pp. 6–7 
 CZBQ3D|Czech Finance Ministry · Debt portfolio, Q1–Q3 2026|Tables 15–16. State debt, maturity, short-term share and time to next interest reset.
 CZLAUG|Czech Finance Ministry · Local budgets, August 2026|Introduction, regions and municipalities. Shared tax change, Prague and non-teaching staff.
 CZPENX|Czech Finance Ministry · Pension account, October 2026|Cumulative cash, rows 3–194 with administration notes. Latest year incomplete.
-CZRFLD|Czech Fiscal Council · Long-term sustainability 2026|Box 3.1, especially pp. 34–35, alternative assumptions on retirement age and indexation.
+CZRFLD|Czech Fiscal Council · Long-term sustainability 2026|Box 3.1, especially pp. 34–35, alternative assumptions on retirement age and indexation. Box 3.3, pp. 46–48. Advance payments, NATO and COFOG 02.
 EUFIN|Eurostat · Government deficit and debt|GOV_10DD_EDPT1. S13, % GDP, CZ and NL, B9, GD, P51G, D41PAY. Updated 21 October 2026.
 EUCOF|Eurostat · Expenditure by function|GOV_10A_EXP. TE by COFOG, S13, % GDP, CZ and NL. Last populated year 2024.
 IMFBAL|IMF DataMapper · General government balance|GGXCNL_NGDP. Net lending or borrowing as % GDP. Values may include estimates.
@@ -331,7 +331,7 @@ PWNLT|Belastingdienst · Energiebelasting|Belasting op elektriciteit and Belasti
 PWZERO|ERÚ · Change of 2026 regulated prices|29 Dec 2025, updated 6 Jan 2026. POZE, government resolution, original and revised financing.
 PWB26|ERÚ · Cenový výměr 15/2025|Amends 13/2025. POZE and commencement. Do not rely on the original schedule alone.
 PWNEW|ERÚ · Regulated prices for 2027|30 Nov 2026. POZE funding, coal, low-voltage average, change of tariff structure and differing effects.
-PWFIN|Act 295/2026 Sb. · Annex 4 to the budget, via Sagit|Chapter 322, printed p. 26, PDF p. 20. Six expenditure headings and nested nuclear subitem. Scanned table. Chapters 306, 334 and 398, PDF pp. 6, 28–29 and 58. Foreign broadcasting, media contributions and reserve.
+PWFIN|Act 295/2026 Sb. · Annex 4 to the budget, via Sagit|Chapter 322, printed p. 26, PDF p. 20. Six expenditure headings and nested nuclear subitem. Scanned table. Chapters 306, 334 and 398, PDF pp. 6, 28–29 and 58. Foreign broadcasting, media contributions and reserve. All 48 defence rows, see defence-enacted.csv.
 PW215|Act 215/2026 Sb. · Promulgated text via Sagit|Art I pts 10, 12, 79, 689, Arts II–IV, LXXXIV–V. Competence, transition, renaming and effective dates.
 PWLX26|ERÚ · 2026 low-voltage distribution workbook|Distribuce, rows 274–307. D01d and D02d. Pre-tax. Separate from the price of electricity.
 PWLX|ERÚ · 2027 low-voltage distribution workbook|First three sheets. Rows 5, 7 and 11–18. Category D, monthly and energy-linked charges, before VAT.
@@ -607,7 +607,7 @@ MAPV193|Cabinet opinion · Print 193/1|8 June 2026. Support with reservations in
 MAPPI193|Parliamentary Institute · Opinion 0193|EU competition, market entry and proportionality risks. Check subsequent developments.
 MAPRES|Environment Committee · Resolution 36, print 193/2|30 September 2026, I–II. Recommendation to approve as submitted.
 MAPEURD|European Commission · Packaging and Packaging Waste Regulation FAQ|pp. 62–64, XIX–XX, especially XX questions 1, 4 and 5. Guidance on separate targets, exemptions and denominators.
-RVGOVP|Vláda ČR · Programové prohlášení vlády|January 2026. Důchody. Age cap, real wage component and demanding occupations. Veřejnoprávní média, fees, independence and NKÚ.
+RVGOVP|Vláda ČR · Programové prohlášení vlády|January 2026. Důchody. Age cap, real wage component and demanding occupations. Veřejnoprávní média, fees, independence and NKÚ. Also the defence commitments on financial management and acquisitions.
 RVGOVD|Vláda ČR · První rok v úřadu|15 December 2026. Government assessment, accompanying report and reference period.
 RVGOVR|Vláda ČR · Plnění programového prohlášení za rok 2026|PDF spreads 3–35, odd pages, Srovnání. Spread 20, printed pp. 38–39 on the second pension amendment.
 RVBH|Poslanecká sněmovna · Tisk 270, 10. období|History through 30 December 2026. Chamber approval and return with Senate amendments.
@@ -787,7 +787,7 @@ MEEXCTV|ČT · Osvobození od platby|Households, scope, CZK 150, income test, ti
 MEEXCR|ČRo · Osvobození|Social grounds, 2.15 multiplier, repeat application and income definitions.
 MERHH|ČRo · Domácnosti|Household rule, example, CZK 55 and devices.
 MECZBD|Act 218/2000 Sb. · via Práce a mzda|Budget rules §§23, 24 and 27. Changes, thresholds, reserve exception and reporting. Check operative consolidation.
-MECZEXP3|Chamber of Deputies · Budget print 324/0, t0324l0|Report on proposed 2027 budget, printed p. 68, PDF p. 69. Government reserve and health insurance payment.
+MECZEXP3|Chamber of Deputies · Budget print 324/0, t0324l0|Report on proposed 2027 budget, printed p. 68, PDF p. 69. Government reserve and health insurance payment. Also §4.12, tables 25–26 on PDF pp. 56 and 58.
 MECTF|ČT · Financial indicators|Table of receipts from television fees, 2024–25. Thousands of CZK.
 METV25|ČT · Annual report 2025|PDF pp. 70–71, 128–29, 138 and 149. Reach, accessibility, complaint outcomes and fee receipts.
 METVB2|ČT · Budget for 2026|PDF p. 5. Planned television fee receipts, thousands of CZK.
@@ -826,3 +826,56 @@ MESGSB|Singapore MCI · News subtitles reply|Parliament, 2 November 2020. Prime-
 MESGBP|Singapore Statutes Online · Broadcasting Act 1994|Informal consolidation from 25 September 2024. PDF pp. 27–29 and 86, §§13–18 and 59.
 MEIMCC|IMDA · Linear television content code|Clauses 8.18–8.21 on errors, reply, government, private parties and free-to-air news.
 MEIMRC|IMDA · Free-to-air radio programme code|Clauses 6.2–6.4, response and correction of significant factual errors.
+DECH9|Chamber of Deputies · Výbor pro obranu|Tenth term. Remit, membership and chapters 307 and 308 for both budget and final account.
+DECHP|Chamber of Deputies · Acquisitions subcommittee|Defence Committee structure and remit, tenth term. Check the current membership before assigning work.
+DECH45A|Defence Committee · Resolution 45, 12 May 2026|Points I–III. Chapter 307 final account 2025, including expenses in thousands of CZK.
+DECH69|Defence Committee · Resolution 69, 27 October 2026|Index and original attachment for the chapter 307 proposal for 2027.
+DECH69A|Defence Committee · Resolution 69, original DOCX|Clauses I–II. Chapter 307 recommended income and spending, referral through the rapporteur.
+DEJED|Act 90/1995 Sb. via Práce a mzda|§§36–43. Committee votes, personal appearances, duration, signatures, minutes and separate votes at joint meetings.
+DESEC|National Security Authority · Act 412/2005 Sb.|Consolidation of 1 July 2026, pp. 55–56, §58(1)–(2). Special access in office and only as needed for the function.
+DEAU5|NKÚ · Act 166/1993 Sb.|Text as of January 2025, §§5, 13 and 17. Read with Art. I of 155/2026 from January 2027.
+DECZ1|Act 177/2023 Sb. via Sagit|Original §§1–5. Planning floor, screening of other chapters and project cycle. Apply the subsequent amendment to §1(2).
+DEFCB|Act 155/2026 Sb. via Sagit|Articles I, II point 4, XVI and XVIII. NKÚ, cash limit, GDP vintage and phased commencement.
+DEPSQ|Chamber of Deputies · Act 155/2026 Sb.|Print 90 and promulgation date, 28 August. Read the commencement article for exceptions.
+DEMAC|Finance Ministry · April 2026 macro forecast|PDF p. 11, overview table. Forecast of nominal GDP and long rates. The budget report shows finer precision.
+DEVM|Committee for Budgetary Forecasts · April opinion|16 April 2026, p. 1. Assessment of April macroeconomic projection and split vote.
+DEMNO|Finance Ministry · November 2026 macro forecast|PDF pp. 11, 23. Nominal GDP and long-term rate for 2027. Ten-year bond yield, a model input only.
+DEE26|Council of the EU · 13212/26|pp. 22–25, recommendations 1–5 and annex. Czech net expenditure path, deviations, defence reporting and verification.
+DEUM3|ECOFIN · 9 October 2026|Stability and growth pact section and linked Council recommendation. Ministers endorsed the revised Czech 2027–30 plan.
+DENATO3|NATO · The Hague Summit Declaration|25 June 2025, paragraphs 2–3. Allocation, annual plans, review and direct support for Ukraine.
+DENAT26|NATO · Defence Investment 2014–26|PDF pp. 1 and 7, table 3. Core shares at 2021 prices, 3 July cutoff, 2025 and 2026 estimates.
+DEFACA|Chamber resolution 361, via Finance Ministry|25 November 2026, p. 1, point I. Print 179, 2025 state final account and figures acknowledged.
+DEFACC|Finance Ministry · 2025 final account C|PDF pp. 81 and 171, figures 32 and 49. National indicator, sector 51 and April GDP vintage.
+DEFACG|Finance Ministry · 2025 final account G|PDF p. 33, table 8. Defence row in thousands, printed to two decimals.
+DEFACH|Finance Ministry · 2025 final account H|PDF pp. 11 and 27. Chapters 307 and 327, final defence indicators and approved estimates.
+DEFL|Act 219/1999 Sb. via Práce a mzda|§44a(2). Advances for strategic military material and authority to set a settlement date.
+DEFC|Act 231/2025 Sb. via Sagit|§§7–16, 41–43. Internal rules, segregation, preliminary and subsequent controls, exceptions, transition.
+DEFMF|Finance Ministry · Financial control reform|Guidance on replacement of Act 320/2001 and implementation from 1 January 2027.
+DENKU25P|NKÚ · Opinion on 2025 final account|Printed pp. 43–45, figures 36–39. NATO estimate, year-end payments, outstanding advances and follow-up.
+DENKUA|NKÚ · Audit 23/30|pp. 17–19, paragraphs 4.35–4.41. Prior remedy, scope exceptions, two tests and counterevidence.
+DEFCZ21|Defence Ministry · Final account 2021|Annex 80, PDF p. 391. Three components of strategic advances and total outstanding at year end.
+DEFCZ22|Defence Ministry · Final account 2022|Annex 29, PDF p. 324. Capital and two non-capital classes outstanding.
+DEFCZ23|Defence Ministry · Final account 2023|Annex 29, PDF p. 304. Strategic material, three components and year-end total.
+DEFCZ24|Defence Ministry · Final account 2024|PDF pp. 187 and 290. Approach to benefits and annex 29 strategic advances.
+DEFCZ25|Defence Ministry · Final account 2025|PDF pp. 16, 18, 184, 187 and 294. GDP, national and chapter shares, section 11 and annex 29.
+DEFINX|Dutch government · Kamerstuk 28676 no. 519|13 June 2025, Berekeningswijze. National current prices and forecasts compared with NATO deflators and GDP.
+DENLX|Netherlands · 2027 Defence proposal, X|Annex 6.6, table 56. Change from first update, aid, attribution, reserves, pension adjustment and GDP shares.
+DENL22X|Netherlands · Defence 2022, X|Balance note 12, table 31. Advances by origin, openings, additions, settlements and closings.
+DENL22K|Netherlands · Materiel Fund 2022, K|Balance note 12, table 26. Age of outstanding advances in EUR thousands.
+DENL23X|Netherlands · Defence 2023, X|Balance note 12, table 33. Ages and 2022 closing comparison.
+DENL23K|Netherlands · Materiel Fund 2023, K|Balance note 12, table 22. Age of advances, old cohorts and inflows.
+DENL24X|Netherlands · Defence 2024, X|Balance note 12, table 37 and explanation on pensions and waiting allowances.
+DENL24K|Netherlands · Materiel Fund 2024, K|Balance note 12, table 17. Compare the two printed totals with the sums of individual rows.
+DENLX25|Netherlands · Defence 2025, X|Management section Voorschotten and balance note 12 table 36. Aged advances, settlement delays and pensions.
+DENLK25|Netherlands · Materiel Fund 2025, K|Balance note 12, table 17. Oldest label, opening, new, settled and closing amounts.
+DEFRN|Algemene Rekenkamer · Defence, 20 May 2026|Procurement justification, errors and uncertainties, speed and oversight findings.
+DENLR|Algemene Rekenkamer · Defence audit 2025|PDF pp. 37, 69–70 and 75. Advance payment, uncertainty over terms and minister's response.
+DESGJ|Singapore · FY2026 Head J|Estimates, printed pp. 65–66, PDF pp. 1–2. Total, operating and development against original and revised FY2025.
+DESGPU|Singapore MINDEF · Defence procurement|Approval of need, procurement oversight, tender board, quotation approval and separation from evaluation.
+DESGAU|Singapore MINDEF · System of audits|Audit committee, quarterly review, internal audit discretion, Auditor-General and Public Accounts Committee.
+DEAGO|Singapore Auditor-General · FY2025/26|Printed p. 18, PDF p. 26, paragraphs 7–8. Quotations, test scope and MINDEF response.
+DESGR|Singapore Finance Ministry · Response to AGO|15 July 2026. Risk-based checks, sharing schedules of rates and training for contract management.
+DESGPP1|Singapore Finance Ministry · Procurement processes|Contract management and documentation after award. General framework, check specific exceptions.
+DESGAI|Singapore Finance Ministry · Reply on audit and AI|23 September 2025. Reported sharing of anomaly detection and document analysis, further trials. No impact estimate.
+DESGG|Singapore Finance Ministry · Reply on recurring lapses|23 September 2025. Corrective action and follow-up by internal auditors.
+DECHP1|Chamber of Deputies · Committee roll|Defence Committee in the tenth term. Chair, four vice-chairs and eleven other members. Recheck vacancies before a vote.

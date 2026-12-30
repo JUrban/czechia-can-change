@@ -37,6 +37,8 @@ from check_supply import validate as validate_supply
 validate_supply(read,"--raw" in sys.argv)
 from check_media import validate as validate_media
 validate_media(read,"--raw" in sys.argv)
+from check_defence import validate as validate_defence
+validate_defence(read,"--raw" in sys.argv)
 from check_care import validate as validate_care
 validate_care(read,'--raw' in sys.argv)
 wdi=defaultdict(dict)
