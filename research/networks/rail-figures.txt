@@ -1,0 +1,12 @@
+NLNKEY https://www.nsannualreport.nl/annual-report-2025/about-ns/2025-key-figures
+NLN5Y https://www.nsannualreport.nl/annual-report-2025/other-information/ns-fiveyear-overview
+NLVALID https://www.duo.nl/particulier/student-travel-product/validity.jsp
+NLEXTRA https://www.duo.nl/particulier/student-travel-product/reimbursement-additional-travel-expenses.jsp
+NLSCOMP https://www.duo.nl/particulier/student-travel-product/compensation.jsp
+NLNBAR https://www.ovklantenbarometer.nl/
+NLOVS https://www.rijksoverheid.nl/onderwerpen/openbaar-vervoer
+NLOVPR https://www.ovpay.nl/en
+CZKLA https://www.nemocnicekladno.cz/
+CZKLA2 https://www.nemocnicekladno.cz/kontakty
+CZROPR https://pid.cz/linka/650
+CZPRK https://pid.cz/bezbarierove/

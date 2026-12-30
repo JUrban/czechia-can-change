@@ -1,0 +1,9 @@
+GTFREF https://gtfs.org/documentation/schedule/reference/
+NLDUOF https://duo.nl/particulier/studentenreisproduct/
+NLRSE https://www.rijksoverheid.nl/onderwerpen/openbaar-vervoer/vraag-en-antwoord/wie-is-verantwoordelijk-voor-het-openbaar-vervoer
+CZACC https://www.bezbarierove.cz/
+NLROAD https://www.cbs.nl/en-gb/
+CZPLN https://www.cd.cz/info/cim-se-ridime/-26446/
+CZNG https://www.ceskedrahy.cz/pro-media/tiskove-zpravy
+CZJCT https://www.jikord.cz/verejna-doprava/
+SGNTA https://www.lta.gov.sg/content/ltagov/en/getting_around/public_transport.html
