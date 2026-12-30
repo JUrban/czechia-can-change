@@ -6,7 +6,7 @@ from decimal import Decimal as D, ROUND_HALF_UP
 from collections import defaultdict
 escape=html.escape
 date='30 December 2026'
-version='0.3.0'
+version='0.4.0'
 def rows(name):
     with open('evidence/'+name+'.csv') as f:return list(csv.DictReader(f))
 def f(value,places=2):
@@ -61,6 +61,8 @@ from finance_tables import tables
 extras.update(tables(rows,f,table))
 from home_tables import tables as housing_tables
 extras.update(housing_tables(rows,f,table))
+from mobility_tables import tables as mobility_tables
+extras.update(mobility_tables(rows,f,table))
 sources=rows('sources')
 references={r['id']:str(i) for i,r in enumerate(sources,1)}
 references['WDI']='W'
@@ -91,10 +93,11 @@ for name in ['evidence','research']:
 shutil.copy('evidence/README.md',out/'evidence/README.md')
 shutil.copy('research/finance/README.md',out/'research/finance-notes.md')
 shutil.copy('research/places/README.md',out/'research/housing-notes.md')
+shutil.copy('research/networks/README.md',out/'research/transport-notes.md')
 pages=[]
 def page(key,category,label,title,contents,cls=''):
     num=len(pages)+1
-    lang='cs' if key in ['02','05c','09m'] else 'en'
+    lang='cs' if key in ['02','05c','09m','09ra'] else 'en'
     tool=''
     if key in ['09m','09n']:
         action='Otevřít model nájemného v angličtině' if key=='09m' else 'Run the rental project calculator'

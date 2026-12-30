@@ -157,3 +157,28 @@ NLEP|RVO · ISDE, verduurzaming van uw woning|2026 budget exhaustion notice and 
 SGCFQ|Singapore · Climate Friendly Households Programme FAQ|Eligibility, registered address, shared vouchers and deadline. S$300 and S$100 tranches.
 NLHT|Dutch housing ministry · Wet gemeentelijke instrumenten warmtetransitie|21 December 2026. Scheduled commencement and required heat plans for 2027.
 SGHEAT|Singapore MND · HDB Green Towns Programme|Energy consumption, cooling, transport and town councils. Policy aims only.
+CZPR14|Finance Ministry · Cenový výměr 14/2025|Cenový věstník 29/2025, pp. 2 and 8–13. Annex arts 1–6. Eligibility, ceilings, exceptions and commencement.
+CZPLZFP1|Transport Ministry and ČSAD Plzeň · S-103-410/2025|Register 36618885. PDF pp. 2–4, arts IV–VI. Categories, commercial fare, returns, VAT and invoices.
+CZCDFRP3|Transport Ministry and České dráhy · S-122-410/2019|Register 20855111, base contract attachment, p. 3. Historical payment rules. Verify subsequent amendments.
+CZCD26|České dráhy Group · Half-year report 2026|PDF p. 26. Receivables, related parties, Ministry compensation for 50% discounts, CZK million.
+CZCD25|České dráhy · Annual report 2025|PDF pp. 95 and 171. Year-end 50% fare compensation receivable. Distinguish company and group.
+CZEX6T1|MD and České dráhy · Ex6 and R16, S-97-190/2026|Register 40872831. Text mirror. Arts 3(1), 8(9) and annex 3A reference. Verify against original.
+CZVYRT1|Vysočina and České dráhy · Amendment 18|Register 40823906. Text mirror. Annex 4 to amendment, part II(5), VDV allocations and claims.
+CZZNOT1|South Moravia and ČSAD Tišnov · JMK106037/26/OD|Register 40429469. Text mirror. Definition of Zahájení provozu and clause 4.2, monthly balance.
+CZYB25|Czech Transport Ministry · Transport Yearbook 2025|Tables 2.2.2–5, 5.1.2 and 5.3.1–14. PDF pp. 32–33, 66, 108–147. See the regional reconciliation notes.
+CZYB24|Czech Transport Ministry · Transport Yearbook 2024|Tables 5.1.2 and 5.3.1–14. Check on overlapping years for the regional sums.
+NLNAG|NS · 2025 annual report, performance agreements|Passenger delays include cancellations. Infrastructure failures, high-speed line defects and timetable changes.
+SGTASK|Singapore MOT · Rail Reliability Taskforce, 13 February 2026|Paras 5–8. Renewal priorities, spare parts, workforce and service recovery. Recommendations accepted.
+CZMOVE25|Transport Ministry · Rail, 2025 quarterly series|Dop 1-12, rows 5–7 and 24. Passenger counts, passenger-km, freight tonnes and tonne-km.
+CZMOVE26|Transport Ministry · Rail, 2026 quarterly series|Dop 1-12, same rows. First three quarters only at retrieval.
+CZRS25|ROPID · Plnění Standardů kvality PID, Vlaky PID, Praha 2025|Annual sheet, V4, V5, V10 and V11. Carrier and all-cause columns must be read with the footnote.
+CZSTPR|ROPID · Standardy kvality PID, Vlaky PID, Prague|12 April 2024 version, pp. 13, 41–42. Monitored points, tolerance, responsibility and transfers.
+NLHRPDF|Dutch infrastructure ministry · Concessie voor het Hoofdrailnet 2025–2033|Art. 14, pp. 15, 50–51. Passenger punctuality, connection quality and reporting.
+NLN25|NS · Annual report 2025|PDF p. 137. Actual performance, minimum and target values for passenger punctuality and connections.
+SGRHA|Singapore LTA · Historical rail reliability, 13 March 2026|Annex tables A1, A3 and A4, pp. 2, 4 and 6. MRT network figures, 2020–25.
+SGBCM|Singapore MOT · Bus performance indicators, 6 October 2026|Parliamentary answer, paras 1–2 and table 1. Services meeting baselines, incentives and penalties.
+SGERR|Singapore MOT · Bus waiting and occupancy data|Parliamentary reply on the January 2026 ETA issue. Distinction between fleet and passenger data.
+CZF25Q|Transport Ministry · Road freight, 2025 quarters|Dop 2-99, rows 2, 5 and 17. Domestic registration of vehicles. Compare first three quarters.
+CZF26Q|Transport Ministry · Road freight, 2026 quarters|Dop 2-99, same scope. First three quarters only.
+NLGOODS|Dutch government · Vervoer van goederen over het spoor|Main freight routes, Betuweroute and effects on passenger services elsewhere.
+SGPORTD|Singapore MOT · Cargo congestion, 2 July 2024|Parliamentary reply, paras 2–8. Late arrivals, recovered capacity and just-in-time system.
