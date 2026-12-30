@@ -1,0 +1,13 @@
+AGCR https://mze.gov.cz/public/portal/mze/dotace/szp-pro-obdobi-2021-2027/zakladni-informace/hodnoceni-a-monitoring/vyrocni-zpravy
+AGNR https://www.netwerkplatteland.nl/documenten/2026/05/01/apr-nsp-2025
+AGMR https://mze.gov.cz/public/portal/mze/dotace/szp-pro-obdobi-2021-2027/prime-platby
+AGFRT https://www.rvo.nl/subsidies-financiering/glb/eco-regeling-2027
+AGSP https://www.sfa.gov.sg/
+AGSM https://www.sfa.gov.sg/sitemap.xml
+AGSF2 https://www.sfa.gov.sg/food-farming/singapore-food-statistics
+AGSTATS https://www.sfa.gov.sg/tools-and-resources/food-statistics
+AGSM2 https://www.mse.gov.sg/sitemap.xml
+AGSD https://www.singstat.gov.sg/find-data/search-by-theme/industry/agriculture/latest-data
+AGSFT https://www.sfa.gov.sg/food-for-thought/article/detail/singapore-food-statistics
+AGCSP https://mze.gov.cz/public/portal/mze/zemedelstvi
+AGCZE https://csu.gov.cz/zemedelska-strukturalni-setreni

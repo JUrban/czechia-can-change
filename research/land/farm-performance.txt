@@ -1,0 +1,6 @@
+AGCR25 https://mze.gov.cz/public/portal/mze/dotace/szp-pro-obdobi-2021-2027/zakladni-informace/hodnoceni-a-monitoring/vyrocni-zpravy/vyrocni-zprava-o-vykonnosti-sp-szp-2023-2027-za-rok-2025
+AGNR25 https://www.netwerkplatteland.nl/site/binaries/site-content/collections/documents/2026/05/01/apr-nsp-2025/apr-nsp-2025.pdf
+AGS25 https://www.sfa.gov.sg/news-publications/newsroom/singapore-food-statistics-2025
+AGSL https://www.sfa.gov.sg/news-publications/newsroom/sfa-strengthens-support-for-local-farms-with-new-land-tender---and-enhanced-lease-framework
+AGSFUND https://www.sfa.gov.sg/recognition-programmes-grants/grants/agri-food-cluster-transformation-act-fund
+AGS25B https://www.sfa.gov.sg/news-publications/newsroom/2025/government-support-for-local-farms

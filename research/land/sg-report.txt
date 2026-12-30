@@ -1,0 +1,2 @@
+AGSFO1 https://www.sfa.gov.sg/api/images/c1f675bd-351c-4ac1-bef9-b6b534b6e229
+AGSFO2 https://www.sfa.gov.sg/api/images/bb6d1abb-9286-4ac3-ab61-1ce99afdb2ab
