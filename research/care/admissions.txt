@@ -1,0 +1,17 @@
+KISGED26 https://www.moe.gov.sg/media/files/about-us/a43c4537-f4b9-47c2-bfe5-d43125a94973.pdf
+KINLME https://open.overheid.nl/details/b2c55fc3-9cb6-4de1-9440-f078d817c074
+KICZR https://statis.msmt.gov.cz/rocenka/2025/B1.19.1.zip
+KICZR2 https://statis.msmt.gov.cz/rocenka/2025/B1.18.1.zip
+KICZR3 https://statis.msmt.gov.cz/rocenka/2025/B1.19.2.zip
+KICZR4 https://statis.msmt.gov.cz/rocenka/2024/B1.19.1.zip
+KICZR5 https://statis.msmt.gov.cz/rocenka/2023/B1.19.1.zip
+KICZR6 https://statis.msmt.gov.cz/rocenka/2026/B1.19.1.zip
+KICZR7 https://statis.msmt.gov.cz/rocenka/2025/B1.1.zip
+KISGDS https://api-production.data.gov.sg/v2/public/api/datasets
+KISGSD https://www.singstat.gov.sg/find-data/explore-data-themes/society/education/latest-data
+KISGDT https://tablebuilder.singstat.gov.sg/api/table/resourceid?keyword=child%20care
+KISGDT2 https://tablebuilder.singstat.gov.sg/api/table/resourceid?keyword=preschool
+KINLSW https://www.rijksoverheid.nl/onderwerpen/kinderopvang/documenten
+KINLMER https://open.overheid.nl/documenten/b2c55fc3-9cb6-4de1-9440-f078d817c074/file
+KINLTT https://www.kinderopvang-werkt.nl/cijfers-en-onderzoek
+KINLCBS https://www.cbs.nl/nl-nl/visualisaties/monitor-brede-welvaart-en-de-sustainable-development-goals/thema-s/kinderopvang

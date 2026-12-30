@@ -16,7 +16,7 @@ SGP|Parliament of Singapore · Functions|Readings, Question Time and financial s
 SGJC|Singapore Courts · Community Justice and Tribunals System|Covered tribunals, pre-filing assessment and guided applications.
 SGA|Auditor-General’s Office Singapore · Annual report|FY2025/26 report submission and tabling dates on the home page.
 SGCU|Parliament of Singapore · Public Accounts Committee|Terms of reference for examination of appropriations and accounts.
-CZE|OECD · Economic Surveys, Czechia (2025)|pp. 15, 28, 33–35, 41, Table 1.7, Box 4.3 p. 96, pp. 103, 115, 117. Pensions, tax mix, municipalities and education.
+CZE|OECD · Economic Surveys, Czechia (2025)|pp. 15, 28, 33–35, 41, 87–88, Table 1.7, Box 4.3 p. 96, pp. 103, 115, 117. Pensions, tax mix, municipalities and education.
 CZSO|Interior Ministry · Přehled společenství|Opening totals and association list. Live page without a clear statistical reference date.
 CZLU|Interior Ministry · Sdílený úředník|§53e, Act 128/2000 Sb., expanded scope from 2025, agreement and direction of staff.
 CZLE|Interior Ministry · Školství|Shared services and the Kvalitní Místní školská správa project description.
@@ -620,13 +620,13 @@ RVMOM|Singapore Ministry of Manpower · Retirement|Retirement protection and qua
 RVMRE|Singapore Ministry of Manpower · Responsible re-employment|Eligibility, applicable birth dates and change in the upper age from 1 July 2026.
 RVCCI|Council of the EU · European Semester 2026|10 July 2026. Adoption notice and links to national recommendations.
 RVCCZ|Council of the EU · Czechia, ST 11115/26|Recital 17 p. 9. Recommendations 1 and 3 p. 25, 6 p. 27. Employment, administration, housing, care and schools.
-RVRPT|European Commission · 2026 Country Report, Czechia|Printed p. 28, pension reforms. Table A3.1 p. 46 and note 57. Single-earner labour tax wedge and EUROMOD.
+RVRPT|European Commission · 2026 Country Report, Czechia|Printed p. 28, pension reforms. Table A3.1 p. 46 and note 57. Single-earner labour tax wedge and EUROMOD. Childcare p. 113.
 RVPAQP|PAQ Research · Daňový ráj Evropy|Property and capital taxation. Czech property revenue, 2024. Definitions matter for any tax shift.
 RVITP|Zorzi et al. · Mortality after a positive FIT|Gut 2022, 71, 561–567. Veneto cohort, ten-year cumulative mortality and limitations. Full text via PMC.
 RVT1|Coronado et al. · Patient navigation after an abnormal stool test|Ann Intern Med 2025. Randomised trial, one year, 967 analysed. Abstract via Europe PMC.
 RVT2|Coronado et al. · Precision patient navigation|Cancer Epidemiol Biomarkers Prev 2021. Randomised study of selected patients. Six months. Abstract via Europe PMC.
 RVT3|Selby et al. · Improving follow-up of positive faecal blood tests|Ann Intern Med 2017. Systematic review. Risk of bias and heterogeneity. Abstract via Europe PMC.
-TXNLEN|European Commission · 2026 Country Report, Netherlands|SWD(2026) 219, Table A3.1 p. 37 and note on EUROMOD. Compare single earners at half and full average wage.
+TXNLEN|European Commission · 2026 Country Report, Netherlands|SWD(2026) 219, Table A3.1 p. 37 and note on EUROMOD. Compare single earners at half and full average wage. Childcare p. 104.
 TXNERV|NERV · Návrhy k vyššímu dlouhodobě udržitelnému růstu|Working paper, pp. 11–12. Low wages, contributions, pension credit and possible revenue offsets.
 TXIDEA|Kalíšková & Šoltés · Dopady zrušení superhrubé mzdy|IDEA at CERGE-EI, study 4/2022, p. 1. Counterfactual for 2022 and distribution of estimated savings.
 TXPAQD|Vilím, Prokop & Šoltés · Chytřejší zdanění zaměstnanců|PAQ Research, November 2024, p. 7 and policy schedules. Two packages against the 2024 baseline.
@@ -662,3 +662,38 @@ TXSL|Singapore Statutes Online · Central Provident Fund Act 1953|First Schedule
 TXSGT|IRAS · Individual income tax rates|Resident rates from year of assessment 2024. First S$20,000 chargeable income at zero.
 TXSG|Singapore Ministry of Manpower · Workfare|Income Supplement. Citizenship, age, payment frequency, cash and CPF. Separate Skills Support rules.
 TXSGAN2|Singapore Ministry of Finance · Budget 2024, Annex E-1|Page 1, table 1 and footnote 1. Workfare enhancements from 1 January 2025. Wage ceiling, 12-month test and maxima.
+KIEU|Eurostat · Formal childcare or education by age and duration|ilc_caindformal, 16 Dec 2026. H0, H1–29, H_GE30, percentages of the entire age group. Sum the positive bands.
+KIRAGE|MŠMT · Preschool applications by age, B1.19.1|2025/26 yearbook. Select B, then B1.19.1. Age and outcome by territory, first 15 blocks. Applications can repeat.
+KIRGIRL|MŠMT · Preschool applications by age, girls, B1.19.1a|2025/26 yearbook. Select B, then B1.19.1a. Use with B1.18.1 for bounds by region and sex.
+KIRFIN|MŠMT · Preschool applications and catchment, B1.18.1|2025/26 yearbook. Select B, then B1.18.1. All settings and the two school types. Outcome columns include discontinued proceedings.
+KIRTYPE|MŠMT · Preschool applications by founder, B1.19.2|2025/26 yearbook. Select B, then B1.19.2. Compare six founder types and national totals by age.
+KICZED|Act 561/2004 Sb. · Schools|Consolidation via Práce a mzda. §§34(1)–(3) and 179, local enrolment date and school responsibility.
+KICZL|Act 247/2014 Sb. · Children’s groups|Via Práce a mzda. §§5, 7–8, 11, 13b–c and 20a–e. Coverage, group capacity, staffing, municipal duty and finance.
+KICZMD|MPSV · Metodika k nové povinnosti obcí zajistit výchovnou péči|2026. Birth cohorts p. 8, payments pp. 12–13 and note 14, decision p. 21, moves p. 27, full-week offer and fallback pp. 28–29.
+KICZOA|MPSV · Povinnost obce zajistit výchovnou péči o dítě|20 April 2026. Compare opening dates with the reference to May in the example. Cross-check the school’s local notice.
+KICZMU|MPSV · Kalkulačka úhrady pro obce 2026|KALKULAČKA E7:E19, výpočty pravidelná G16 and G20. Saved example for September. Check the rules for each new year.
+KICZRU|MPSV · Kalkulačka úhrady rodičů 2026|Regular schedules. editace E2:E3, výpočty pravidelná G5 and G16:G18. Check the five-hour boundary against the Act.
+KICZDN|MPSV · Denní normativy pro dětské skupiny 2026|Operating amounts per full occupied place. Younger and older groups, neighbourhood settings and separate meal rates.
+KICZF|MPSV · Financování dětských skupin|Monthly payments, notice dates, conditions and exceptions. Read alongside §§20a–e.
+KICZK|MPSV · Standardy kvality péče|11 December 2025. Care planning, adjustment, development, staff and parental contact.
+KICZ350|Decree 350/2021 Sb. · Childcare standards|Via Práce a mzda. §1 and Annex 1. Assessment for each criterion. Check current provider and premises requirements.
+KICZLAB|Act 262/2006 Sb. · Labour Code|Via Práce a mzda. §§47, 196, 241. Job and workplace, leave request, shifts and written reasons for refusing adjustments.
+KICZRD|Act 117/1995 Sb. · State social support|Via Práce a mzda. §31(3), attendance condition under age two, alternative personal care and limits of monitoring.
+KICZRPP2|MPSV · Rodičovský příspěvek|Conditions of personal care, 120 hours in a calendar month and the age limit. Use the applicable birth cohort.
+KICZJAN|MPSV · Changes from 1 January 2027|22 December 2026. Part I, parental allowance, cohort rule and minimum wage. Separate approved changes from draft regulations.
+KINL26|Rijksoverheid · Bedragen kinderopvangtoeslag 2026|Maximum rates and 69 income bands. First and subsequent child. Read the hours limit and conditions.
+KINL27|Rijksoverheid · Bedragen kinderopvangtoeslag 2027|Day-care hourly ceiling, assessment income and compensation table. Published 2027 schedule.
+KINLCSV|Rijksoverheid · Kinderopvangtoeslagtabel 2027|Government CSV. All 69 rows, semicolon-delimited. Compare to the printed HTML schedule.
+KINLWG|Rijksoverheid · Wanneer heb ik recht op kinderopvangtoeslag?|Eligibility, registration, written contracts, conditions for the parent and any allowance partner.
+KINLSTA|Rijksoverheid · Vaste gezichten en groepen kinderopvang|Day-care staffing records, arrival and departure times and continuity. Check exceptions to the normal ratio.
+KINLMER|Dutch Social Affairs Ministry · Access and efficiency of proposed childcare finance|Letter of 15 September 2025, reference 2025-0000211513, p. 4. Staff shortage projection and monitoring.
+KINLP|Rijksoverheid · Proposal for new childcare funding|16 December 2026. Bill sent to the lower house. Intended timetable, payment to providers and public funding.
+KISGPRC|ECDA · Choosing a preschool for your child|Infant and child care services, opening times, flexible options and distinction from kindergarten.
+KISGREG|Singapore · Early Childhood Development Centres Regulations 2018|2026 revised edition. Regulations 22 and 44–47. Operating exceptions, infant and programme staff, class and supervision.
+KISGICD|ECDA · Infant and childcare subsidy scheme|Eligibility, main applicant, attendance, minimum co-payment and S$740 example. Includes special approvals and announced changes.
+KISGGR|ECDA · Comparison of preschool subsidy tiers|Updated 6 October 2026. Pages 1–8, income thresholds before and after 1 January 2027, programme schedules and co-payments.
+KISGHI|ECDA · Assessment of household income|Combined average gross income. Household and per capita tests, including composition and same-address requirements.
+KISGFA|ECDA · Fixed points of subsidy assessment|Enrolment, programme transitions and reassessment on application.
+KISGP|ECDA · Childminding pilot for infants|Eligibility, 2024–27 pilot dates, training, settings, hours and fees before GST. No effectiveness finding.
+KISGNR|Singapore · National Day Rally 2026 family measures|Section 4. Government-supported fees, workforce and intended 2028–30 changes. Check later implementation details.
+KICZFAQ|MPSV · Dětské skupiny a sousedské dětské skupiny, dotazy a odpovědi|August 2026. Qualifications for older children, optional fee uplift and regular versus flexible bookings, PDF pp. 34–35 for attendance.

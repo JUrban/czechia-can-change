@@ -46,6 +46,8 @@ def extract(key, url):
             e.text='\n'+(e.text or '')
     (cache/(key+".txt")).write_text('\n'.join(' '.join(t.split()) for t in tree.text_content().splitlines() if t.strip()))
     return tree.xpath('string(//title)')[:120].strip()
+# Public Education Ministry yearbook uses a table selector rather than separate URLs.
+preschool_tables={'KIRAGE':'B1.19.1','KIRFIN':'B1.18.1','KIRTYPE':'B1.19.2','KIRGIRL':'B1.19.1a'}
 def fetch(pair):
     key, url = pair
     assert re.fullmatch('[A-Za-z0-9_-]+',key) and url.startswith('https://')
@@ -54,7 +56,11 @@ def fetch(pair):
     if metadata.exists() and json.loads(metadata.read_text())['url'] != url:
         raise ValueError(f'ID {key} has a different URL in this cache. Assign a new ID.')
     if not metadata.exists() or not dest.exists():
-        p = subprocess.run(['curl','-sSL','--max-time','130','--retry-max-time','150','--max-filesize','275000000' if key=='F24' else '75000000','--proto','=https','--retry','1','-o',dest.with_suffix('.part'),'-w','%{http_code} %{url_effective}',url],capture_output=True,text=True)
+        params=[]
+        if key in preschool_tables:
+            assert url=='https://statis.msmt.gov.cz/rocenka/rocenka.asp'
+            params=['--data','tab='+preschool_tables[key]]
+        p = subprocess.run(['curl','-sSL',*params,'--max-time','130','--retry-max-time','150','--max-filesize','275000000' if key=='F24' else '75000000','--proto','=https','--retry','1','-o',dest.with_suffix('.part'),'-w','%{http_code} %{url_effective}',url],capture_output=True,text=True)
         if p.returncode or not p.stdout.startswith('200 '):
             print(key,p.stdout,p.stderr.strip(),flush=True)
             return

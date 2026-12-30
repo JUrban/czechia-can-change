@@ -32,3 +32,25 @@ A town can arrange a qualifying place or reimburse documented eligible expenditu
 ## Decision to test
 
 Provide a usable offer alongside the formal decision. Compare contracting flexible hours, extending an existing group, offering a nearby place with consent and reimbursing care the family procures. Measure days from the third birthday without usable care, advance cash, commute plus shift coverage, continuity, staffing and missed applications. Distinguish lack of a legal claim from unmet need. The proposal must address staff safety, quality and stability for children alongside parental employment. Check whether enough regular enrolments can finance reliable availability for the first and last hours of the day.
+
+## Second pass, 30 December 2026
+
+### Counting rejections before the new municipal duty
+
+The 2025/26 school yearbook reports 155,641 kindergarten application records. Rejected applications numbered 29,197. The education ministry does not publish the overlap of under-three rejections (16,290) and catchment rejections (17,107) in the tables used here. Both sets are subsets of the same rejection total. At national level the intersection must be at least 4,200 and at most 16,290. Within each of the 14 regions repeat the exercise separately for girls and the residual group. The resulting bounds sum to **4,425 through 13,993 applications**. Regional totals include all school types. Summing the regular and special school rows exactly replicates the aggregate. Municipal founders account for 27,690 refusals across all ages. The yearbook counts applications, so a family may also have an acceptance. No claim is made about unmet need in people, the number eligible under the later law, actual municipal requests or a region’s performance.
+
+The table page in KIRAGE, KIRGIRL, KIRFIN and KIRTYPE is shared. In the 2025/26 selection choose chapter B, then respectively B1.19.1, B1.19.1a, B1.18.1 and B1.19.2. The public form uses an HTTP POST for this read-only table selector. The fetcher supplies the appropriate tab field. If the year changes obtain the right vintage before rerunning. The output files preserve the needed aggregate counts. No child records are used. The discovery lists include failed guesses at archive links that are superseded by the working ministry selector.
+
+### A real place can cover too few hours
+
+The ministry handbook on p. 29 instructs a full week must be available even when a family chooses a shorter contract. The same page treats an external provider’s refusal as a failed offer. A parent's refusal and a provider's inability to take the child have different consequences. The municipality should specify a lawful fallback when preparing the first decision.
+
+In a subsidised regular children’s group a full occupied place starts at five hours. Operating eight hours and opening ten can thus bring precisely the same operating grant for the same contracts. In a separate calculation the Labour Code protects return before age two, but a working parent relying on the ordinary attendance condition for parental allowance must count calendar-month hours under age two. The 92-hour reference in the OECD survey is historical. Act 117/1995 §31(3) and the ministry page KICZRPP2 give 120. Families can also make other arrangements. Do not equate reported provider hours with actual child attendance for this test.
+
+The municipal workbook's saved 2026 example has Monday through Thursday in September and 18 eligible weekdays at 343. Its G20 uses the base without the provider uplift. The parent's workbook G17–G18 permits the higher rate. Ignore unused operating figures on the editace sheets and use the separately dated KICZDN notice. Check any holiday, interruption, partial day or change of contract. The price exercise assumes documented full days and no food. In 2027 the calculated base of 381 uses only the new wage in the existing formula.
+
+### Method and next test
+
+Run python3 tools/care.py and then PYTHONPATH=tools python3 -c "from check_care import validate; from roads import read; validate(read,True)" for cached source comparisons. Use False without originals. Source URLs and digests for the full iteration are in evidence/sources.csv. The new paper tests the resource implications of staff cover, working-hour choices and alternative public payment rules. Employer and municipal quotes, current payment refusals, provider availability by hour, quality observations, parent preference and cases not using the allowance remain outstanding.
+
+The Dutch lower house received a funding bill on 16 December according to KINLP. KINLMER p. 4 projects a 2025 labour shortfall. No measured impact of the new bill is implied. ECDA’s KISGFA describes fixed assessment points for income. KISGGR changes brackets in January. The distinct KISGNR announcement describes later fee targets and changes to work conditions. Do not apply those future levels to January calculations.

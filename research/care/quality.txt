@@ -1,0 +1,10 @@
+KINLKR https://www.rijksoverheid.nl/themas/familie-zorg-en-gezondheid/kinderopvang/kwaliteitseisen-kinderopvang-en-peuterspeelzalen
+KINLSTA https://www.rijksoverheid.nl/themas/familie-zorg-en-gezondheid/kinderopvang/vaste-gezichten-en-groepen-kinderopvang
+KINLSUB https://www.rijksoverheid.nl/actueel/nieuws/2026/11/02/subsidieregeling-voor-groepshulpen-in-de-kinderopvang
+KISGREG https://sso.agc.gov.sg/SL/ECDCA2017-RG1?DocDate=20260703&ViewType=Pdf&_=20261208155246
+KISGO https://sso.agc.gov.sg/SL/ECDCA2017-RG1?ProvIds=P16-
+KISGR https://sso.agc.gov.sg/SL/ECDCA2017-RG1?ProvIds=P110-
+KISGA https://sso.agc.gov.sg/SL/ECDCA2017-RG1?ViewType=Print
+KICZLAB https://www.praceamzda.cz/predpisy/262-2006-sb
+KICZMON https://www.mpsv.cz/rodicovska-dovolena
+KICZCOL https://www.mpsv.cz/flexinovela-zakoniku-prace

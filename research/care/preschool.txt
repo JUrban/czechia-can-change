@@ -1,0 +1,13 @@
+KIRAGE https://statis.msmt.gov.cz/rocenka/rocenka.asp
+KIRFIN https://statis.msmt.gov.cz/rocenka/rocenka.asp
+KIRTYPE https://statis.msmt.gov.cz/rocenka/rocenka.asp
+KICZRDP https://www.mpsv.cz/rodicovsky-prispevek
+KICZUP https://www.uradprace.cz/rodicovsky-prispevek
+KICZRD https://www.praceamzda.cz/predpisy/117-1995-sb
+KISGDS2 https://api-production.data.gov.sg/v2/public/api/datasets?query=childcare&pageSize=50
+KISGDS3 https://api-production.data.gov.sg/v2/public/api/datasets?pageSize=100
+KISGDS4 https://api-production.data.gov.sg/v2/public/api/datasets?search=preschool
+KISGDT3 https://tablebuilder.singstat.gov.sg/api/table/resourceid?keyword=child&searchOption=2
+KISGDT4 https://tablebuilder.singstat.gov.sg/api/table/resourceid?keyword=preschool&searchOption=2
+KISGTR https://www.msf.gov.sg/research-and-data/research-and-statistics/early-childhood
+KICZEDP https://edu.gov.cz/rvp-a-metodiky/

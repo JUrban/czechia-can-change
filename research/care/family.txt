@@ -1,0 +1,13 @@
+KICZJAN https://mpsv.gov.cz/prehledne-zmeny-z-gesce-mpsv-od-1-ledna-2027-vyssi-rodicovsky-prispevek-rust-duchodu-i-minimalni-mzdy
+KICZRPP https://mpsv.gov.cz/rodicovsky-prispevek1
+KICZRPP2 https://mpsv.gov.cz/rodicovsky-prispevek-1
+KICZAPP https://uradprace.gov.cz/rodicovsky-prispevek
+KICZAPP2 https://www.uradprace.cz/web/cz/rodicovsky-prispevek
+KICZAPP3 https://mpsv.gov.cz/rodicovsky-prispevek-a-pridavek-na-dite
+KICZAPP4 https://portal.gov.cz/sluzby-vs/rodicovsky-prispevek-S848
+KICZSED https://mpsv.gov.cz/statni-socialni-podpora
+KISGPRF https://www.life.gov.sg/family/stage/raising-young-children
+KISGMFE https://www.madeforfamilies.gov.sg/support-measures/early-childhood
+KISGDP https://data.gov.sg/agencies/149/view
+KISGDAT https://tablebuilder.singstat.gov.sg/api/table/resourceid?keyword=Childcare&searchOption=1
+KISGDAT2 https://tablebuilder.singstat.gov.sg/api/table/resourceid?keyword=preschool&searchOption=1

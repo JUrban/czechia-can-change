@@ -31,6 +31,8 @@ from check_policy import validate as validate_policy
 validate_policy(read,'--raw' in sys.argv)
 from check_pay import validate as validate_pay
 validate_pay(read,'--raw' in sys.argv)
+from check_care import validate as validate_care
+validate_care(read,'--raw' in sys.argv)
 wdi=defaultdict(dict)
 for r in read('wdi'):
     k=r['country'],r['year']
