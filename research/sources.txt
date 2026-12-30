@@ -1169,3 +1169,67 @@ LSSTU|Nanyang Technological University · NTU Research Scholarship|Terms, progre
 LSGAP|NTU Research Scholarship · Graduate Assistantship Programme|Annex A, printed pp. 4–5. International scholars, totals, allowable tasks, completion deadline and consequences.
 LSMZ1861|Singapore Ministry of Education · PhD scholarships and bonds|Parliamentary answer, 3 February 2026. Institutional scope, example rates and timing of duties. No breakdown of defaults.
 LSNU1|NUS Computing · Duan Jiafei returns|19 October 2026. Undergraduate fellowship, co-authored survey, doctoral supervisors, appointment and subsequent national grant. Host profile.
+KPCZ|Chamber of Deputies · Print 910, eighth term|History, amendments 6126 and 6592, original vote, Senate return and final disposition. Session began 19 November. Verify time from each roll.
+KPC2A|Andrej Babiš · Amendment 6592|pp. 1–8 and 13, especially p. 7 for intention and p. 8 for tax components and estimated VAT response.
+KPNZ78|Czech Fiscal Council · Statement on the wage tax amendment|27 October 2020. Review after two years, change in fiscal rules, local exposure. Contemporary warning, conditional projection.
+KP2|Chamber · Print 910/2|Amendment texts B1 (6623, contingent on 6592), J7 (6126), M1 (6592). See PDF pp. 7, 27 and 32 onward.
+KP3|Chamber · Print 910/3, budget committee resolution 462|Proposed voting procedure, especially J7 exclusions and M1 alternatives. Compare actual proceeding.
+KPC3T|Chamber · Third reading, first part of the debate|19 November 2020, print 910. Hamáček, Schillerová, Jurečka and Stanjura on duration. Search for Poznámka k tomu - dva roky.
+KPD30|Chamber · Session 65, part 30|19 November. Onderka reads a proposed expiry of sections 16 and 16a, Schillerová warns of the missing successor rate.
+KPD34|Chamber · Session 65, part 34|20 November. Vostrá, Benda and Onderka on separate consideration and whether the proposed change was technical.
+KPD35|Chamber · Session 65, part 35|20 November. Identification and exclusion of other options after vote 20, ministerial positions and terms of vote 26.
+KPD36|Chamber · Session 65, part 36|20 November. Vostrá identifies B1, vote 27. Compare 910/2 for scope.
+KPD38|Chamber · Session 65, part 38|20 November. Wording and rejection of Onderka proposal at vote 63.
+KPD39|Chamber · Session 65, part 39|20 November. Řehounek flags discrepancy without challenging vote 26. Jurečka asks for combined exposure by level and a break.
+KPD41|Chamber · Session 65, part 41|20 November. After the break, Schillerová gives a rough split of 87, 31 and 12 billion. Follow-up question from Jurečka.
+KPC3END|Chamber · Session 65, part 43|20 November. Exchanges on financing, final resolution and vote 64.
+KPJ7|Chamber roll 65/20 · J7|20 November 2020 at 00.32. Recorded positions and threshold, paired to part 35.
+KPM1|Chamber roll 65/26 · M1|20 November 2020 at 00.39. Retain the official roll and read the correction notice alongside part 39.
+KPB1|Chamber roll 65/27 · B1|20 November 2020 at 00.40. Pair with part 36 for the proposal.
+KP63|Chamber roll 65/63 · Proposed end date|20 November 2020 at 01.08. Read exact scope in part 38.
+KPC3V|Chamber roll 65/64 · Passage before Senate review|20 November 2020 at 01.58. Vote on the combined Chamber text.
+KP4|Chamber · Print 910/4 as sent to Senate|Article XI points 17 and 63, ordinary rates and annual personal credit tied to average pay two years earlier.
+KP5|Senate · Resolution 62, returned as print 910/5|10 December 2020, annex points 1–6. Credit amount, tax sharing across several bases and staggered dates.
+KPC4T|Chamber · Session 78, Senate return debate|22 December. Search for 22,7 miliardy, then the resolution on 910/4 as amended by 910/5.
+KPC4V|Chamber roll 78/6 · Senate version|22 December 2020 at 13.09. Different attendance and text from November.
+KPCZ4|Act 609/2020 Sb. · Promulgated wording via Sagit|Article XI points 6, 16, 62 and 63, changes to tax sharing, fiscal rule section 11b and Article XLVIII. Historical statutory text on a secondary host.
+KPMC|Ministry of Finance · 2021 state final account, C|Printed pp. 2, 12–15 and 22. Amended budget assumptions, estimated effects, observed receipts and revenue allocation.
+KPMT|Ministry of Finance · 2021 territorial accounts, volume A|Opening explanation, chart 3 on printed p. 3 and regional comparison on p. 9. Distinguish total tax revenue from personal income tax.
+KPNE1|Netherlands · 35 028 nr. 3, explanatory memorandum|Section on the rationale for abolition. International groups, headquarters, tax creditability and the proposed conditional withholding tax.
+KPNE2|Council of State and cabinet · 35 028 nr. 4|Advice 10 September 2018 and cabinet response. Introduction and section 2 on history, effectiveness and international interaction.
+KPNCERT|CPB · Certificering budgettaire ramingen fiscale maatregelen Belastingplan 2019|18 September 2018. PDF pp. 5 and 16, original scoring, net yield, anticipation and uncertainty. Predates reconsideration.
+KPNR2|Finance · 35 000 nr. 72, reconsideration|15 October 2018. Announcement of review on 5 October, table in millions relative to the prior package. Read all ten lines.
+KPNAN|Finance · 35 028 nr. 21, written answers|pp. 16–17. SP and GroenLinks questions, cabinet on the trigger for reconsideration, headquarters and employment.
+KPNNOV5|Tweede Kamer · Legislative meeting of 5 November 2018|p. 15. Leijten and Lodders disagree on how to interpret the role of one company.
+KPNR3|Finance · 35 000 nr. 79, three amendments|Cover letter to 35 028 nr. 13, 35 026 nr. 15 and 34 959 nr. 6. Quick scan and promised completion of implementation assessments.
+KPNR1|Finance · 35 028 nr. 13, second government amendment|Overview point 5 compared to the new rate tables and detailed explanation. The year of the 15 percent rate differs.
+KPNL15|Finance · 35 026 nr. 15, transition for incoming employees|Operative text, purpose and fiscal table. Distinguish the existing end of an individual entitlement from the statutory outer limit.
+KPNNOV|Tweede Kamer · 35 026 nr. 62, legislative meeting on 9 November|pp. 4 and 6–7. Snel on cumulative capacity, Snels on the distribution of relief after a change of package.
+KPNLOW|Tweede Kamer · Disposition of amendments on 35 028|pp. 2–3. Opposition proposal to leave corporate tax rates at 20 and 25 percent and its disposition.
+KPNE3|Eerste Kamer · Legislative file 35 028|Title change and passage in the lower and upper houses on 15 November and 18 December 2018.
+KPNL505|Staatsblad 2018 · 505, Wet bedrijfsleven 2019|Articles 7.4 I and 7.5 B and entry into force. Upper band for 2021 as legislated in 2018.
+KPNL504|Staatsblad 2018 · 504, Belastingplan 2019|Article XIV, transitional protection of qualifying existing arrangements until no later than end 2020.
+KPNL19|Staatsblad 2019 · 510, Belastingplan 2020|Article XXI A and B substituting tables in the 2019 business act, including the 2021 upper rate.
+KPNL20|Staatsblad 2020 · 540, Belastingplan 2021|Article XXXVII A. First bracket widened to EUR 245,000, upper rate 25 percent. Read also commencement order.
+KPN21|Finance · 35 572 nr. 3, 2021 tax plan memorandum|Policy choice to cancel the upper rate cut and increase the lower bracket threshold.
+KPNEVA|CPB · Evaluatie verlaagd tarief in de vennootschapsbelasting|December 2024, pp. 2, 26, 30–31, figure 3.8. Tax base, population, unit of observation and annual firms missed. Evaluation of the broader rate structure.
+KPSGLO|Workers’ Party · Pritam Singh, Budget debate|28 February 2022, party text. Alternative financing and request for revenue and spending projections. A participant’s account.
+KPG698|Singapore Finance · Questions on deferral|12 September 2022, questions including Jamus Lim and response on inflation, stamp duties and the pandemic comparison year.
+KPG711|Finance · Consultation on draft GST legislation|June 2022, scope and links to the original draft documents.
+KPSGDI|Finance · June draft GST amendment, clauses 1–17|Clause 8, pp. 5–9. Draft sections 39 and 39A(5), especially registration and timing.
+KPG1031|Finance · Consultation response|10 October 2022, dates, subject matter and next stage.
+KPGAN|Finance · Consultation response annex A|Point 1(a) on remaining outside scope, point 2(b) on services and paragraphs 3–4 on timing and offsets.
+KPG828|Lawrence Wong · GST amendment second reading|7 November 2022, paragraphs 3–15. Funding rationale, inflation adjustment of S$1.4bn and stated offset horizon.
+KPSG35A|Singapore Statutes Online · Act 35 of 2022|Passage, assent, commencement, sections 4 and 8. Separate effective dates and the rate schedule, new sections 39, 39A and 39B.
+KPSGG24|IRAS · 2024 GST Rate Change, Guide for GST-registered Businesses|Printed pp. 4 and 17, examples 4 and 19. Supply split, election and registration edge case. Historical guidance.
+KPSGIR23|IRAS · Annual report FY2023/24|PDF p. 14. Agency assessment of the January 2024 transition and outreach.
+KPSGIR24|IRAS · Annual report FY2024/25|PDF p. 11. Observed GST collection and annual change alongside economic factors.
+KPG290|Singapore Finance · Eligibility and appeals|9 September 2024, Mariam Jaafar and Chee Hong Tat. Assessment calendar and accepted GSTV Cash appeals by end August. Distinguish AP Cash.
+KPG210|Singapore Finance · Seniors’ Bonus payments|6 November 2023, Mariam Jaafar and Lawrence Wong. Coverage statement conditional on recorded eligibility for two particular bonuses.
+KPG358|Singapore Finance · Announced correction of 18 fees|14 February 2024, paragraphs 1–6. Nature of error, first estimate, agencies and records.
+KPSGFEES|Finance · Annex A, fees charged incorrectly|Rows 1–18. Individual fee descriptions and amounts in Singapore dollars.
+KPG389|Singapore Finance · Parliamentary reply on incorrect GST|26 February 2024. Classification, internal review, objection route, record retention, interest and approach for a deceased person or dissolved company.
+KPSG380A|Singapore Statutes Online · S 380 of 2024 as originally published|30 April 2024, paragraph 2. Date-specific Schedule, provisions and exceptions. Later changes require the applicable version.
+KPG787|Singapore Finance · October follow-up on fees|14 October 2024, Liang Eng Hwa and Chee Hong Tat. Revised denominator, amount refunded, newly taxable fees and temporary absorption.
+KPSGTRA|Land Transport Authority · Historical GST refund notice|Nine fee types. FAQ on older claims, required documents, deadline and payment channel. The window described is historical.
+KPSGO1051|Office of the Public Guardian · Refunds on two fees|Notice, paragraphs 1 and 3–5. Power of attorney, deputy registration, payment options and deceased payers.
