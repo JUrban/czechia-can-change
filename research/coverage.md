@@ -1,4 +1,4 @@
-# Editorial status after the flood and recovery review, edition 0.9.0
+# Editorial status after the water service review, edition 0.10.0
 
 This is a work record. It distinguishes evidence already in the handbook from work still owed. No workstream has passed final legal, cost and editorial review.
 
@@ -21,7 +21,7 @@ This is a work record. It distinguishes evidence already in the handbook from wo
 |15|09c–09n, 09zw–09zza, 19b|Check operative transition clauses for individual building cases, waiting lists, rents by location, local cash flows and the implementation of new support rules. Verify status before any application.|
 |16|09q–09yo, 09zk–09zs, 09zzd–09zzg|Reconcile grid refusals with local connection offers and interruption terms. Bridge risk and broadband grant implementation. Verify the December export definitions, grant terms, launches, wholesale offers, connection tests and RCR53 returns. Obtain the safety plan, annual owner returns and accepted inspection reports. Explain national and road-type discrepancies. Check the operative price ruling, signed amendments, settlement statements and railway residuals. Test a second region and actual accessibility.|
 |17|03, 09o–09p, 09zt–09zzy|Check actual household incidence and January plant bills. Reconcile available firm capacity, emissions and local transition schedules. Investigate heat networks, buildings, carbon commitments, air quality and adaptation.|
-|18|18a–18z|Follow the grant and model findings to signed commitments, decisions and maintained assets. Verify municipal boundaries, water quality, drought, farming, forestry, waste and biodiversity.|
+|18|18a–18zz|Follow grants, renewals and price filings to settlement. Resolve VAT basis, utility and zone linkage, notice duration, treatment compliance and drought. Add farming, forestry, waste and biodiversity.|
 |19|18a–18i, 18w–18x|Emergency services and health continuity during floods. Verify current warning capability, emergency access, police accountability and household preparedness.|
 |20|Open|EU obligations, diplomacy, defence budgets, alliances, aid and economic resilience.|
 |21|Open|Media independence, civil society and public participation. Then culture, libraries, sport and religion.|
@@ -29,4 +29,4 @@ This is a work record. It distinguishes evidence already in the handbook from wo
 
 ## Sequence for subsequent iterations
 
-Continue from the flood response into daily water, sanitation and environmental services. Check who owns the pipes, pays for replacement and measures leakage or access failures. Compare municipal waste and packaging under compatible definitions. Follow with farm policy and protection of soil, forests and species. Revisit open civic institutions, police and defence, education, courts, public health, media and culture. Earlier material needs more three-country tests and an integrated fiscal and legislative review.
+Continue from daily water and sanitation into other environmental services. Compare municipal waste and packaging under compatible definitions. Follow with farm policy and protection of soil, forests and species. Revisit open civic institutions, police and defence, education, courts, public health, media and culture. Earlier material needs more three-country tests and an integrated fiscal and legislative review.

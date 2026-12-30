@@ -6,7 +6,7 @@ from decimal import Decimal as D, ROUND_HALF_UP
 from collections import defaultdict
 escape=html.escape
 date='30 December 2026'
-version='0.9.0'
+version='0.10.0'
 def rows(name):
     with open('evidence/'+name+'.csv') as f:return list(csv.DictReader(f))
 def f(value,places=2):
@@ -73,6 +73,8 @@ from science_tables import tables as science_tables
 extras.update(science_tables(rows,f,table))
 from flood_tables import tables as flood_tables
 extras.update(flood_tables(rows,f,table))
+from utility_tables import tables as utility_tables
+extras.update(utility_tables(rows,f,table))
 from road_chart import chart as road_chart
 extras['roadgraph'],road_series=road_chart(rows('road-burden'))
 chart_script=Path('tools/road_chart.js').read_text().replace('@@ROAD_DATA@@',road_series)
@@ -113,13 +115,19 @@ shutil.copy('research/roads/README.md',out/'research/road-notes.md')
 shutil.copy('research/digital/README.md',out/'research/digital-notes.md')
 shutil.copy('research/power/README.md',out/'research/power-notes.md')
 shutil.copy('research/science/README.md',out/'research/science-notes.md')
+shutil.copy('research/utilities/README.md',out/'research/utility-notes.md')
 shutil.copy('research/water/README.md',out/'research/water-notes.md')
 pages=[]
 def page(key,category,label,title,contents,cls=''):
     num=len(pages)+1
-    lang='cs' if key in ['02','05c','09m','09ra','09wa','09yg','09yn','09zj','09zr','09zza','09zzq','09zzr','16x','16y','18x','18y','18z'] else 'en'
+    lang='cs' if key in ['02','05c','09m','09ra','09wa','09yg','09yn','09zj','09zr','09zza','09zzq','09zzr','16x','16y','18x','18y','18z','18zx','18zy','18zz'] else 'en'
     back=index_by_key.get(key,index_by_key['data'])
     tool=''
+    if key in ('18zi','18zj','18zk','18zl','18zz'):
+        action='Spočítat účet za vodu' if lang=='cs' else 'Compare household bills in Czech'
+        tool=f'<a class="tool" href="water.html">{action} →</a>'
+    if key=='18zy':
+        tool='<a class="tool" href="evidence/kontrola-cen.csv" download>Kontrola cen ↓</a> <a class="tool" href="evidence/kontrola-obnovy.csv" download>Kontrola obnovy ↓</a>'
     if key in ('18b','18c','18d','18l','18n','18o','18x','18y','18z'):
         link='flood.html'+('#obnova' if key in ('18l','18n','18o','18y','18z') else '')
         action='Otevřít přehled pro obce' if lang=='cs' else 'Search the Czech records'
@@ -226,6 +234,8 @@ for token,name in [('SPA','declarations'),('GRANTS','recovery'),('PAIRS','pairs'
     flood_page=flood_page.replace('@@'+token+'@@',embed(rows('flood-'+name)))
 assert '@@' not in flood_page
 (out/'flood.html').write_text(flood_page)
+water_page=Path('tools/water.html').read_text().replace('@@RATES@@',embed(rows('water-rates')))
+(out/'water.html').write_text(water_page)
 finder=Path('tools/find.html').read_text().replace('@@ITEMS@@',embed(items))
 (out/'find.html').write_text(finder)
 power=Path('tools/power.html').read_text().replace('@@HOME@@',embed(rows('power-distribution'))).replace('@@PLANT@@',embed(rows('power-vn')))
@@ -372,6 +382,8 @@ with sync_playwright() as pw:
     test_selection(browser.new_page(),selection_page,rows)
     from flood_tables import verify as test_flood
     test_flood(browser.new_page(),flood_page,rows)
+    from utility_tables import verify as test_water
+    test_water(browser.new_page(),water_page,rows)
     browser.close()
 from zipfile import ZipFile, ZIP_DEFLATED
 for name,files in [('site/data.zip',list(out.glob('evidence/*'))+list(out.glob('research/*.md'))),('output/github-pages.zip',list(out.rglob('*')))]:

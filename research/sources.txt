@@ -498,3 +498,39 @@ FZL|MMR, ŽIVEL 1 assessed applications|Recommended and non-recommended workshee
 FZMP|MMR, settlement guidance 1/2026, 29 January 2026|Points 1–4 and addendum, multi-activity cases.
 FWWC|Agriculture Ministry, programme 129 320, call V|2025 intake, additional conditions and deadlines.
 FWWR|Agriculture Ministry, subprogramme 129 322 rules|Articles II, V and VI. Applicants, eligible cost and support formula.
+UMFP|MF ČR · Cenová regulace vodárenství|11 December 2026 notice for annual 2027 planned filings and links to current forms.
+UMF16P|MF ČR · Cenový věstník 31/2025|Výměr 16/2025, arts 7–10, 17–19. Base rule from January 2026, filing windows and channels.
+UMFVD|MF ČR · Cenový věstník 111/2026|Výměr 06/2026, pp. 2–3. New art. 8(2) of 16/2025 for prices applied from 1 January 2027.
+UMFVG|MF ČR · Metodická příručka, 2022–2027|pp. 12, 14 and 21. Planning assumptions, alternative form lines and reconciliation. Guidance.
+WAB|MZe · Zpráva z benchmarkingu za rok 2024|29 April 2026, pp. 13, 39, 45–49 and 67–70. Renewal, operating models and regional reference prices.
+WAV|MZe · Vodovody 2024|Pitná, row 4, OM07–11, VE09–11, EH–EJ and methodology sheet. Preserve published cells.
+WAK|MZe · Kanalizace 2024|Odpadní, row 4, OM07–11, KE09–11, renewal length and methodology.
+WAVP|MZe · Vodovody 2023|Earlier drinking water returns. Exclusions in M and IČPE in L, row 4 codes.
+WAKP|MZe · Kanalizace in the 2023 release|Earlier wastewater returns, row 4 codes and L–M. Host URL says 2021. See release and annual benchmark.
+WA23|MZe · Benchmarking 2023|Publication page and the two accompanying spreadsheets for the 2023 reporting round.
+WABP|MZe · Zpráva z benchmarkingu za rok 2023|Water and sewer owner benchmarking, renewal funding and affordability tables.
+UMPLD|MZe · Plán financování obnovy, 2020|Methodological guidance, pp. 2–5. Owner plan, condition, funding and records. Historical basis.
+UMPLP|MZe · Příloha k metodickému pokynu|Example owner schedule. Useful lives and explanatory notes on provision, drawdown and documentation.
+UPVC|PVK · Cena vodného a stočného|Prague, 2026 and 2027 schedules for drinking water and sewerage including DPH.
+UBV26|Brněnské vodárny a kanalizace · Brno 2026|Plan, rows 1.2, 4.4, 10, 12, 14 and 19–21. Million CZK and million m³.
+UBV27|Brněnské vodárny a kanalizace · Brno 2027|Plan, same rows. Billed wastewater includes rainwater.
+UBVN|BVK · Brno water prices for 2027|Operator account of drought, source purchases, repairs and proposed abstraction charge.
+URK6|VaK Rychnov nad Kněžnou · 2026|Town price calculation. Tables 1–2, rows 20–21 and 26.
+URK7|VaK Rychnov nad Kněžnou · 2027|Same locality, rows 20–21 and 26. Check service area.
+WASZ4|SZÚ · Jakost pitné vody 2024|pp. 15–16. Zone groups and separate readings with NMH and MH limits. Population caveat.
+WASZ5|SZÚ · Jakost pitné vody 2025|pp. 3, 15–16 and 21. Testing coverage, limits and drinking restrictions.
+WAILP|ILT · Drinkwaterkwaliteit 2025|3 November 2026, pp. 11 and 26. Statutory measurements and separate incident notification counts.
+WAVEC|Vewin · Kerngegevens drinkwater 2026|pp. 3, 5 and 7. Providers, investment, metered prices, definition of provisional unbilled use.
+UDWMT|Waternet · Drinkwater met watermeter|2026 and 2027. Variable, fixed, tap water tax, paper billing and VAT.
+UDAG|Waterschap Amstel, Gooi en Vecht · Tarieven|2026 and 2027. Ingezetenen, zuiveringsheffing and single versus shared households.
+UDM|Gemeente Amsterdam · Rioolheffing|Owner liability and extra user charge above 300 m³. Check the current ordinance.
+UDRC|Stichting RIONED · Wat de gemeente doet|Municipal planning, inspection cameras, maintenance and relining. Practice guide.
+UDRP|Stichting RIONED · Wat anderen doen|Water board treatment and discharge, other organisations and resident roles.
+UUEWG|European Commission · Urban wastewater|Revised Directive (EU) 2024/3019, scope and objectives. Summary only.
+WAPUBA|PUB · Annual and Sustainability Report 2025/2026|pp. 14, 47 and 81. Sewer monitoring, calendar-year indicators and capital expenditure by owner.
+USPQ|PUB · Our Drinking Water Quality|January–December 2025 results, legal change and parameter table.
+WAPUBT|PUB · Water Price|Household potable tariff, water conservation and waterborne taxes. Use the date on the schedule.
+WAPUBI|PUB · Potable water tariff image|Household rows, from April 2025, before GST. Extract linked on Water Price.
+WAPUBP|PUB · Water price announcement, September 2023|Annex and FAQ 7. Excess volume only in the second block, monthly threshold.
+USSG|Inland Revenue Authority of Singapore · Current GST rates|9% standard rate. Verify the taxable base and rounding on the actual invoice.
+USGST|GovBenefits · GST Voucher|FY2026 U-Save table, eligibility, timing, crediting and use. Separate from S&CC rebates.

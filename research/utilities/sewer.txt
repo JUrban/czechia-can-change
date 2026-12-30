@@ -1,0 +1,8 @@
+UDAGT https://www.agv.nl/onze-taken/
+UDILT https://www.ilent.nl/onderwerpen/drinkwater/toezicht-drinkwater/andere-taken-toezicht
+UDILR https://www.ilent.nl/onderwerpen/drinkwater/toezicht-drinkwater/meldingen-normoverschrijding
+UDRIO https://www.rijksoverheid.nl/onderwerpen/water/waterzuivering
+UDRIO2 https://www.riool.info/
+UDRIO3 https://www.rioned.nl/
+UDRAG https://www.agv.nl/onze-taken/afvalwater-zuiveren/
+UUEW https://eur-lex.europa.eu/eli/dir/2024/3019/oj/eng

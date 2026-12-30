@@ -1,0 +1,7 @@
+UDRFT https://www.riool.info/wat-wordt-geregeld
+UUEWD https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202403019
+UUEWC https://eur-lex.europa.eu/legal-content/CS/TXT/PDF/?uri=OJ:L_202403019
+UUEWH https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024L3019
+UUEWG https://environment.ec.europa.eu/topics/water/urban-wastewater_en
+UURE https://www.riool.net/
+UAGZ https://www.agv.nl/ons-werk/

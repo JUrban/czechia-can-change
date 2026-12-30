@@ -1,0 +1,9 @@
+UDRC https://www.riool.info/wat-wordt-geregeld/wat-de-gemeente-doet
+UDRP https://www.riool.info/wat-wordt-geregeld/wat-anderen-doen
+UDRM https://www.riool.info/wat-wordt-geregeld/geld-voor-watertaken
+UUEWL https://eur-lex.europa.eu/eli/dir/2024/3019/oj
+UUEWP https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32024L3019
+UUEWE https://eur-lex.europa.eu/eli/dir/2024/3019/oj/eng/pdf
+UUEWA https://www.legislation.gov.uk/eudr/2024/3019/contents/adopted
+UUEWB https://eur-lex.europa.eu/legal-content/CS/TXT/?uri=CELEX:32024L3019
+UUEWS https://eur-lex.europa.eu/legal-content/EN/LSU/?uri=CELEX:32024L3019
