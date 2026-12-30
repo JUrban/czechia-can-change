@@ -22,6 +22,7 @@ def combine(read):
         add('digital-staff',purpose,'hour',[(int(r['units'])*int(r['hours_each']),int(r['estimated_czk'])) for r in read('digital-staff') if r['stage']==n])
     for n,purpose in [('1','Benefit case review'),('2','Grid and efficiency review')]:
         add('power-staff',purpose,'hour',[(int(r['units'])*int(r['hours_each']),int(r['estimated_czk'])) for r in read('power-staff') if r['stage']==n])
+    add('science-staff','Research and AI review','hour',[(int(r['units'])*int(r['hours_each']),int(r['estimated_czk'])) for r in read('science-staff')])
     return out
 
 if __name__=='__main__':

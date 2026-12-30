@@ -85,9 +85,9 @@ def validate(read,raw):
     from portfolio import combine
     portfolio=read('portfolio')
     for r,line in zip(portfolio,combine(read),strict=True):assert list(r.values())==list(map(str,line))
-    assert sum(D(r['units']) for r in portfolio if r['unit']=='hour')==4707
-    assert sum(D(r['amount_czk']) for r in portfolio)==7850070
-    assert sum(D(r['price_stress_czk']) for r in portfolio)==D('9812587.50')
+    assert sum(D(r['units']) for r in portfolio if r['unit']=='hour')==4895
+    assert sum(D(r['amount_czk']) for r in portfolio)==8049270
+    assert sum(D(r['price_stress_czk']) for r in portfolio)==D('10061587.50')
     print('Crash totals, source alternatives, 88 section lengths, staff hours and cost sensitivities checked.')
     if not raw:return
     cache=Path('.cache')

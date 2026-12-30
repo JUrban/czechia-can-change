@@ -384,3 +384,76 @@ PWWC|OP Spravedlivá transformace · Výzva 33|Moravskoslezský kraj. Current ap
 PW33|OPST · Call 33, updated 21 December 2026|pp. 2, 4–10. Deadline, eligible employers and workers, aid, regional confirmation, finance and exclusions.
 PWPAC|TRAUTOM · Vzdělávání ve firmách|Regional procedure, plan submission, review and application. Use the current call for governing provisions.
 PWA33|OPST · Assessment of a firm's transformation plan|Call 33, annex 2. Ten criteria, relevance, consequences and regional test for criterion 9.
+RSW|Pavla Hubálková, WIRED, 16 January 2025|Mikolov interview on Czech science. Public introduction, full text supplied separately.
+RMW|Pavla Hubálková, WIRED, 28 March 2025|Mikolov on leaving ČVUT. Public introduction, full text supplied separately.
+RLU|Lupa, Otazníky kolem českých grantů, 23 April 2025|Velek on the project number and co-financing. GA ČR response.
+RCIM|CIIRC, Background to the departure of Mikolov|Institute account of reviewer expertise and complaints.
+RBOT|BottleCap AI, team|Mikolov, founder and scientific role.
+ROK|OP JAK, Špičkový výzkum, criteria v2|Annex 1, pp. 8 and 10. Separate scoring thresholds.
+ROE|OP JAK, first-stage model procedure|Committee meeting, conflicts, record and publication, pp. 2–3.
+ROS|OP JAK, first-stage model statute|Committee composition and membership.
+RO1|OP JAK, first-stage committee minutes|66 applications. See p. 17 for 0004582.
+RO1R|OP JAK, corrective committee, 4 July 2023|Revised assessments for 0004584 and 0004612.
+RO2|OP JAK, second-stage meeting schedule|56 identifiers. Join to dates in the August publication.
+RH313|OP JAK, 10 July 2023, afternoon session|Second stage, 0004582, pp. 2–3. Vote and five budget changes.
+RH325|OP JAK, 22 September 2023|Second stage of 0004606 and first score carried forward.
+ROF|OP JAK, Špičkový výzkum, final table|76 applications, field priority, ranking, reserve and unsuccessful proposals.
+RO15|OP JAK, first fifteen recommendations|3 August 2023. Constraint on funding the next tied group.
+ROLL|OP JAK, first financing list|Fifteen identifiers and eligible cost totals.
+RO26|OP JAK, 26 projects for CZK 12.2 billion|6 November 2023. Increase in call budget.
+ROAD|OP JAK, Špičkový výzkum, decisions issued|27 March 2024. Final administrative milestone.
+ROB|OP JAK, specific rules, version 2|Top research call, pp. 36–39. Order and tied projects.
+ROA|OP JAK, specific rules, version 3|Same call, pp. 40–41. Field selection and financing limit.
+RX7A|MŠMT, seventh ERC CZ intake|24 April 2023. Accepted submissions including LL2311.
+RX7|MŠMT, seventh ERC CZ results|Ranked applicants and six exclusions including LL2311, pp. 3–4.
+RX8|MŠMT, eighth ERC CZ results|Rank, points, costs and support, including LL2405 on p. 2.
+RX9|MŠMT, ninth ERC CZ results|Rank, recognised costs and support.
+RX10|MŠMT, tenth ERC CZ results|Sixteen listed projects, rank and support.
+RX8D|MŠMT, eighth ERC CZ competition rules|Assessment, proposed reductions and funding ceiling, pp. 16–19.
+RX10D|MŠMT, tenth ERC CZ competition rules|Assessment and funding decision, pp. 19–21.
+RLLP|MŠMT and ČVUT, agreement LL2405|Article 7. Contract 30351384 via Hlídač státu, DOCX.
+RCTI|Starfos, project LL2405|Financing sources in CZK thousands. ARTEMIS.
+REX|GA ČR, list of EXPRO projects|25-17929X, Josef Urban and ČVUT.
+RXAC|GA ČR and ČVUT, award 25-17929X|Contract 32324792 via Hlídač státu, p. 2 and annex p. 14.
+RXSC|GA ČR and ČVUT, termination of 25-17929X|Contract 36260197 via Hlídač státu, Article II.
+RSTA|Starfos, NextReason|Original Czech award duration for 25-17929X.
+RPROJECT|European Commission, NextReason|CORDIS 101200949. Signature, host and beneficiaries.
+RECC|European Commission, Horizon Europe CSV archive|Project, organisation, policy priorities and EuroSciVoc files. Snapshot in register.
+RUU|University of Gothenburg, Josef Urban|University staff listing and affiliation.
+REGA|European Commission, annotated grant agreement|ERC provisions on portability and amendments, pp. 423–424.
+RNJ|NSS, 2 As 287/2023-58, 28 November 2025|ČVUT and the Technology Agency. Operative decision and paragraphs 33–34.
+RSA|Act 328/2025 Sb., via Sagit|Research, development and innovation. §§70–74, 95, 102.
+RCSA|Act 197/2026 Sb., via Sagit|Article XCI. Amendment to Act 328/2025 Sb.
+RPU|Chamber of Deputies, 328/2025 Sb.|Enactment and subsequent amendment register.
+RX27|GA ČR, EXPRO 2027 competition rules|Section 4.7, p. 31. Procedural complaints.
+RGAE|GA ČR, EXPRO and JUNIOR STAR|Rapporteurs, disciplinary committees and external reviewers.
+RTAL|GA ČR, 29 October 2026|2027 awards, combined applications and GRITA.
+RARP|GA ČR, 2024 annual report|Supervisory board complaints, p. 6.
+RNG|NWO, Vici 2026 call|Non-referees and section 4.2.8 on rebuttal.
+RNEV|NWO, applying for funding|Sequence of external assessment and committee deliberation.
+RNOB|NWO, lodging an objection|Informal contact and formal six-week period.
+RBZ|World Bank, researchers in R&D|SP.POP.SCIE.RD.P6. Full-time equivalents per million inhabitants.
+RES|Eurostat, domestic R&D expenditure|rd_e_gerdtot, percentage of GDP by performing sector.
+RESF|Eurostat, financing R&D|rd_e_gerdfund, domestic and foreign sources by performing sector.
+RESH|Eurostat, R&D personnel|rd_p_persocc, occupations and full-time equivalents.
+RAEU|Eurostat, AI by enterprise size|isoc_eb_ai, E_AI_TANY. Percent of enterprises, including data flags.
+RSP|Singapore, National Survey of RIE 2024|PDF pp. 4–6. GDP share, total and business expenditure.
+RCHR|ČSÚ, researchers by workplace and citizenship|2025 tables 1, 4a, 6 and 9a. Headcounts and new staff.
+RCHH|ČSÚ, higher education R&D time series|Tables 3.1, 3.3 and 4.1. Researchers and financing.
+RCHG|ČSÚ, government R&D time series|Tables 3.1, 3.3 and 4.1. Researchers and financing.
+RNMA|Rathenau Instituut, international mobility in AI|Netherlands publication affiliations, 1996–2019.
+RNCO|Rathenau Instituut, university contracts|Table 2, temporary employment by staff category, 2025.
+RNAF|Singapore NRF Fellowship|Host appointment, five-year research grant and eligible costs.
+RNRP|Dutch government, sector plans|University research and teaching, permanent posts and specialisation.
+RNAH|Singapore NRF, Horizon Europe Complementary Fund|Singapore-based activity and eligibility.
+RMNS|Czech national AI strategy to 2030|MPO, research, education and application priorities.
+RMSA|MŠMT, large research infrastructures|Government decision on operations from 2027, 47 projects and separate e-INFRA CZ.
+RAIR|CIIRC, AIRIS|Approved physical AI research infrastructure. Institute description.
+RNED|Nationaal Groeifonds, AiNed|First round allocation, 2021–30.
+RNIE|ICAI, AI for Energy Grids Lab|Delft, Twente, Radboud, HAN and Alliander.
+RPM|prg.ai Minor|Cross-faculty courses and student access in Prague.
+RNAP|Singapore, national AI strategy update 2026|Research and engineering commitment, PDF p. 21.
+RITI|CZAI, special call for public organisations|Karolina allocation, limits, review calendar and first possible use.
+RSUA|SURF, access to compute services|Small and large requests, processing times and support.
+RNSP|NSCC Singapore, resource allocation policy|Quarterly projections and discretionary recovery of low-use capacity.
+RIMD|IMDA, Singapore Digital Economy Report 2026|PDF pp. 12–14, AI use by firms and survey coverage.

@@ -1,0 +1,16 @@
+RNMA https://www.rathenau.nl/en/science-figures/international-mobility-ai-scientists
+RNFO https://www.rathenau.nl/en/science-figures/personnel/international-researchers/share-foreign-scientific-personnel
+RNCO https://www.rathenau.nl/en/science-figures/personnel/university-staff/scientists-temporary-and-permanent-contracts-within-universities
+RPM https://prg.ai/en/minor/
+RPP https://prg.ai/en/researchers/
+RCZAI https://czai.ai/
+RCAIC https://www.czai.ai/
+RCRAI2 https://czechia.ai/
+RCEU https://www.euraxess.cz/
+RCVA https://www.avcr.cz/cs/podpora-vedy/
+RPDA https://www.avedazije.cz/
+RGAI https://www.nwo.nl/en/calls/nwo-talent-programme-veni-science-domain-2026
+RNWE https://www.nwo.nl/en/researchprogrammes/nwo-talent-programme/international-talent-fund
+RAIP https://aiap.sg/
+RASGIN https://learn.aisingapore.org/
+RAIRP https://www.a-star.edu.sg/Research/Research-Focus/artificial-intelligence
