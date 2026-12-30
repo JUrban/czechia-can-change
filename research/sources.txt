@@ -144,3 +144,7 @@ CZBR5|Housing First Brno · Dosledování dopadů po pěti letech|PDF pp. 3, 8�
 NLHQSC|Housing First Nederland · Kwaliteitsscan|Joint assessment with local government, housing associations and care providers. Process tool.
 SGPR6|Singapore MSF · 2025 street count, 8 January 2026|Count on 18 July 2025 and earlier count in 2022. Single-night scope.
 SGPR2|Singapore MSF · Outcomes for rough sleepers, 9 September 2026|Parliamentary answer, paras 1–3. Central database, destinations and missing follow-up.
+CZOP1|SFPI · Dostupné nájemní bydlení 2.0, OPST call 1 (18 December 2026)|pp. 1–5. Regions, client limits, timing, documents, completion rule, eligible costs and heating.
+CZOPST|SFPI · OPST, application page|Programme area and prohibition on combining OPST with IROP on a single project.
+CZSFNEWS|SFPI · Programme announcement|Workshop on 11 January 2027, in person and online. Check registration and current terms.
+CZOPMAN|SFPI · OPST applicant manual, first call|§§2.5–2.8, pp. 12–14 and 22–26. Funding, aid model, rent limits and tenant rules. §3.6 on drawdown.

@@ -1,5 +1,5 @@
 """Generate the static reader and a matching print edition from reviewed sources."""
-import csv, html, re, shutil, subprocess, sys
+import csv, html, json, re, shutil, subprocess, sys
 from pathlib import Path
 from urllib.parse import urlparse
 from decimal import Decimal as D, ROUND_HALF_UP
@@ -94,10 +94,14 @@ shutil.copy('research/places/README.md',out/'research/housing-notes.md')
 pages=[]
 def page(key,category,label,title,contents,cls=''):
     num=len(pages)+1
-    lang='cs' if key in ['02','05c'] else 'en'
+    lang='cs' if key in ['02','05c','09m'] else 'en'
+    tool=''
+    if key in ['09m','09n']:
+        action='Otevřít model nájemného v angličtině' if key=='09m' else 'Run the rental project calculator'
+        tool=f'<a class="tool" href="cash-model.html">{action} →</a>'
     pages.append(f'''<article class="sheet {cls}" id="s{key}" lang="{lang}">
     <div class="running"><a href="#contents">{category}</a><span>{label}</span></div>
-    <div class="copy"><h1>{title}</h1>{contents}</div>
+    {tool}<div class="copy"><h1>{title}</h1>{contents}</div>
     <div class="foot"><a href="#contents">What Czechia can change</a><span>{num:02d}</span></div></article>''')
 pages.append(f'''<article id="start" class="sheet cover"><div class="running"><span>Public policy handbook</span><span>Working edition &nbsp; {version}</span></div>
 <div class="copy"><p class="issue">Czechia &nbsp; / &nbsp; Netherlands &nbsp; / &nbsp; Singapore</p>
@@ -141,6 +145,11 @@ doc=f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="v
 <body><nav aria-label="Handbook"><a href="#contents">Contents</a><a href="#s02">Česky</a><a href="#sdata">Sources</a><a href="data.zip">Data</a><a href="handbook.pdf">PDF ↓</a></nav>
 <main>{''.join(pages)}</main></body></html>'''
 (out/'index.html').write_text(doc)
+links={r['id']:escape(r['url'],quote=True) for r in sources}
+model=Path('tools/cash-model.html').read_text().replace('@@CALL@@',links['CZOP1']).replace('@@MANUAL@@',links['CZOPMAN'])
+model=model.replace('@@CASES@@',json.dumps(rows('project-inputs')).replace('<',r'\u003c'))
+assert '@@' not in model
+(out/'cash-model.html').write_text(model)
 print('Prepared',len(pages),'pages. Total example:',sum(totals))
 if '--html-only' in sys.argv: sys.exit()
 from playwright.sync_api import sync_playwright
@@ -164,6 +173,22 @@ with sync_playwright() as pw:
         assert p.evaluate("document.documentElement.scrollWidth <= innerWidth")
         assert p.evaluate("""[...document.querySelectorAll('a[href^="#"]')].every(a=>document.getElementById(a.hash.slice(1)))""")
         if w==380:p.screenshot(path='output/mobile.png')
+    p.set_content(model)
+    for i,row in enumerate(rows('project-cash')):
+        p.select_option('#preset',str(i))
+        assert abs(float(p.get_attribute('#live','data-net'))-float(row['annual_net']))<0.006,row
+    p.click('#reset')
+    for w in [380,768,1180]:
+        p.set_viewport_size(dict(width=w,height=880))
+        assert p.evaluate("document.documentElement.scrollWidth <= innerWidth")
+        p.screenshot(path=f'output/model-{w}.png',full_page=True)
+    p.select_option('#region',index=2)
+    assert '50,000,000' in p.inner_text('#warnings')
+    p.fill('#eligible_m','')
+    assert p.is_hidden('#live') and p.is_visible('#empty')
+    p.click('#reset')
+    assert p.is_visible('#live') and p.inner_text('#warnings')==''
+    print('All rental scenarios, limits, input handling and mobile widths checked.')
     browser.close()
 from zipfile import ZipFile, ZIP_DEFLATED
 for name,files in [('site/data.zip',list(out.glob('evidence/*'))+list(out.glob('research/*.md'))),('output/github-pages.zip',list(out.rglob('*')))]:

@@ -144,6 +144,10 @@ CZBR5 https://socialnibydleni.org/wp-content/uploads/2023/11/Dosledovani_dopadu_
 NLHQSC https://housingfirstnederland.nl/kwaliteitsscan-housing-first/
 SGPR6 https://www.msf.gov.sg/media-room/article/slight-drop-in-rough-sleepers-in-2025-street-count-more-support-to-address-long-term-homelessness
 SGPR2 https://www.msf.gov.sg/media-room/article/outcomes-for-rough-sleepers-in-stable-housing
+CZOP1 https://sfpi.cz/stahnout/1548
+CZOPST https://sfpi.cz/programy/dostupne-najemni-bydleni-2-0/vyzvy/1
+CZSFNEWS https://sfpi.cz/aktuality/vyhlasili-jsme-prvni-vyzvu-programu-dostupne-najemni-bydleni-2-0
+CZOPMAN https://sfpi.cz/programy/dostupne-najemni-bydleni-2-0/vyzvy/1/dokument/prirucka-pro-zadatele
 CZCOVERD https://datanzis.uzis.gov.cz/data/PPS-02-KRK/PPS-02-08/Otevrena-data-PPS-02-08-kolorektum-screening-pokryti-populace-trilete.csv
 CZFOLLOWD https://datanzis.uzis.gov.cz/data/PPS-02-KRK/PPS-02-05/Otevrena-data-PPS-02-05-kolorektum-toks-kolonoskopie.csv.gz
 CZWAITD https://datanzis.uzis.gov.cz/data/PPS-02-KRK/PPS-02-07/Otevrena-data-PPS-02-07-kolorektum-cekaci-doba.csv

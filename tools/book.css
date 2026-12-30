@@ -100,3 +100,5 @@ nav{display:none}
 .cover svg{margin:4.7em 0 3em}
 .cover .subtitle{font-size:2em}
 }
+.tool{display:inline-block;background:var(--pale);color:var(--teal);font-weight:700;padding:.65rem 1rem;margin:0 0 1.3rem}
+@media print{.tool{display:none}}
