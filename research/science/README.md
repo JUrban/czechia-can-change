@@ -1,0 +1,16 @@
+# Following the team, the award and the decision
+
+## Research questions · 30 December 2026
+
+The reader supplied two WIRED links and an extract from Michaela Ryšavá, Hospodářské noviny, 9 March 2026, on the departure of Josef Urban. Keep the extract outside the repository. Check the articles as claims, distinguish testimony from administrative evidence and maintain a usable trace to contrary evidence. The two WIRED public pages show a headline and short introduction behind a subscription prompt. Do not attribute details of the full interviews to them. CIIRC and Lupa carry attributable views on reviewer competence. Seek the funder's procedures and answer.
+
+### First cross-checks
+
+- Mikolov leaving a university for enterprise and Urban leading research at a Swedish university have different local consequences. Measure domestic entrepreneurship, continued joint work and students' outcomes separately. Do not infer a rate of departure or a personal motive from two cases. The supplied account explicitly lacks Urban's own explanation.
+- NextReason is a shared label. The GA ČR EXPRO listing names Josef Urban and ČVUT. A European award with the corresponding title has ID 101200949. The European Commission signed it on 19 November 2025, before the move reported for January 2026. CORDIS has three beneficiaries. Its flat file and project page give €1,500,000 for the host, Gothenburg, €599,057 for AI4REASON ZU and €400,000 for Charles University. Both latter entries are Czech. The register identifies no counterfactual allocation to ČVUT. Neither paid cash nor returned national funds can be reconstructed by subtracting these sums. Verify the European principal investigator, award changes and the EXPRO termination from independent records where possible.
+- ERC CZ is a third route. Find the actual ruling. A Supreme Administrative Court entry for ČVUT, 2 As 287/2023-58 of 28 November 2025, concerns the Technology Agency. It cannot substantiate the March account about MŠMT. Its operative text is useful on its own because a misleading complaints route affected timeliness.
+- Check every proposed appeal mechanism against Act 328/2025 Sb., §§70–74, 95 and the commencement exceptions. Calls launched under the earlier framework and the GA ČR option for 2027 matter. Test a right to correct a factual misunderstanding before ranking against Dutch procedures and their time cost.
+- The CORDIS tracker calls NextReason 100% AI, while its only EuroSciVoc path in the examined archive runs to computer processors. Quantify how much a comparison changes with the classification. Preserve distinct grant, organisation and field counts. Compare inputs using statistical agency definitions. Singapore cannot be used as if it were eligible on the same terms for all Horizon Europe funding.
+- Compare host offers, access to compute, public infrastructure and adoption. In each area ask what is binding, who has authority to change it, whether action already exists and what the next observable improvement would be.
+
+Acquisition lists are discovery records and include unsuccessful links. Reviewed sources and their identifiers belong in the edition register. Do not redistribute raw articles or private personnel files.

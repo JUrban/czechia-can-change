@@ -1,0 +1,3 @@
+# Floods and water · source discovery, 30 December 2026
+
+The opening list is a set of leads. Use the HPPS documents and the Environment Ministry flood section for the September 2024 review. Pair the Agriculture Ministry's 2025 Blue Report with the Odra basin manager's December 2026 recovery report. Separate the ability to predict a river level, a municipality's receipt of an actionable warning, the last resident reached and the maintenance of capital assets. Investigate Delta Programme 2027, HWBP costs and the Singapore PUB flood monitoring and response material. These leads have yet to pass review. The requested AI and research review moved ahead in the sequence.
