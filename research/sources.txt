@@ -64,7 +64,7 @@ CZAM3|Chamber of Deputies · Proposal 2487|Print 324, original DOCX. Sport and p
 CZRF8D|Czech Fiscal Council · Opinion 8/2026|3 December, pp. 2 and 4. Local balances, pension line and nuclear lending. Check IDs against 324/4.
 CZBC|Czech Finance Ministry · Budget 2027|2 December 2026. Approved revenue, expenditure and balance, including EU funds.
 CZEXEC|Czech Finance Ministry · December 2025 cash accounts|SR celkem, rows 5–13, approved, revised and actual. EU and financial mechanisms separated.
-CZ30|Czech Finance Ministry · Fiscal Outlook, November 2026|Summary, pp. 6–7 and tables 2.1, 2.4.1. Forecast vintage, escape clause and debt definitions.
+CZ30|Czech Finance Ministry · Fiscal Outlook, November 2026|Summary, pp. 6–7 and tables 2.1, 2.4.1. Forecast vintage, escape clause and debt definitions. Table 1.1, PDF p. 12, November and spring columns.
 CZBQ3D|Czech Finance Ministry · Debt portfolio, Q1–Q3 2026|Tables 15–16. State debt, maturity, short-term share and time to next interest reset.
 CZLAUG|Czech Finance Ministry · Local budgets, August 2026|Introduction, regions and municipalities. Shared tax change, Prague and non-teaching staff.
 CZPENX|Czech Finance Ministry · Pension account, October 2026|Cumulative cash, rows 3–194 with administration notes. Latest year incomplete.
@@ -331,7 +331,7 @@ PWNLT|Belastingdienst · Energiebelasting|Belasting op elektriciteit and Belasti
 PWZERO|ERÚ · Change of 2026 regulated prices|29 Dec 2025, updated 6 Jan 2026. POZE, government resolution, original and revised financing.
 PWB26|ERÚ · Cenový výměr 15/2025|Amends 13/2025. POZE and commencement. Do not rely on the original schedule alone.
 PWNEW|ERÚ · Regulated prices for 2027|30 Nov 2026. POZE funding, coal, low-voltage average, change of tariff structure and differing effects.
-PWFIN|Act 295/2026 Sb. · Annex 4 to the budget, via Sagit|Chapter 322, printed p. 26, PDF p. 20. Six expenditure headings and nested nuclear subitem. Scanned table. Chapters 306, 334 and 398, PDF pp. 6, 28–29 and 58. Foreign broadcasting, media contributions and reserve. All 48 defence rows, see defence-enacted.csv.
+PWFIN|Act 295/2026 Sb. · Annex 4 to the budget, via Sagit|Chapter 322, printed p. 26, PDF p. 20. Six expenditure headings and nested nuclear subitem. Scanned table. Chapters 306, 334 and 398, PDF pp. 6, 28–29 and 58. Foreign broadcasting, media contributions and reserve. All 48 defence rows, see defence-enacted.csv. Chapter 313, PDF p. 13.
 PW215|Act 215/2026 Sb. · Promulgated text via Sagit|Art I pts 10, 12, 79, 689, Arts II–IV, LXXXIV–V. Competence, transition, renaming and effective dates.
 PWLX26|ERÚ · 2026 low-voltage distribution workbook|Distribuce, rows 274–307. D01d and D02d. Pre-tax. Separate from the price of electricity.
 PWLX|ERÚ · 2027 low-voltage distribution workbook|First three sheets. Rows 5, 7 and 11–18. Category D, monthly and energy-linked charges, before VAT.
@@ -607,9 +607,9 @@ MAPV193|Cabinet opinion · Print 193/1|8 June 2026. Support with reservations in
 MAPPI193|Parliamentary Institute · Opinion 0193|EU competition, market entry and proportionality risks. Check subsequent developments.
 MAPRES|Environment Committee · Resolution 36, print 193/2|30 September 2026, I–II. Recommendation to approve as submitted.
 MAPEURD|European Commission · Packaging and Packaging Waste Regulation FAQ|pp. 62–64, XIX–XX, especially XX questions 1, 4 and 5. Guidance on separate targets, exemptions and denominators.
-RVGOVP|Vláda ČR · Programové prohlášení vlády|January 2026. Důchody. Age cap, real wage component and demanding occupations. Veřejnoprávní média, fees, independence and NKÚ. Also the defence commitments on financial management and acquisitions.
+RVGOVP|Vláda ČR · Programové prohlášení vlády|January 2026. Důchody. Age cap, real wage component and demanding occupations. Veřejnoprávní média, fees, independence and NKÚ. Also the defence commitments on financial management and acquisitions. Sociální služby, funding and register.
 RVGOVD|Vláda ČR · První rok v úřadu|15 December 2026. Government assessment, accompanying report and reference period.
-RVGOVR|Vláda ČR · Plnění programového prohlášení za rok 2026|PDF spreads 3–35, odd pages, Srovnání. Spread 20, printed pp. 38–39 on the second pension amendment.
+RVGOVR|Vláda ČR · Plnění programového prohlášení za rok 2026|PDF spreads 3–35, odd pages, Srovnání. Spread 20, printed pp. 38–39 on the second pension amendment. Also spread 20, central register and service finance.
 RVBH|Poslanecká sněmovna · Tisk 270, 10. období|History through 30 December 2026. Chamber approval and return with Senate amendments.
 RVBT4|Poslanecká sněmovna · Tisk 270/4|Chamber text referred to Senate. Part I, §2(2), proposed one-time CZK 2,000 payment.
 RVBT5|Senát · Usnesení 60, tisk 270/5|16 December 2026. Annex, amendments 1–2 on deletion of Part I and renumbering.
@@ -635,8 +635,8 @@ TXCZMF|Finanční správa · Zaměstnanci, obecné informace|13 March 2026. Mont
 TXCZTX|Act 586/1992 Sb. · Income taxes|Text via Práce a mzda. §§35ba, 35c–d, 38h and 38k. Check effective version and annual settlement.
 TXCSS|ČSSZ · Sazby pojistného|Ordinary employees 7.1% and employers 24.8%. Separate rates apply to specified occupations.
 TXCZS|Act 589/1992 Sb. · Social insurance|Text via Práce a mzda. §7, especially para. 3 on rounding. Employer and employee bases.
-TXCZHP|Act 48/1997 Sb. · Public health insurance|Text via Práce a mzda. §9(2), employee and employer division of premium.
-TXCZH|Act 592/1992 Sb. · Public health insurance contributions|Text via Práce a mzda. §§2–3, especially §3(6), (8)–(10). Minimum, exceptions and employer obstacles.
+TXCZHP|Act 48/1997 Sb. · Public health insurance|Text via Práce a mzda. §9(2), employee and employer division of premium. Also §22(a), home care. §17, provider agreements.
+TXCZH|Act 592/1992 Sb. · Public health insurance contributions|Text via Práce a mzda. §§2–3, especially §3(6), (8)–(10). Minimum, exceptions and employer obstacles. Also §§20 ff., redistribution.
 TXVZY|VZP · Vyměřovací základ a výpočet pojistného|Premium rounding, minimum and exemptions. The updated example refers to January 2027.
 TXMIN|MPSV · Přehled o vývoji částek minimální mzdy|2026 and 2027 monthly and hourly minima. Updated 18 December 2026.
 TXMPS|MPSV · Minimální mzda|2027 and notification 171/2026. Standard 40-hour week. Check reduced hours and special regimes.
@@ -677,7 +677,7 @@ KICZDN|MPSV · Denní normativy pro dětské skupiny 2026|Operating amounts per 
 KICZF|MPSV · Financování dětských skupin|Monthly payments, notice dates, conditions and exceptions. Read alongside §§20a–e.
 KICZK|MPSV · Standardy kvality péče|11 December 2025. Care planning, adjustment, development, staff and parental contact.
 KICZ350|Decree 350/2021 Sb. · Childcare standards|Via Práce a mzda. §1 and Annex 1. Assessment for each criterion. Check current provider and premises requirements.
-KICZLAB|Act 262/2006 Sb. · Labour Code|Via Práce a mzda. §§47, 196, 241. Job and workplace, leave request, shifts and written reasons for refusing adjustments.
+KICZLAB|Act 262/2006 Sb. · Labour Code|Via Práce a mzda. §§47, 196, 241. Job and workplace, leave request, shifts and written reasons for refusing adjustments. Also §191a, long-term care.
 KICZRD|Act 117/1995 Sb. · State social support|Via Práce a mzda. §31(3), attendance condition under age two, alternative personal care and limits of monitoring.
 KICZRPP2|MPSV · Rodičovský příspěvek|Conditions of personal care, 120 hours in a calendar month and the age limit. Use the applicable birth cohort.
 KICZJAN|MPSV · Changes from 1 January 2027|22 December 2026. Part I, parental allowance, cohort rule and minimum wage. Separate approved changes from draft regulations.
@@ -755,9 +755,9 @@ HDBLIC|Singapore Government · Singapore Open Data Licence|Version 1.0, use and 
 HPPO|Pražská developerská společnost · Dolní Počernice, Projekt 1|Housing phase, April 2026 zoning milestone and further design work.
 HPSCH|Pražská developerská společnost · Dolní Počernice, základní škola|Site, catchment and school project preparation, 2023–26.
 HPER|Pražská developerská společnost · Peroutkova, Jinonická|Reported filing, appeal and prospective start. Verify present docket separately.
-HCZOB|Act 128/2000 Sb. · Municipalities via Práce a mzda|§§38–39, 41, 84–85. Municipal property, exceptions, competence and approvals.
-HCZKS|Act 134/2016 Sb. · Public procurement via Práce a mzda|§§6, 16–18, 27, 31 and 222. Estimated value, small contracts and modifications.
-HCZRO|Act 250/2000 Sb. · Local budgets via Práce a mzda|§§3, 12, 14 and 16. Medium-term outlook and budget measures.
+HCZOB|Act 128/2000 Sb. · Municipalities via Práce a mzda|§§38–39, 41, 84–85. Municipal property, exceptions, competence and approvals. §§49–53, 84 and 102 on cooperation and budgets.
+HCZKS|Act 134/2016 Sb. · Public procurement via Práce a mzda|§§6, 16–18, 27, 31 and 222. Estimated value, small contracts and modifications. Also §19 on regular services.
+HCZRO|Act 250/2000 Sb. · Local budgets via Práce a mzda|§§3, 12, 14 and 16. Medium-term outlook and budget measures. Also §§10a and 10d on grant contracts. §§3 and 39 on medium-term plans and associations.
 HBRREP|City of Brno · Completed municipal housing renovations|Vranovská 1a, Křenová 47 and Hálkova 4. Before and after counts where stated, uses and dates.
 HACC21|City of Brno · Závěrečný účet 2021|PDF p. 136. Capital expenditure, ORG 2294, 2318 and 2613. CZK thousands.
 HACC22|City of Brno · Závěrečný účet 2022|PDF pp. 134–135. Same three actions. ORG 2318 also called Vranovská 365/1a in budget changes.
@@ -786,8 +786,8 @@ MEACT5|Act 152/2025 Sb. · via Sagit|Part 30, Article XLV. Change to the authori
 MEEXCTV|ČT · Osvobození od platby|Households, scope, CZK 150, income test, time limit and form.
 MEEXCR|ČRo · Osvobození|Social grounds, 2.15 multiplier, repeat application and income definitions.
 MERHH|ČRo · Domácnosti|Household rule, example, CZK 55 and devices.
-MECZBD|Act 218/2000 Sb. · via Práce a mzda|Budget rules §§23, 24 and 27. Changes, thresholds, reserve exception and reporting. Check operative consolidation.
-MECZEXP3|Chamber of Deputies · Budget print 324/0, t0324l0|Report on proposed 2027 budget, printed p. 68, PDF p. 69. Government reserve and health insurance payment. Also §4.12, tables 25–26 on PDF pp. 56 and 58.
+MECZBD|Act 218/2000 Sb. · via Práce a mzda|Budget rules §§23, 24 and 27. Changes, thresholds, reserve exception and reporting. Check operative consolidation. §§8, 8b and 23–25 on deadlines and transfers.
+MECZEXP3|Chamber of Deputies · Budget print 324/0, t0324l0|Report on proposed 2027 budget, printed p. 68, PDF p. 69. Government reserve and health insurance payment. Also §4.12, tables 25–26 on PDF pp. 56 and 58. Also pp. 32–33 on social services.
 MECTF|ČT · Financial indicators|Table of receipts from television fees, 2024–25. Thousands of CZK.
 METV25|ČT · Annual report 2025|PDF pp. 70–71, 128–29, 138 and 149. Reach, accessibility, complaint outcomes and fee receipts.
 METVB2|ČT · Budget for 2026|PDF p. 5. Planned television fee receipts, thousands of CZK.
@@ -831,7 +831,7 @@ DECHP|Chamber of Deputies · Acquisitions subcommittee|Defence Committee structu
 DECH45A|Defence Committee · Resolution 45, 12 May 2026|Points I–III. Chapter 307 final account 2025, including expenses in thousands of CZK.
 DECH69|Defence Committee · Resolution 69, 27 October 2026|Index and original attachment for the chapter 307 proposal for 2027.
 DECH69A|Defence Committee · Resolution 69, original DOCX|Clauses I–II. Chapter 307 recommended income and spending, referral through the rapporteur.
-DEJED|Act 90/1995 Sb. via Práce a mzda|§§36–43. Committee votes, personal appearances, duration, signatures, minutes and separate votes at joint meetings.
+DEJED|Act 90/1995 Sb. via Práce a mzda|§§36–43. Committee votes, personal appearances, duration, signatures, minutes and separate votes at joint meetings. §101 on submission of the state budget.
 DESEC|National Security Authority · Act 412/2005 Sb.|Consolidation of 1 July 2026, pp. 55–56, §58(1)–(2). Special access in office and only as needed for the function.
 DEAU5|NKÚ · Act 166/1993 Sb.|Text as of January 2025, §§5, 13 and 17. Read with Art. I of 155/2026 from January 2027.
 DECZ1|Act 177/2023 Sb. via Sagit|Original §§1–5. Planning floor, screening of other chapters and project cycle. Apply the subsequent amendment to §1(2).
@@ -840,7 +840,7 @@ DEPSQ|Chamber of Deputies · Act 155/2026 Sb.|Print 90 and promulgation date, 28
 DEMAC|Finance Ministry · April 2026 macro forecast|PDF p. 11, overview table. Forecast of nominal GDP and long rates. The budget report shows finer precision.
 DEVM|Committee for Budgetary Forecasts · April opinion|16 April 2026, p. 1. Assessment of April macroeconomic projection and split vote.
 DEMNO|Finance Ministry · November 2026 macro forecast|PDF pp. 11, 23. Nominal GDP and long-term rate for 2027. Ten-year bond yield, a model input only.
-DEE26|Council of the EU · 13212/26|pp. 22–25, recommendations 1–5 and annex. Czech net expenditure path, deviations, defence reporting and verification.
+DEE26|Council of the EU · 13212/26|pp. 22–25, recommendations 1–5 and annex. Czech net expenditure path, deviations, defence reporting and verification. Definition in note 2.
 DEUM3|ECOFIN · 9 October 2026|Stability and growth pact section and linked Council recommendation. Ministers endorsed the revised Czech 2027–30 plan.
 DENATO3|NATO · The Hague Summit Declaration|25 June 2025, paragraphs 2–3. Allocation, annual plans, review and direct support for Ukraine.
 DENAT26|NATO · Defence Investment 2014–26|PDF pp. 1 and 7, table 3. Core shares at 2021 prices, 3 July cutoff, 2025 and 2026 estimates.
@@ -879,3 +879,105 @@ DESGPP1|Singapore Finance Ministry · Procurement processes|Contract management 
 DESGAI|Singapore Finance Ministry · Reply on audit and AI|23 September 2025. Reported sharing of anomaly detection and document analysis, further trials. No impact estimate.
 DESGG|Singapore Finance Ministry · Reply on recurring lapses|23 September 2025. Corrective action and follow-up by internal auditors.
 DECHP1|Chamber of Deputies · Committee roll|Defence Committee in the tenth term. Chair, four vice-chairs and eleven other members. Recheck vacancies before a vote.
+LTA25290|Act 290/2025 Sb. via Sagit|Art. I point 123 and XVI. District office and commencement.
+LTCO2|Gonçalves-Bradley et al. · Discharge planning from hospital|Cochrane, 24 February 2022. Abstract, main results. DOI 10.1002/14651858.CD000313.pub6.
+LTCP2|CPOS Město Touškov · Nabídka spolupráce pro obce|Service network and municipal participation.
+LTCPD1|CPOS Město Touškov · Approved budget 2026|Income lines, town contributions and total.
+LTCPD2|CPOS Město Touškov · Outlook for 2027–28|PDF heading, revenue and staffing expense rows, 2026 base.
+LTCPD3|CPOS Město Touškov · Approved budget 2025|Income lines, town contributions and total.
+LTCPD4|CPOS Město Touškov · Ceník|Contract annex, prices effective 1 September 2024.
+LTCPD5|CPOS Město Touškov · Vnitřní pravidla|July 2024 rules, PDF pp. 1–2. Usual hours, documentation and joint tasks.
+LTDAG|Decree 100/2026 Sb. via Sagit|Art. I points 4–7 and commencement, July 2026. Additional tasks.
+LTDAG1|Decree 195/2024 Sb. via Sagit|Art. I points 5–6 and commencement, July 2024. Home care rates.
+LTDB1|ÚZIS · A089 national and regional home healthcare|XLSX, export 12 June 2026. Sheets 2 and 4, rows 7, 9–10, 12–17, 21–23.
+LTDB2|ÚZIS · A089 methods, version 2026-01.01|PDF pp. 2 and 4, reporting units and provider geography.
+LTDEC|Decree 505/2006 Sb. via Práce a mzda|§6(1)–(2)(a). Basic tasks, maximum charges and actual time.
+LTDWMO|Staatsblad 2014, 280 · Wmo 2015|Promulgated text, art. 2.3.3, urgent interim decision.
+LTEQA1|European Commission · SGEI questions and answers|2025 revision, p. 1. Entrustment and compensation.
+LTEU2|European Commission · Services of general economic interest|Competition portal, Decision (EU) 2025/2630.
+LTHOSP|Act 372/2011 Sb. · Health services|Via Práce a mzda, §47(2), notice to caregiver and responsible office.
+LTHR2|Oblastní charita Trutnov · Pečovatelská služba|Service page and documents on coverage, activities and prices.
+LTHZ1|Charita Trutnov · Home care description|PDF pp. 2–4. Hours, tasks, minimum visits and weekend restrictions.
+LTHZ3|Charita Trutnov · Rules of service|PDF p. 11. Recording minutes, two staff and statements.
+LTHZ4|Charita Trutnov · Úhrady od 1. 10. 2026|PDF pp. 1–2. Hourly rates, threshold and second provider confirmation.
+LTICS|Singapore MOH · Interim Caregiver Service|7 July 2014 parliamentary reply, paras. 1–4. Timing and declined offers.
+LTINS|Act 187/2006 Sb. · Sickness insurance|Via Práce a mzda, §§41a–41f and 72b(2). Care need, decision and benefit.
+LTKD1|Chladná and 4G eval · Integrated care planning evaluation|November 2026, slides 15–16 and 24–27. Participation and continuity.
+LTKD2|Jihomoravský kraj · Krajský zdravotně-sociální plán|Slides 2 and 14. Approval and implementation through action plans.
+LTKD7|Ostríž · Zkušenosti z přípravy a testování datových sad|24 November 2026, slide 5. Identifiers, activities and systems.
+LTKD8|Doporučený postup pro tvorbu krajského zdravotně-sociálního plánu|PDF pp. 21 and 34. Discharge and duplicate records.
+LTKHP1|Královéhradecký kraj · Adresář služeb domácí zdravotní péče|Provider contacts, geographical scope of the directory.
+LTKRLAW|Act 129/2000 Sb. · Regions|Via Práce a mzda, §§36(c) and 59(2)(a). Grant powers and exceptions.
+LTMC|Act 38/2025 Sb. via Sagit|Amendment inserting §§99a–99b on complaints and review.
+LTMZI|ČSÚ · Sociální služby|Tables 1–4, 2018–25. Facilities, beds, residents and clients.
+LTMZM|ČSÚ · Metodika sociálních služeb|Types of provision and statistical scope.
+LTMZP|ČSÚ · Počet uživatelů pečovatelské služby klesl, výdaje na ni nikoli|January 2019. Examples of intensity and services delivered.
+LTN1|Rijksoverheid · Eigen bijdrage Wmo|2026 and 2027 monthly contributions and exceptions.
+LTN3|Rijksoverheid · Wet maatschappelijke ondersteuning|Urgent support, temporary provision and municipal investigation.
+LTN4|Rijksoverheid · Wijkverpleging|Access without GP referral, coverage and deductible.
+LTNK24|NKÚ · Kontrolní závěr 24/10|PDF pp. 2–3. Infrastructure scope, projects tested and vehicles.
+LTNL|Government.nl · Long-term Care Act|Eligibility, CIZ decision and conditions on home provision.
+LTNL1|Zorginstituut Nederland · Wlz monthly waiting file|XLSX, first sheet H–N. Six snapshots June–November 2026, weights N_clienten.
+LTNL2|Zorginstituut Nederland · Rekenregels wachtlijsten iWlz|Version 12, November 2023, §§1.5–1.7, especially pp. 10–11.
+LTNLWAIT|Zorginstituut Nederland · Wachtlijsten Wlz|16 December 2026 update. Coverage and exclusions.
+LTNZ1811|NZIP · Výkaz A (MZ) 1-01, domácí zdravotní péče|A089, summary 2007–25, release and data downloads.
+LTNZ290|Ministry of Health · Propuštění z nemocnice|NZIP, updated 5 October 2020, Prague notification paragraph.
+LTO2|Praha 7 · Pomoc s domácností a při osobní hygieně|Time and travel explanation for residents.
+LTP7S|Praha 7 · Oddělení sociální práce|Paragraph on urgent discharge and transfer with healthcare providers.
+LTPAR|Act 92/2026 Sb. via Sagit|Articles II(1) and III. Mobility allowance amendment and commencement.
+LTPC1|Pečovatelské centrum Praha 7 · Pečovatelská služba|Service hours on weekdays, weekends and holidays.
+LTPCD1|Pečovatelské centrum Praha 7 · Ceník|Older price link dated November 2025.
+LTPCD3|Pečovatelské centrum Praha 7 · Ceníky|Price index, October 2026 label compared with the PDF.
+LTPH125|Chamber of Deputies · Print 125|History, passage and publication as 92/2026 Sb.
+LTPNP|MPSV · Příspěvek na péči|Adult monthly amounts from 1 January 2026, grades I–IV and setting.
+LTPP2|Pečovatelské centrum Praha 7 · Smlouva|Sample home care contract, PDF p. 4, statement and billing.
+LTPP3|Pečovatelské centrum Praha 7 · Ceník pečovatelské služby|PDF pp. 1–3, arts. III–IV. Time, staffing, overlap and effective date.
+LTPP4|Pečovatelské centrum Praha 7 · Odlehčovací služba|November 2026 price sheet. Daily room, board and care charges.
+LTPP6|Pečovatelské centrum Praha 7 · Výroční zpráva 2025|PDF pp. 5, 7, 9, 20. Activity by service and main accounts.
+LTPP7|Pečovatelské centrum Praha 7 · Výroční zpráva 2024|PDF pp. 11 and 16. Service users and main accounts.
+LTPR10|Act 131/2000 Sb. · Prague|Via Práce a mzda, §32. Statute and distribution of delegated functions.
+LTQ4|Královéhradecký kraj · Zdravotně-sociální plán 2027–32|Approval on 26 October 2026, links to plan and supporting material.
+LTQF2|Královéhradecký kraj · Střednědobý plán sociálních služeb 2027|Revision 1, PDF pp. 13, 24, 113, 127–139. Funding, coverage, pay and forecasts.
+LTQF3|Královéhradecký kraj · Síť veřejně podporovaných sociálních služeb|Annex 1 to 2027 plan, PDF pp. 3–6. Direct care by service under §40.
+LTQF7|Královéhradecký kraj · Koncepce integrované péče|§§4.5 and 5.11.9, p. 49. Social discharge record proposal.
+LTQF8|Královéhradecký kraj · Zdravotně-sociální plán 2027–32, text|PDF pp. 79, 84–85. Coordinators, measures 5a–b and 6a–c.
+LTSG1|Singapore MOH · Subsidy framework for non-residential LTC|From 1 July 2026. Birth cohort, residence and means tests.
+LTSG11|Singapore MOH · Inpatient beds and non-residential LTC places|Tables 2–3 and notes 5–10. 2023–25 revised series.
+LTSG4|Singapore MOH · Enhanced Home Personal Care|Parliamentary answer 2719, 8 September 2026. Caregiver assessment.
+LTSG7|Singapore MOH · Patients delaying discharge|Answer 4051, 9 January 2023. Long stays and missing cause data.
+LTSG8|Singapore MOH · Waiting time for nursing beds|Answer 556, 4 November 2025. Median and 2030 plan.
+LTSG9|Singapore MOH · Referrals to enrolled clinics|Answer 2304, 3 November 2026. NHG Health outpatient denominator.
+LTSGHC|Agency for Integrated Care · Enhanced Home Personal Care|Four-hour option and starting price before subsidies.
+LTSGX|Singapore MOH · Beds and places workbook|XLSX rows 25–28, 45, 47. Compare day places footnote in 2024.
+LTSI|ČSSZ · Dlouhodobé ošetřovné|Detailed guidance on entitlement, timing, work, carers and daily amount.
+LTSOC|Act 108/2006 Sb. · Social services|Via Práce a mzda, §§40, 52, 75, 88, 91–92, 94–95, 99a–101a, 105.
+SEHP|Chamber of Deputies · Print 280 history|Distribution in August and decision on 6 November 2026.
+SEHPFP|Chamber resolution 353 of 6 November 2026|Approval of 2026 insurer plans with assessment and tables.
+SEHPAP|Print 280/0 · Evaluation of health insurance plans|t0280a0, PDF pp. 3, 10, 15, 25. Cash and overdue provider liabilities.
+SEHPB|Print 280/0 · Health insurance tables, workbook|t0280b0. Tables 1 rows 7–15, 1b rows 3–28 and 2 columns BG–BR, rows 6–20.
+SEHPBP|Print 280/0 · Health insurance tables in print|t0280b0 PDF p. 11, table 2. Published 2025 differences and indices.
+SEVLAW|Act 551/1991 Sb. via Práce a mzda|§§6, 7, 20. VZP plan, provisional arrangements, funds and board.
+SEV2|Act 280/1992 Sb. via Práce a mzda|§15. Plans and approval for employee health insurers.
+SEVP|VZP · Zdravotně pojistné plány|Plan archive, 2026 entry and separately dated outlook.
+SEVP2|VZP · Výhled na roky 2027 a 2028|November 2025, pp. 2–4, tables 1 and 2. Assumptions, overdue obligations and cash.
+SEVR|VZP · Výroční zpráva 2025|PDF pp. 78 and 81–82. Accounts payable and basic fund cash, plan versus actual.
+SEHPP|Chamber of Deputies · Print 235|Signature, submission for publication and Act 273/2026 Sb.
+SEHPA|Act 273/2026 Sb. via Sagit|§3c replacement and commencement on 1 January 2027.
+SEHP2|VZP · Vyměřovací základ a výpočet pojistného|State payment per person from January 2027 and base comparison.
+SEPLAN1|Finance Ministry · Czech fiscal-structural plan for 2027–2030|22 June 2026, printed p. 3, tables 1.1–1.2. Plan assumptions.
+SEEU10|Council of the EU · ECOFIN meeting on 9 October 2026|Economic governance, endorsement of Czech revised plan and linked recommendation.
+SEEU14|Rada EU · Dokument 13212/26 v češtině|Body 1–5 a příloha na s. 25. Maximální tempo růstu čistých výdajů.
+SEEC2|European Commission · Economic forecast for Czechia|17 November 2026, indicators for 2026–28 and fiscal discussion.
+SELAW|Act 111/1998 Sb. via Práce a mzda|§§9, 15, 18. Public university budgets, designated funds and carry-over.
+SEMU4|Masaryk University · Statut MU|Arts 47, 49–50, especially 50(5), (7) and (8).
+SEMU6|Masaryk University · Výroční zpráva o hospodaření 2025|Table 11, printed p. 66. Movement in funds in CZK thousand.
+SEMU7|MU Faculty of Informatics · 2025 activity and financial report|Final page, income composition, future financing and cost headings. Check signature year.
+SENL4|Dutch Finance Ministry · Letter 2023-0000159765|17 July 2023, pp. 1–3. Scope and findings on Beleidskeuzes uitgelegd.
+SENL7|Dutch Finance Ministry · Evaluatie Beleidskeuzes uitgelegd|July 2023, summary, pp. 14–16 and section 3.2. Presence, counting rules and selection.
+SESG12|Singapore · FY2026/27 Revenue and Expenditure Estimates|Head O, printed pp. 129–130. Expansion project, readmission, life expectancy and notes 1, 2 and 9.
+SESG13|Singapore Finance Ministry · Changes to estimates from FY2026|Factsheet, paras 2–7. New classifications, planned restatement and staffing.
+SESG7|Singapore Finance Ministry · Public Sector Outcomes Review 2026|Release, Education section, participation and the lower-income gap.
+SESG8|Singapore Finance Ministry · Tracking targeted grant outcomes|Parliamentary answer, 28 February 2024. Question and assignment to agencies.
+SESG9|Singapore Finance Ministry · Treatment of recurrent spending|Parliamentary answer, 6 February 2023. Fund allocations and subsequent reporting.
+SESO|Interior Ministry · Dotace a výzvy|2026 support for municipal communities, dates and eligibility.
+SESO2|Interior Ministry · Podpora činnosti společenství obcí na rok 2026|Workshop 2 March 2026, award amounts, co-financing, eligible costs and changes.
