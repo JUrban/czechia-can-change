@@ -39,6 +39,8 @@ from check_media import validate as validate_media
 validate_media(read,"--raw" in sys.argv)
 from check_defence import validate as validate_defence
 validate_defence(read,"--raw" in sys.argv)
+from check_longcare import validate as validate_longcare
+validate_longcare(read,"--raw" in sys.argv)
 from check_care import validate as validate_care
 validate_care(read,'--raw' in sys.argv)
 wdi=defaultdict(dict)
