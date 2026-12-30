@@ -1,0 +1,7 @@
+CZPACK https://www.psp.cz/sqw/text/tiskt.sqw?o=10&ct=324&ct1=4
+CZ371 https://www.psp.cz/sqw/text/tiskt.sqw?o=10&v=US&ct=371
+CZAM3 https://www.psp.cz/sqw/text/orig2.sqw?idd=283149
+CZ37 https://www.psp.cz/eknih/2025ps/stenprot/037schuz/
+SGMM https://www.moneysense.gov.sg/sitemap.xml
+SGCS https://www.cpf.gov.sg/member
+SGRET https://www.mof.gov.sg/policies/social/

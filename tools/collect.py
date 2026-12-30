@@ -8,7 +8,7 @@ cache = Path(".cache")
 cache.mkdir(exist_ok=True)
 def extract(key, url):
     body = (cache/key).read_bytes()
-    if url.endswith(('.csv','.csv.gz')):
+    if url.endswith(('.csv','.csv.gz','.xlsx','.xls','.zip')) or body.startswith((b'PK',b'\xd0\xcf\x11\xe0')):
         return 'data'
     if body.startswith(b'%PDF'):
         subprocess.run(["pdftotext","-layout",cache/key,cache/(key+".txt")],check=True,capture_output=True)
@@ -18,7 +18,7 @@ def extract(key, url):
     try:
         tree=html.fromstring(body.decode('utf8'))
     except (UnicodeDecodeError,ValueError):
-        tree=html.fromstring(body)
+        tree=html.fromstring(body.decode('cp1250')) if 'psp.cz' in url else html.fromstring(body)
     def clean(e):
         return " ".join(e.text_content().split())
     for item in tree.xpath('//script|//style|//svg|//footer|//noscript'):

@@ -1,0 +1,8 @@
+CZSTA https://vlada.gov.cz/assets/Statni_sluzba/Dokumenty/systemizace/Systemizace-2027-01-01-.pdf
+CZ770 https://vlada.gov.cz/assets/Statni_sluzba/Dokumenty/systemizace/Usneseni-Vlady-CR-c--770-ze-dne-2026-11-19.pdf
+CZSTA1 https://vlada.gov.cz/assets/Statni_sluzba/Dokumenty/systemizace/Prilohy-c--1-k-systemizaci-2027-01-01.pdf
+CZSTA2 https://vlada.gov.cz/assets/Statni_sluzba/Dokumenty/systemizace/Prilohy-c--2-k-systemizaci-2027-01-01.pdf
+CZSTA0 https://vlada.gov.cz/assets/Statni_sluzba/Dokumenty/systemizace/Systemizace-sluzebnich-a-pracovnich-mist-s-ucinnosti-od-1--ledna-2026.pdf
+CZSTX https://vlada.gov.cz/assets/Statni_sluzba/Dokumenty/systemizace/2026-01-01-Vladni-tabulka.xlsx
+CZSTAX https://vlada.gov.cz/assets/Statni_sluzba/Dokumenty/systemizace/Priloha-c--3-k-systemizaci-sluzebnich-a-pracovnich-mist-s-ucinnosti-od-1--ledna-2026.xlsx
+CZY24D https://vlada.gov.cz/assets/Statni_sluzba/o_statni_sluzbe/vyrocni_zpravy/Vyrocni_zprava_o_statni_sluzbe_za_rok_2024.pdf
