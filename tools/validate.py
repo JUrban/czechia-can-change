@@ -25,6 +25,8 @@ from check_flood import validate as validate_flood
 validate_flood(read,'--raw' in sys.argv)
 from check_water import validate as validate_water
 validate_water(read,'--raw' in sys.argv)
+from check_refuse import validate as validate_refuse
+validate_refuse(read,'--raw' in sys.argv)
 wdi=defaultdict(dict)
 for r in read('wdi'):
     k=r['country'],r['year']
@@ -93,7 +95,7 @@ assert len(ids)==len(set(ids))
 for link in tree.xpath('//a/@href'):
     if link.startswith('#'):assert link[1:] in ids, link
     elif not link.startswith('https://'): assert (site/link.split('#')[0]).is_file()
-for extra_file in ['cash-model.html','clinic.html','grants.html','power.html','selection.html','flood.html','water.html','find.html']:
+for extra_file in ['cash-model.html','clinic.html','grants.html','power.html','selection.html','flood.html','water.html','waste.html','find.html']:
     calculator=html.parse(str(site/extra_file))
     for link in calculator.xpath('//a/@href'):
         if link.startswith('https://'):continue

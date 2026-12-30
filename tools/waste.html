@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="cs">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Obecní odpady · Co může Česko změnit</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#142d40;background:#f7f6f0;font:1rem/1.53 system-ui,sans-serif}
+main,nav{max-width:65rem;margin:auto;padding:1.15rem clamp(1rem,4vw,3rem)}header{background:#122d43;color:white}
+nav{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem}nav a{color:white}
+h1,h2,h3,p{margin:0 0 .65rem}h1{font:600 clamp(2.4rem,5vw,4rem)/1.1 Georgia,serif;letter-spacing:-.03em}
+h2{font-size:1.3rem;line-height:1.22}h3{font-size:1rem}a{color:#006259;text-underline-offset:.2em}
+.lead{max-width:45em}section,.controls{margin-top:1.45rem}.controls{border-block:2px solid #087063;padding:1rem 0;display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+label{display:block;font-weight:650}input,select,button{width:100%;margin-top:.4rem;padding:.65rem;background:white;border:1px solid #8a9b9f;color:inherit;font:inherit;border-radius:.28rem}
+button{color:white;background:#00675e;cursor:pointer;border:none;font-weight:600}button:hover{background:#134860}
+small,.secondary{color:#405c6a}small{display:block;margin-top:.4rem}.error{background:#fce5cc;color:#772509;padding:.85rem;margin:1rem 0}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.9rem}.grid>article{background:white;border-top:4px solid #108074;padding:1rem;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.grid.peers{grid-template-columns:repeat(2,minmax(0,1fr))}.peers>article{border-color:#305487}
+.value{font-size:clamp(1.46rem,2.4vw,2rem);font-weight:690;line-height:1.23;letter-spacing:-.025em}
+.delta{color:#00675e;font-weight:630;display:block;padding:.35rem 0}article p{font-size:.93rem}
+.sources{border-top:1px solid #adc0bf;padding-top:1.1rem;margin-bottom:2rem}
+:focus-visible{outline:3px solid #db681d;outline-offset:3px}
+@media(max-width:750px){.controls,.grid,.grid.peers{grid-template-columns:1fr}.controls{gap:.65rem}.grid{gap:.65rem}}
+@media print{body{background:white;font-size:10pt}button,header{display:none}.grid>article{break-inside:avoid}}
+[hidden]{display:none!important}.line{display:flex;align-items:center;gap:.8rem;justify-content:space-between;border-bottom:1px solid #cad7d6;padding:.55rem 0}.line button{width:auto;margin:0;padding:.35rem .7rem}.line span{overflow-wrap:anywhere}#matches{max-height:17rem;overflow:auto;background:white;padding:0 .7rem}#chosen{margin-top:.7rem}.value{margin-top:.25rem}
+#trideni{border-top:3px solid #102f44;margin-top:2rem;padding-top:1.75rem}#trideni h2{font:600 2rem/1.1 Georgia,serif}input,select{min-width:0}section{scroll-margin:1rem}
+@media print{#matches,#query,.lookup{display:none}section{margin-top:.6rem}#trideni{break-before:page}}
+</style>
+<header><nav><a href="index.html#s18zzz">← Zpět do příručky</a><a href="#trideni">Výpočet třídění ↓</a></nav></header>
+<main>
+<h1>Odpadové hospodářství obce</h1>
+<p class="lead">Dvě předběžné kontroly pro obecní úřad. První odhadne příspěvek na studii v roce 2027, druhá ověří výpočet podílu třídění za rok 2025. Údaje zůstávají v prohlížeči. Stránka nic nepodává ani neukládá.</p>
+<noscript>Pro výpočet zapněte JavaScript nebo použijte vzorce v příručce.</noscript>
+<section>
+<h2>1 &nbsp; Které obce zahrnuje studie?</h2>
+<p>Na začátku je vyplněn příklad pro Zátor. Pro vlastní výpočet ho odeberte. Každé IČO se započítá jen jednou. Název obce nemusí být jedinečný.</p>
+<label class="lookup" for="query">Vyhledat název nebo osmimístné IČO</label><input id="query" type="search" autocomplete="off" placeholder="např. Zátor, 00296473">
+<small id="found" role="status"></small><div id="matches"></div>
+<div id="chosen"></div><p id="count" aria-live="polite"></p>
+</section>
+<section>
+<h2>2 &nbsp; Kolik stojí uznatelná část studie?</h2>
+<p>Zadejte cenu ze smlouvy se zpracovatelem, bez prací navíc. Uveďte skutečnou částku DPH, případně nulu. U neplátce se daň přičte k nákladům. U plátce se případná DPH k příspěvku řeší zvlášť podle čl. E výzvy.</p>
+<div class="controls">
+<label>Bez DPH v Kč<input inputmode="decimal" id="net" value="120000"></label>
+<label>DPH v Kč<input inputmode="decimal" id="vat" value="25200"></label>
+<label>Navrhovatel<select id="payer"><option value="1">Plátce DPH</option><option value="0">Neplátce DPH</option></select></label>
+</div>
+<p class="error" id="error" role="alert" hidden></p>
+<div id="results" aria-live="polite">
+<div class="grid">
+<article>Podle obyvatel<div class="value" id="limit"></div><small>50 000 Kč + 2 Kč za každého obyvatele všech vybraných obcí</small></article>
+<article>Polovina nákladů<div class="value" id="half"></div><small>Polovina uznatelné ceny před zaokrouhlením</small></article>
+<article>Horní mez žádosti<div class="value" id="request"></div><small>Nižší z obou částek, podle čl. E odst. 3 zaokrouhlená nahoru</small></article>
+</div><p id="before" class="delta"></p>
+</div>
+<p><strong>Výsledek nezakládá nárok na úhradu.</strong> Zkontrolujte počet obyvatel k 1. 1. 2026 a shodu s aktuálními podmínkami. Sešit zobrazuje v C11 nezaokrouhlený výsledek vzorce. Při rozdílu ověřte částku před podáním. Chybějící nebo příliš vysoká částka může vést k vyřazení.</p>
+<p>První kolo od 4. 1. 2027 v 7 hodin do 30. 4. 2027 do 23:59:59. Rozhoduje pořadí doručení vyhovujících nabídek a dostupné prostředky. <a href="index.html#s18zzz">Povinné přílohy a termíny</a> · <a href="index.html#ref-MAXIC">Podmínky</a> · <a href="index.html#ref-MAXIX">Sešit EKO-KOM</a> · <a href="evidence/waste-municipalities.csv">Seznam obcí v CSV</a></p>
+</section>
+<section id="trideni">
+<h2>Třídění za rok 2025</h2>
+<p>V tunách uveďte pouze druhy uvedené v metodice MŽP. Zahrňte A00, vynechte A60. U oznámených dodávek mimo systém obce započtěte do celku i příslušnou směsnou část. Obě pole pro dodávky mimo systém ponechte nulová, pokud je nezahrnujete.</p>
+<div class="controls">
+<label>Obecní systém celkem<input inputmode="decimal" id="total" value="1000"></label>
+<label>Z toho tříděné složky<input inputmode="decimal" id="sorted" value="530"></label>
+<label>Rostlinné zbytky z obce zkompostované v komunitní kompostárně<input inputmode="decimal" id="compost" value="50"></label>
+<label>Mimo systém celkem<input inputmode="decimal" id="direct" value="50"></label>
+<label>Z toho tříděné složky<input inputmode="decimal" id="outside" value="40"></label>
+</div>
+<p id="bad" role="alert" class="error" hidden></p>
+<div id="share" aria-live="polite">
+<div class="grid">
+<article>Čitatel<div class="value" id="numerator"></div></article>
+<article>Jmenovatel<div class="value" id="denominator"></div></article>
+<article>Podíl třídění<div class="value" id="percent"></div></article>
+</div>
+<p class="delta" id="gap"></p><p id="extra"></p>
+</div>
+<p>Rozdíly jsou počítány z nezaokrouhlených hodnot a zobrazeny s přesností na kilogram. Nezvyšujte produkci odpadu kvůli ukazateli. Ověřte doklady, zabránění dvojímu zápočtu a skutečný způsob využití odpadu.</p>
+<p><a href="index.html#s18zzx">Příklad v příručce</a> · <a href="index.html#ref-MAMT">Metodika MŽP, str. 10–11</a> · <a href="evidence/kontrola-odpadu.csv" download>Kontrolní list pro Ostravu</a></p>
+</section>
+<section class="sources"><button id="print" type="button">Vytisknout oba výpočty</button></section>
+</main>
+<script>
+'use strict';
+const towns=@@TOWNS@@, el=id=>document.getElementById(id);
+const normalize=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+const byId=new Map(towns.map(r=>[r[0],r])), selected=new Set(['00296473']);
+const searchData=towns.map(([id,n])=>[id,normalize(n)+' '+id]);
+const fmt=(n,min=0,max=min)=>n.toLocaleString('cs-CZ',{minimumFractionDigits:min,maximumFractionDigits:max});
+const crowns=x=>fmt(x,0,3)+' Kč', tonnes=x=>fmt(x,0,3)+' t';
+const text=(id,s)=>{el(id).textContent=s};
+function field(id,places){
+  let s=el(id).value.trim().replace(/(\d)[ \u00a0\u202f](?=\d{3}(?:[ \u00a0\u202f]|$|[,.]))/g,'$1').replace(',','.');
+  if(!new RegExp('^\\d{1,9}(?:\\.\\d{1,'+places+'})?$').test(s)) return NaN;
+  return Math.round(Number(s)*10**places);
+}
+function row(id,add){
+  const [,name,people]=byId.get(id);
+  const line=document.createElement('div'), label=document.createElement('span'), b=document.createElement('button');
+  line.className='line';label.textContent=name+' · '+id+' · '+fmt(people)+' obyv.';
+  b.type='button';b.textContent=add?'Přidat':'Odebrat';b.setAttribute('aria-label',b.textContent+' '+name+' '+id);
+  b.addEventListener('click',()=>{
+    if(add){selected.add(id);el('query').value=''}else selected.delete(id);
+    render();el('query').focus({preventScroll:true});
+  });
+  line.append(label,b);return line;
+}
+function search(){
+  const q=normalize(el('query').value.trim()), matches=q?searchData.filter(([id,s])=>s.includes(q)&&!selected.has(id)):[];
+  text('found',q?'Další shody: '+matches.length+(matches.length>15?' · Zobrazeno prvních 15. Upřesněte název nebo IČO.':''):'V seznamu je 6 254 obcí s počtem obyvatel ze sešitu výzvy.');
+  el('matches').replaceChildren(...matches.slice(0,15).map(([id])=>row(id,true)));
+}
+function offer(n,net,vat,payer){
+  const half=(net+(payer?0:vat))/200,limit=50000+2*n;
+  return [limit,half,Math.ceil(Math.min(half,limit))];
+}
+function cost(){
+  const n=Array.from(selected).reduce((a,id)=>a+byId.get(id)[2],0);
+  text('count','Počet obcí: '+selected.size+' · Počet obyvatel: '+fmt(n));
+  const price=field('net',2),vat=field('vat',2);
+  const msg=!n?'Vyberte alespoň jednu obec.':(!(price>0)||!(vat>=0))?'Zadejte kladnou cenu a nezápornou daň, nejvýše devět číslic před čárkou a dvě za ní.':'';
+  el('results').hidden=!!msg;el('error').hidden=!msg;text('error',msg);
+  if(msg)return;
+  const [cap,half,req]=offer(n,price,vat,el('payer').value==='1');
+  text('limit',crowns(cap));text('half',crowns(half));text('request',crowns(req));
+  text('before','Nižší částka před zaokrouhlením: '+crowns(Math.min(cap,half))+'.');
+}
+function render(){
+  el('chosen').replaceChildren(...Array.from(selected,id=>row(id,false)));search();cost();
+}
+function compute(){
+  const [a,b,c,d,e]=['total','sorted','compost','direct','outside'].map(k=>field(k,3));
+  const all=a+c+d,num=b+c+e;
+  const msg=!Number.isFinite(all+num)?'Uveďte nezáporné tuny, nejvýše devět číslic před čárkou a tři za ní.':b>a||e>d?'Tříděná část nesmí překročit příslušný celek.':!all?'Celkové množství musí být vyšší než nula.':'';
+  el('bad').hidden=!msg;el('share').hidden=!!msg;text('bad',msg);if(msg)return;
+  text('numerator',tonnes(num/1000));text('denominator',tonnes(all/1000));
+  text('percent',fmt(Math.round(num*10000/all)/100,2)+' %');
+  const diff=3*all-5*num;
+  text('gap',diff>0?'Pro dosažení 60 % při stejném celku zbývá vytřídit '+tonnes(Math.ceil(diff/5)/1000)+'.':'Podíl v modelu dosahuje alespoň 60 %.');
+  text('extra',diff>0?'Pokud se doplní už existující, dosud nezapočtené tříděné složky, zvýší se i jmenovatel. V takovém případě by bylo zapotřebí doložit '+tonnes(Math.ceil(diff/2)/1000)+'.':'');
+}
+el('query').addEventListener('input',search);
+for(const id of ['net','vat','payer'])el(id).addEventListener('input',cost);
+el('trideni').addEventListener('input',compute);el('print').addEventListener('click',()=>window.print());
+render();compute();
+</script>
+</html>

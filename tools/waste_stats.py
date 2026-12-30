@@ -48,7 +48,7 @@ def stage():
             r=csv.reader(fp)
             save('waste-'+name,' '.join(next(r)),r)
 
-if __name__=='__main__':
+def write_core():
     save('waste-sensitivity','year matched filter municipalities input_t recovered_t burn_t difference_t unknown_t recovered_pct excluding_unknown_pct',sensitivity(read))
     save('waste-rates','source year lower upper material rate share_pct czk_per_t',rates())
     stage()
@@ -56,7 +56,7 @@ def food():
     import json,itertools
     data=json.loads((raw/'MAEF').read_bytes(),parse_float=D)
     assert data['id']==['freq','wst_oper','waste','nace_r2','unit','geo','time']
-    axes=[d[x]['category']['index'] for d in [data['dimension']] for x in data['id']]
+    axes=[data['dimension'][x]['category']['index'] for x in data['id']]
     values=[]
     for i,(_,_,_,sector,unit,geo,year) in enumerate(itertools.product(*(sorted(d,key=d.get) for d in axes))):
         values.append([geo,year,sector,unit,data['value'][str(i)],data['status'].get(str(i),''),i])
@@ -74,9 +74,6 @@ def deposits():
     save('waste-deposits','town scenario_czk people printed_czk_person recomputed',[
         [*r,round(D(r[1])/r[2],4)] for r in rows])
 
-if __name__=='__main__':
-    food()
-    deposits()
 def exposure():
     # A scenario only. The 2027 study population list is a proxy for scale.
     pop=[int(r['people']) for r in read('waste-municipalities')]
@@ -92,4 +89,8 @@ def exposure():
             cases.append([units,price,rate,unclaimed,unclaimed*15//100])
     save('waste-cash','annual_units deposit_czk paid_back_pct unclaimed_czk gross_town_share_before_adjustments',cases)
 
-if __name__=='__main__':exposure()
+if __name__=='__main__':
+    write_core()
+    food()
+    deposits()
+    exposure()
