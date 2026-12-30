@@ -10,10 +10,11 @@ def sha(file):return hashlib.sha256(Path(file).read_bytes()).hexdigest()
 from manifest import manifests
 manifests()
 import runpy
-runpy.run_path('research/labs/check.py')
 evidence_hashes={s['id']:s['sha256'] for s in read('sources')}
-assert all(record['sha256']==evidence_hashes[record['id']]
-           for record in csv.DictReader(Path('research/labs/readings.csv').open()))
+for folder in ('research/labs','research/tax-amendment'):
+    runpy.run_path(folder+'/check.py')
+    assert all(record['sha256']==evidence_hashes[record['id']]
+               for record in csv.DictReader(Path(folder+'/readings.csv').open()))
 from check_permits import validate as validate_permits
 validate_permits('--raw' in sys.argv)
 from check_finance import validate
@@ -131,7 +132,7 @@ assert destinations==set(ids)
 for link in tree.xpath('//a/@href'):
     if link.startswith('#'):assert link[1:] in destinations, link
     elif not link.startswith('https://'): assert (site/link.split('#')[0]).is_file()
-for extra_file in ['cash-model.html','clinic.html','grants.html','power.html','selection.html','flood.html','water.html','waste.html','pay.html','care.html','schools.html','housing.html','media.html','defence.html','homecare.html','plan.html','porada.html','nabidka.html','offer.html','find.html']:
+for extra_file in ['cash-model.html','clinic.html','grants.html','power.html','selection.html','flood.html','water.html','waste.html','pay.html','care.html','schools.html','housing.html','media.html','defence.html','homecare.html','plan.html','porada.html','nabidka.html','offer.html','podil.html','share.html','find.html']:
     calculator=html.parse(str(site/extra_file))
     for link in calculator.xpath('//a/@href'):
         if link.startswith('https://'):continue
@@ -146,11 +147,11 @@ for extra_file in ['cash-model.html','clinic.html','grants.html','power.html','s
 articles=tree.xpath('//article')
 # Every opening section must be reachable in both languages and numbered correctly.
 guide=elements['guide']
-assert len(guide.xpath('.//div[@class="outline"]//a'))==42
+assert len(guide.xpath('.//div[@class="outline"]//a'))==44
 for link in guide.xpath('.//div[@class="outline"]//a'):
     assert articles[int(link.xpath('./b')[0].text)-1].get('id')==link.get('href')[1:]
 front=[a for a in articles if a.get('id').startswith('s00')]
-assert len(front)==302
+assert len(front)==338
 for lang in 'ce':
     spread=[elements['s00'+lang+'01'+suffix] for suffix in 'ab']
     assert [len(a.xpath('.//tbody/tr')) for a in spread]==[7,7]
@@ -188,7 +189,7 @@ for p,article in zip(pdf.pages,articles):
     assert norm(article.xpath('./div[@class="copy"]')[0].text_content())[-32:] in t
     assert not any(c in t for c in ['�','{{','}}'])
 from briefs import root
-for lang,name in [('c','proc-cesko.pdf'),('e','why-czechia.pdf'),('c','lide.pdf'),('e','leaders.pdf'),('c','rizeni.pdf'),('e','permits.pdf'),('c','tym.pdf'),('e','lab.pdf')]:
+for lang,name in [('c','proc-cesko.pdf'),('e','why-czechia.pdf'),('c','lide.pdf'),('e','leaders.pdf'),('c','rizeni.pdf'),('e','permits.pdf'),('c','tym.pdf'),('e','lab.pdf'),('c','hlasovani.pdf'),('e','vote.pdf')]:
     is_leadership=name in ('lide.pdf','leaders.pdf')
     keys=(['04a1']+['04a1'+x for x in 'abcdefghijklmno']) if is_leadership else (['01']+['010'+x for x in 'abcdefghi'])
     if name in ('rizeni.pdf','permits.pdf'):
@@ -200,6 +201,11 @@ for lang,name in [('c','proc-cesko.pdf'),('e','why-czechia.pdf'),('c','lide.pdf'
         for suffix,count in [('h',4),('i',3),('n',2),('o',5)]:
             assert len(elements['s00'+lang+'10l1'+suffix].xpath('.//tbody/tr'))==count
         assert len(elements['s00'+lang+'10l1p'].xpath('.//blockquote'))==1
+    if name in ('hlasovani.pdf','vote.pdf'):
+        keys=['03d1']+['03d1'+x for x in 'abcdefghijklmnopq']
+        for suffix,count in [('a',4),('c',5),('e',4),('g',7),('h',3),('n',5),('o',4)]:
+            assert len(elements['s00'+lang+'03d1'+suffix].xpath('.//tbody/tr'))==count
+        assert len(elements['s00'+lang+'03d1o'].xpath('.//blockquote'))==1
     assert sha(site/name)==sha(Path('output/pdf')/name)
     for landing in pdf.pages[:2]:
         assert root+name in {r.get_object().get('/A',{}).get('/URI') for r in landing['/Annots']}
@@ -227,7 +233,7 @@ for zfile in ['output/github-pages.zip','site/data.zip']:
             expected={p.relative_to(site).as_posix() for p in site.rglob('*') if p.is_file()}
             assert 'data.zip' in expected and '.nojekyll' in expected
             assert len(z.namelist())==len(expected) and set(z.namelist())==expected,expected.symmetric_difference(z.namelist())
-        for path in [*Path('research/defence').iterdir(),*Path('research/longcare').iterdir(),*Path('research/sequence').iterdir(),*Path('research/officials').iterdir(),*Path('research/causes').iterdir(),*Path('research/leadership').iterdir(),*Path('research/permit-decisions').iterdir(),*Path('research/labs').glob('*.md'),*Path('research/labs').glob('*.csv'),Path('research/mechanisms.md')]:
+        for path in [*Path('research/defence').iterdir(),*Path('research/longcare').iterdir(),*Path('research/sequence').iterdir(),*Path('research/officials').iterdir(),*Path('research/causes').iterdir(),*Path('research/leadership').iterdir(),*Path('research/permit-decisions').iterdir(),*Path('research/tax-amendment').glob('*.md'),*Path('research/tax-amendment').glob('*.csv'),*Path('research/labs').glob('*.md'),*Path('research/labs').glob('*.csv'),Path('research/mechanisms.md')]:
             if path.is_file():assert z.read(str(path))==path.read_bytes()
         for file in z.namelist():
             assert z.read(file)==(site/file).read_bytes()

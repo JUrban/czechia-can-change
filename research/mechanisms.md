@@ -24,6 +24,8 @@ The [leadership cases](leadership/README.md) led to a change in the proposed Cze
 
 A [Czech research appointment](labs/README.md) made us reconsider the proposed six-month support. Check which contracts and payments the university already owes before funding a discretionary extension. A seminar can survive the move of one professor while an individual student's work stalls. Ask the next reader what was agreed before the handover and what new evidence would justify changing it. The same question applies to the director taking over a public decision. See the [procedures and unusual cases](labs/supervision.md).
 
+The [tax vote](tax-amendment/README.md) changes the purpose of the committee request. Finance did put a cost to the combination that passed the Chamber that night. A demand for an estimate alone would miss the dispute over who would have to assemble a new majority two years later. Let a payroll adviser read the operative clause and let the sponsor explain any difference in public. Record the estimate again after a Senate return. In [Singapore](tax-amendment/singapore.md) the distinction between identifying an error and getting a refund to someone matters even when nobody has used the formal objection route. A future director should have to demonstrate both.
+
 ## Where to look next
 
 These are research questions and suggested records. The list makes no claim that all records exist, are public or have been obtained. Each line names one decision on which the diagnosis could turn.
