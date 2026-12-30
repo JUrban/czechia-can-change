@@ -40,7 +40,7 @@ if __name__=='__main__':
         print('Restored history, rebuilt HTML and matched packaged evidence.')
         release=work/'release'
         release.mkdir()
-        for file in (archive,bundle,root/'github-pages.zip',root/'pdf/handbook.pdf',root/'pdf/proc-cesko.pdf',root/'pdf/why-czechia.pdf',root/'pdf/lide.pdf',root/'pdf/leaders.pdf'):
+        for file in (archive,bundle,root/'github-pages.zip',root/'pdf/handbook.pdf',root/'pdf/proc-cesko.pdf',root/'pdf/why-czechia.pdf',root/'pdf/lide.pdf',root/'pdf/leaders.pdf',root/'pdf/rizeni.pdf',root/'pdf/permits.pdf'):
             shutil.copy(file,release/file.name)
         (release/'SHA256SUMS').write_text(''.join(f'{sha(f)}  {f.name}\n' for f in sorted(release.iterdir())))
         release.rename(dest)

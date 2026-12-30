@@ -6,7 +6,7 @@ from decimal import Decimal as D, ROUND_HALF_UP
 from collections import defaultdict
 escape=html.escape
 date='30 December 2026'
-version='0.22.0'
+version='0.23.0'
 def rows(name):
     with open('evidence/'+name+'.csv') as f:return list(csv.DictReader(f))
 def f(value,places=2):
@@ -160,6 +160,7 @@ shutil.copy('research/care/README.md',out/'research/care-notes.md')
 shutil.copy('research/schools/README.md',out/'research/school-notes.md')
 shutil.copy('research/homes/README.md',out/'research/supply-notes.md')
 shutil.copy('research/media/README.md',out/'research/media-notes.md')
+shutil.copytree('research/permit-decisions',out/'research/permit-decisions',dirs_exist_ok=True)
 shutil.copytree('research/leadership',out/'research/leadership',dirs_exist_ok=True)
 from practice import render as practice_case
 practice_doc=practice_case(markdown)
@@ -267,7 +268,7 @@ pages.append(f'''<article id="start" lang="cs" class="sheet cover"><div class="r
 <p class="subtitle" lang="en">What Czechia can change</p>
 <p class="choices"><a href="#s00c01">Čtyři rozhodnutí →</a><a href="#s00e01" lang="en">Four decisions →</a></p>
 {graphic()}
-<p class="covernote"><a href="proc-cesko.pdf">10 stran PDF ↓</a> &nbsp; / &nbsp; <a href="why-czechia.pdf" lang="en">10-page PDF ↓</a> &nbsp; / &nbsp; <a href="#guide">Obsah · Guide</a><br><a href="lide.pdf">Jak vychovat ředitele ↓</a> &nbsp; / &nbsp; <a href="leaders.pdf" lang="en">Developing directors ↓</a></p>
+<p class="covernote"><a href="proc-cesko.pdf">10 stran PDF ↓</a> &nbsp; / &nbsp; <a href="why-czechia.pdf" lang="en">10-page PDF ↓</a> &nbsp; / &nbsp; <a href="#guide">Obsah · Guide</a><br><a href="lide.pdf">Jak vychovat ředitele ↓</a> &nbsp; / &nbsp; <a href="leaders.pdf" lang="en">Developing directors ↓</a><br><a href="rizeni.pdf">Když žádost nedojde ↓</a> &nbsp; / &nbsp; <a href="permits.pdf" lang="en">Missing applications ↓</a></p>
 <p class="credit">Text a výpočty vytvořil OpenAI Codex (AI). Nezávislé odborné posouzení dosud chybí.<br><span lang="en">Written by OpenAI Codex (AI). Independent expert review is outstanding.</span><br>josefurban.eu &nbsp; · &nbsp; JUrban/czechia-can-change</p></div>
 <div class="foot"><a href="#contents">Příloha &nbsp; / &nbsp; Evidence annex →</a><span>30. 12. 2026</span></div></article>''')
 from math import ceil
@@ -283,7 +284,7 @@ for k,cat,label,title,body in review:
     outline+=f'<div><a lang="cs" href="#s{k}">{label.split(" · ")[0]} <b>{locations[k]}</b></a><a lang="en" href="#s{partner}">{english.split(" · ")[0]} <b>{locations[partner]}</b></a></div>'
 pages.append(f'''<article id="guide" class="sheet guide" lang="cs"><div class="running"><a href="#start">Co může Česko změnit</a><span>{version} &nbsp; · &nbsp; 30. 12. 2026</span></div>
 <div class="copy"><h1>Obsah &nbsp; / &nbsp; Reader’s guide</h1>
-<p><a href="proc-cesko.pdf">Proč Česko ztrácí · PDF na 10 stran</a> &nbsp; / &nbsp; <a href="#s00c01a">14 rozhodnutí v kostce</a><br><span lang="en"><a href="why-czechia.pdf">Explaining the gap · 10-page PDF</a> &nbsp; / &nbsp; <a href="#s00e01a">14 decisions at a glance</a></span><br><a href="lide.pdf">Jak vychovat ředitele · 16 stran</a> &nbsp; / &nbsp; <a href="leaders.pdf" lang="en">Developing directors · 16-page PDF</a></p>
+<p><a href="proc-cesko.pdf">Proč Česko ztrácí · PDF na 10 stran</a> &nbsp; / &nbsp; <a href="#s00c01a">14 rozhodnutí v kostce</a><br><span lang="en"><a href="why-czechia.pdf">Explaining the gap · 10-page PDF</a> &nbsp; / &nbsp; <a href="#s00e01a">14 decisions at a glance</a></span><br><a href="lide.pdf">Jak vychovat ředitele · 16 stran</a> &nbsp; / &nbsp; <a href="leaders.pdf" lang="en">Developing directors · 16-page PDF</a><br><a href="rizeni.pdf">Když žádost nedojde · 12 stran</a> &nbsp; / &nbsp; <a href="permits.pdf" lang="en">Missing applications · 12-page PDF</a></p>
 <div class="outline"><div><strong>Česky</strong><strong lang="en">English</strong></div>{outline}</div>
 <h2>Příloha &nbsp; / &nbsp; Evidence annex</h2>
 <p><a href="#contents">{len(annex)} krátkých kapitol / short chapters · {3+len(review)}</a> &nbsp; · &nbsp; <a href="#sdata">Data</a> &nbsp; · &nbsp; <a href="#snotes0">Prameny / References</a></p>
@@ -430,6 +431,13 @@ with sync_playwright() as pw:
         assert p.evaluate("[...document.querySelectorAll('.outline b')].every(e=>e.offsetHeight<1.6*parseFloat(getComputedStyle(e).fontSize))")
         assert p.evaluate("document.documentElement.scrollWidth <= innerWidth")
         assert p.evaluate("""[...document.querySelectorAll('a[href^="#"]')].every(a=>document.getElementById(a.hash.slice(1)))""")
+        for exercise in ['s00c08p1i','s00e08p1i']:
+            assert p.evaluate("""id => {
+                const s=document.getElementById(id);
+                const box=s.querySelector('.scroll');
+                const [label,details]=s.querySelectorAll('tbody tr:first-child td');
+                return label.clientWidth < details.clientWidth/3 && box.scrollWidth<=box.clientWidth+1;
+            }""",exercise), (exercise,w)
         if w==380:p.screenshot(path='output/mobile.png')
     import itertools
     road_data=rows('road-burden')
@@ -560,7 +568,7 @@ with sync_playwright() as pw:
     test_schools(browser.new_page(),schools_page,rows)
     browser.close()
 from zipfile import ZipFile, ZIP_DEFLATED
-for name,files in [('site/data.zip',list(out.glob('evidence/*'))+list(out.glob('research/*.md'))+list(out.glob('research/defence/*'))+list(out.glob('research/longcare/*'))+list(out.glob('research/sequence/*'))+list(out.glob('research/officials/*'))+list(out.glob('research/causes/*'))+list(out.glob('research/leadership/*'))),('output/github-pages.zip',list(out.rglob('*')))]:
+for name,files in [('site/data.zip',list(out.glob('evidence/*'))+list(out.glob('research/*.md'))+list(out.glob('research/defence/*'))+list(out.glob('research/longcare/*'))+list(out.glob('research/sequence/*'))+list(out.glob('research/officials/*'))+list(out.glob('research/causes/*'))+list(out.glob('research/leadership/*'))+list(out.glob('research/permit-decisions/*'))),('output/github-pages.zip',list(out.rglob('*')))]:
     with ZipFile(name,'w',compression=ZIP_DEFLATED) as z:
         for file in files:
             if file.is_file():z.write(file,file.relative_to(out))

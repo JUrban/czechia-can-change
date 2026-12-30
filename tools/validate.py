@@ -9,6 +9,8 @@ def read(name):
 def sha(file):return hashlib.sha256(Path(file).read_bytes()).hexdigest()
 from manifest import manifests
 manifests()
+from check_permits import validate as validate_permits
+validate_permits('--raw' in sys.argv)
 from check_finance import validate
 validate(read,'--raw' in sys.argv)
 from check_homes import validate as validate_homes
@@ -139,11 +141,11 @@ for extra_file in ['cash-model.html','clinic.html','grants.html','power.html','s
 articles=tree.xpath('//article')
 # Every opening section must be reachable in both languages and numbered correctly.
 guide=elements['guide']
-assert len(guide.xpath('.//div[@class="outline"]//a'))==38
+assert len(guide.xpath('.//div[@class="outline"]//a'))==40
 for link in guide.xpath('.//div[@class="outline"]//a'):
     assert articles[int(link.xpath('./b')[0].text)-1].get('id')==link.get('href')[1:]
 front=[a for a in articles if a.get('id').startswith('s00')]
-assert len(front)==242
+assert len(front)==266
 for lang in 'ce':
     spread=[elements['s00'+lang+'01'+suffix] for suffix in 'ab']
     assert [len(a.xpath('.//tbody/tr')) for a in spread]==[7,7]
@@ -181,9 +183,13 @@ for p,article in zip(pdf.pages,articles):
     assert norm(article.xpath('./div[@class="copy"]')[0].text_content())[-32:] in t
     assert not any(c in t for c in ['�','{{','}}'])
 from briefs import root
-for lang,name in [('c','proc-cesko.pdf'),('e','why-czechia.pdf'),('c','lide.pdf'),('e','leaders.pdf')]:
+for lang,name in [('c','proc-cesko.pdf'),('e','why-czechia.pdf'),('c','lide.pdf'),('e','leaders.pdf'),('c','rizeni.pdf'),('e','permits.pdf')]:
     is_leadership=name in ('lide.pdf','leaders.pdf')
     keys=(['04a1']+['04a1'+x for x in 'abcdefghijklmno']) if is_leadership else (['01']+['010'+x for x in 'abcdefghi'])
+    if name in ('rizeni.pdf','permits.pdf'):
+        keys=['08p1']+['08p1'+x for x in 'abcdefghijk']
+        assert len(elements['s00'+lang+'08p1i'].xpath('.//tbody/tr'))==5
+        assert len(elements['s00'+lang+'08p1j'].xpath('.//blockquote'))==1
     assert sha(site/name)==sha(Path('output/pdf')/name)
     for landing in pdf.pages[:2]:
         assert root+name in {r.get_object().get('/A',{}).get('/URI') for r in landing['/Annots']}
@@ -207,7 +213,7 @@ assert sha(site/'handbook.pdf')==sha('output/pdf/handbook.pdf')
 for zfile in ['output/github-pages.zip','site/data.zip']:
     with zipfile.ZipFile(zfile) as z:
         assert z.testzip()==None
-        for path in [*Path('research/defence').iterdir(),*Path('research/longcare').iterdir(),*Path('research/sequence').iterdir(),*Path('research/officials').iterdir(),*Path('research/causes').iterdir(),*Path('research/leadership').iterdir(),Path('research/mechanisms.md')]:
+        for path in [*Path('research/defence').iterdir(),*Path('research/longcare').iterdir(),*Path('research/sequence').iterdir(),*Path('research/officials').iterdir(),*Path('research/causes').iterdir(),*Path('research/leadership').iterdir(),*Path('research/permit-decisions').iterdir(),Path('research/mechanisms.md')]:
             if path.is_file():assert z.read(str(path))==path.read_bytes()
         for file in z.namelist():
             assert z.read(file)==(site/file).read_bytes()
