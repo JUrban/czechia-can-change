@@ -13,6 +13,8 @@ from check_homes import validate as validate_homes
 validate_homes(read,'--raw' in sys.argv)
 from check_travel import validate as validate_travel
 validate_travel(read,'--raw' in sys.argv)
+from check_roads import validate as validate_roads
+validate_roads(read,'--raw' in sys.argv)
 wdi=defaultdict(dict)
 for r in read('wdi'):
     k=r['country'],r['year']

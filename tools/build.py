@@ -65,6 +65,9 @@ from mobility_tables import tables as mobility_tables
 extras.update(mobility_tables(rows,f,table))
 from road_tables import tables as road_tables
 extras.update(road_tables(rows,f,table))
+from road_chart import chart as road_chart
+extras['roadgraph'],road_series=road_chart(rows('road-burden'))
+chart_script=Path('tools/road_chart.js').read_text().replace('@@ROAD_DATA@@',road_series)
 portfolio=rows('portfolio')
 extras['portfolio']=table(['Work','Units','CZK','At +25%'],[[r['activity'],f(r['units'],0)+' '+r['unit']+'s',f(r['amount_czk'],0),f(r['price_stress_czk'],2)] for r in portfolio]+[['Total','',f(sum(D(r['amount_czk']) for r in portfolio),0),f(sum(D(r['price_stress_czk']) for r in portfolio),2)]],'budget')
 sources=rows('sources')
@@ -163,7 +166,7 @@ for n in range(groups):
 style=Path('tools/book.css').read_text()
 doc=f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>What Czechia can change · Working handbook</title><style>{style}</style></head>
 <body><nav aria-label="Handbook"><a href="#contents">Contents</a><a href="find.html">Find</a><a href="#s02">Česky</a><a href="#sdata">Sources</a><a href="data.zip">Data</a><a href="handbook.pdf">PDF ↓</a></nav>
-<main>{''.join(pages)}</main></body></html>'''
+<main>{''.join(pages)}</main><script>{chart_script}</script></body></html>'''
 (out/'index.html').write_text(doc)
 links={r['id']:escape(r['url'],quote=True) for r in sources}
 model=Path('tools/cash-model.html').read_text().replace('@@CALL@@',links['CZOP1']).replace('@@MANUAL@@',links['CZOPMAN'])
@@ -210,6 +213,28 @@ with sync_playwright() as pw:
         assert p.evaluate("document.documentElement.scrollWidth <= innerWidth")
         assert p.evaluate("""[...document.querySelectorAll('a[href^="#"]')].every(a=>document.getElementById(a.hash.slice(1)))""")
         if w==380:p.screenshot(path='output/mobile.png')
+    import itertools
+    road_data=rows('road-burden')
+    for start,finish in itertools.combinations_with_replacement(range(2019,2026),2):
+        p.select_option('#start-year',str(start))
+        p.select_option('#end-year',str(finish))
+        for i,(c,k) in enumerate([('CZE','yearbook'),('NLD','national'),('NLD','CARE'),('SGP','police')]):
+            selected=[r for r in road_data if r['country']==c and r['series']==k and start<=int(r['year'])<=finish]
+            n=sum(int(r['deaths']) for r in selected)
+            pop=sum(int(r['population']) for r in selected)
+            assert p.locator('#periods tbody tr').nth(i).locator('td').all_text_contents()[1:]==[f(n,0),f(pop,0),f(D(n)*10**6/pop,1)]
+    p.select_option('#end-year','2020')
+    assert p.input_value('#start-year')=='2020'
+    p.click('#recent')
+    assert '5.8 above' in p.inner_text('#period-result')
+    for w in [380,1120]:
+        p.set_viewport_size(dict(width=w,height=2000))
+        p.evaluate("document.getElementById('s09y1').scrollIntoView()")
+        assert p.evaluate("document.querySelector('#periods').offsetWidth<=document.querySelector('#periods').parentElement.clientWidth")
+        assert p.evaluate("document.querySelector('#s09y1 .running').getBoundingClientRect().top>52")
+        p.locator('#s09y1').screenshot(path=f'output/road-{w}.png')
+    print('All 28 date ranges and 112 series comparisons checked.')
+    p=browser.new_page()
     p.set_content(model)
     for i,row in enumerate(rows('project-cash')):
         p.select_option('#preset',str(i))

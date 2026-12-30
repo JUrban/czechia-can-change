@@ -105,3 +105,18 @@ nav{display:none}
 @media screen and (max-width:440px){nav{gap:10px;font-size:clamp(11px,3.3vw,14px)}}
 #s09yl td,#s09yl th,#s09ym td:nth-child(2),#s09ym th:nth-child(2){text-align:left}
 #s09yl td:first-child,#s09ym td:first-child{width:20%;font-weight:600}
+.road-chart svg{width:100%;margin-top:.5em;display:block}
+#period-picker:not([hidden]){display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+#period-picker button,#period-picker select{font:inherit;padding:5px 8px;border:1px solid var(--teal);color:var(--ink);background:white;border-radius:4px}
+#period-picker button{color:white;background:var(--teal);cursor:pointer}
+#period-result{font-weight:600;color:var(--teal);font-size:.92em}
+@media print{#period-picker:not([hidden]){display:none}}
+
+@media screen and (max-width:600px){
+.road-chart{padding:10px 0}
+.road-chart figcaption{padding:0 12px}
+.road-chart svg text{font-size:20px}
+#periods{min-width:0;font-size:clamp(11px,3.3vw,14px)}
+#periods th,#periods td{padding:.52em .25em}
+#period-picker{font-size:.92em}
+}
