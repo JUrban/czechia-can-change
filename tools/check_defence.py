@@ -73,6 +73,25 @@ def validate(read, raw=False):
         assert abs((advance+fee)*g-advance-cost)<.00501
         # Independently express the difference at time zero.
         assert abs((price-contract+advance)/g-advance-fee-delta/g)<.00501
+    # Compare both printed examples with the financing model, including the final settlement.
+    cases = {int(r['months']): r for r in tests if tuple(map(int,list(r.values())[:5]))==(100000000,96000000,40000000,200000,490)}
+    for lang in 'ce':
+        paper = Path(f'manuscript/00{lang}10s1d.md').read_text()
+        balances = Path(f'manuscript/00{lang}10s1c.md').read_text()
+        def local(v):
+            return v.replace(',', ' ').replace('.', ',') if lang=='c' else v
+        for months in (12,18,24,36):
+            r=cases[months]
+            cost,delta=map(D,list(r.values())[-2:])
+            row=next(l for l in paper.splitlines() if l.startswith(f'|Za {months} ' if lang=='c' else f'|{months} '))
+            assert local(f'{cost:,.0f}') in row and local(f'{delta:+,.0f}').replace('-','−') in row
+            if months==24:
+                funded=D(r['advance_czk'])+cost
+                total=D(r['contract_price_czk'])+cost
+                for n in (funded,total):
+                    assert local(f'{n/1000000:.3f}') in paper
+        for r in stock:
+            assert local(f'|{r["year"]}|{D(r["total_czk"])/1000000000:.2f}|') in balances
     assert len(data("review"))==9
     for r in data("review"):
         rate,start,count,unit,end,hours,cost=map(int,list(r.values())[1:])

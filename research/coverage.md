@@ -1,15 +1,15 @@
-# Editorial status after the public media paper, edition 0.17.0
+# Editorial status after the defence finance paper, edition 0.18.0
 
 This is a work record. It distinguishes evidence already in the handbook from work still owed. No workstream has passed final legal, cost and editorial review.
 
-The paired review files 00c and 00e cover decisions 01, the government programme 02, strengths and counterevidence 03, shared expertise 04, pension age 05, continuity of screening 06, packaging deposits 07, taxation and housing 08, housing supply 08h1, childcare 09, school selection 09s1, scientific funding 10, public media 10m1 and a dated bulletin 11. The register below tracks the underlying work. The queue includes unpriced proposals.
+The paired review files 00c and 00e cover decisions 01, the government programme 02, strengths and counterevidence 03, shared expertise 04, pension age 05, continuity of screening 06, packaging deposits 07, taxation and housing 08, housing supply 08h1, childcare 09, school selection 09s1, scientific funding 10, public media 10m1, defence finance 10s1 and a dated bulletin 11. The register below tracks the underlying work. The queue includes unpriced proposals.
 
 |Register|Draft to inspect|Next substantive investigation|
 |---|---|---|
-|01|04–05c, 18zzt–18zzv, 18zzza|Recheck packaging bills, voting conditions and EU exemptions. Elections, financing, conflict rules and EU mandate scrutiny. Check statutory schedules and defeated amendments against the adopted crosswalk.|
+|01|04–05c, 18zzt–18zzv, 18zzza, 18zzzn1l–18zzzn1x|Recheck packaging bills, voting conditions and EU exemptions. Elections, financing, conflict rules and EU mandate scrutiny. Check statutory schedules and defeated amendments against the adopted crosswalk.|
 |02|05, 06–06b|Map central analytical units, career and pay rules, turnover, recruitment and oversight of appointments.|
 |03|07|Compare legal aid, prosecutors, case ageing, prison outcomes and probation with local evidence.|
-|04|06, 09|Audit follow-through, whistleblowing, access to information, remedies and ombuds institutions.|
+|04|06, 09, 18zzzn1g–18zzzn1l|Audit follow-through, whistleblowing, access to information, remedies and ombuds institutions.|
 |05|05a–05c, 06c–06k, 09b, 09q–09ra, 09zu–09zv, 17–17x, 19a|Verify April follow-through, the source of electricity support and the ultimate beneficiaries. Price recurring offsets from self-employment rules, analyse state ownership, tax expenditures and the municipal allocation formula.|
 |06|08–09b, 09w–09x, 09ye–09yh, 09z–09zj|Verify school coefficient by host town, regional registers, Prague, rural reach and delegated functions.|
 |07|07, 09z–09zj, 09zs, 12|Verify the live ID and address procedures, statutory consolidation, catalogue decisions, failed alerts and post-login accessibility. Seek evidence of completion and repeat visits.|
@@ -25,10 +25,10 @@ The paired review files 00c and 00e cover decisions 01, the government programme
 |17|03, 09o–09p, 09zt–09zzy|Check actual household incidence and January plant bills. Reconcile available firm capacity, emissions and local transition schedules. Investigate heat networks, buildings, carbon commitments, air quality and adaptation.|
 |18|18a–18zzza|Check Ostrava tickets, municipal returns, packaging clauses and study outcomes. Follow grants, renewals and price filings to settlement. Resolve VAT basis, utility and zone linkage, notice duration, treatment compliance and drought. Add farming, forestry, industrial and hazardous waste and biodiversity.|
 |19|18a–18i, 18w–18x|Emergency services and health continuity during floods. Verify current warning capability, emergency access, police accountability and household preparedness.|
-|20|Open|EU obligations, diplomacy, defence budgets, alliances, aid and economic resilience.|
+|20|18zzzn1–18zzzn1y|Reconcile the 2025 ratio, 2026 financial close and 2027 EU flexibility. Verify the current exceptions policy and settlement dates. Test Dutch scope and Singapore follow-up. Add diplomacy, EU negotiations, alliances, aid and economic resilience.|
 |21|18zzzm1–18zzzm1y|Track bills 201 and 231, State aid, funding, legal review of dismissals and regulator findings. Check local ownership, commercial media, civil society and public participation. Add culture, libraries, sport and religion.|
-|22|01, 02, 09zzy, 16v, 18w, 19–20 including 19c|Consolidate actions, remove overlaps, price the critical path and test scale-up against staff supply.|
+|22|01, 02, 09zzy, 16v, 18w, 18zzzn1j, 19–20 including 19c|Consolidate actions, remove overlaps, price the critical path and test scale-up against staff supply.|
 
 ## Sequence for subsequent iterations
 
-Test care constraints against household records. Integrate delivery costs and a funded plan through 2030. Keep the housing appraisal and optional review separate from the existing central preparation allowance. Continue the recorded work on farm policy and protection of soil, forests and species. Revisit municipal waste after the announced 2027 decisions. Revisit open civic institutions, police and defence, education, courts, public health, media and culture. Earlier material needs more three-country tests and an integrated fiscal and legislative review.
+Test care constraints against household records. Integrate delivery costs and a funded plan through 2030. Keep the housing appraisal and optional reviews of media funding and supplier advances separate from the existing central preparation allowance. Continue the recorded work on farm policy and protection of soil, forests and species. Revisit municipal waste after the announced 2027 decisions. Revisit open civic institutions, police and defence, education, courts, public health, media and culture. Earlier material needs more three-country tests and an integrated fiscal and legislative review.

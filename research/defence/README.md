@@ -1,6 +1,6 @@
 # Defence spending and parliamentary scrutiny
 
-First investigation for register 20, 30 December 2026. Working material for review. The case concerns public finance and audit. All figures below are from public accounts. The [input register](first-inputs.csv) gives the links and file hashes under the keys used here.
+First investigation for register 20, 30 December 2026. Working material for review. The case concerns public finance and audit. The analysis uses public accounts, legislation and audit reports. All pilot costs and sample contracts are illustrations. The [input register](first-inputs.csv) gives the links and file hashes under the keys used here.
 
 ## A decision for the first committee meeting
 
@@ -9,7 +9,7 @@ Ask Defence and Finance for two reconciliations before considering an increase i
 ## What was voted for 2027
 
 * **CZK 194,600,996,057 including EU contributions.** [All 48 voted chapter indicators](enacted.csv) in Act 295/2026, annex 4, cross-checked from the scans in PWFIN. Find the row *Výdaje na obranu státu* on each listed PDF page. There are eleven positive entries. Chapter 307 accounts for CZK 190,856,884,624, including the CZK 35,148,462 EU share shown on annex page 9. The total agrees with the proposal in print 324/0, report §4.12, table 25 (MECZEXP3, PDF p. 56, printed p. 55). This comparison tests the earmarked amounts only.
-* **CZK 194,565,847,595 excluding EU funds.** The April strategy forecast of CZK 9,537.4 billion implies a 2% planning floor of CZK 190.748 billion. The proposed national indicator was 2.04%, CZK 3,817,847,595 over the floor. The government sets this amount in the draft. Read Act 177/2023 §§1–3 as promulgated (DECZ1) with the report. Check subsequent amendments and consolidations before drawing a conclusion on compliance.
+* **CZK 194,565,847,595 excluding EU funds.** The April strategy forecast of CZK 9,537.4 billion implies a 2% planning floor of CZK 190.748 billion. The proposed national indicator was 2.04%, CZK 3,817,847,595 over the floor. The government sets this amount in the draft. Read Act 177/2023 §§1–3 as promulgated (DECZ1) with the report. The second investigation below checks the amendment to §1. Verify the full consolidated text and unrounded forecast before a formal opinion.
 * **CZK 180,036,608,492 in a second category.** [Table 26](related.csv), MECZEXP3 PDF p. 58, printed p. 57, includes a CZK 17 billion estimate for territorial governments based on the previous year's results. The estimate gives no spending authority. Some chapters occur in both tables. Different items can belong to one department. The published aggregates cannot establish transaction-level separation.
 * Adding the two domestic numbers gives CZK 374,602,456,087 or **3.93%**. The report opens with language suggesting a minimum for both categories. Its later explanation of the cap and the original Hague declaration (DENATO3, §§2–3) matter. The political commitment for 2035 is 5% overall, at least 3.5% for core requirements and up to 1.5% in the wider category. There are annual plans and a 2029 review.
 * At this forecast GDP, the 1.5% ceiling removes CZK 36,975,608,492 from the wider figure. Keeping the domestic indicator unchanged gives a mechanical **3.54%**. This assumes every remaining koruna qualifies and no other core expenses are added. Actual spending, eligibility, further items identified outside the indicator and the GDP measure can all change the result. No alliance score can be inferred.
@@ -37,7 +37,7 @@ The same country's spending can enter two years in two series. A state may advan
 
 Follow-up audit 23/30 (DENKUA §§4.37–4.41, pp. 18–19) records the ministry's claim that finance approved economic advantage, describes the comparison of bid prices and supplier review, and identifies important exceptions including government agreements. The auditors found no defects in provision and use of advances under the two contracts tested. Both had discounts. The remedy was formally implemented. Its coverage remained incomplete. It would be wrong to assume that the full 2025 balance passed through exceptions or that any of it was lost.
 
-Request a confidential roll-forward from the accounting officer for 2025 and, once closed, 2026. Show opening balance, additions, delivery credits, refunds, revaluations, write-offs and closing balance by category. Separate *within terms*, *rescheduled before due*, *past due* and *date not established*. Reconcile to annex 29. Report only aggregates cleared for publication. Test value under exceptions, the share with contemporaneous reasons and an independent reviewer, and delay caused by extra approval. A discount has to be weighed against funding cost, protection if delivery fails, and any evidenced benefit from an earlier delivery. A supplier's refusal to quote a comparable price should remain visible.
+Request a confidential roll-forward from the accounting officer for 2025 and, once closed, 2026. Show opening balance, additions, delivery credits, refunds, revaluations, write-offs and closing balance by category. Separate *within original terms*, *within a valid extension*, *past due* and *date not established*. Flag late amendments as a subset and keep any disputed date in the last category. Reconcile to annex 29. Report only aggregates cleared for publication. Test value under exceptions, the share with contemporaneous reasons and an independent reviewer, and delay caused by extra approval. A discount has to be weighed against funding cost, protection if delivery fails, and any evidenced benefit from an earlier delivery. A supplier's refusal to quote a comparable price should remain visible.
 
 ## Two useful comparisons and two warnings
 
@@ -55,7 +55,7 @@ python3 tools/collect.py /tmp/defence-inputs.txt
 python3 tools/defence_first.py
 ```
 
-Before publication check the latest internal policy and government follow-up on 23/30, the authority and confidentiality rules for committees, a representative review sample, civilian alternatives to the same funding, current Czech and EU fiscal clauses, and the peer institutions' responses. Test cost and approval time against a lighter option. A signed form alone is weak evidence of a better bargain.
+The first pass left open the internal policy and government follow-up on 23/30, committee powers and confidentiality, sampling, civilian alternatives to the same funding, fiscal clauses and peer responses. The next pass tests what the published record can resolve. A signed form alone is weak evidence of a better bargain.
 
 ## Second investigation · tests of the first recommendation
 
@@ -77,6 +77,16 @@ The ministry narrative gives EUR 6.1 billion to EUR 12.0 billion for advances to
 
 Consider a no-advance price P, a total advance-contract price Q including the deposit A, up-front incremental cost F, annual effective rate r and a single common settlement at month m. Both quotes include the same taxes, quantity, dates, currency and enforceable terms. The factor g is (1 + r) raised to m/12. At settlement the advance contract costs Q − A + (A + F)g. Subtract that from P. Positive values favour the advance on financing and quoted price alone. The code rounds at output. Use consistent discounted cash flows for staged payments. No market rate, loss rate, avoided delay or benefit for a specific supplier is imputed.
 
-The separate public reports at DEFCZ25 p. 184 and DEMNO p. 23 motivate the 4.9% illustration. This is the November forecast of the average ten-year bond yield, treated here as an annual effective rate for illustration. Other rates test sensitivity. The cost of the staff review is outside the transaction model. The nine staffing cases are mutually exclusive estimates of opportunity cost. They do not add statutory checks to discretionary hours.
+The separate public reports at DEFCZ25 p. 184 and DEMNO p. 23 motivate the 4.9% illustration. This is the November forecast of the average ten-year bond yield, treated here as an annual effective rate for illustration. Other rates test sensitivity. The cost of the staff review is outside the transaction model. The nine staffing cases are mutually exclusive estimates of opportunity cost. For 24 decisions allow 40 hours to reconcile the register, four per decision and 24 to close. Compare a 40-hour reconciliation alone or 60 decisions at five hours each with 60 hours for setup and 40 to close. The range of CZK 750 to 1,250 per hour values existing time. Check actual availability and any incremental pay. No mandatory check is counted as optional work.
+
+The worksheet uses koruna for offers and millions of koruna for its separate accounting example. Subtract settlements and refunds exactly once, then add other signed movements. Unknown dates remain inside the balance. Cross-check the result against the four mutually exclusive groups at the reporting date. The amount of any past delay survives as a separate flag even after a valid later extension. No supplier data are required.
+
+### Three limits on interpretation
+
+The 24 files combine targeted cases and random draws from the remaining population. The sample can expose a repeated omission. A prevalence estimate would require a separate design. The operative ministry instruction, coverage of exceptions, and the reconciliation of the ministry's 2.02% for 2025 remain open.
+
+The EU allowance in DEE26 is constrained by actual spending since 2021 and use through 2026, still subject to the Commission's spring 2027 assessment. The Czech statutory ceiling and the alliance's wider-category limit have different bases. A payment today can enter a delivery series later. No sum of the allowances can finance a new measure.
+
+The Singapore audit concerns selected supporting documents. The follow-up described in DESGR matters for remediation. A police referral, the face value of payments and any eventual loss are three different observations. Seek verified outcomes before transferring an additional check to every file.
 
 To reproduce the second pass, repeat the commands above with replication.csv and tools/defence.py in place of first-inputs.csv and tools/defence_first.py. The expanded register covers numeric extraction. The handbook source register separately includes the authorities and reports used for interpretation. The pilot has no observed cost, saving or effect on timeliness.

@@ -6,7 +6,7 @@ from decimal import Decimal as D, ROUND_HALF_UP
 from collections import defaultdict
 escape=html.escape
 date='30 December 2026'
-version='0.17.0'
+version='0.18.0'
 def rows(name):
     with open('evidence/'+name+'.csv') as f:return list(csv.DictReader(f))
 def f(value,places=2):
@@ -147,10 +147,11 @@ shutil.copy('research/care/README.md',out/'research/care-notes.md')
 shutil.copy('research/schools/README.md',out/'research/school-notes.md')
 shutil.copy('research/homes/README.md',out/'research/supply-notes.md')
 shutil.copy('research/media/README.md',out/'research/media-notes.md')
+shutil.copytree('research/defence',out/'research/defence',dirs_exist_ok=True)
 pages=[]
 def page(key,category,label,title,contents,cls=''):
     num=len(pages)+1
-    lang='cs' if key.startswith('00c') or key in ['02','05c','09m','09nx','09ny','09ra','09wa','09yg','09yn','09zj','09zr','09zza','09zzq','09zzr','13x','14x','14y','16x','16y','17x','18x','18y','18z','18zx','18zy','18zz','18zzx','18zzy','18zzz','18zzza','18zzzm1x','18zzzm1y'] else 'en'
+    lang='cs' if key.startswith('00c') or key in ['02','05c','09m','09nx','09ny','09ra','09wa','09yg','09yn','09zj','09zr','09zza','09zzq','09zzr','13x','14x','14y','16x','16y','17x','18x','18y','18z','18zx','18zy','18zz','18zzx','18zzy','18zzz','18zzza','18zzzm1x','18zzzm1y','18zzzn1x','18zzzn1y'] else 'en'
     back=index_by_key.get(key,index_by_key['data'])
     alternate=''
     if key.startswith('00'):
@@ -158,6 +159,11 @@ def page(key,category,label,title,contents,cls=''):
         name='English' if lang=='cs' else 'Česky'
         alternate=f'<a href="#s{pair}">{name} · {locations[pair]} →</a>'
     tool=''
+    if key in ('00c10s1','00e10s1','00c10s1d','00e10s1d','18zzzn1i','18zzzn1x','00c10s1c','00e10s1c','18zzzn1y'):
+        ledger=key.endswith(('c','y'))
+        anchor='#ucty' if ledger else ''
+        action=('Vyzkoušet kontrolu zůstatku' if ledger else 'Spočítat cenu zálohy') if lang=='cs' else ('Check the closing balance in Czech' if ledger else 'Compare two offers in Czech')
+        tool=f'<a class="tool" href="defence.html{anchor}">{action} →</a>'
     if key.startswith(('00c10m1','00e10m1','18zzzm1')) and key.endswith(('1','a','c','d','e','x')) and key not in ('00c10m1e','00e10m1e'):
         scenario=key.endswith('a')
         price=key=='18zzzm1e' or key.startswith('00') and key.endswith('d')
@@ -331,6 +337,8 @@ care_page=Path('tools/care.html').read_text()
 (out/'care.html').write_text(care_page)
 media_page=Path('tools/media.html').read_text()
 (out/'media.html').write_text(media_page)
+defence_page=Path('tools/defence.html').read_text()
+(out/'defence.html').write_text(defence_page)
 housing_page=Path('tools/housing.html').read_text()
 (out/'housing.html').write_text(housing_page)
 from school_browser import render as render_schools
@@ -493,13 +501,15 @@ with sync_playwright() as pw:
     test_care(browser.new_page(),care_page,rows)
     from media_browser import verify as test_media
     test_media(browser.new_page(),media_page,rows)
+    from defence_browser import verify as test_defence
+    test_defence(browser.new_page(),defence_page,rows)
     from housing_browser import verify as test_housing
     test_housing(browser.new_page(),housing_page,rows)
     from school_browser import verify as test_schools
     test_schools(browser.new_page(),schools_page,rows)
     browser.close()
 from zipfile import ZipFile, ZIP_DEFLATED
-for name,files in [('site/data.zip',list(out.glob('evidence/*'))+list(out.glob('research/*.md'))),('output/github-pages.zip',list(out.rglob('*')))]:
+for name,files in [('site/data.zip',list(out.glob('evidence/*'))+list(out.glob('research/*.md'))+list(out.glob('research/defence/*'))),('output/github-pages.zip',list(out.rglob('*')))]:
     with ZipFile(name,'w',compression=ZIP_DEFLATED) as z:
         for file in files:
             if file.is_file():z.write(file,file.relative_to(out))
