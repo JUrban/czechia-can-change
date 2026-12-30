@@ -26,4 +26,9 @@ def tables(rows, f, table):
         for r in rows('project-cash') if r['case'] in ('Reference','Low rate','Both shocks','Lower rent','Energy case')])
     data['warmth']=table(['People in 2025','CZ cold','NL cold','CZ arrears','NL arrears'],[
         [label]+pair('EUHH',i)+pair('EUHA',i) for label,i in (('Everyone','TOTAL'),('Lower income','B_60'))])
+    pilot=rows('municipal-pilot')
+    hours=[float(r['units'])*float(r['staff_hours_per_unit']) for r in pilot]
+    data['townpilot']=table(['Work','Cases','Hours','CZK / hour','Total CZK'],
+        [[r['item'],r['units'],f(h,0),f(r['czk_per_hour'],0),f(r['amount'],0)] for h,r in zip(hours,pilot)]+
+        [['All lines','',f(sum(hours),0),'',f(sum(int(r['amount']) for r in pilot),0)]])
     return data

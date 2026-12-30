@@ -1,4 +1,4 @@
-# Editorial status after the public money review, edition 0.2.0
+# Editorial status after the housing review, edition 0.3.0
 
 This is a work record. It distinguishes evidence already in the handbook from work still owed. No workstream has passed final legal, cost and editorial review.
 
@@ -18,15 +18,15 @@ This is a work record. It distinguishes evidence already in the handbook from wo
 |12|16|Study public university autonomy, governance, doctoral training, research outputs and applied routes.|
 |13|17, 18|Quantify distribution, childcare interaction, benefits, migration, inclusion and marginal tax rates.|
 |14|03 baseline only|Entry barriers, scale-up, market competition and productivity, trade and investment.|
-|15|Open|Separate mortgage constraints, development, permitting, affordability, social rent and homelessness.|
+|15|09c–09n, 19b|Check operative transition clauses for individual building cases, waiting lists, rents by location, local cash flows and the implementation of new support rules. Verify status before any application.|
 |16|Older data in panel only|Update road safety. Assess asset maintenance, rail, transit, freight and broadband.|
-|17|03 baseline only|Power, heating and buildings, energy affordability, carbon commitments and geographic exposure.|
+|17|03, 09o–09p|Quantify tariff incidence, industrial transition, grid and generation, carbon commitments and geographic exposure. Review air quality and adaptation.|
 |18|Open|Flood protection, drinking water quality, farming, forestry, waste and biodiversity.|
 |19|Open|Police, rescue, emergency continuity, accountability and household readiness.|
 |20|Open|EU obligations, diplomacy, defence budgets, alliances, aid and economic resilience.|
 |21|Open|Media independence, civil society and public participation. Then culture, libraries, sport and religion.|
-|22|01, 02, 19–20|Consolidate actions, remove overlaps, price the critical path and test scale-up against staff supply.|
+|22|01, 02, 19–20 including 19b|Consolidate actions, remove overlaps, price the critical path and test scale-up against staff supply.|
 
 ## Sequence for subsequent iterations
 
-Start the next pass with housing, energy and infrastructure. Trace the fare compensation decision into contracts and connect housing costs to the retirement scenarios. Follow with the safeguards and wider public sphere, then deepen education, care, research and public safety. Keep a separate account of enacted reforms versus proposals. Before publication revisit every numbered source, legal date and headline calculation and run a Czech-language terminology and accessibility check. Keep a dated, versioned record of rejected recommendations.
+Start the next pass with transport and communications. Trace the fare compensation decision into contracts, check maintenance and service reliability and quantify the trade-offs in regional access. Then investigate power supply and industrial transition. Follow with the safeguards and wider public sphere, then deepen education, care, research and public safety. Keep a separate account of enacted reforms versus proposals. Before publication revisit every numbered source, legal date and headline calculation and run a Czech-language terminology and accessibility check. Keep a dated, versioned record of rejected recommendations.

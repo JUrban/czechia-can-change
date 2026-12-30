@@ -131,8 +131,8 @@ CZURC|MMR · New construction administration timetable|Implementation steps from
 SGCORE|Singapore · CORENET X, 3-Gateway Process|Scope and sequence of design, construction and completion checks.
 SGCORE26|Singapore BCA and URA · CORENET X circular, 23 July 2026|p. 1. New projects, threshold and requirement from 1 October. Smaller projects treated separately.
 NLREGH|Dutch housing ministry · Regionale versnellingstafels|Participants and remit. Staffing, financing and grid congestion examples.
-CZVAC|MMR · Neobydlené byty v České republice (2023)|PDF p. 4. 2021 census total, family houses and municipal blocks. See also table 1.
-CZTERM|MMR · Nájemní vztahy, tenant survey (2024)|PDF pp. 3–4. June 2023 responses, contract length and repeated fixed terms.
+CZVAC|MMR · Struktura neobydlených bytů v Česku (2023)|PDF p. 4. 2021 census total, family houses and municipal blocks. See also table 1.
+CZTERM|MMR · Délka nájemních smluv a vnímaná kvalita bydlení (2024)|PDF pp. 3–4. June 2023 responses, contract length and repeated fixed terms.
 NLHA|Dutch housing ministry · Wet betaalbare huur|WWS limit, middle rents and municipal intervention. Stated expected savings are projections.
 NLTRIB|Huurcommissie · Information for tenants|Disputes over rent and maintenance, subject to tenancy type and scope.
 CZHOME|SocioFactor · Sčítání osob z vybraných kategorií klasifikace ETHOS|PDF pp. 5–8. Sources, reference periods, rounded estimates and regional rates. See table on p. 7.
@@ -148,3 +148,12 @@ CZOP1|SFPI · Dostupné nájemní bydlení 2.0, OPST call 1 (18 December 2026)|p
 CZOPST|SFPI · OPST, application page|Programme area and prohibition on combining OPST with IROP on a single project.
 CZSFNEWS|SFPI · Programme announcement|Workshop on 11 January 2027, in person and online. Check registration and current terms.
 CZOPMAN|SFPI · OPST applicant manual, first call|§§2.5–2.8, pp. 12–14 and 22–26. Funding, aid model, rent limits and tenant rules. §3.6 on drawdown.
+EUHH|Eurostat · Inability to keep home adequately warm|ilc_mdes01, total household type, all incomes and B_60, CZ and NL, 2025.
+EUHA|Eurostat · Arrears on utility bills|ilc_mdes07, same filters. Survey prevalence, not the value of debt.
+CZINSUL|ČSÚ · Zateplené jsou dvě třetiny domů v Česku, 11 August 2026|SILC 2025. Reasons for foregoing a needed energy renovation. Conditional question.
+CZLIGHT|Nová zelená úsporám · NZÚ Light|Zateplení. Who can apply, amounts, electronic filing and free help. Consult binding rules.
+CZNZUL|Nová zelená úsporám · Bezúročný úvěr na renovace|Applicant types, approved projects and financial institution credit assessment.
+NLEP|RVO · ISDE, verduurzaming van uw woning|2026 budget exhaustion notice and reapplication instructions for 2027. Time-sensitive.
+SGCFQ|Singapore · Climate Friendly Households Programme FAQ|Eligibility, registered address, shared vouchers and deadline. S$300 and S$100 tranches.
+NLHT|Dutch housing ministry · Wet gemeentelijke instrumenten warmtetransitie|21 December 2026. Scheduled commencement and required heat plans for 2027.
+SGHEAT|Singapore MND · HDB Green Towns Programme|Energy consumption, cooling, transport and town councils. Policy aims only.

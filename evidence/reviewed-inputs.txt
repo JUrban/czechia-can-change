@@ -148,6 +148,15 @@ CZOP1 https://sfpi.cz/stahnout/1548
 CZOPST https://sfpi.cz/programy/dostupne-najemni-bydleni-2-0/vyzvy/1
 CZSFNEWS https://sfpi.cz/aktuality/vyhlasili-jsme-prvni-vyzvu-programu-dostupne-najemni-bydleni-2-0
 CZOPMAN https://sfpi.cz/programy/dostupne-najemni-bydleni-2-0/vyzvy/1/dokument/prirucka-pro-zadatele
+EUHH https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/ilc_mdes01?lang=en&geo=CZ&geo=NL&sinceTimePeriod=2014
+EUHA https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/ilc_mdes07?lang=en&geo=CZ&geo=NL&sinceTimePeriod=2014
+CZINSUL https://statistikaamy.csu.gov.cz/zateplene-jsou-dve-tretiny-domu-v-cesku
+CZLIGHT https://novazelenausporam.cz/nzu-light-zranitelne-domacnosti/
+CZNZUL https://novazelenausporam.cz/bezurocny-uver/
+NLEP https://www.rvo.nl/subsidies-financiering/isde/woningeigenaren
+SGCFQ https://www.climate-friendly-households.gov.sg/frequently-asked-questions/
+NLHT https://www.volkshuisvestingnederland.nl/actueel/nieuws/2026/12/21/wet-gemeentelijke-instrumenten-warmtetransitie-vanaf-1-januari-2027-van-kracht
+SGHEAT https://www.mnd.gov.sg/our-work/greening-our-home/hdb-green-towns-programme
 CZCOVERD https://datanzis.uzis.gov.cz/data/PPS-02-KRK/PPS-02-08/Otevrena-data-PPS-02-08-kolorektum-screening-pokryti-populace-trilete.csv
 CZFOLLOWD https://datanzis.uzis.gov.cz/data/PPS-02-KRK/PPS-02-05/Otevrena-data-PPS-02-05-kolorektum-toks-kolonoskopie.csv.gz
 CZWAITD https://datanzis.uzis.gov.cz/data/PPS-02-KRK/PPS-02-07/Otevrena-data-PPS-02-07-kolorektum-cekaci-doba.csv
@@ -167,5 +176,3 @@ WSP_DYN_LE00_IN https://api.worldbank.org/v2/country/CZE;NLD;SGP/indicator/SP.DY
 WSP_DYN_TFRT_IN https://api.worldbank.org/v2/country/CZE;NLD;SGP/indicator/SP.DYN.TFRT.IN?format=json&per_page=300
 WSP_POP_65UP_TO_ZS https://api.worldbank.org/v2/country/CZE;NLD;SGP/indicator/SP.POP.65UP.TO.ZS?format=json&per_page=300
 WSP_POP_TOTL https://api.worldbank.org/v2/country/CZE;NLD;SGP/indicator/SP.POP.TOTL?format=json&per_page=300
-EUHH https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/ilc_mdes01?lang=en&geo=CZ&geo=NL&sinceTimePeriod=2014
-EUHA https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/ilc_mdes07?lang=en&geo=CZ&geo=NL&sinceTimePeriod=2014

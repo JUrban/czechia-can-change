@@ -9,6 +9,8 @@ def read(name):
 def sha(file):return hashlib.sha256(Path(file).read_bytes()).hexdigest()
 from check_finance import validate
 validate(read,'--raw' in sys.argv)
+from check_homes import validate as validate_homes
+validate_homes(read,'--raw' in sys.argv)
 wdi=defaultdict(dict)
 for r in read('wdi'):
     k=r['country'],r['year']
@@ -77,6 +79,12 @@ assert len(ids)==len(set(ids))
 for link in tree.xpath('//a/@href'):
     if link.startswith('#'):assert link[1:] in ids, link
     elif not link.startswith('https://'): assert (site/link).is_file()
+calculator=html.parse(str(site/'cash-model.html'))
+for link in calculator.xpath('//a/@href'):
+    if link.startswith('https://'):continue
+    dest,_,anchor=link.partition('#')
+    if dest:assert (site/dest).is_file()
+    if anchor:assert anchor in (ids if dest else calculator.xpath('//@id'))
 articles=tree.xpath('//article')
 for a in tree.xpath('//div[@class="toc"]/a'):
     assert articles[int(a.xpath('./b')[0].text)-1].get('id')==a.get('href')[1:]
