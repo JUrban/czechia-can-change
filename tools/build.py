@@ -6,7 +6,7 @@ from decimal import Decimal as D, ROUND_HALF_UP
 from collections import defaultdict
 escape=html.escape
 date='30 December 2026'
-version='0.2.0'
+version='0.3.0'
 def rows(name):
     with open('evidence/'+name+'.csv') as f:return list(csv.DictReader(f))
 def f(value,places=2):
@@ -59,6 +59,8 @@ totals=[int(r['units'])*int(r['czk_per_unit']) for r in costs]
 extras['budget']=table(['Work item','Assumed units','CZK per unit','CZK'],[[r['purpose'],f(r['units'],0)+' '+r['unit']+'s',f(r['czk_per_unit'],0),f(t,0)] for r,t in zip(costs,totals)]+[['Total, limited scope','','',f(sum(totals),0)]],'budget')
 from finance_tables import tables
 extras.update(tables(rows,f,table))
+from home_tables import tables as housing_tables
+extras.update(housing_tables(rows,f,table))
 sources=rows('sources')
 references={r['id']:str(i) for i,r in enumerate(sources,1)}
 references['WDI']='W'
@@ -88,6 +90,7 @@ for name in ['evidence','research']:
         shutil.copy(file,out/name/file.name)
 shutil.copy('evidence/README.md',out/'evidence/README.md')
 shutil.copy('research/finance/README.md',out/'research/finance-notes.md')
+shutil.copy('research/places/README.md',out/'research/housing-notes.md')
 pages=[]
 def page(key,category,label,title,contents,cls=''):
     num=len(pages)+1

@@ -99,3 +99,23 @@ CZCNB|Czech National Bank · About the CNB|Price stability mandate, independence
 NLMON|De Nederlandsche Bank · ECB monetary policy|Governing Council rate decisions and the DNB president’s seat.
 NLSUP|De Nederlandsche Bank · Financial supervision|Euro area supervision of banks, ECB and domestic responsibilities.
 SGHOLD|Singapore Finance Ministry · Reserve managers|MAS liquidity requirements and mandates of GIC and Temasek.
+EULIV|Eurostat · Housing in Europe, 2025 edition|Housing cost overburden definition only. Updated numbers come from the separate tables.
+EUHTR|Eurostat · Overburden by age and poverty status|ilc_lvho07a. Sex total, ages TOTAL, Y_LT18 and Y_GE65, income TOTAL and B_60, CZ and NL.
+EUHCR|Eurostat · Overcrowding, total population|ilc_lvho05a. EU-SILC room adequacy measure by income and age. Percentages of people.
+EUSH|Eurostat · Housing costs as a share of income|ilc_mded01. All households and income groups, CZ and NL. Different measure from prevalence of overburden.
+EUHP|Eurostat · Annual house price index|prc_hpi_a, total purchases. I15_A_AVG, annual average, 2015 = 100. Nominal.
+EUHT|Eurostat · Overburden by tenure|ilc_lvho07c. Four disjoint categories plus total. NL series break flag in 2016.
+EUHTEN|Eurostat · Tenure by income and household type|ilc_lvho02. Share of people, total household types and income. See tenure-mix.csv for weighting.
+SGRESHH|SingStat · Resident households|Source surveys, concepts and General Household Survey 2025. Resident scope matters.
+SGSTO|SingStat · Resident households by tenure|M810401. Resident households, owner-occupied total and proportions by dwelling type. 2025.
+SGHDBT|SingStat · Resident households by dwelling type|M810351. Total and total HDB dwellings, calendar year 2025. Counts are estimates.
+SGMH|Singapore MND · Public housing|First-timer ballot chances, pricing and Enhanced CPF Housing Grant for eligible families.
+SGNFC|Singapore MND · New flat classification|Comparison of Standard, Plus and Prime flats. Minimum occupation, rental rules and recovery.
+NLBS|Dutch housing ministry · Berekening woningbouwopgave|2026 statistical shortage. Assumptions about seekers and available homes, including shared housing.
+NLHC|Dutch housing ministry · Regie volkshuisvesting|Wet versterking regie volkshuisvesting. Commencement and distribution of responsibility.
+NLFQ|Dutch housing ministry · Regie, questions and answers|Volkshuisvestingsprogramma deadlines at national, provincial and municipal levels.
+CZMORX|CNB · Characteristics of mortgage loans|EN sheet, rows 3, 7, 16, 19–20, 23, 27, 31 and 35. New lending and mean indicators, including DSTI.
+CZMORT|CNB · Requirements for LTV, DSTI and DTI limits|Binding LTV ceiling, prudent levels and separate investment recommendation.
+CZMORI|CNB · Implementation of mortgage recommendation|25 March 2026. Scope from April, including third and subsequent property and purpose tests.
+SGCAP|MoneySense · Home loans|Mortgage servicing ratio and total debt servicing ratio. Check type of purchase and exceptions.
+NLMO27|Dutch government · Leennormen 2027, 2 November 2026|CPB, AFM and DNB advice about credit, house prices and access. Changes for 2027.

@@ -1,0 +1,12 @@
+CZLAWPDF https://novystavebnizakon.gov.cz/legislativa/uplne-zneni-zakona/
+CZLAWSB https://novystavebnizakon.gov.cz/novinky/tiskove-zpravy-a-aktuality/novela-stavebniho-zakona-vysla-ve-sbirce-zakonu-a-vlada-jmenovala-predsedu-noveho-uradu-rozvoje-uzemi/
+NLHQD https://housingfirstnederland.nl/kennisbank/kwaliteitskader-housing-first/
+NLHQSC https://housingfirstnederland.nl/kwaliteitsscan-housing-first/
+SGCFQ https://www.climate-friendly-households.gov.sg/frequently-asked-questions/
+CZOPAIR https://mmr.gov.cz/cs/ministerstvo/bytova-politika/najemni-vztahy
+EUGL https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Glossary:Overcrowding_rate
+CZLEG https://www.psp.cz/sqw/sbirka.sqw?cz=215&r=2026
+CZPBS https://www.psp.cz/sqw/sbirka.sqw?cz=175&r=2025
+CZPPP https://www.psp.cz/sqw/sbirka.sqw?r=2026
+CZMIT https://mmr.gov.cz/cs/ministerstvo/bytova-politika/data-anylyzy-indikatory
+NLSTP https://www.rijksoverheid.nl/onderwerpen/huurwoning-zoeken/vraag-en-antwoord/hoe-kan-ik-nagaan-of-de-huurprijs-van-mijn-woning-klopt
