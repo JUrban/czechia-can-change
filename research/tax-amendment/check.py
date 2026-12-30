@@ -104,3 +104,20 @@ if "--raw" in sys.argv:
                  ("KPNL20", "€ 245 000 – 15% € 245 000 – € 36 750 25%")):
         assert s in norm(k), k
 print("Dutch cabinet table and three prospective 2021 tax schedules checked.")
+# Amounts in Singapore dollars. The illustrative tax figures concern a
+# standard-rated supply and an election. IRAS example 19 is outside scope.
+assert 1000 * 9 == 9000
+assert 200 * 8 + 800 * 9 == 8800
+assert 4000 / (40000 * 0.02) == 5
+assert round(4000 / (44000 * 0.02), 2) == 4.55
+if "--raw" in sys.argv:
+    assert "8% for the period from 1 January 2023 to 31 December 2023" in norm("KPSG35A")
+    assert "9% from and including 1 January 2024" in norm("KPSG35A")
+    guide = norm("KPSGG24")
+    first = guide.split("Example 4: Basic Tax Point straddles rate change")[1].split("3.3 Payments")[0]
+    assert all(v in first for v in ("$200", "$800", "8%", "9%", "elect"))
+    assert "no GST is chargeable" in guide.split("Example 19:")[1].split("Example 20:")[0]
+    assert "3,000 appeals" in norm("KPG290") and "2024 GSTV" in norm("KPG290")
+    assert "0.70" in norm("KPSGFEES") and "1 July to 31 Dec 2024" in norm("KPSGTRA")
+    assert all(v in norm("KPG787") for v in ("$7.5 million", "$5 million", "45%", "250 fees"))
+print("Singapore tax and household illustrations checked.")
