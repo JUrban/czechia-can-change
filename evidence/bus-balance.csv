@@ -1,0 +1,4 @@
+case,remuneration,ids_traveller,ids_claim,other_traveller,other_claim,commissions_in,commissions_out_and_costs,penalties,monthly_balance
+Initial,150000,40000,40000,0,0,1200,800,1600,68000
+Discount rises,150000,20000,60000,0,0,1200,800,1600,68000
+Other tariff,150000,20000,60000,12000,8000,1200,800,1600,48000

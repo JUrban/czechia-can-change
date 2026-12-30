@@ -28,3 +28,19 @@ All 2,257 extracted service patterns have vehicle flag 1. Both parentless hospit
 
 - The separate ČSAD Plzeň agreement S-103-410/2025, available as an original PDF, covers fare categories differently on contracted and commercial services. Articles IV to VI cover eligibility, deduction of amounts already compensated, the lower commercial fare base, refunds, tax, invoice support, corrections and due dates. Obtain the actual methodological guidance and contract version for every operator. An example in one record does not extend to an unrelated service.
 - The České dráhy half-year accounts, physical PDF p. 26, show CZK 246 million for 50% fare compensation at 30 June 2026, versus 98 million at 31 December 2025, under receivables. These are balance sheet snapshots and cannot validate the budget uplift. The 2025 accounts repeat the opening figure.
+
+## Rail flow reconciliation
+
+CZYB25 physical PDF pages 108, 111 and every third page to 147. Each region reports departures to the other 13 and arrivals from them. For all 1,092 directed cells over six years, the origin's departure figure equals the receiving region's arrival entry. Do not count both. Compare the sum of regional within-rail totals plus published regional outward totals with national domestic rail traffic in table 5.1.2. The residual, national less reconstructed, is −740.6 thousand in 2022 and +1,365.1 thousand in 2025. All other years are within 0.2 thousand. Rechecked the 2020–24 outward totals and within-region values in the 2024 edition. The older edition repeats the 2022 discrepancy. The national and regional definitions, data revisions and allocations of integrated tickets need investigation before use for compensation. No allocation of the residual is assumed.
+
+The 2025 quarters of the national rail survey sum to 192,308.525 thousand including international passengers. The annual table shows 192,308.5. The 2025 all-mode maintenance cells sum to 67,960.3 million, 0.2 million above the published total, consistent with possible rounding. Use the reported aggregate. The SFDI table covers a funding source, with separate categories. Do not add its values to total investment.
+
+The road freight workbook applies to vehicles registered in Czechia, including operations abroad. The rail source also includes international flows but uses its own coverage. Compare performance within each source across the same three quarters. The 2026 bus table places zeros in the empty fourth quarter. Suppress that entire quarter.
+
+## What counts as reliable?
+
+The 2025 Prague PID report separates total and carrier-attributable performance. The source standard is a scanned PDF. Checked physical pages 13, 41 and 42 visually. Measure V11 uses a 0 to +359 second tolerance. The 97% criterion covers carrier responsibility. The Dutch concession uses a passenger measure and an explicit connection metric. The Singapore MRT series separates mileage between delays, long events and train service delivery. Cross-country comparisons use those distinctions. No synthetic reliability ranking.
+
+## Timetable cross-check
+
+The separate line 650 PDF dated 4 January agrees with the 09:01 to 09:44 and 12:17 to 13:00 Zlonice example. The example is a test of service design only. The clinic duration, walk, advance buffer and appointment times are assumptions. No actual clinic or individual patient is identified. Check the actual route, access and provider times before using it.

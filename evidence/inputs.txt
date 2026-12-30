@@ -42,3 +42,12 @@ CZTDONE https://csu.gov.cz/docs/107508/55662731-02ca-a8f4-43bc-0b517c5bd00c/bvzc
 CZMORX https://www.cnb.cz/export/sites/cnb/cs/financni-stabilita/.galleries/makroobezretnostni_politika/charakteristiky_uveru.xlsx
 SGSTO https://tablebuilder.singstat.gov.sg/api/table/tabledata/M810401
 SGHDBT https://tablebuilder.singstat.gov.sg/api/table/tabledata/M810351
+CZYB25 https://www.sydos.cz/cs/rocenka_pdf/Rocenka_dopravy_2025.pdf
+CZYB24 https://www.sydos.cz/cs/rocenka_pdf/Rocenka_dopravy_2024.pdf
+CZMOVE25 https://www.sydos.cz/cs/prehledy/cz_01_dop112_25.xlsx
+CZMOVE26 https://www.sydos.cz/cs/prehledy/cz_01_dop112_26.xlsx
+CZB25Q https://www.sydos.cz/cs/prehledy/cz_02_dop304_25.xlsx
+CZB26Q https://www.sydos.cz/cs/prehledy/cz_02_dop304_26.xlsx
+CZF25Q https://www.sydos.cz/cs/prehledy/cz_03_dop299_25.xlsx
+CZF26Q https://www.sydos.cz/cs/prehledy/cz_03_dop299_26.xlsx
+CZGTFS https://data.pid.cz/PID_GTFS.zip

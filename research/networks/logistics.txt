@@ -1,0 +1,12 @@
+NLFRA https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/goederenvervoer
+SGTUAS https://www.mot.gov.sg/news-resources/newsroom/opening-speech-by-minister-for-transport-and--second-minister-for-finance-mr-jeffrey-siow--at-tuas-port-phase-2-groundbreaking-ceremony-20-novemb-2026/
+SGPORT https://www.mot.gov.sg/news-resources/newsroom/written-reply-to-parliamentary-question-on-trend-of-increased-container-volume--off-schedule-vessel-arrivals-and-tuas-port-s-measures-to-better-manage-congestion/
+NLNSPDF https://www.nsannualreport.nl/FbContent.ashx/pub_1012/downloads/v260101200000/NS-Annual-Report-2025.pdf
+NLMOB https://www.prorail.nl/over-ons/jaarverslag
+NLNSP https://www.ns.nl/over-ns/activiteiten/prestaties
+NLLOG https://www.portofrotterdam.com/en/logistics/connections/intermodal-transportation/rail
+SGLOG https://www.mpa.gov.sg/maritime-singapore/port-of-the-future
+NLCEP https://www.ns.nl/en/about-ns/activities/performance
+CZLOG https://www.cdcargo.cz/
+CZTER https://www.cdis.cz/
+CZSYF https://www.sydos.cz/cs/prehledy.htm

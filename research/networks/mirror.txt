@@ -1,0 +1,11 @@
+CZMOVE25 https://www.sydos.cz/cs/prehledy/cz_01_dop112_25.xlsx
+CZMOVE26 https://www.sydos.cz/cs/prehledy/cz_01_dop112_26.xlsx
+CZB25Q https://www.sydos.cz/cs/prehledy/cz_02_dop304_25.xlsx
+CZB26Q https://www.sydos.cz/cs/prehledy/cz_02_dop304_26.xlsx
+CZF25Q https://www.sydos.cz/cs/prehledy/cz_03_dop299_25.xlsx
+CZF26Q https://www.sydos.cz/cs/prehledy/cz_03_dop299_26.xlsx
+CZJAN https://pid.cz/zastavkove-jizdni-rady/?cid=650&from=1799017200&type=busreg
+CZYB24 https://www.sydos.cz/cs/rocenka_pdf/Rocenka_dopravy_2024.pdf
+CZYB23 https://www.sydos.cz/cs/rocenka_pdf/Rocenka_dopravy_2023.pdf
+CZROADK https://www.nemocnicekladno.cz/pro-pacienty/parkovani-v-nemocnici
+CZTIM https://jrportal.dpp.cz/jrportal3/Down.aspx?f=/DataFTP%5CJRPortalData/650/20270104/650_linka.pdf&m=0
