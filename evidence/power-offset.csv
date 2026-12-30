@@ -1,0 +1,5 @@
+route,before_czk,after_czk,fall_czk,before_recognised,after_recognised,housing_fall,retained_czk
+actual,2500,2100,400,2500,2100,400,0
+actual,3000,2600,400,2760.0,2600,160.0,240.0
+actual,3400,3000,400,2760.0,2760.0,0.0,400.0
+flat,2500,2100,400,2300,2300,0,400

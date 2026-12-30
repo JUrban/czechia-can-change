@@ -1,0 +1,16 @@
+measure,unit,2025_H1,2026_H1,table_or_section
+received,count,33336,20804,2.4
+requested,MW,58802,33033,2.4
+refused,count,11736,8807,3
+accepted,count,21600,11997,3
+alternative,count,2354,1853,2.4
+refused,MW,47320,36208,5
+reported_accepted,MW,11482,-3175,5
+system,count,3278,2239,2.4
+conditions,count,5638,5445,2.4
+other,count,2820,1123,2.4
+system,MW,30657,28416,6
+conditions,MW,5871,5083,6
+other,MW,10792,2709,6
+realised,count,13862,9401,2.4
+realised,MW,570,362,2.4

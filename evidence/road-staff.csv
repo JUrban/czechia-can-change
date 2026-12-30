@@ -1,0 +1,8 @@
+stage,work,units,hours_each,rate_czk,estimated_czk
+1,Reconcile regional inspection records,88,1,800,70400
+1,Resolve complex files,12,3,1000,36000
+1,Regional engineering and finance sign-off,2,8,1100,17600
+2,"Two street sites, four waves, two staff per site",16,4,650,41600
+2,Engineering and accessibility check,2,12,1100,26400
+2,Legal and traffic procedure,1,20,1100,22000
+2,Evaluation and public report,1,20,900,18000

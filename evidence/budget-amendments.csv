@@ -1,0 +1,27 @@
+approved_item,xlsx_row,packet_part,packet_item,pdf_page,filing,purpose,account,chapter,change_czk
+1,11,2A,1,5,,Water management,expenditure,329,452000000
+1,12,2A,1,5,,Water management,expenditure,329,-452000000
+2,13,2B,4,22,2487,Sport,expenditure,362,1572000000
+2,14,2B,4,22,2487,Sport,expenditure,313,-1572000000
+3,15,2B,11,23,2493,Performing arts,expenditure,334,30000000
+3,16,2B,11,23,2493,Performing arts,expenditure,303,-2000000
+3,17,2B,11,23,2493,Performing arts,expenditure,321,-14000000
+3,18,2B,11,23,2493,Performing arts,expenditure,377,-14000000
+4,19,2B,65,38,2543,Technology Agency grants,expenditure,377,80000000
+4,20,2B,65,38,2543,Technology Agency grants,expenditure,315,-80000000
+5,21,2B,120,52,2457,EU funds and research,revenue,377,7512966
+5,22,2B,120,52,2457,EU funds and research,revenue,333,-7512966
+5,23,2B,120,52,2457,EU funds and research,expenditure,333,49006691
+5,24,2B,120,52,2457,EU funds and research,expenditure,377,-49006691
+6,25,2B,121,52,2407,Regional development,expenditure,317,56000000
+6,26,2B,121,52,2407,Regional development,expenditure,317,-56000000
+7,27,2B,131,56,2484,Water rescue,expenditure,329,15000000
+7,28,2B,131,56,2484,Water rescue,expenditure,314,-15000000
+8,29,2B,133,56,2485,Concessionary fares,expenditure,327,1600000000
+8,30,2B,133,56,2485,Concessionary fares,expenditure,313,-1600000000
+9,31,2B,134,57,2486,Personal data protection,expenditure,343,20000000
+9,32,2B,134,57,2486,Personal data protection,expenditure,302,-9000000
+9,33,2B,134,57,2486,Personal data protection,expenditure,303,-2000000
+9,34,2B,134,57,2486,Personal data protection,expenditure,312,-9000000
+10,35,2B,135,57,2540,Regional schooling,expenditure,333,400000000
+10,36,2B,135,57,2540,Regional schooling,expenditure,333,-400000000

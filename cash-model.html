@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Affordable rent · Project cash test</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#e8edee;color:#132d41;font:16px/1.53 "Open Sans",Arial,sans-serif}
+main{width:min(1140px,100%);margin:auto}header{background:#132d41;color:white;padding:25px 4% 32px}
+h1{font:700 clamp(2em,5vw,3.8em)/1.04 Georgia,serif;letter-spacing:-.03em;margin:28px 0 15px}
+a{color:#00675f;text-underline-offset:3px}header a{color:#8edfc9}header p{max-width:76ch;color:#e0e9ef}
+header div{display:flex;align-items:center;justify-content:space-between;font-size:.92em;gap:.7em}
+form{display:grid;grid-template-columns:1.2fr 1fr;align-items:start;gap:18px;padding:20px 0}
+section,aside,footer{background:white;padding:28px;min-width:0}aside{position:sticky;top:10px}
+h2{font:700 1.65rem/1.2 Georgia,serif;margin:0 0 .45em}
+section h2{margin-top:1.3em}h3{margin:1.2em 0 .55em;font-size:1.05rem}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+label{display:flex;flex-direction:column;justify-content:space-between;gap:4px;font-size:.88rem;font-weight:600;min-width:0}
+input,select,button{color:inherit;background:#f6fafb;border:1px solid #8095a3;border-radius:4px;padding:.56em .62em;font:normal 1rem/1.2 Arial,sans-serif;min-height:43px;width:100%}
+button{color:#fff;background:#00675f;border:0;font-weight:700;cursor:pointer;width:auto;font-size:.87rem}
+.links{display:flex;gap:10px;justify-content:space-between;align-items:end;flex-wrap:wrap}
+.links label{flex:1;min-width:160px}button:hover{background:#004641}
+input:invalid{border:2px solid #b43616}select:focus-visible,input:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid #ef7c41;outline-offset:3px}
+#result{background:#e5f3ed;padding:18px;border-left:4px solid #00675f}
+#result.deficit,.alert{color:#833117;background:#fff2e4;border-left:4px solid #a13d26}
+.alert{padding:10px;margin-top:12px;font-size:.92rem}.alert:empty{display:none}
+#mainAmount{font:bold clamp(1.6em,3.4vw,2.4em)/1.2 Georgia,serif;display:block;margin:.2em 0;overflow-wrap:anywhere}
+dl{margin:.5em 0 0}dl div{display:flex;gap:6px;justify-content:space-between;align-items:baseline;border-bottom:1px solid #d5e0e4;padding:8px 0;font-size:.88rem}
+dd{font-weight:bold;text-align:right;font-variant-numeric:tabular-nums;margin:0}dt{max-width:60%}
+small,footer p,section p,aside p{font-size:.87rem}footer{margin-bottom:20px}footer p{max-width:94ch}
+#empty{color:#833117}#scope{display:block;color:#546571;margin-top:1em}
+@media(max-width:790px){form{grid-template-columns:1fr;padding:12px 0;gap:12px}aside{position:static}section,aside,footer{padding:20px}header{padding:20px}header div{flex-wrap:wrap}}
+@media print{body{background:white;font-size:11pt}main{width:100%}header{padding:0;background:white;color:#132d41}header p,button,header div,header>a,footer a[href^="#"]{display:none}aside{position:static}section,aside,footer{padding:6px}input,select{min-height:1em;padding:3px}form{grid-template-columns:1fr 1fr}}
+</style></head>
+<body><main><header><div><a href="index.html#s09n">← What Czechia can change</a><span>Housing &nbsp; / &nbsp; 30 December 2026</span></div>
+<h1>Can the rent cover the loan?</h1>
+<p>Try a hypothetical Czech rental project under the first OPST call. Check the owner’s cash flow and a tenant’s housing bill separately. All amounts are CZK. Changes stay on this device.</p><a href="#answer">See the result ↓</a></header>
+<noscript><p>Enable JavaScript for the calculator or <a href="evidence/project-cash.csv">download the eight worked results</a>.</p></noscript>
+<form id="project" autocomplete="off">
+<section><div class="links"><label>Worked example<select id="preset"></select></label><button type="button" id="reset">Reset</button></div>
+<h2>1 &nbsp; Pay for the building</h2>
+<label>Region<select id="region"><option>Ústecký</option><option>Moravskoslezský</option><option>Karlovarský</option></select></label>
+<p>Regional limits assume one applicant, one project and no previous commitments. Check related entities and any other applications.</p>
+<div class="grid" id="costs"></div>
+<p>The 35% case assumes the enhanced energy conditions are met. Some projects qualify for less support or none. Rates test different fixed-rate offers at signing.</p>
+<h2>2 &nbsp; Set a monthly rent</h2><div class="grid" id="rent"></div>
+<p>Enter the local reference rent from the applicable map. This model covers the band below 250 per m² through 2027, with a first-year floor of 122 and a ceiling of 99% of reference rent. Assume the lease charges the rent set in the required model. Check separate rules for lower actual lease rents and use the Fund’s model for other bands.</p>
+<h2>3 &nbsp; Test a household budget</h2><div class="grid" id="tenant"></div>
+<p>Enter rent separately from energy and services. Household cash burden is illustrative. Official survey treatment of allowances, housing costs and income may differ.</p>
+</section>
+<aside id="answer" aria-live="polite" aria-atomic="true">
+<h2>First full operating year</h2>
+<p id="empty" hidden>Complete every field within its stated range to see a result.</p>
+<div id="live"><div id="result"><strong id="headline"></strong><output id="mainAmount"></output><span id="monthly"></span></div>
+<div class="alert" id="warnings"></div>
+<h3>At signing</h3><dl id="capital"></dl>
+<h3>Each month</h3><dl id="cash"></dl>
+<h3>One occupied flat</h3><dl id="bill"></dl>
+<small id="scope">The result measures cash after operating costs and loan payments. No automatic rent increase, inflation, return on equity, construction interest or tax is assumed.</small>
+</div></aside></form>
+<footer><p><a href="#project">Change inputs ↑</a></p><h2>Before a decision</h2>
+<p>This exercise does not assess eligibility. Verify the contract, construction and drawdown dates, appraisal, security, accessibility, energy requirements, public service obligation, aid ceiling, tenant rules and rent map. The Fund’s assessment governs. Rent increases can be constrained by the first-year ratio to the ceiling.</p>
+<p>The loan has assumed equal monthly payments after full drawdown. Break-even rent equals the monthly payment plus all units’ operating provision, divided by floor area adjusted for vacancy and arrears. The tenant pays the full contractual rent regardless of the owner’s collection loss. Figures round only for display.</p>
+<p><a href="https://sfpi.cz/stahnout/1548">SFPI call</a> &nbsp; · &nbsp; <a href="https://sfpi.cz/stahnout/1550">Applicant manual, pp. 12–14 and 22–24</a> &nbsp; · &nbsp; <a href="evidence/project-inputs.csv">Assumptions</a> &nbsp; · &nbsp; <a href="evidence/project-cash.csv">Results</a></p></footer>
+</main><script>
+"use strict";
+const cases=[{"case": "Reference", "units": "20", "area_m2": "55", "eligible_m": "70", "other_m": "0", "grant_pct": "25", "loan_pct": "60", "apr_pct": "2", "term_years": "30", "local_rent_m2": "220", "charged_m2": "200", "loss_pct": "5", "operating_unit": "2750", "services_unit": "3000", "net_income": "35000"}, {"case": "Low rate", "units": "20", "area_m2": "55", "eligible_m": "70", "other_m": "0", "grant_pct": "25", "loan_pct": "60", "apr_pct": "1", "term_years": "30", "local_rent_m2": "220", "charged_m2": "200", "loss_pct": "5", "operating_unit": "2750", "services_unit": "3000", "net_income": "35000"}, {"case": "Higher rate", "units": "20", "area_m2": "55", "eligible_m": "70", "other_m": "0", "grant_pct": "25", "loan_pct": "60", "apr_pct": "3", "term_years": "30", "local_rent_m2": "220", "charged_m2": "200", "loss_pct": "5", "operating_unit": "2750", "services_unit": "3000", "net_income": "35000"}, {"case": "10% rent loss", "units": "20", "area_m2": "55", "eligible_m": "70", "other_m": "0", "grant_pct": "25", "loan_pct": "60", "apr_pct": "2", "term_years": "30", "local_rent_m2": "220", "charged_m2": "200", "loss_pct": "10", "operating_unit": "2750", "services_unit": "3000", "net_income": "35000"}, {"case": "Both shocks", "units": "20", "area_m2": "55", "eligible_m": "70", "other_m": "0", "grant_pct": "25", "loan_pct": "60", "apr_pct": "3", "term_years": "30", "local_rent_m2": "220", "charged_m2": "200", "loss_pct": "10", "operating_unit": "2750", "services_unit": "3000", "net_income": "35000"}, {"case": "No grant", "units": "20", "area_m2": "55", "eligible_m": "70", "other_m": "0", "grant_pct": "0", "loan_pct": "85", "apr_pct": "2", "term_years": "30", "local_rent_m2": "220", "charged_m2": "200", "loss_pct": "5", "operating_unit": "2750", "services_unit": "3000", "net_income": "35000"}, {"case": "Energy case", "units": "20", "area_m2": "55", "eligible_m": "75", "other_m": "0", "grant_pct": "35", "loan_pct": "50", "apr_pct": "2", "term_years": "30", "local_rent_m2": "220", "charged_m2": "200", "loss_pct": "5", "operating_unit": "2750", "services_unit": "3000", "net_income": "35000"}, {"case": "Lower rent", "units": "20", "area_m2": "55", "eligible_m": "70", "other_m": "0", "grant_pct": "25", "loan_pct": "60", "apr_pct": "2", "term_years": "30", "local_rent_m2": "220", "charged_m2": "175", "loss_pct": "5", "operating_unit": "2750", "services_unit": "3000", "net_income": "35000"}];
+const el=id=>document.getElementById(id);
+const fmt=(x,n=0)=>x.toLocaleString("en-GB",{minimumFractionDigits:n,maximumFractionDigits:n});
+const fields={
+ costs:[['eligible_m','Eligible cost, millions',0.01,10000],['other_m','Other costs, millions',0,10000],['grant_pct','Grant, % of eligible cost',0,35],['loan_pct','Loan, % of eligible cost',0.01,85],['apr_pct','Annual rate, %',1,3],['term_years','Repayment term, years',1,40,1]],
+ rent:[['units','Flats',1,10000,1],['area_m2','Area per flat, m²',1,500],['local_rent_m2','Reference rent per m²',1,249.99],['charged_m2','Model rent per m²',1,500],['loss_pct','Uncollected rent, %',0,99],['operating_unit','Costs and reserves per flat',0,100000]],
+ tenant:[['services_unit','Services and energy per flat',0,100000],['net_income','Net household income',1,10000000]]
+};
+for(const [group,items] of Object.entries(fields)){
+ for(const [id,title,min,max,step] of items){
+   const label=document.createElement("label"),input=document.createElement("input");
+   input.id=id;input.type="number";input.required=true;
+   input.min=min;input.max=max;input.step=step||"any";
+   label.textContent=title+" ("+min+"–"+max+")";
+   label.appendChild(input);el(group).appendChild(label);
+ }
+}
+cases.forEach((v,i)=>el('preset').add(new Option(v.case,i)));
+el('preset').add(new Option('Custom inputs','custom'));
+function lines(id,pairs){
+ el(id).replaceChildren();
+ for(const [name,value] of pairs){
+  const row=document.createElement('div'),dt=document.createElement('dt'),dd=document.createElement('dd');
+  dt.textContent=name;dd.textContent=value;row.append(dt,dd);el(id).appendChild(row);
+ }
+}
+function calc(){
+ const valid=el('project').checkValidity();
+ el('empty').hidden=valid;el('live').hidden=!valid;
+ if(!valid){el('live').removeAttribute('data-net');return}
+ const q={};for(const input of document.querySelectorAll('input'))q[input.id]=input.valueAsNumber;
+ const cost=q.eligible_m*1e6,grant=cost*q.grant_pct/100,loan=cost*q.loan_pct/100,own=cost-grant-loan+q.other_m*1e6;
+ const rate=q.apr_pct/1200,loanpay=loan*rate/(1-(1+rate)**(-12*q.term_years));
+ const floor=q.area_m2*q.units*(1-q.loss_pct/100),receipts=floor*q.charged_m2,expenses=q.units*q.operating_unit;
+ const gap=receipts-expenses-loanpay,need=(expenses+loanpay)/floor,cap=q.local_rent_m2*.99;
+ const bill=q.charged_m2*q.area_m2+q.services_unit,ceiling=el('region').selectedIndex===2?50e6:250e6;
+ const warnings=[];
+ if(q.grant_pct+q.loan_pct>85)warnings.push("Combined financing exceeds 85% of eligible cost.");
+ if(loan<=grant)warnings.push("The loan must exceed the grant.");
+ if(grant+loan>ceiling)warnings.push("Financing exceeds this region’s "+fmt(ceiling)+" applicant limit.");
+ if(q.grant_pct>25)warnings.push("This grant requires proof of the enhanced energy standard.");
+ if(cap<122)warnings.push("This band has no feasible first-year rent at this reference value.");
+ else if(q.charged_m2<122||q.charged_m2>cap+1e-8)warnings.push("The selected rent falls outside the first-year range.");
+ if(need>cap)warnings.push("Even the ceiling rent would leave a cash deficit.");
+ el('warnings').textContent=warnings.join(" ");
+ el('live').dataset.net=gap*12;
+ el('result').classList.toggle('deficit',gap<0);
+ el('headline').textContent=gap<0?'Annual cash deficit':'Annual cash remaining';
+ el('mainAmount').textContent="CZK "+fmt(Math.abs(gap*12));
+ el('monthly').textContent=fmt(Math.abs(gap))+(gap<0?' short':' remaining')+" per month";
+ lines('capital',[['Grant',fmt(grant)],['Loan',fmt(loan)],['Own or other finance',fmt(own)]]);
+ lines('cash',[['Rent collected',fmt(receipts)],['Operating provision',fmt(expenses)],['Loan payment',fmt(loanpay)],['Break-even per m²',fmt(need,2)],['Ceiling per m²',fmt(cap,2)]]);
+ lines('bill',[['Rent and services',fmt(bill)],['Share of income',fmt(bill*100/q.net_income,1)+'%'],['Income left',fmt(q.net_income-bill)]]);
+}
+function selectCase(i){
+ for(const [k,v] of Object.entries(cases[i]))if(k!=='case')el(k).value=v;
+ el('region').selectedIndex=0;el('preset').value=i;calc();
+}
+el('preset').onchange=()=>{if(el('preset').value!=='custom')selectCase(+el('preset').value)};
+el('project').oninput=e=>{if(e.target.id!=='preset'){el('preset').value='custom';calc()}};
+el('project').onsubmit=e=>e.preventDefault();
+el('reset').onclick=()=>selectCase(0);selectCase(0);
+</script></body></html>

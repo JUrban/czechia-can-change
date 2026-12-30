@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kolik stojí distribuce elektřiny? · Česko 2026–2027</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#132d41;--teal:#00665d;--rule:#bccdcc;--fog:#e1efeb}
+body{margin:0;background:#f3f6f5;color:var(--ink);font:16px/1.53 "Open Sans",Arial,sans-serif}
+header{background:var(--ink);color:white}
+main,nav{max-width:1060px;margin:auto;padding:18px 30px}
+nav,.tabs,.heading{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+nav a{color:white}nav,.tabs{font-size:.92em;font-weight:650}a{color:var(--teal);text-underline-offset:.2em}
+h1,h2,p{margin:0}h1{font:700 clamp(2.2rem,4.7vw,3.8rem)/1.07 Georgia,serif;letter-spacing:-.03em;margin:8px 0 15px}
+h2{font:700 1.5rem/1.15 Georgia,serif;margin:0 0 14px}
+p{max-width:78ch}.cap{color:var(--teal);font-size:.76em;letter-spacing:.08em;text-transform:uppercase;font-weight:750;margin:15px 0 0}
+.tabs{margin:24px 0 20px;justify-content:flex-start;gap:3px}
+.tabs a{border:1px solid var(--teal);text-decoration:none;padding:9px 16px}
+.tabs [aria-current]{background:var(--teal);color:white}
+.cols{display:grid;grid-template-columns: minmax(0,4fr) minmax(0,6fr);gap:22px;align-items:start}
+form,.result{background:white;border:1px solid var(--rule);padding:22px}
+form{display:grid;gap:14px}.result{border-top:5px solid var(--teal)}
+label+label{margin-top:12px}label{display:block;font-weight:620}select,input{display:block;font:inherit;width:100%;margin-top:5px;color:inherit;background:white;border:1px solid #718a97;border-radius:4px;padding:8px 12px;font-weight:400}
+button{color:var(--teal);font:inherit;font-weight:600;background:white;border:0;text-decoration:underline;text-underline-offset:.24em;cursor:pointer;padding:7px 0}
+a:focus-visible,select:focus-visible,input:focus-visible,button:focus-visible{outline:3px solid #c16221;outline-offset:3px}
+:invalid{border-color:#97320d}.metric{font:700 clamp(1.7rem,3.3vw,2.4rem)/1.17 Georgia,serif;letter-spacing:-.015em}
+.number{color:var(--teal);font-weight:650;margin-top:8px}table{border-collapse:collapse;width:100%;margin:16px 0;font-size:.95em;font-variant-numeric:tabular-nums}
+th,td{text-align:right;padding:8px 6px;border-bottom:1px solid var(--rule)}
+tbody th{font-weight:500}th:first-child{text-align:left}
+tbody tr:last-child>*{background:var(--fog);font-weight:700}
+td{white-space:nowrap}strong{font-weight:650}
+.note{background:var(--fog);padding:13px 15px;margin-top:14px;border-left:3px solid var(--teal);font-size:.93em}
+small{font-size:.88rem;color:#3e5868} .copy{margin:24px 0 10px}.copy p,.copy small{display:block;margin:11px 0}
+#error{color:#932f14;font-weight:650;margin:10px 0}footer{margin-top:26px;padding:16px 0;border-top:1px solid var(--rule)}
+@media(max-width:780px){main,nav{padding:14px 18px}.cols{grid-template-columns:1fr;gap:16px}.tabs{gap:4px}
+form,.result{padding:16px}.tabs a{padding:9px 12px}nav{font-size:.84em}}
+@media(max-width:510px){.result{padding:14px 10px}table{font-size:clamp(.71rem,3.15vw,.92rem)}td,th{padding:9px 3px}td{white-space:normal;overflow-wrap:anywhere}.metric{font-size:1.55rem}}
+@media print{.tabs,nav,button,footer{display:none}body{font-size:11pt;background:white}main{padding:0}.cols{display:block}form{grid-template-columns:1fr 1fr}.result{break-inside:avoid}h1{font-size:2rem}}
+</style>
+</head>
+<body>
+<span id="byt"></span><span id="podnik"></span><header><nav><a href="index.html#s02">← Zpět do příručky</a><span>Česko &nbsp; / &nbsp; Elektřina</span></nav></header>
+<main>
+<p class="cap">Cenové výměry ERÚ &nbsp; · &nbsp; 2026 a 2027</p>
+<h1>Kolik stojí distribuce elektřiny?</h1>
+<p>Porovnejte vybrané položky za distribuci bez DPH. Celkové vyúčtování zahrnuje i další služby, samotnou elektřinu, poplatky a daň. Výpočet probíhá ve vašem prohlížeči.</p>
+<div class="tabs"><a id="homeTab" href="#byt" aria-current="page">Domácnost</a><a id="plantTab" href="#podnik">Podnik na VN a VVN</a></div>
+<noscript>Pro výpočet zapněte JavaScript nebo použijte tabulky v příručce.</noscript>
+<section class="cols">
+<form id="inputs">
+<div id="homeFields">
+<h2>Roční spotřeba</h2>
+<label>Rok<select id="year"><option>2027</option><option>2026</option></select></label>
+<label>Distribuční území<select id="region"><option>ČEZ</option><option>EG.D</option><option>PRE</option></select></label>
+<label>Jistič do uvedené hodnoty včetně<select id="breaker"></select></label>
+<label>Spotřeba za rok v kWh<input type="number" inputmode="numeric" id="use" value="3000" step="1" min="0" max="200000" required></label>
+</div>
+<div id="plantFields" hidden>
+<h2>Jeden měsíc roku 2027</h2>
+<label>Distributor a napěťová hladina<select id="company"></select></label>
+<label>Výchozí rezervace v kW<input type="number" inputmode="numeric" min="1" max="100000" step="1" value="2000" id="book" required></label>
+<label>Jiná rezervace v kW<input type="number" inputmode="numeric" min="1" max="100000" step="1" value="1500" id="plan" required></label>
+<label>Nejvyšší odběr za čtvrthodinu v kW<input type="number" inputmode="numeric" min="0" max="100000" step="1" value="1300" id="peak" required></label>
+<small>Uveďte průměrný výkon v kW za čtvrthodinu s nejvyšším odběrem.</small>
+</div>
+<button type="reset">Obnovit výchozí příklad</button>
+</form>
+<div class="result" aria-live="polite" aria-atomic="true">
+<p id="error" role="alert" hidden></p>
+<div id="report">
+<p id="lead" class="metric"></p>
+<p class="number" id="unit"></p>
+<table aria-label="Srovnání v korunách bez DPH"><thead><tr><th scope="col">Položka v Kč</th><th id="a" scope="col"></th><th id="b" scope="col"></th></tr></thead><tbody id="lines"></tbody></table>
+<p id="explain"></p><p id="method" class="note"></p>
+</div>
+</div>
+</section>
+<section class="copy" id="homeInfo">
+<h2>Co si ověřit před změnou sazby</h2>
+<p>Zkontrolujte podmínky D01d, zejména vlastní výrobu, sdílení elektřiny a velikost jističe. Sazbu lze zpravidla měnit jednou za 12 měsíců. Ověřte výjimky a celý účet u dodavatele a distributora. Jistič neměňte bez odborného posouzení.</p>
+<p>Nižší účet může ovlivnit i složku dávky na bydlení. <a href="index.html#s09zza">Přečtěte si propočet pro domácnost</a>.</p>
+<small>Podklady ERÚ pro <a href="index.html#ref-PWL26">rok 2026</a> a <a href="index.html#ref-PWL27">rok 2027</a>. <a href="evidence/power-distribution.csv" download>Stáhnout ceny v CSV</a></small>
+</section>
+<section class="copy" id="plantInfo" hidden>
+<h2>Co si ověřit před změnou rezervace</h2>
+<p>Jde o jeden celý měsíc s jednou rezervací pro jedno místo připojení a jedno předávací místo se stejnými hodnotami. Model předpokládá běžný odběr bez výroby, skladování, poskytování služeb výkonové rovnováhy a zvláštních úprav. Nezahrnuje cenu za použití sítě podle množství elektřiny.</p>
+<p>Prověřte každý měsíc včetně sezónních špiček, změny výroby a možnosti znovu získat uvolněnou kapacitu. Potvrďte smluvní hodnoty a účinnost změny u distributora. <a href="index.html#s09zzr">Přečtěte si podklad pro zaměstnavatele</a>.</p>
+<small><a href="index.html#ref-PWH27">Cenový výměr 11/2026, body 4.1 až 4.18</a>. <a href="evidence/power-vn.csv" download>Stáhnout ceny v CSV</a></small>
+</section>
+<footer><small>Ilustrační výpočet podle podkladů k 30. 12. 2026. Částky jsou zaokrouhlené až po výpočtu. Při změně předpisů použijte aktuální znění a podmínky smlouvy.</small></footer>
+</main>
+<script>
+const home=[{"year":"2026","area":"ČEZ","tariff":"D01d","breaker_upper_a":"3x10/1x25","czk_month":"50","czk_mwh":"2666.66"},{"year":"2027","area":"ČEZ","tariff":"D01d","breaker_upper_a":"3x10/1x25","czk_month":"56","czk_mwh":"2792.23"},{"year":"2026","area":"ČEZ","tariff":"D01d","breaker_upper_a":"3x16","czk_month":"79","czk_mwh":"2666.66"},{"year":"2027","area":"ČEZ","tariff":"D01d","breaker_upper_a":"3x16","czk_month":"90","czk_mwh":"2792.23"},{"year":"2026","area":"ČEZ","tariff":"D01d","breaker_upper_a":"3x20","czk_month":"99","czk_mwh":"2666.66"},{"year":"2027","area":"ČEZ","tariff":"D01d","breaker_upper_a":"3x20","czk_month":"113","czk_mwh":"2792.23"},{"year":"2026","area":"ČEZ","tariff":"D01d","breaker_upper_a":"3x25","czk_month":"124","czk_mwh":"2666.66"},{"year":"2027","area":"ČEZ","tariff":"D01d","breaker_upper_a":"3x25","czk_month":"141","czk_mwh":"2792.23"},{"year":"2026","area":"ČEZ","tariff":"D01d","breaker_upper_a":"3x32","czk_month":"158","czk_mwh":"2666.66"},{"year":"2027","area":"ČEZ","tariff":"D01d","breaker_upper_a":"3x32","czk_month":"181","czk_mwh":"2792.23"},{"year":"2026","area":"ČEZ","tariff":"D01d","breaker_upper_a":"3x40","czk_month":"198","czk_mwh":"2666.66"},{"year":"2027","area":"ČEZ","tariff":"D01d","breaker_upper_a":"3x40","czk_month":"226","czk_mwh":"2792.23"},{"year":"2026","area":"ČEZ","tariff":"D01d","breaker_upper_a":"3x50","czk_month":"248","czk_mwh":"2666.66"},{"year":"2027","area":"ČEZ","tariff":"D01d","breaker_upper_a":"3x50","czk_month":"284","czk_mwh":"2792.23"},{"year":"2026","area":"ČEZ","tariff":"D01d","breaker_upper_a":"3x63","czk_month":"312","czk_mwh":"2666.66"},{"year":"2027","area":"ČEZ","tariff":"D01d","breaker_upper_a":"3x63","czk_month":"362","czk_mwh":"2792.23"},{"year":"2026","area":"ČEZ","tariff":"D02d","breaker_upper_a":"3x10/1x25","czk_month":"102","czk_mwh":"2078.58"},{"year":"2027","area":"ČEZ","tariff":"D02d","breaker_upper_a":"3x10/1x25","czk_month":"107","czk_mwh":"2179.47"},{"year":"2026","area":"ČEZ","tariff":"D02d","breaker_upper_a":"3x16","czk_month":"164","czk_mwh":"2078.58"},{"year":"2027","area":"ČEZ","tariff":"D02d","breaker_upper_a":"3x16","czk_month":"171","czk_mwh":"2179.47"},{"year":"2026","area":"ČEZ","tariff":"D02d","breaker_upper_a":"3x20","czk_month":"205","czk_mwh":"2078.58"},{"year":"2027","area":"ČEZ","tariff":"D02d","breaker_upper_a":"3x20","czk_month":"213","czk_mwh":"2179.47"},{"year":"2026","area":"ČEZ","tariff":"D02d","breaker_upper_a":"3x25","czk_month":"256","czk_mwh":"2078.58"},{"year":"2027","area":"ČEZ","tariff":"D02d","breaker_upper_a":"3x25","czk_month":"266","czk_mwh":"2179.47"},{"year":"2026","area":"ČEZ","tariff":"D02d","breaker_upper_a":"3x32","czk_month":"327","czk_mwh":"2078.58"},{"year":"2027","area":"ČEZ","tariff":"D02d","breaker_upper_a":"3x32","czk_month":"341","czk_mwh":"2179.47"},{"year":"2026","area":"ČEZ","tariff":"D02d","breaker_upper_a":"3x40","czk_month":"409","czk_mwh":"2078.58"},{"year":"2027","area":"ČEZ","tariff":"D02d","breaker_upper_a":"3x40","czk_month":"427","czk_mwh":"2179.47"},{"year":"2026","area":"ČEZ","tariff":"D02d","breaker_upper_a":"3x50","czk_month":"512","czk_mwh":"2078.58"},{"year":"2027","area":"ČEZ","tariff":"D02d","breaker_upper_a":"3x50","czk_month":"536","czk_mwh":"2179.47"},{"year":"2026","area":"ČEZ","tariff":"D02d","breaker_upper_a":"3x63","czk_month":"644","czk_mwh":"2078.58"},{"year":"2027","area":"ČEZ","tariff":"D02d","breaker_upper_a":"3x63","czk_month":"683","czk_mwh":"2179.47"},{"year":"2026","area":"EG.D","tariff":"D01d","breaker_upper_a":"3x10/1x25","czk_month":"48","czk_mwh":"2711.14"},{"year":"2027","area":"EG.D","tariff":"D01d","breaker_upper_a":"3x10/1x25","czk_month":"55","czk_mwh":"2803.31"},{"year":"2026","area":"EG.D","tariff":"D01d","breaker_upper_a":"3x16","czk_month":"77","czk_mwh":"2711.14"},{"year":"2027","area":"EG.D","tariff":"D01d","breaker_upper_a":"3x16","czk_month":"88","czk_mwh":"2803.31"},{"year":"2026","area":"EG.D","tariff":"D01d","breaker_upper_a":"3x20","czk_month":"96","czk_mwh":"2711.14"},{"year":"2027","area":"EG.D","tariff":"D01d","breaker_upper_a":"3x20","czk_month":"110","czk_mwh":"2803.31"},{"year":"2026","area":"EG.D","tariff":"D01d","breaker_upper_a":"3x25","czk_month":"120","czk_mwh":"2711.14"},{"year":"2027","area":"EG.D","tariff":"D01d","breaker_upper_a":"3x25","czk_month":"137","czk_mwh":"2803.31"},{"year":"2026","area":"EG.D","tariff":"D01d","breaker_upper_a":"3x32","czk_month":"154","czk_mwh":"2711.14"},{"year":"2027","area":"EG.D","tariff":"D01d","breaker_upper_a":"3x32","czk_month":"176","czk_mwh":"2803.31"},{"year":"2026","area":"EG.D","tariff":"D01d","breaker_upper_a":"3x40","czk_month":"192","czk_mwh":"2711.14"},{"year":"2027","area":"EG.D","tariff":"D01d","breaker_upper_a":"3x40","czk_month":"220","czk_mwh":"2803.31"},{"year":"2026","area":"EG.D","tariff":"D01d","breaker_upper_a":"3x50","czk_month":"240","czk_mwh":"2711.14"},{"year":"2027","area":"EG.D","tariff":"D01d","breaker_upper_a":"3x50","czk_month":"276","czk_mwh":"2803.31"},{"year":"2026","area":"EG.D","tariff":"D01d","breaker_upper_a":"3x63","czk_month":"302","czk_mwh":"2711.14"},{"year":"2027","area":"EG.D","tariff":"D01d","breaker_upper_a":"3x63","czk_month":"352","czk_mwh":"2803.31"},{"year":"2026","area":"EG.D","tariff":"D02d","breaker_upper_a":"3x10/1x25","czk_month":"100","czk_mwh":"2295.34"},{"year":"2027","area":"EG.D","tariff":"D02d","breaker_upper_a":"3x10/1x25","czk_month":"104","czk_mwh":"2369.16"},{"year":"2026","area":"EG.D","tariff":"D02d","breaker_upper_a":"3x16","czk_month":"160","czk_mwh":"2295.34"},{"year":"2027","area":"EG.D","tariff":"D02d","breaker_upper_a":"3x16","czk_month":"167","czk_mwh":"2369.16"},{"year":"2026","area":"EG.D","tariff":"D02d","breaker_upper_a":"3x20","czk_month":"200","czk_mwh":"2295.34"},{"year":"2027","area":"EG.D","tariff":"D02d","breaker_upper_a":"3x20","czk_month":"209","czk_mwh":"2369.16"},{"year":"2026","area":"EG.D","tariff":"D02d","breaker_upper_a":"3x25","czk_month":"250","czk_mwh":"2295.34"},{"year":"2027","area":"EG.D","tariff":"D02d","breaker_upper_a":"3x25","czk_month":"261","czk_mwh":"2369.16"},{"year":"2026","area":"EG.D","tariff":"D02d","breaker_upper_a":"3x32","czk_month":"320","czk_mwh":"2295.34"},{"year":"2027","area":"EG.D","tariff":"D02d","breaker_upper_a":"3x32","czk_month":"334","czk_mwh":"2369.16"},{"year":"2026","area":"EG.D","tariff":"D02d","breaker_upper_a":"3x40","czk_month":"400","czk_mwh":"2295.34"},{"year":"2027","area":"EG.D","tariff":"D02d","breaker_upper_a":"3x40","czk_month":"418","czk_mwh":"2369.16"},{"year":"2026","area":"EG.D","tariff":"D02d","breaker_upper_a":"3x50","czk_month":"500","czk_mwh":"2295.34"},{"year":"2027","area":"EG.D","tariff":"D02d","breaker_upper_a":"3x50","czk_month":"525","czk_mwh":"2369.16"},{"year":"2026","area":"EG.D","tariff":"D02d","breaker_upper_a":"3x63","czk_month":"629","czk_mwh":"2295.34"},{"year":"2027","area":"EG.D","tariff":"D02d","breaker_upper_a":"3x63","czk_month":"669","czk_mwh":"2369.16"},{"year":"2026","area":"PRE","tariff":"D01d","breaker_upper_a":"3x10/1x25","czk_month":"44","czk_mwh":"1854.71"},{"year":"2027","area":"PRE","tariff":"D01d","breaker_upper_a":"3x10/1x25","czk_month":"49","czk_mwh":"1917.73"},{"year":"2026","area":"PRE","tariff":"D01d","breaker_upper_a":"3x16","czk_month":"70","czk_mwh":"1854.71"},{"year":"2027","area":"PRE","tariff":"D01d","breaker_upper_a":"3x16","czk_month":"78","czk_mwh":"1917.73"},{"year":"2026","area":"PRE","tariff":"D01d","breaker_upper_a":"3x20","czk_month":"88","czk_mwh":"1854.71"},{"year":"2027","area":"PRE","tariff":"D01d","breaker_upper_a":"3x20","czk_month":"98","czk_mwh":"1917.73"},{"year":"2026","area":"PRE","tariff":"D01d","breaker_upper_a":"3x25","czk_month":"110","czk_mwh":"1854.71"},{"year":"2027","area":"PRE","tariff":"D01d","breaker_upper_a":"3x25","czk_month":"122","czk_mwh":"1917.73"},{"year":"2026","area":"PRE","tariff":"D01d","breaker_upper_a":"3x32","czk_month":"140","czk_mwh":"1854.71"},{"year":"2027","area":"PRE","tariff":"D01d","breaker_upper_a":"3x32","czk_month":"156","czk_mwh":"1917.73"},{"year":"2026","area":"PRE","tariff":"D01d","breaker_upper_a":"3x40","czk_month":"175","czk_mwh":"1854.71"},{"year":"2027","area":"PRE","tariff":"D01d","breaker_upper_a":"3x40","czk_month":"195","czk_mwh":"1917.73"},{"year":"2026","area":"PRE","tariff":"D01d","breaker_upper_a":"3x50","czk_month":"219","czk_mwh":"1854.71"},{"year":"2027","area":"PRE","tariff":"D01d","breaker_upper_a":"3x50","czk_month":"245","czk_mwh":"1917.73"},{"year":"2026","area":"PRE","tariff":"D01d","breaker_upper_a":"3x63","czk_month":"276","czk_mwh":"1854.71"},{"year":"2027","area":"PRE","tariff":"D01d","breaker_upper_a":"3x63","czk_month":"313","czk_mwh":"1917.73"},{"year":"2026","area":"PRE","tariff":"D02d","breaker_upper_a":"3x10/1x25","czk_month":"87","czk_mwh":"1516.53"},{"year":"2027","area":"PRE","tariff":"D02d","breaker_upper_a":"3x10/1x25","czk_month":"88","czk_mwh":"1573.7"},{"year":"2026","area":"PRE","tariff":"D02d","breaker_upper_a":"3x16","czk_month":"139","czk_mwh":"1516.53"},{"year":"2027","area":"PRE","tariff":"D02d","breaker_upper_a":"3x16","czk_month":"141","czk_mwh":"1573.7"},{"year":"2026","area":"PRE","tariff":"D02d","breaker_upper_a":"3x20","czk_month":"173","czk_mwh":"1516.53"},{"year":"2027","area":"PRE","tariff":"D02d","breaker_upper_a":"3x20","czk_month":"176","czk_mwh":"1573.7"},{"year":"2026","area":"PRE","tariff":"D02d","breaker_upper_a":"3x25","czk_month":"217","czk_mwh":"1516.53"},{"year":"2027","area":"PRE","tariff":"D02d","breaker_upper_a":"3x25","czk_month":"221","czk_mwh":"1573.7"},{"year":"2026","area":"PRE","tariff":"D02d","breaker_upper_a":"3x32","czk_month":"277","czk_mwh":"1516.53"},{"year":"2027","area":"PRE","tariff":"D02d","breaker_upper_a":"3x32","czk_month":"282","czk_mwh":"1573.7"},{"year":"2026","area":"PRE","tariff":"D02d","breaker_upper_a":"3x40","czk_month":"347","czk_mwh":"1516.53"},{"year":"2027","area":"PRE","tariff":"D02d","breaker_upper_a":"3x40","czk_month":"353","czk_mwh":"1573.7"},{"year":"2026","area":"PRE","tariff":"D02d","breaker_upper_a":"3x50","czk_month":"434","czk_mwh":"1516.53"},{"year":"2027","area":"PRE","tariff":"D02d","breaker_upper_a":"3x50","czk_month":"444","czk_mwh":"1573.7"},{"year":"2026","area":"PRE","tariff":"D02d","breaker_upper_a":"3x63","czk_month":"546","czk_mwh":"1516.53"},{"year":"2027","area":"PRE","tariff":"D02d","breaker_upper_a":"3x63","czk_month":"565","czk_mwh":"1573.7"}], plant=[{"area":"ČEZ","voltage":"VVN","reserved_t1_czk_mw":"97057","reserved_t2_czk_mw":"11803","maximum_t1_czk_mw":"9706","maximum_t2_czk_mw":"118032","excess_czk_kw":"388"},{"area":"ČEZ","voltage":"VN","reserved_t1_czk_mw":"200647","reserved_t2_czk_mw":"24401","maximum_t1_czk_mw":"20065","maximum_t2_czk_mw":"244011","excess_czk_kw":"803"},{"area":"EG.D","voltage":"VVN","reserved_t1_czk_mw":"93118","reserved_t2_czk_mw":"11324","maximum_t1_czk_mw":"9312","maximum_t2_czk_mw":"113242","excess_czk_kw":"372"},{"area":"EG.D","voltage":"VN","reserved_t1_czk_mw":"191263","reserved_t2_czk_mw":"23260","maximum_t1_czk_mw":"19126","maximum_t2_czk_mw":"232599","excess_czk_kw":"765"},{"area":"PRE","voltage":"VVN","reserved_t1_czk_mw":"91928","reserved_t2_czk_mw":"11180","maximum_t1_czk_mw":"9193","maximum_t2_czk_mw":"111795","excess_czk_kw":"368"},{"area":"PRE","voltage":"VN","reserved_t1_czk_mw":"217870","reserved_t2_czk_mw":"26496","maximum_t1_czk_mw":"21787","maximum_t2_czk_mw":"264956","excess_czk_kw":"871"},{"area":"UCED Chomutov","voltage":"VN","reserved_t1_czk_mw":"230076","reserved_t2_czk_mw":"27980","maximum_t1_czk_mw":"23008","maximum_t2_czk_mw":"279800","excess_czk_kw":"920"},{"area":"SV servisní","voltage":"VN","reserved_t1_czk_mw":"212528","reserved_t2_czk_mw":"25678","maximum_t1_czk_mw":"21253","maximum_t2_czk_mw":"256779","excess_czk_kw":"850"}]
+const elem=id=>document.getElementById(id), write=(id,value)=>{elem(id).textContent=value}
+const cz=(x,p=2)=>x.toLocaleString('cs-CZ',{minimumFractionDigits:p,maximumFractionDigits:p})
+for(const x of new Set(home.map(r=>r.breaker_upper_a)))elem('breaker').add(new Option(x.replaceAll('x',' × ').replace('/',' A / ')+' A',x,x==='3x25',x==='3x25'))
+for(const [i,row] of plant.entries())elem('company').add(new Option(row.area+' · '+row.voltage,String(i),i===1,i===1))
+const input=id=>Number(elem(id).value)
+function tableRow(title,a,b){
+ const row=document.createElement('tr')
+ for(const [i,v] of [title,a,b].entries()){
+  const c=document.createElement(i===0?'th':'td')
+  if(!i){c.scope='row';c.textContent=v}
+  else {c.dataset.value=v;c.textContent=cz(v)}
+  row.appendChild(c)
+ }
+ elem('lines').appendChild(row)
+}
+function render(){
+ const firm=location.hash==='#podnik'
+ elem('homeFields').hidden=elem('homeInfo').hidden=firm
+ elem('plantFields').hidden=elem('plantInfo').hidden=!firm
+ elem(firm?'plantTab':'homeTab').setAttribute('aria-current','page')
+ elem(firm?'homeTab':'plantTab').removeAttribute('aria-current')
+ const fields=[...document.querySelectorAll('form div:not([hidden]) input')]
+ const invalid=fields.some(x=>!x.validity.valid)
+ elem('report').hidden=invalid;elem('error').hidden=!invalid
+ elem('lines').replaceChildren()
+ if(invalid){write('error',firm?'Vyplňte celé hodnoty v kW do 100 000. Rezervace musí být kladná a odběr nezáporný.':'Uveďte celou roční spotřebu od 0 do 200 000 kWh.');return}
+ if(!firm){
+  const rates=home.filter(r=>r.year===elem('year').value&&r.area===elem('region').value&&r.breaker_upper_a===elem('breaker').value)
+  const [a,b]=['D01d','D02d'].map(n=>rates.find(r=>r.tariff===n))
+  const k=input('use'),fixed=r=>12*r.czk_month,variable=r=>k*r.czk_mwh/1000,bill=r=>fixed(r)+variable(r)
+  const cut=12000*(b.czk_month-a.czk_month)/(a.czk_mwh-b.czk_mwh)
+  const delta=bill(a)-bill(b)
+  write('lead',Math.abs(delta)<.005?'Obě sazby vycházejí stejně.':(delta<0?'D01d':'D02d')+' vychází levněji o '+cz(Math.abs(delta))+' Kč')
+  write('unit','Za rok '+a.year+' při spotřebě '+cz(k,0)+' kWh bez DPH')
+  write('a','D01d');write('b','D02d')
+  tableRow('Jistič za 12 měsíců',fixed(a),fixed(b))
+  tableRow('Podle spotřeby',variable(a),variable(b))
+  tableRow('Roční součet',bill(a),bill(b))
+  write('explain','Při spotřebě přibližně '+cz(cut,0)+' kWh ročně vycházejí tyto dvě položky dohromady stejně. Při nižší spotřebě je levnější D01d, při vyšší D02d.')
+  write('method','D01d počítá s platbou '+cz(+a.czk_month,0)+' Kč měsíčně a '+cz(+a.czk_mwh)+' Kč za MWh. U D02d je to '+cz(+b.czk_month,0)+' Kč měsíčně a '+cz(+b.czk_mwh)+' Kč za MWh.')
+ }else{
+  const r=plant[input('company')],peak=input('peak')
+  function calc(book){
+   const t1=(r.reserved_t1_czk_mw*book+r.maximum_t1_czk_mw*peak)/1000
+   const t2=(r.reserved_t2_czk_mw*book+r.maximum_t2_czk_mw*peak)/1000
+   const fee=r.excess_czk_kw*Math.max(0,peak-book)
+   return [t1,t2,fee,Math.min(t1,t2)+fee]
+  }
+  const a=calc(input('book')),b=calc(input('plan')),delta=b[3]-a[3]
+  write('lead',Math.abs(delta)<.005?'Obě možnosti vycházejí stejně.':'Změna '+(delta<0?'sníží':'zvýší')+' platbu o '+cz(Math.abs(delta))+' Kč')
+  write('unit','Vybrané položky za měsíc bez DPH')
+  write('a','Výchozí');write('b','Jiná')
+  ;['Podle T1','Podle T2','Překročení','Nižší z T1 a T2 plus překročení'].forEach((v,i)=>tableRow(v,a[i],b[i]))
+  write('explain','Pro každou rezervaci se použije nižší součet za příkon a maximální odebraný výkon. Při překročení se zde přičítá '+cz(+r.excess_czk_kw,0)+' Kč za každý kW navíc, pouze jednou.')
+  write('method','Zkuste maximum 1 300 kW a poté 1 700 kW při výchozích rezervacích 2 000 a 1 500 kW. Jediná špička může obrátit výsledek.')
+ }
+}
+elem('inputs').addEventListener('input',render)
+elem('inputs').addEventListener('submit',e=>e.preventDefault())
+elem('inputs').addEventListener('reset',()=>setTimeout(render,0))
+window.addEventListener('hashchange',render)
+render()
+</script>
+</body></html>

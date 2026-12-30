@@ -1,0 +1,253 @@
+source,table_id,measure,unit,year,value
+SGSTO,M810401,Resident Households,Number,2014,1200000
+SGSTO,M810401,Resident Households,Number,2015,1225300
+SGSTO,M810401,Resident Households,Number,2016,1263600
+SGSTO,M810401,Resident Households,Number,2017,1289900
+SGSTO,M810401,Resident Households,Number,2018,1325300
+SGSTO,M810401,Resident Households,Number,2019,1372400
+SGSTO,M810401,Resident Households,Number,2020,1372600
+SGSTO,M810401,Resident Households,Number,2021,1390600
+SGSTO,M810401,Resident Households,Number,2022,1399600
+SGSTO,M810401,Resident Households,Number,2023,1425100
+SGSTO,M810401,Resident Households,Number,2024,1463400
+SGSTO,M810401,Resident Households,Number,2025,1487100
+SGSTO,M810401,Owner-Occupied,Number,2014,1083400
+SGSTO,M810401,Owner-Occupied,Number,2015,1112400
+SGSTO,M810401,Owner-Occupied,Number,2016,1149100
+SGSTO,M810401,Owner-Occupied,Number,2017,1170200
+SGSTO,M810401,Owner-Occupied,Number,2018,1205800
+SGSTO,M810401,Owner-Occupied,Number,2019,1240600
+SGSTO,M810401,Owner-Occupied,Number,2020,1206000
+SGSTO,M810401,Owner-Occupied,Number,2021,1236900
+SGSTO,M810401,Owner-Occupied,Number,2022,1249700
+SGSTO,M810401,Owner-Occupied,Number,2023,1277800
+SGSTO,M810401,Owner-Occupied,Number,2024,1329000
+SGSTO,M810401,Owner-Occupied,Number,2025,1355700
+SGSTO,M810401,Rented,Number,2014,109800
+SGSTO,M810401,Rented,Number,2015,106200
+SGSTO,M810401,Rented,Number,2016,107600
+SGSTO,M810401,Rented,Number,2017,109800
+SGSTO,M810401,Rented,Number,2018,112400
+SGSTO,M810401,Rented,Number,2019,122500
+SGSTO,M810401,Rented,Number,2020,152100
+SGSTO,M810401,Rented,Number,2021,134800
+SGSTO,M810401,Rented,Number,2022,131700
+SGSTO,M810401,Rented,Number,2023,132000
+SGSTO,M810401,Rented,Number,2024,124000
+SGSTO,M810401,Rented,Number,2025,121200
+SGSTO,M810401,Proportion Of Owner-Occupied Resident Households,Per Cent,2014,90.3
+SGSTO,M810401,Proportion Of Owner-Occupied Resident Households,Per Cent,2015,90.8
+SGSTO,M810401,Proportion Of Owner-Occupied Resident Households,Per Cent,2016,90.9
+SGSTO,M810401,Proportion Of Owner-Occupied Resident Households,Per Cent,2017,90.7
+SGSTO,M810401,Proportion Of Owner-Occupied Resident Households,Per Cent,2018,91
+SGSTO,M810401,Proportion Of Owner-Occupied Resident Households,Per Cent,2019,90.4
+SGSTO,M810401,Proportion Of Owner-Occupied Resident Households,Per Cent,2020,87.9
+SGSTO,M810401,Proportion Of Owner-Occupied Resident Households,Per Cent,2021,88.9
+SGSTO,M810401,Proportion Of Owner-Occupied Resident Households,Per Cent,2022,89.3
+SGSTO,M810401,Proportion Of Owner-Occupied Resident Households,Per Cent,2023,89.7
+SGSTO,M810401,Proportion Of Owner-Occupied Resident Households,Per Cent,2024,90.8
+SGSTO,M810401,Proportion Of Owner-Occupied Resident Households,Per Cent,2025,91.2
+SGSTO,M810401,Total HDB Dwellings,Per Cent,2014,91.6
+SGSTO,M810401,Total HDB Dwellings,Per Cent,2015,92
+SGSTO,M810401,Total HDB Dwellings,Per Cent,2016,92.2
+SGSTO,M810401,Total HDB Dwellings,Per Cent,2017,92.1
+SGSTO,M810401,Total HDB Dwellings,Per Cent,2018,92.2
+SGSTO,M810401,Total HDB Dwellings,Per Cent,2019,91.9
+SGSTO,M810401,Total HDB Dwellings,Per Cent,2020,89.2
+SGSTO,M810401,Total HDB Dwellings,Per Cent,2021,90.9
+SGSTO,M810401,Total HDB Dwellings,Per Cent,2022,90.9
+SGSTO,M810401,Total HDB Dwellings,Per Cent,2023,91.3
+SGSTO,M810401,Total HDB Dwellings,Per Cent,2024,92.2
+SGSTO,M810401,Total HDB Dwellings,Per Cent,2025,92.3
+SGSTO,M810401,HDB 1- And 2-Room Flats,Per Cent,2014,23.9
+SGSTO,M810401,HDB 1- And 2-Room Flats,Per Cent,2015,33.9
+SGSTO,M810401,HDB 1- And 2-Room Flats,Per Cent,2016,35.9
+SGSTO,M810401,HDB 1- And 2-Room Flats,Per Cent,2017,36.7
+SGSTO,M810401,HDB 1- And 2-Room Flats,Per Cent,2018,39.8
+SGSTO,M810401,HDB 1- And 2-Room Flats,Per Cent,2019,39.1
+SGSTO,M810401,HDB 1- And 2-Room Flats,Per Cent,2020,37.8
+SGSTO,M810401,HDB 1- And 2-Room Flats,Per Cent,2021,39.9
+SGSTO,M810401,HDB 1- And 2-Room Flats,Per Cent,2022,40.6
+SGSTO,M810401,HDB 1- And 2-Room Flats,Per Cent,2023,43
+SGSTO,M810401,HDB 1- And 2-Room Flats,Per Cent,2024,45.1
+SGSTO,M810401,HDB 1- And 2-Room Flats,Per Cent,2025,48.4
+SGSTO,M810401,HDB 3-Room Flats,Per Cent,2014,94.4
+SGSTO,M810401,HDB 3-Room Flats,Per Cent,2015,94.8
+SGSTO,M810401,HDB 3-Room Flats,Per Cent,2016,94.2
+SGSTO,M810401,HDB 3-Room Flats,Per Cent,2017,94.4
+SGSTO,M810401,HDB 3-Room Flats,Per Cent,2018,95.3
+SGSTO,M810401,HDB 3-Room Flats,Per Cent,2019,94.5
+SGSTO,M810401,HDB 3-Room Flats,Per Cent,2020,92.7
+SGSTO,M810401,HDB 3-Room Flats,Per Cent,2021,93.5
+SGSTO,M810401,HDB 3-Room Flats,Per Cent,2022,93.8
+SGSTO,M810401,HDB 3-Room Flats,Per Cent,2023,94.5
+SGSTO,M810401,HDB 3-Room Flats,Per Cent,2024,95.3
+SGSTO,M810401,HDB 3-Room Flats,Per Cent,2025,95.5
+SGSTO,M810401,HDB 4-Room Flats,Per Cent,2014,96.8
+SGSTO,M810401,HDB 4-Room Flats,Per Cent,2015,96.8
+SGSTO,M810401,HDB 4-Room Flats,Per Cent,2016,97.5
+SGSTO,M810401,HDB 4-Room Flats,Per Cent,2017,97.3
+SGSTO,M810401,HDB 4-Room Flats,Per Cent,2018,97.1
+SGSTO,M810401,HDB 4-Room Flats,Per Cent,2019,97.2
+SGSTO,M810401,HDB 4-Room Flats,Per Cent,2020,94
+SGSTO,M810401,HDB 4-Room Flats,Per Cent,2021,96.1
+SGSTO,M810401,HDB 4-Room Flats,Per Cent,2022,95.9
+SGSTO,M810401,HDB 4-Room Flats,Per Cent,2023,96.6
+SGSTO,M810401,HDB 4-Room Flats,Per Cent,2024,97.4
+SGSTO,M810401,HDB 4-Room Flats,Per Cent,2025,96.9
+SGSTO,M810401,HDB 5-Room And Executive Flats,Per Cent,2014,97.4
+SGSTO,M810401,HDB 5-Room And Executive Flats,Per Cent,2015,97.2
+SGSTO,M810401,HDB 5-Room And Executive Flats,Per Cent,2016,97.4
+SGSTO,M810401,HDB 5-Room And Executive Flats,Per Cent,2017,97.3
+SGSTO,M810401,HDB 5-Room And Executive Flats,Per Cent,2018,97.1
+SGSTO,M810401,HDB 5-Room And Executive Flats,Per Cent,2019,97.1
+SGSTO,M810401,HDB 5-Room And Executive Flats,Per Cent,2020,94.5
+SGSTO,M810401,HDB 5-Room And Executive Flats,Per Cent,2021,96.6
+SGSTO,M810401,HDB 5-Room And Executive Flats,Per Cent,2022,96.8
+SGSTO,M810401,HDB 5-Room And Executive Flats,Per Cent,2023,96.6
+SGSTO,M810401,HDB 5-Room And Executive Flats,Per Cent,2024,97.8
+SGSTO,M810401,HDB 5-Room And Executive Flats,Per Cent,2025,97.9
+SGSTO,M810401,Condominiums & Other Apartments,Per Cent,2014,83.3
+SGSTO,M810401,Condominiums & Other Apartments,Per Cent,2015,84.1
+SGSTO,M810401,Condominiums & Other Apartments,Per Cent,2016,84.1
+SGSTO,M810401,Condominiums & Other Apartments,Per Cent,2017,83.6
+SGSTO,M810401,Condominiums & Other Apartments,Per Cent,2018,84.9
+SGSTO,M810401,Condominiums & Other Apartments,Per Cent,2019,83.1
+SGSTO,M810401,Condominiums & Other Apartments,Per Cent,2020,81.6
+SGSTO,M810401,Condominiums & Other Apartments,Per Cent,2021,80.3
+SGSTO,M810401,Condominiums & Other Apartments,Per Cent,2022,81.9
+SGSTO,M810401,Condominiums & Other Apartments,Per Cent,2023,82.8
+SGSTO,M810401,Condominiums & Other Apartments,Per Cent,2024,85.3
+SGSTO,M810401,Condominiums & Other Apartments,Per Cent,2025,86.9
+SGSTO,M810401,Landed Properties,Per Cent,2014,90.9
+SGSTO,M810401,Landed Properties,Per Cent,2015,92
+SGSTO,M810401,Landed Properties,Per Cent,2016,92.8
+SGSTO,M810401,Landed Properties,Per Cent,2017,92
+SGSTO,M810401,Landed Properties,Per Cent,2018,92.8
+SGSTO,M810401,Landed Properties,Per Cent,2019,91.5
+SGSTO,M810401,Landed Properties,Per Cent,2020,89.2
+SGSTO,M810401,Landed Properties,Per Cent,2021,89.7
+SGSTO,M810401,Landed Properties,Per Cent,2022,90.7
+SGSTO,M810401,Landed Properties,Per Cent,2023,90.1
+SGSTO,M810401,Landed Properties,Per Cent,2024,90.2
+SGSTO,M810401,Landed Properties,Per Cent,2025,91.4
+SGSTO,M810401,Other Types Of Dwelling,Per Cent,2014,47.1
+SGSTO,M810401,Other Types Of Dwelling,Per Cent,2015,54.9
+SGSTO,M810401,Other Types Of Dwelling,Per Cent,2016,51.5
+SGSTO,M810401,Other Types Of Dwelling,Per Cent,2017,57.1
+SGSTO,M810401,Other Types Of Dwelling,Per Cent,2018,58.4
+SGSTO,M810401,Other Types Of Dwelling,Per Cent,2019,31.6
+SGSTO,M810401,Other Types Of Dwelling,Per Cent,2020,43.4
+SGSTO,M810401,Other Types Of Dwelling,Per Cent,2021,44.8
+SGSTO,M810401,Other Types Of Dwelling,Per Cent,2022,59.7
+SGSTO,M810401,Other Types Of Dwelling,Per Cent,2023,45.7
+SGSTO,M810401,Other Types Of Dwelling,Per Cent,2024,62.8
+SGSTO,M810401,Other Types Of Dwelling,Per Cent,2025,31.2
+SGHDBT,M810351,Resident Households,Number,2014,1200000
+SGHDBT,M810351,Resident Households,Number,2015,1225300
+SGHDBT,M810351,Resident Households,Number,2016,1263600
+SGHDBT,M810351,Resident Households,Number,2017,1289900
+SGHDBT,M810351,Resident Households,Number,2018,1325300
+SGHDBT,M810351,Resident Households,Number,2019,1372400
+SGHDBT,M810351,Resident Households,Number,2020,1372600
+SGHDBT,M810351,Resident Households,Number,2021,1390600
+SGHDBT,M810351,Resident Households,Number,2022,1399600
+SGHDBT,M810351,Resident Households,Number,2023,1425100
+SGHDBT,M810351,Resident Households,Number,2024,1463400
+SGHDBT,M810351,Resident Households,Number,2025,1487100
+SGHDBT,M810351,Total HDB Dwellings,Number,2014,965200
+SGHDBT,M810351,Total HDB Dwellings,Number,2015,981100
+SGHDBT,M810351,Total HDB Dwellings,Number,2016,1011500
+SGHDBT,M810351,Total HDB Dwellings,Number,2017,1018600
+SGHDBT,M810351,Total HDB Dwellings,Number,2018,1043300
+SGHDBT,M810351,Total HDB Dwellings,Number,2019,1079200
+SGHDBT,M810351,Total HDB Dwellings,Number,2020,1080100
+SGHDBT,M810351,Total HDB Dwellings,Number,2021,1089100
+SGHDBT,M810351,Total HDB Dwellings,Number,2022,1090100
+SGHDBT,M810351,Total HDB Dwellings,Number,2023,1108100
+SGHDBT,M810351,Total HDB Dwellings,Number,2024,1132100
+SGHDBT,M810351,Total HDB Dwellings,Number,2025,1148000
+SGHDBT,M810351,HDB 1- And 2-Room Flats,Number,2014,64000
+SGHDBT,M810351,HDB 1- And 2-Room Flats,Number,2015,68800
+SGHDBT,M810351,HDB 1- And 2-Room Flats,Number,2016,74100
+SGHDBT,M810351,HDB 1- And 2-Room Flats,Number,2017,75400
+SGHDBT,M810351,HDB 1- And 2-Room Flats,Number,2018,81400
+SGHDBT,M810351,HDB 1- And 2-Room Flats,Number,2019,85700
+SGHDBT,M810351,HDB 1- And 2-Room Flats,Number,2020,88800
+SGHDBT,M810351,HDB 1- And 2-Room Flats,Number,2021,92400
+SGHDBT,M810351,HDB 1- And 2-Room Flats,Number,2022,94200
+SGHDBT,M810351,HDB 1- And 2-Room Flats,Number,2023,99700
+SGHDBT,M810351,HDB 1- And 2-Room Flats,Number,2024,105100
+SGHDBT,M810351,HDB 1- And 2-Room Flats,Number,2025,108300
+SGHDBT,M810351,HDB 3-Room Flats,Number,2014,220100
+SGHDBT,M810351,HDB 3-Room Flats,Number,2015,223400
+SGHDBT,M810351,HDB 3-Room Flats,Number,2016,230300
+SGHDBT,M810351,HDB 3-Room Flats,Number,2017,229100
+SGHDBT,M810351,HDB 3-Room Flats,Number,2018,233900
+SGHDBT,M810351,HDB 3-Room Flats,Number,2019,240000
+SGHDBT,M810351,HDB 3-Room Flats,Number,2020,242400
+SGHDBT,M810351,HDB 3-Room Flats,Number,2021,242800
+SGHDBT,M810351,HDB 3-Room Flats,Number,2022,241400
+SGHDBT,M810351,HDB 3-Room Flats,Number,2023,242900
+SGHDBT,M810351,HDB 3-Room Flats,Number,2024,245700
+SGHDBT,M810351,HDB 3-Room Flats,Number,2025,247200
+SGHDBT,M810351,HDB 4-Room Flats,Number,2014,386000
+SGHDBT,M810351,HDB 4-Room Flats,Number,2015,392300
+SGHDBT,M810351,HDB 4-Room Flats,Number,2016,407400
+SGHDBT,M810351,HDB 4-Room Flats,Number,2017,409900
+SGHDBT,M810351,HDB 4-Room Flats,Number,2018,420800
+SGHDBT,M810351,HDB 4-Room Flats,Number,2019,436500
+SGHDBT,M810351,HDB 4-Room Flats,Number,2020,434300
+SGHDBT,M810351,HDB 4-Room Flats,Number,2021,437700
+SGHDBT,M810351,HDB 4-Room Flats,Number,2022,438800
+SGHDBT,M810351,HDB 4-Room Flats,Number,2023,446600
+SGHDBT,M810351,HDB 4-Room Flats,Number,2024,456700
+SGHDBT,M810351,HDB 4-Room Flats,Number,2025,464000
+SGHDBT,M810351,HDB 5-Room And Executive Flats,Number,2014,292800
+SGHDBT,M810351,HDB 5-Room And Executive Flats,Number,2015,295800
+SGHDBT,M810351,HDB 5-Room And Executive Flats,Number,2016,298600
+SGHDBT,M810351,HDB 5-Room And Executive Flats,Number,2017,302900
+SGHDBT,M810351,HDB 5-Room And Executive Flats,Number,2018,307200
+SGHDBT,M810351,HDB 5-Room And Executive Flats,Number,2019,317000
+SGHDBT,M810351,HDB 5-Room And Executive Flats,Number,2020,314600
+SGHDBT,M810351,HDB 5-Room And Executive Flats,Number,2021,316200
+SGHDBT,M810351,HDB 5-Room And Executive Flats,Number,2022,315600
+SGHDBT,M810351,HDB 5-Room And Executive Flats,Number,2023,319000
+SGHDBT,M810351,HDB 5-Room And Executive Flats,Number,2024,324600
+SGHDBT,M810351,HDB 5-Room And Executive Flats,Number,2025,328500
+SGHDBT,M810351,Condominiums And Other Apartments,Number,2014,161800
+SGHDBT,M810351,Condominiums And Other Apartments,Number,2015,170800
+SGHDBT,M810351,Condominiums And Other Apartments,Number,2016,182400
+SGHDBT,M810351,Condominiums And Other Apartments,Number,2017,201700
+SGHDBT,M810351,Condominiums And Other Apartments,Number,2018,210300
+SGHDBT,M810351,Condominiums And Other Apartments,Number,2019,222000
+SGHDBT,M810351,Condominiums And Other Apartments,Number,2020,220100
+SGHDBT,M810351,Condominiums And Other Apartments,Number,2021,229100
+SGHDBT,M810351,Condominiums And Other Apartments,Number,2022,237500
+SGHDBT,M810351,Condominiums And Other Apartments,Number,2023,244800
+SGHDBT,M810351,Condominiums And Other Apartments,Number,2024,258800
+SGHDBT,M810351,Condominiums And Other Apartments,Number,2025,266400
+SGHDBT,M810351,Landed Properties,Number,2014,69400
+SGHDBT,M810351,Landed Properties,Number,2015,69200
+SGHDBT,M810351,Landed Properties,Number,2016,66200
+SGHDBT,M810351,Landed Properties,Number,2017,66500
+SGHDBT,M810351,Landed Properties,Number,2018,67900
+SGHDBT,M810351,Landed Properties,Number,2019,69000
+SGHDBT,M810351,Landed Properties,Number,2020,68400
+SGHDBT,M810351,Landed Properties,Number,2021,68500
+SGHDBT,M810351,Landed Properties,Number,2022,68200
+SGHDBT,M810351,Landed Properties,Number,2023,68400
+SGHDBT,M810351,Landed Properties,Number,2024,68700
+SGHDBT,M810351,Landed Properties,Number,2025,69200
+SGHDBT,M810351,Other Types Of Dwelling,Number,2014,3600
+SGHDBT,M810351,Other Types Of Dwelling,Number,2015,4200
+SGHDBT,M810351,Other Types Of Dwelling,Number,2016,3500
+SGHDBT,M810351,Other Types Of Dwelling,Number,2017,3100
+SGHDBT,M810351,Other Types Of Dwelling,Number,2018,3800
+SGHDBT,M810351,Other Types Of Dwelling,Number,2019,2200
+SGHDBT,M810351,Other Types Of Dwelling,Number,2020,3900
+SGHDBT,M810351,Other Types Of Dwelling,Number,2021,3900
+SGHDBT,M810351,Other Types Of Dwelling,Number,2022,3900
+SGHDBT,M810351,Other Types Of Dwelling,Number,2023,3800
+SGHDBT,M810351,Other Types Of Dwelling,Number,2024,3700
+SGHDBT,M810351,Other Types Of Dwelling,Number,2025,3600
