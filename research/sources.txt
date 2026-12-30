@@ -596,3 +596,14 @@ MAXIA|EKO-KOM · Vzor smlouvy o spolupráci a zpracování studie|Annex 1, artic
 MAXIB|EKO-KOM · Závěrečné vyúčtování studie|Annex 2, rows 10–25, amounts, attachments and declaration. XLS.
 MAXID|EKO-KOM · Nabídka na spolupráci|Annex 3, rows 19–39 and 49–55, schedule, figures and documentation. XLS.
 MAXIX|EKO-KOM · Výpočet podpory 2027|First sheet A7, C8:C11, rows 20–67 and seznam_obci A:D from row 6. XLSX.
+MAPSP|Chamber of Deputies · Ninth term, print 818|Submitted 11 October 2024. Interrupted first reading on 12 March 2025.
+MAPH73|Chamber of Deputies · Tenth term, print 73|Chronology, cabinet opinion and proposed 41st sitting. Position at retrieval.
+MAPT73|Chamber of Deputies · Print 73/0|Proposed §29j in both versions, Annexes 6 and 7, Arts. II and VI. Reasons on municipal finance and timing.
+MAPV73|Cabinet opinion · Print 73/1|19 January 2026. Reasons for disagreement and reference to preparation of EU adaptation legislation.
+MAPPI73|Parliamentary Institute · Opinion 0073|European law analysis and conclusion for print as submitted.
+MAPH193|Chamber of Deputies · Tenth term, print 193|July referral and proposed 41st sitting. Position at retrieval.
+MAPT193|Chamber of Deputies · Print 193/0|Article I, points 1–5. Definitions and proposed authorisation, capital and voting conditions.
+MAPV193|Cabinet opinion · Print 193/1|8 June 2026. Support with reservations including the concept of influence.
+MAPPI193|Parliamentary Institute · Opinion 0193|EU competition, market entry and proportionality risks. Check subsequent developments.
+MAPRES|Environment Committee · Resolution 36, print 193/2|30 September 2026, I–II. Recommendation to approve as submitted.
+MAPEURD|European Commission · Packaging and Packaging Waste Regulation FAQ|pp. 62–64, XIX–XX, especially XX questions 1, 4 and 5. Guidance on separate targets, exemptions and denominators.

@@ -1,0 +1,8 @@
+
+MAPEFAQF https://environment.ec.europa.eu/document/download/8e625718-ec7d-4fc2-b92a-19ff147b09a6_en
+MAPSTZ https://www.psp.cz/eknih/cdrom/opendata/tisky.zip
+MAPSTZ1 https://www.psp.cz/eknih/cdrom/opendata/tisk.zip
+MAPSTT https://www.psp.cz/sqw/hp.sqw?k=1300
+MAPPSD https://www.psp.cz/sqw/hp.sqw?k=1301
+MAPSSA https://www.psp.cz/sqw/tisky.sqw?O=10&PT=D&N=1&F=H&RA=1000
+MAEUPE https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32025R0040

@@ -77,3 +77,19 @@ def deposits():
 if __name__=='__main__':
     food()
     deposits()
+def exposure():
+    # A scenario only. The 2027 study population list is a proxy for scale.
+    pop=[int(r['people']) for r in read('waste-municipalities')]
+    save('waste-access','lower upper towns residents',[
+        [lo,hi or '',sum(1 for n in pop if lo<=n and (not hi or n<=hi)),sum(n for n in pop if lo<=n and (not hi or n<=hi))]
+        for lo,hi in [(1,250),(251,299),(300,300),(301,350),(351,None)]])
+    # Infer a constant volume from the explanatory memorandum. No assumption on legal eligibility.
+    units=2500000000
+    cases=[]
+    for price in (3,4,5):
+        for rate in [80,85,87,90,95,98]:
+            unclaimed=units*price*(100-rate)//100
+            cases.append([units,price,rate,unclaimed,unclaimed*15//100])
+    save('waste-cash','annual_units deposit_czk paid_back_pct unclaimed_czk gross_town_share_before_adjustments',cases)
+
+if __name__=='__main__':exposure()

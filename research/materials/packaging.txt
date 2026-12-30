@@ -1,0 +1,8 @@
+MAEU40 https://eur-lex.europa.eu/eli/reg/2025/40/oj/eng
+MAEUPDF https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202500040
+MAEUPACK https://environment.ec.europa.eu/topics/waste-and-recycling/packaging-waste_en
+MAEZAK https://www.e-sbirka.cz/sb/2001/477
+MAZP https://www.zakonyprolidi.cz/cs/2001-477
+MAEUCZP https://eur-lex.europa.eu/eli/reg/2025/40/oj/ces
+MAEUR https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32025R0040
+MAPSP https://www.psp.cz/sqw/historie.sqw?o=9&t=818

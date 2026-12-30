@@ -1,0 +1,10 @@
+MAPSTD https://www.psp.cz/sqw/hp.sqw?k=1303
+MAPSTD2 https://www.psp.cz/sqw/sntisk.sqw
+MAPH73 https://www.psp.cz/sqw/historie.sqw?o=10&t=73
+MAPB73 https://www.psp.cz/sqw/text/tiskt.sqw?O=10&CT=73&CT1=0
+MAPGO73 https://www.psp.cz/sqw/text/tiskt.sqw?O=10&CT=73&CT1=1
+MAPH193 https://www.psp.cz/sqw/historie.sqw?o=10&t=193
+MAPB193 https://www.psp.cz/sqw/text/tiskt.sqw?O=10&CT=193&CT1=0
+MAPGO193 https://www.psp.cz/sqw/text/tiskt.sqw?O=10&CT=193&CT1=1
+MAPEFAQR https://op.europa.eu/en/publication-detail/-/publication/ad14cb8f-8d4f-11f1-9262-01aa75ed71a1/language-en/format-PDF/source-search
+MAPEURD https://op.europa.eu/o/opportal-service/download-handler?identifier=ad14cb8f-8d4f-11f1-9262-01aa75ed71a1&format=PDF&language=en&productionSystem=cellar

@@ -596,6 +596,17 @@ MAXIA https://www.ekokom.cz/wp-content/uploads/2026/10/Priloha-c.-1-Smlouva-o-sp
 MAXIB https://www.ekokom.cz/wp-content/uploads/2026/10/Priloha-c.-2-Zaverecne-vyuctovani-studie-vzor2027.xls
 MAXID https://www.ekokom.cz/wp-content/uploads/2026/10/Priloha-c.-3-Nabidka-na-spolupraci-pri-zajisteni-zpracovani-Optimalizacni-studie-vzor2027.xls
 MAXIX https://www.ekokom.cz/wp-content/uploads/2026/10/Vypocet-podpory-2027_final.xlsx
+MAPSP https://www.psp.cz/sqw/historie.sqw?o=9&t=818
+MAPH73 https://www.psp.cz/sqw/historie.sqw?o=10&t=73
+MAPT73 https://www.psp.cz/sqw/text/orig2.sqw?idd=266491
+MAPV73 https://www.psp.cz/sqw/text/orig2.sqw?idd=266886
+MAPPI73 https://www.psp.cz/sqw/text/orig2.sqw?idd=267048
+MAPH193 https://www.psp.cz/sqw/historie.sqw?o=10&t=193
+MAPT193 https://www.psp.cz/sqw/text/orig2.sqw?idd=270285
+MAPV193 https://www.psp.cz/sqw/text/orig2.sqw?idd=271575
+MAPPI193 https://www.psp.cz/sqw/text/orig2.sqw?idd=277450
+MAPRES https://www.psp.cz/sqw/text/orig2.sqw?idd=280891
+MAPEURD https://op.europa.eu/o/opportal-service/download-handler?identifier=ad14cb8f-8d4f-11f1-9262-01aa75ed71a1&format=PDF&language=en&productionSystem=cellar
 CZCOVERD https://datanzis.uzis.gov.cz/data/PPS-02-KRK/PPS-02-08/Otevrena-data-PPS-02-08-kolorektum-screening-pokryti-populace-trilete.csv
 CZFOLLOWD https://datanzis.uzis.gov.cz/data/PPS-02-KRK/PPS-02-05/Otevrena-data-PPS-02-05-kolorektum-toks-kolonoskopie.csv.gz
 CZWAITD https://datanzis.uzis.gov.cz/data/PPS-02-KRK/PPS-02-07/Otevrena-data-PPS-02-07-kolorektum-cekaci-doba.csv

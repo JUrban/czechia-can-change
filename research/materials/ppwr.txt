@@ -1,0 +1,7 @@
+MAPEFAQ https://environment.ec.europa.eu/publications/faq-packaging-and-packaging-waste-regulation-ppwr_en
+MAPEG https://environment.ec.europa.eu/publications/guidance-document-packaging-and-packaging-waste-regulation-ppwr_en
+MAPEREG https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202500040&pk_campaign=todays_OJ&pk_source=EUR-Lex&pk_medium=X&pk_content=Environment&pk_keyword=Regulation
+MAPEIMP https://green-forum.ec.europa.eu/packaging-and-packaging-waste-regulation-implementation_en
+MAEUCZP https://eur-lex.europa.eu/eli/reg/2025/40/oj/ces
+MAEURAW https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202500040
+MAPPC https://www.psp.cz/sqw/tisky.sqw?O=10

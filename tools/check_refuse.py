@@ -34,6 +34,15 @@ def validate(read,raw=False):
     assert all(round(x)==int(r['printed_czk_person']) and round(x,4)==D(r['recomputed']) for r,x in zip(dep,vals))
     assert round(sum(vals)/19,2)==D('39.33') and round(median(vals))==38
     assert round(sum(D(r['scenario_czk']) for r in dep)/sum(D(r['people']) for r in dep),2)==41
+    access=read('waste-access')
+    assert sum(int(x['towns']) for x in access[:3])==sum(int(x['people'])<=300 for x in town)==2185
+    assert sum(int(x['residents']) for x in access[:3])==sum(int(x['people']) for x in town if int(x['people'])<=300)==378194
+    assert sum(int(x['towns']) for x in access)==6254 and sum(int(x['residents']) for x in access)==10915839
+    cash=read('waste-cash')
+    assert len(cash)==18
+    assert [int(r['gross_town_share_before_adjustments']) for r in cash if r['deposit_czk']=='4']==[300000000,225000000,195000000,150000000,75000000,30000000]
+    for r in cash:
+        assert D(r['annual_units'])*D(r['deposit_czk'])*(1-D(r['paid_back_pct'])/100)*D('.15')==D(r['gross_town_share_before_adjustments'])
     rates=read('waste-rates')
     assert len(rates)==36 and all(D(r['rate'])*D(r['share_pct'])/100==D(r['czk_per_t']) for r in rates)
     assert [D(r['czk_per_t'])*10 for r in rates if r['lower']=='1001' and r['material']=='plastic']==[D('61751.4'),D('67584.4')]

@@ -1,0 +1,4 @@
+MAPI73 https://www.psp.cz/sqw/text/text2.sqw?idd=267048
+MAPI193 https://www.psp.cz/sqw/text/text2.sqw?idd=277450
+MAPRES https://www.psp.cz/sqw/text/orig2.sqw?idd=280891
+
