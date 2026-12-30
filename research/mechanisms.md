@@ -18,6 +18,10 @@ The other countries need to put pressure on this account. Find how the arrangeme
 4. **Who remembers?** Follow the decision after a leadership change or the end of the grant. What tacit knowledge left? Can the successor reproduce the choice and recognise when its assumptions have expired?
 5. **How does valuable knowledge travel?** Trace a skill or discovery through a teaching hospital, laboratory or supplier to the next independent user. A purchase can accompany learning. It cannot establish that the buyer could do it again.
 
+## What has changed so far
+
+The [leadership cases](leadership/README.md) led to a change in the proposed Czech assignment. Put the trainee back in front of the person who had to implement the decision. In [one village](permit-decisions/predni-vyton.md), the grant thought to be at risk came through and construction went ahead. We changed the proposed check in [six permit offices](permit-decisions/README.md) to start with correspondence. A successful handover between databases could still omit a filing or a person. The next test is whether those lessons apply where the employer has a reason to keep expertise inside one laboratory or office and another institution needs it.
+
 ## Where to look next
 
 These are research questions and suggested records. The list makes no claim that all records exist, are public or have been obtained. Each line names one decision on which the diagnosis could turn.
