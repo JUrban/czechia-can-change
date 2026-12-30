@@ -93,3 +93,27 @@ The analytical note is in research/roads/README.md, copied to research/road-note
 
 **digital-staff.csv** is a costing scenario in assumed loaded CZK per hour. It is included once in portfolio.csv. Use the authority's own cost and available staff before authorising any work. The separate capital commitments in broadband-projects.csv are never added to staff costs.
 **accessibility.csv** reproduces DIA's counts for web and app checks, including consistency with the accessibility statement. Read tables 11, 13, 14 and 18 together. The number of inspections can exceed the number of distinct applications. Treat neither a statement nor a public-page test as evidence of completion after sign-in.
+
+## Electricity, energy investment and industrial transition
+
+Start with the three Czech applications in manuscript 09zza, 09zzq and 09zzr. Source keys resolve in sources.csv. With the reviewed original files in .cache, rerun the analysis from the repository root in this order.
+
+```sh
+python3 tools/power.py
+python3 tools/power_trials.py
+python3 tools/efficiency.py
+python3 tools/portfolio.py
+python3 tools/check_power.py --raw
+```
+
+**European comparisons.** power-price.csv contains 10,440 selected observations. PWU0 and PWU1 give six-month prices in currency units or purchasing power standards per kWh, by annual consumption. PWU2 and PWU3 give annual components. EUR per MWh is EUR per kWh multiplied by 1,000. X_TAX, I_TAX and X_VAT respectively exclude all taxes, include taxes, and exclude VAT and other recoverable charges. In the annual household data KWH_LE15000 is labelled 15,000 and over. Use the label to compare it with KWH_GE15000 in the six-month data. Preserve cell flags. An absent observation contributes no value. power-volume.csv contains 1,638 GWh cells for gross generation PWU4 and electric energy balances PWU5. Product groups overlap. Do not sum a parent and its children. power-dutch.csv gives selected rates and the annual connection reduction separately.
+
+**Singapore.** power-singapore.csv preserves SingStat series, units and period keys. PWS1 stops at 2024 because the 2025 input observation covers part of a year. power-sp.csv reads two sheets of PWSGH, using the Apr-20 and Jul-20 text dates alongside Excel dates. Retain the 32 quarters beginning in 2019 through 2026. Compare like rates only. The independent check compares 450 SingStat observations to the corresponding SP quarterly values. power-usave.csv lists scheduled utility credits by flat type. FY2026 includes January 2027, which was still in the future at the cut-off.
+
+**Czech system.** power-regions.csv pairs sheets 4.5 and 4.3 of PWYX. The first six numerical columns report production in GWh. Net sector use and its total are converted from MWh to GWh. The last row is the national total. power-flow.csv reports positive gross imports and exports, with net imports equal to imports less exports. Use the 2025 row for the full year. power-peak.csv and power-points.csv reproduce the selected MW balance and household connections and energy from 9.2 and 10.6. Both include a total. PWYR records missing returns for 317 MW of renewable capacity. This is no basis for adding a flat adjustment to 2025 generation. The generation requests in power-queue.csv include the stated reasons for refusal and mix counts and MW in separate rows. power-chapter.csv transcribes six spending lines and their total in CZK from PWFIN.
+
+**Bills.** power-distribution.csv pairs 2026 and 2027 D01d and D02d rates by area and breaker. Calculate twelve monthly fixed charges plus the distributor's per-MWh rate times annual kWh divided by 1,000. The first band covers both 3 × 10 A and 1 × 25 A ceilings. power-vn.csv records selected 2027 unit rates from PWH27. power-home-cases.csv and power-plant-cases.csv supply examples checked against the offline calculator by tools/check_calculator.py. The results omit VAT, supply and unmodelled charges. Neither example verifies eligibility or the right to change a contract. power-offset.csv holds the non-vulnerable single-person examples in 09zy. power-budgets.csv and power-staff.csv contain conditional spending and staff scenarios. Only staff enter portfolio.csv.
+
+**Grants.** power-grants.csv records seven monthly snapshots of OP TAK call 01_24_049, with one entry per project number per month. Keep first_row, last_row and rows to trace repeated lines. Amounts are CZK. EU contributions stated in legal acts and amounts in requests measure different stages. Blanks stay blank. Do not sum snapshots. Use the award file and change history to interpret later planned dates. The check extracts the old version 10 rules from the PWG26 ZIP. The January text PWG27 identifies itself as version 11 inside. Confirm which version applies to each case.
+
+**kontrola-uspor.csv** lists 479 project numbers present on 1 December, with first observed and latest plans. The first observation may postdate approval. Copy the file before adding verified details to its nine blank columns. Preserve the units and definitions with indicators 323000 and 327005. Keep private engineering, payroll and commercial information in controlled records. A blank date or an unmatched claim demands an explanation before it can support a finding.

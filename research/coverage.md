@@ -1,4 +1,4 @@
-# Editorial status after the digital services review, edition 0.6.0
+# Editorial status after the electricity review, edition 0.7.0
 
 This is a work record. It distinguishes evidence already in the handbook from work still owed. No workstream has passed final legal, cost and editorial review.
 
@@ -8,25 +8,25 @@ This is a work record. It distinguishes evidence already in the handbook from wo
 |02|05, 06–06b|Map central analytical units, career and pay rules, turnover, recruitment and oversight of appointments.|
 |03|07|Compare legal aid, prosecutors, case ageing, prison outcomes and probation with local evidence.|
 |04|06, 09|Audit follow-through, whistleblowing, access to information, remedies and ombuds institutions.|
-|05|05a–05c, 06c–06k, 09b, 09q–09ra, 17, 19a|Verify April follow-through. Add the revenue system, state ownership register, tax expenditures, distribution and municipal tax formula.|
+|05|05a–05c, 06c–06k, 09b, 09q–09ra, 09zu–09zv, 17, 19a|Verify April follow-through, the source of electricity support and the ultimate beneficiaries. Add the revenue system, state ownership register, tax expenditures, distribution and municipal tax formula.|
 |06|08–09b, 09w–09x, 09ye–09yh, 09z–09zj|Verify school coefficient by host town, regional registers, Prague, rural reach and delegated functions.|
 |07|07, 09z–09zj, 09zs, 12|Verify the live ID and address procedures, statutory consolidation, catalogue decisions, failed alerts and post-login accessibility. Seek evidence of completion and repeat visits.|
 |08|10-13|Confirm 2024 maturity, 2026 policy and insurer practices. Add mental health, dentistry, medicine access and workforce.|
 |09|13, 18|Investigate home care, residential alternatives, disability benefits, child protection and informal care.|
 |10|09a, 14|Quantify enrolment, staff workload, geography, inequality, segregation and child care provision.|
-|11|15|Trace transition cohorts to original sources. Add adult learning results and employer contributions.|
+|11|09zzo–09zzp, 09zzr, 15|Verify the regional confirmation, binding aid limits, training starts and retained jobs. Trace transition cohorts to original sources. Add adult learning results and employer contributions.|
 |12|16|Study public university autonomy, governance, doctoral training, research outputs and applied routes.|
-|13|17, 18|Quantify distribution, childcare interaction, benefits, migration, inclusion and marginal tax rates.|
-|14|03 baseline only|Entry barriers, scale-up, market competition and productivity, trade and investment.|
-|15|09c–09n, 19b|Check operative transition clauses for individual building cases, waiting lists, rents by location, local cash flows and the implementation of new support rules. Verify status before any application.|
-|16|09q–09yo, 09zk–09zs|Bridge risk and broadband grant implementation. Verify the December export definitions, grant terms, launches, wholesale offers, connection tests and RCR53 returns. Obtain the safety plan, annual owner returns and accepted inspection reports. Explain national and road-type discrepancies. Check the operative price ruling, signed amendments, settlement statements and railway residuals. Test a second region and actual accessibility.|
-|17|03, 09o–09p|Quantify tariff incidence, industrial transition, grid and generation, carbon commitments and geographic exposure. Review air quality and adaptation.|
+|13|09zx–09zza, 09zzo–09zzp, 17, 18|Recalculate fictitious housing cases under current law, including changes in household circumstances. Quantify distribution, childcare interaction, benefits, migration, inclusion and marginal tax rates.|
+|14|03, 09zzg–09zzr|Verify signed deadlines, supported replacement investments, engineering comparisons and employment. Investigate entry barriers, scale-up, market competition and productivity, trade and investment.|
+|15|09c–09n, 09zw–09zza, 19b|Check operative transition clauses for individual building cases, waiting lists, rents by location, local cash flows and the implementation of new support rules. Verify status before any application.|
+|16|09q–09yo, 09zk–09zs, 09zzd–09zzg|Reconcile grid refusals with local connection offers and interruption terms. Bridge risk and broadband grant implementation. Verify the December export definitions, grant terms, launches, wholesale offers, connection tests and RCR53 returns. Obtain the safety plan, annual owner returns and accepted inspection reports. Explain national and road-type discrepancies. Check the operative price ruling, signed amendments, settlement statements and railway residuals. Test a second region and actual accessibility.|
+|17|03, 09o–09p, 09zt–09zzy|Check actual household incidence and January plant bills. Reconcile available firm capacity, emissions and local transition schedules. Investigate heat networks, buildings, carbon commitments, air quality and adaptation.|
 |18|Open|Flood protection, drinking water quality, farming, forestry, waste and biodiversity.|
 |19|Open|Police, rescue, emergency continuity, accountability and household readiness.|
 |20|Open|EU obligations, diplomacy, defence budgets, alliances, aid and economic resilience.|
 |21|Open|Media independence, civil society and public participation. Then culture, libraries, sport and religion.|
-|22|01, 02, 19–20 including 19c|Consolidate actions, remove overlaps, price the critical path and test scale-up against staff supply.|
+|22|01, 02, 09zzy, 19–20 including 19c|Consolidate actions, remove overlaps, price the critical path and test scale-up against staff supply.|
 
 ## Sequence for subsequent iterations
 
-Start the next pass with electricity and industrial transition. Separate the energy, network and tax components of bills. Check physical flows, firm capacity, investment and local grid constraints before recommending a technology. Identify actual incidence and who can apply for support. Follow with the safeguards and wider public sphere, then deepen education, care, research and public safety. Keep a separate account of enacted reforms versus proposals. Before publication revisit every numbered source, legal date and headline calculation and run a Czech-language terminology and accessibility check. Keep a dated, versioned record of rejected recommendations.
+Start with water, flood protection and adaptation. Follow a Czech warning and a capital allocation from basin to municipality and household. Ask who maintains the asset and what happens when the budget is short. Separate Dutch flood standards and Singapore drainage measures from the specific Czech decisions they could inform. Follow with the wider environment and public sphere, then deepen education, care, research and public safety. Keep a separate account of enacted reforms versus proposals. Before publication revisit every numbered source, legal date and headline calculation and run a Czech-language terminology and accessibility check. Keep a dated, versioned record of rejected recommendations.
