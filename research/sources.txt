@@ -124,12 +124,12 @@ CZMDONE|Czech Statistical Office · Dokončené byty, table 4.1|Completions by b
 CZOCT|Czech Statistical Office · Construction, October 2026|Standalone monthly figures for dwellings started and completed. Check vs cumulative differences.
 CZFDONE|Czech Statistical Office · Dokončené byty, table 4.2|Completions by building location. Annual blocks in sheet od roku 2020.
 CZTDONE|Czech Statistical Office · Dwelling completions, table 14|Sheet roky. Municipality codes and annual values. Note on RÚIAN from 2025.
-CZSTDD|MMR · Stav stavební výstavby a její evidence (March 2026)|p. 1 and table on p. 11. ISSŘ coverage, software, definitions and ČSÚ comparison.
+CZSTDD|MMR · Stav stavební výstavby a její evidence (March 2026)|p. 1, note 5 and table on p. 11. ISSŘ coverage, software, definitions and ČSÚ comparison.
 CZLEG|Chamber of Deputies · 215/2026 Sb.|Statutory record for the building law amendment. Confirm operative text before transferring cases.
 CZLAWSB|MMR · Novela stavebního zákona, 19 November 2026|Publication, appointment and implementation steps. Ministry account of amended legislation.
 CZURC|MMR · New construction administration timetable|Implementation steps from 2027, establishment of URU, integration and local network.
 SGCORE|Singapore · CORENET X, 3-Gateway Process|Scope and sequence of design, construction and completion checks.
-SGCORE26|Singapore BCA and URA · CORENET X circular, 23 July 2026|p. 1. New projects, threshold and requirement from 1 October. Smaller projects treated separately.
+SGCORE26|Singapore BCA and URA · CORENET X circular, 23 July 2026|pp. 1–4. Stages, new submissions, existing projects and affected area. Reported early experience.
 NLREGH|Dutch housing ministry · Regionale versnellingstafels|Participants and remit. Staffing, financing and grid congestion examples.
 CZVAC|MMR · Struktura neobydlených bytů v Česku (2023)|PDF p. 4. 2021 census total, family houses and municipal blocks. See also table 1.
 CZTERM|MMR · Délka nájemních smluv a vnímaná kvalita bydlení (2024)|PDF pp. 3–4. June 2023 responses, contract length and repeated fixed terms.
@@ -219,7 +219,7 @@ CZCORR|Transport Ministry · Yearbook, 6.5.3|Regional and national road deaths w
 CZROADACT|Act 13/1997 Sb. · Roads Act|Consolidation via Práce a mzda. §§9, 18g, 18m–n, 24 and 40. Use Act 178/2022 to check the transitional citation.
 CZOP178|Chamber of Deputies · Act 178/2022 Sb.|Collection part 83, 27 June 2022. Identifies the amendment to the Roads Act.
 CZROAD178|Act 178/2022 Sb. · Text via Sagit|Art. I points 14–16 and Art. II point 3. Assessment, detailed inspection, reporting cycle and first assessment in 2024.
-CZPROCED|Act 500/2004 Sb. · Administrative Procedure Code|Consolidation via Práce a mzda. §§171–173. Notice, consultation, objections, reasons and effect. Check special rules.
+CZPROCED|Act 500/2004 Sb. · Administrative Procedure Code|Via Práce a mzda. §12 referral and notice. §§171–173 consultation, objections, reasons and effect.
 RMSKP1|Správa silnic Moravskoslezského kraje · Inspections|198/OI-Sl/25-Zah. PDF pp. 2–7, 11–12. District schedules, deadline, staffing, price ceiling and chainage.
 ROLOP1|ŘSD · Olomouc, 14PU-002217|PDF pp. 2–4 and 11. Deliverables, night visits, price, alternative works and indicative costs.
 RJIHP1|ŘSD · South Moravia, 03PU-003880|PDF pp. 2, 4–5. Four locations, call to perform, quoted total, rounded order amount and analytical tasks.
@@ -332,7 +332,7 @@ PWZERO|ERÚ · Change of 2026 regulated prices|29 Dec 2025, updated 6 Jan 2026. 
 PWB26|ERÚ · Cenový výměr 15/2025|Amends 13/2025. POZE and commencement. Do not rely on the original schedule alone.
 PWNEW|ERÚ · Regulated prices for 2027|30 Nov 2026. POZE funding, coal, low-voltage average, change of tariff structure and differing effects.
 PWFIN|Act 295/2026 Sb. · Annex 4 to the budget, via Sagit|Chapter 322, printed p. 26, PDF p. 20. Six expenditure headings and nested nuclear subitem. Scanned table.
-PW215|Act 215/2026 Sb. · Promulgated text via Sagit|Part Two, Arts III and IV, also Art LXXXV. Statutory renaming from 1 Jan 2027 and construction competences.
+PW215|Act 215/2026 Sb. · Promulgated text via Sagit|Art I pts 10, 12, 79, 689, Arts II–IV, LXXXIV–V. Competence, transition, renaming and effective dates.
 PWLX26|ERÚ · 2026 low-voltage distribution workbook|Distribuce, rows 274–307. D01d and D02d. Pre-tax. Separate from the price of electricity.
 PWLX|ERÚ · 2027 low-voltage distribution workbook|First three sheets. Rows 5, 7 and 11–18. Category D, monthly and energy-linked charges, before VAT.
 PWL27|ERÚ · Cenový výměr 12/2026|PDF pp. 4, 29–31, 46. Condition 7, D01d, D02d, eligibility, timing and effective date.
@@ -733,3 +733,44 @@ EDSGPUB|Singapore MOE · Education Statistics Digest 2026|Table 23, p. 34. Secon
 EDSGDEY|Schoolbag · A day at Deyi Secondary School|13 February 2023. Form class, movement to subject classes and time with friends. Illustration from early implementation.
 EDSG3Y|Schoolbag · Three years on, Full Subject-Based Banding|8 February 2023. Preparation at Deyi, mixed classes and staff experience. School account, before national rollout.
 ELCZGRE|Greger · Víceletá gymnázia jako problém vzdělávací politiky ČR|Tables 1–2. PIRLS 2001, fourth-grade parent intentions, parental education, reasons and most important reason. Historical attitudes.
+HLAW|Act 283/2021 Sb. · Building Act via Práce a mzda|December text, §§5, 32, 329 and 333. Read with Act 215/2026 by effective date.
+HMMRT|MMR · Účinnost a přechodná ustanovení novely stavebního zákona|pp. 1–2 and 25–27. Authority, commencement and proceedings in progress.
+HMMRH|MMR · Určení stavby pro hromadné bydlení|pp. 1–5. Related buildings, floor area, mixed use, disputed cases and pending files.
+HMMRD|MMR · Předkládání dokumentací podle zákona č. 215/2026 Sb.|pp. 1–2. Older formats and two distinct submission windows.
+HARC|Act 499/2004 Sb. · Archives and records via Práce a mzda|§68a, especially paras 5, 7 and 8. Transfer and registration of records.
+HMMRS|MMR · Metodika spisové rozluky při delimitaci na Úřad rozvoje území|October working protocol. Transfer lists and open files. Check later versions.
+HMMRL|MMR · P2, předávací seznam nevyřízených dokumentů|Workbook cover, version 0.2. Check for replacement before use.
+HMMRP|MMR · P5, katalog evidencí|Workbook cover, version 0.2. Record systems and identification.
+HNLREG|IPLO · Omgevingsvergunning, reguliere procedure|Decision period, assent, extension and suspension. Ordinary route.
+HNLEXT|IPLO · Omgevingsvergunning, uitgebreide procedure|Decision period and grounds for extension. Extended route.
+HNLREP1|Landelijke Versnellingstafel · Vergunningverlening woningbouw via omgevingsdiensten|pp. 3–8. Interviews and desk research on staffing, responsibilities and coordination.
+HNLHT|Haaglanden · Publiek Private Monitor T3 2025, regio|Updated through 1 January 2026. pp. 3–4 and 6–8. Projects permitted but listed before construction.
+HNLHM|Haaglanden · Publiek Private Monitor T3 2025, gemeenten|PDF pp. 10, 17, 24, 30, 36, 42, 48, 55 and 61. Local project tables.
+HSTATM|ČSÚ · Stavebnictví, metodika|Byty zahájené and Byty dokončené. A dwelling counts at authorisation in the first series.
+CZHBASIC|ČSÚ · Bytová výstavba, table 15|A, Bytové domy. Rows 204 and 211, notes 217–219. Annual completions and investment costs.
+HREG|ČSÚ · Bytová výstavba, table 15.1|Fourteen regional tabs, Bytové domy, 2010–25. 2025 row 123. Suppressed costs retained as missing.
+CZPUBLIC|MMR · Výsledky šetření Obecní bydlení, November 2023|PDF pp. 3, 5 and 10–11. Fieldwork, respondents, tables 4–5 and note 6. Condition vacancies.
+HSGPUB|Singapore HDB · HDB Property Information|8 October 2026 version. Block attributes and sold and rental fields, API extracts in raw inputs. Check 2026 rows.
+HDBLIC|Singapore Government · Singapore Open Data Licence|Version 1.0, use and attribution. HDB Property Information from data.gov.sg.
+HPPO|Pražská developerská společnost · Dolní Počernice, Projekt 1|Housing phase, April 2026 zoning milestone and further design work.
+HPSCH|Pražská developerská společnost · Dolní Počernice, základní škola|Site, catchment and school project preparation, 2023–26.
+HPER|Pražská developerská společnost · Peroutkova, Jinonická|Reported filing, appeal and prospective start. Verify present docket separately.
+HCZOB|Act 128/2000 Sb. · Municipalities via Práce a mzda|§§38–39, 41, 84–85. Municipal property, exceptions, competence and approvals.
+HCZKS|Act 134/2016 Sb. · Public procurement via Práce a mzda|§§6, 16–18, 27, 31 and 222. Estimated value, small contracts and modifications.
+HCZRO|Act 250/2000 Sb. · Local budgets via Práce a mzda|§§3, 12, 14 and 16. Medium-term outlook and budget measures.
+HBRREP|City of Brno · Completed municipal housing renovations|Vranovská 1a, Křenová 47 and Hálkova 4. Before and after counts where stated, uses and dates.
+HACC21|City of Brno · Závěrečný účet 2021|PDF p. 136. Capital expenditure, ORG 2294, 2318 and 2613. CZK thousands.
+HACC22|City of Brno · Závěrečný účet 2022|PDF pp. 134–135. Same three actions. ORG 2318 also called Vranovská 365/1a in budget changes.
+HACC23|City of Brno · Závěrečný účet 2023|PDF p. 134, Závazný plán investic. Previous and current disbursements, three actions.
+HACC24|City of Brno · Závěrečný účet 2024|PDF p. 133. Hálkova 624/4, through year of completion.
+HVD0|Brno · Vranovská 365/1a, works agreement 6221053750|PDF p. 6, clause 4.1. Maximum agreed base price excluding VAT.
+HVD1|Brno · Vranovská, amendment 1|PDF p. 2, price and time change. See also agreement date on p. 1.
+HVD2|Brno · Vranovská, amendment 2|PDF p. 2, clause II and revised price.
+HVD3B|Brno · Vranovská, amendment 3 via Hlídač státu|PDF pp. 2–3. Existing design, conditional two-flat extension and split price change. Register version 21689401.
+HVA3|Czech Register of Contracts · Brno, version 21689401|Amendment 3. Contract number, date, linked agreement and net price.
+HVD4|Brno · Vranovská, amendment 4|PDF pp. 1–2. Original agreement date and latest price examined.
+HHD0|Brno · Hálkova 624/4, works agreement 6223051657|PDF pp. 2 and 10–11. Intended allocation and price before and after VAT.
+HHD1B|Brno · Hálkova, amendment 1 via Hlídač státu|PDF p. 2, price revision. Register version 26220355.
+HHA1|Czech Register of Contracts · Brno, version 26220355|Amendment 1 to Hálkova. Contract number, date and price.
+HHD2|Brno · Hálkova, amendment 2|PDF p. 2, net amount and VAT by taxable date.
+HHD3|Brno · Hálkova, amendment 3|PDF p. 2. Latest net price examined and VAT treatment.

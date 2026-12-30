@@ -158,3 +158,9 @@ MADRM https://datasets.cbs.nl/odata/v1/CBS/86053NED/MeasureCodes
 MADN23 https://datasets.cbs.nl/odata/v1/CBS/83452NED/Observations?$filter=Perioden%20eq%20%272023JJ00%27
 MADN24 https://datasets.cbs.nl/odata/v1/CBS/83452NED/Observations?$filter=Perioden%20eq%20%272024JJ00%27
 MADR23 https://datasets.cbs.nl/odata/v1/CBS/86053NED/Observations?$filter=Perioden%20eq%20%272023JJ00%27
+HADM https://www.praceamzda.cz/predpisy/500-2004-sb
+HSGR0 https://data.gov.sg/api/action/datastore_search?resource_id=d_17f5382f26140b1fdae0ba2ef6239d2f&limit=2500&offset=0
+HSGR1 https://data.gov.sg/api/action/datastore_search?resource_id=d_17f5382f26140b1fdae0ba2ef6239d2f&limit=2500&offset=2500
+HSGR2 https://data.gov.sg/api/action/datastore_search?resource_id=d_17f5382f26140b1fdae0ba2ef6239d2f&limit=2500&offset=5000
+HSGR3 https://data.gov.sg/api/action/datastore_search?resource_id=d_17f5382f26140b1fdae0ba2ef6239d2f&limit=2500&offset=7500
+HSGROW2 https://data.gov.sg/api/action/datastore_search?resource_id=d_17f5382f26140b1fdae0ba2ef6239d2f&limit=10000&offset=10000

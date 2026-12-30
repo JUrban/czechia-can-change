@@ -1,0 +1,5 @@
+HBRACC https://www.brno.cz/rozpocet?f=38310
+HBREF https://ezak.brno.cz
+HBRP0 https://www.hlidacstatu.cz/HledatSmlouvy?Q=ico%3A44992785%20AND%20Vranovsk%C3%A1&order=3
+HBRP1 https://www.hlidacstatu.cz/HledatSmlouvy?Q=ico%3A44992785%20AND%20H%C3%A1lkova&order=3
+HBRP2 https://www.hlidacstatu.cz/HledatSmlouvy?Q=ico%3A44992785%20AND%20K%C5%99enov%C3%A1&order=3

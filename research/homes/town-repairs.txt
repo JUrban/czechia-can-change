@@ -1,0 +1,16 @@
+HBRQ1 https://www.hlidacstatu.cz/HledatSmlouvy?Q=predmet%3A%22Vranovsk%C3%A1%201a%22&order=1
+HBRQ2 https://www.hlidacstatu.cz/HledatSmlouvy?Q=predmet%3A%22H%C3%A1lkova%204%22&order=1
+HBRQ3 https://www.hlidacstatu.cz/HledatSmlouvy?Q=predmet%3A%22K%C5%99enov%C3%A1%2047%22&order=1
+HBRQ4 https://www.hlidacstatu.cz/HledatSmlouvy?Q=predmet%3A%22Bed%C5%99ichovick%C3%A1%22%20AND%20%22Brno%22&order=1
+HBRQ5 https://www.hlidacstatu.cz/HledatSmlouvy?Q=predmet%3A%22Vejrostova%22%20AND%20%22byt%22&order=1
+HBRQ6 https://www.hlidacstatu.cz/HledatSmlouvy?Q=predmet%3A%22H%C3%A1lkova%22%20AND%20%22Brno%22&order=1
+HBRQ7 https://www.hlidacstatu.cz/HledatSmlouvy?Q=predmet%3A%22Peroutkova%22%20AND%20%22Pel%C4%8D%C3%A1k%22&order=1
+HBRQ8 https://www.hlidacstatu.cz/HledatSmlouvy?Q=predmet%3A%22D%C5%AFm%20s%20pe%C4%8Dovatelskou%20slu%C5%BEbou%22%20AND%20%22Vejrostova%22&order=1
+HBRZ https://zakazky.brno.cz/
+HCTBUILD https://csu.gov.cz/bytova_vystavba_csu
+HMMYC https://csu.gov.cz/bytova-vystavba
+HBRZA https://www.brno.cz/w/zaverecny-ucet-mesta-brna
+HBRFIN https://www.brno.cz/rozpocet
+HCZSTA https://csu.gov.cz/stavebnictvi-byty
+HCZBY https://csu.gov.cz/bytova-vystavba-v-cr
+HBRAD https://www.brno.cz/w/rozpocet-mesta-brna

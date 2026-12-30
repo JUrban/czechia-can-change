@@ -1,0 +1,10 @@
+HSTATM https://csu.gov.cz/stavebnictvi_metodika
+HPER https://pdspraha.eu/peroutkova-jinonicka-praha-5/
+HPREL https://pdspraha.eu/nove-dvory-projekt-1/
+HPSCH https://pdspraha.eu/dolni-pocernice-zakladni-skola/
+HPMT https://pdspraha.eu/analyza_najemniho_bydleni/
+HPMAIL https://pdspraha.eu/aktuality/
+HSGR0 https://data.gov.sg/api/action/datastore_search?resource_id=d_17f5382f26140b1fdae0ba2ef6239d2f&limit=2500&offset=0
+HSGR1 https://data.gov.sg/api/action/datastore_search?resource_id=d_17f5382f26140b1fdae0ba2ef6239d2f&limit=2500&offset=2500
+HSGR2 https://data.gov.sg/api/action/datastore_search?resource_id=d_17f5382f26140b1fdae0ba2ef6239d2f&limit=2500&offset=5000
+HSGR3 https://data.gov.sg/api/action/datastore_search?resource_id=d_17f5382f26140b1fdae0ba2ef6239d2f&limit=2500&offset=7500

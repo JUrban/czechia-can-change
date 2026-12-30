@@ -1,0 +1,10 @@
+HBRY https://www.brno.cz/rozpocet?a=14861940
+HBRY2 https://www.brno.cz/rozpocet?a=12419219
+HBRY3 https://www.brno.cz/rozpocet?a=10601871
+HBRY4 https://www.brno.cz/rozpocet?a=4974819
+HBRY5 https://www.brno.cz/rozpocet?a=277574
+HBSE https://ezak.brno.cz/contract_search.html
+HDBLIC https://data.gov.sg/open-data-licence
+HBRPZ0 https://www.hlidacstatu.cz/HledatSmlouvy?Q=ico%3A44992785%20AND%20predmet%3AVranovsk%C3%A1&order=4
+HBRPZ1 https://www.hlidacstatu.cz/HledatSmlouvy?Q=ico%3A44992785%20AND%20predmet%3AH%C3%A1lkova&order=4
+HBRPZ2 https://www.hlidacstatu.cz/HledatSmlouvy?Q=ico%3A44992785%20AND%20predmet%3AK%C5%99enov%C3%A1&order=4

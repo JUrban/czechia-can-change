@@ -1,0 +1,17 @@
+HSGQA https://www.mnd.gov.sg/newsroom/parliament-matters/q-as
+HSGGUIDE https://www.mnd.gov.sg/highlights/bto-homebuying-guide
+HBRREP https://bydleni.brno.cz/dokoncene-rekonstrukce/
+HBRREP2 https://bydleni.brno.cz/lokality/rekonstrukce-mostecka-16/
+HBRREP3 https://bydleni.brno.cz//dokoncene-rekonstrukce/
+HPDSA https://pdspraha.eu/wp-content/uploads/2026/03/VZ_2025_web_cz_3.pdf
+HPDSA2 https://pdspraha.eu/wp-content/uploads/2025/03/VZ_2024_web_cz_interakt-1.pdf
+HBPOLE https://bydleni.brno.cz/lokality/rekonstrukce-mostecka-16/
+HSGROW1 https://data.gov.sg/api/action/datastore_search?resource_id=d_17f5382f26140b1fdae0ba2ef6239d2f&limit=10000
+HSGROW2 https://data.gov.sg/api/action/datastore_search?resource_id=d_17f5382f26140b1fdae0ba2ef6239d2f&limit=10000&offset=10000
+HSGST https://www.singstat.gov.sg/find-data/explore-data-themes/industry/building-real-estate-construction-and-housing
+HSGPRE https://www.mnd.gov.sg/newsroom/press-releases
+HSGSITE https://www.mnd.gov.sg/sitemap.xml
+HCZCSTAT https://csu.gov.cz/stavebnictvi
+HUL https://www.usti.cz/
+HOBZ https://www.zakonyprolidi.cz/cs/2017-23
+HMOD https://monitor.statnipokladna.gov.cz/
