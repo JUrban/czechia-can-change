@@ -159,3 +159,9 @@ MADRM,https://datasets.cbs.nl/odata/v1/CBS/86053NED/MeasureCodes,2026-12-30,8d5b
 MADN23,https://datasets.cbs.nl/odata/v1/CBS/83452NED/Observations?$filter=Perioden%20eq%20%272023JJ00%27,2026-12-30,7953cc470eb6c98f5acc6a28fc9d2fca79929ec01a1753a83daa3faf417acaf6
 MADN24,https://datasets.cbs.nl/odata/v1/CBS/83452NED/Observations?$filter=Perioden%20eq%20%272024JJ00%27,2026-12-30,4c6c84e00ca19d6c674d4bae169998543fd86c955ab3cf3c9c57a9c3fb14ac0e
 MADR23,https://datasets.cbs.nl/odata/v1/CBS/86053NED/Observations?$filter=Perioden%20eq%20%272023JJ00%27,2026-12-30,33ade314588d15472e8ea04951c3dbfb00694d4f0a8dc9959af268c6fd63f85a
+HADM,https://www.praceamzda.cz/predpisy/500-2004-sb,2026-12-30,6acb5ba5b09b8edd52c09d36891779b75aac2de99bfdf69058403604f9087ca3
+HSGR0,https://data.gov.sg/api/action/datastore_search?resource_id=d_17f5382f26140b1fdae0ba2ef6239d2f&limit=2500&offset=0,2026-12-30,7c143144f804a0ab671a14215391b5ac827dba3060923b343c9f4279389576ac
+HSGR1,https://data.gov.sg/api/action/datastore_search?resource_id=d_17f5382f26140b1fdae0ba2ef6239d2f&limit=2500&offset=2500,2026-12-30,db36e0e8301f1bbe66144ea6f529459c7be21725e96ee9967dc15c9301792f7f
+HSGR2,https://data.gov.sg/api/action/datastore_search?resource_id=d_17f5382f26140b1fdae0ba2ef6239d2f&limit=2500&offset=5000,2026-12-30,cecf64cee769a537e6bcf9ec5900c9d999e1c32290cabde345f15857b0522201
+HSGR3,https://data.gov.sg/api/action/datastore_search?resource_id=d_17f5382f26140b1fdae0ba2ef6239d2f&limit=2500&offset=7500,2026-12-30,755b88ac419249f49b9643bac334987f3fe396041a043a8140072468e509380d
+HSGROW2,https://data.gov.sg/api/action/datastore_search?resource_id=d_17f5382f26140b1fdae0ba2ef6239d2f&limit=10000&offset=10000,2026-12-30,e0b102707c9c7cf84dfcf5b830c88a6bce24c9440bb7ebd2f0ff0800cdcdfd8b

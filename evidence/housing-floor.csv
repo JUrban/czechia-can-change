@@ -1,0 +1,12 @@
+case,housing_exclusive_m2,other_exclusive_m2,shared_m2,shared_to_housing_m2,total_m2,residential_percent_display,test
+below,5700,3299.99,1000,600,9999.99,63.00006,no
+threshold,5700,3300,1000,600,10000,63.00000,yes
+equal,4500,4500,1000,500,10000,50.00000,no
+just_above,4500,4500,1000,500.01,10000,50.00010,yes
+proportional,4000,5000,2000,,11000,44.44444,no
+shared_actual,4000,5000,2000,1600,11000,50.90909,yes
+larger_nonresidential,10100,12100,2000,1000,24200,45.86777,no
+phase_a,3700,1800,700,300,6200,64.51613,no
+phase_b,2500,1000,500,300,4000,70.00000,no
+related_total,6200,2800,1200,600,10200,66.66667,yes
+unclear,4100,4900,2000,?,11000,,verify
