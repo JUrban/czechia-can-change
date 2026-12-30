@@ -1,0 +1,13 @@
+NLMON https://www.dnb.nl/en/the-euro-and-europe/the-ecb-s-monetary-policy/
+NLSUP https://www.dnb.nl/en/reliable-financial-sector/supervision-of-financial-institutions/
+SGLOANS https://www.mof.gov.sg/news-resources/newsroom/overview-of-singapore-government-borrowings/
+SGPF https://www.mom.gov.sg/employment-practices/central-provident-fund/what-is-cpf
+SGFIN https://www.mas.gov.sg/monetary-policy/singapores-monetary-policy-framework
+CZMPOL https://www.cnb.cz/en/monetary-policy/monetary-policy-objective
+CZBO https://mf.gov.cz/en/fiscal-policy/state-debt
+CZBINS https://www.cnb.cz/en/financial-stability/
+SGRETP https://www.moneysense.gov.sg/retirement-planning/
+SGLOAND https://isomer-user-content.by.gov.sg/153/8e01e656-525e-4bbb-9cc6-38d93023522c/overview-of-singapore-government-borrowings-2025.pdf
+CZBOR https://mf.gov.cz/en/fiscal-policy/state-debt/publications-and-presentations
+CZDSTAT https://mf.gov.cz/en/fiscal-policy/state-debt/debt-statistic
+CZLOCAL https://mf.gov.cz/en/fiscal-policy/monthly-reports-on-the-management-of-ter
