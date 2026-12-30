@@ -1,0 +1,423 @@
+year,table_number,row,label,column,heading,printed
+2022,40,2,Směsný komunální odpad (SKO),2,Produkce v t,50 225
+2022,40,3,Sklo,2,Produkce v t,3 092
+2022,40,4,"Plast, nápojový karton, kovové obaly",2,Produkce v t,4 748
+2022,40,5,Papír,2,Produkce v t,8 028
+2022,40,6,Kovy,2,Produkce v t,3 042
+2022,40,7,Objemný odpad,2,Produkce v t,14 127
+2022,40,8,Nebezpečné odpady,2,Produkce v t,198
+2022,40,9,Odpad ze zeleně (bio odpad),2,Produkce v t,21 767
+2022,40,10,Stavební odpad,2,Produkce v t,7 151
+2022,40,11,Ostatní odpady,2,Produkce v t,1 253
+2022,40,12,CELKEM,2,Produkce v t,113 631
+2022,40,14,Procento využitelných odpadů,2,Produkce v t,"50,6 %"
+2022,41,2,Směsný komunální odpad,2,Náklady v Kč,127 678 374
+2022,41,3,"Tříděný odpad (papír, plast, sklo, NK, obaly)",2,Náklady v Kč,60 410 852
+2022,41,4,Objemný odpad,2,Náklady v Kč,40 473 571
+2022,41,5,Nebezpečný odpad,2,Náklady v Kč,482 250
+2022,41,6,Odpad ze zeleně,2,Náklady v Kč,29 701 350
+2022,41,7,Nepovolené skládky,2,Náklady v Kč,2 799 305
+2022,41,8,Osvěta a propagace,2,Náklady v Kč,1 500 000
+2022,41,9,Gastroodpad ze škol,2,Náklady v Kč,3 688 377
+2022,41,10,"Úklid veřejného prostranství, odpadkové koše",2,Náklady v Kč,67 318 904
+2022,41,11,Administrativní a ostatní náklady,2,Náklady v Kč,16 552 674
+2022,41,12,CELKEM,2,Náklady v Kč,350 605 657
+2022,42,2,Poplatek za obecní systém od občanů,2,Příjem v Kč,131 177 121
+2022,42,3,Odměny za zpětný odběr EKO-KOM a elektro,2,Příjem v Kč,58 253 030
+2022,42,4,Poplatek za uložení odpadu na skládku,2,Příjem v Kč,36 280 246
+2022,42,5,Výnos z Reuse centra do obnovy zeleně,2,Příjem v Kč,1 000 000
+2022,42,6,CELKEM,2,Příjem v Kč,226 710 397
+2022,49,2,Směsný komunální odpad (SKO),2,Skládka,Ano
+2022,49,2,Směsný komunální odpad (SKO),3,ZEVO,Ne
+2022,49,2,Směsný komunální odpad (SKO),4,Spoluspalování,Ne
+2022,49,2,Směsný komunální odpad (SKO),5,Mechanická úprava,Ne
+2022,49,3,Objemný odpad (VO),2,Skládka,Ano
+2022,49,3,Objemný odpad (VO),3,ZEVO,Ne
+2022,49,3,Objemný odpad (VO),4,Spoluspalování,Ano
+2022,49,3,Objemný odpad (VO),5,Mechanická úprava,Ano
+2022,49,4,Množství SKO v t,2,Skládka,50 225
+2022,49,5,Množství VO v t,2,Skládka,14 127
+2022,49,6,Cena za odstranění SKO v Kč,2,Skládka,1 576
+2022,49,7,Cena za odstranění VO v Kč,2,Skládka,1 830
+2022,50,2,Využitelné složky,2,Nádobový sběr,60 410 852
+2022,50,2,Využitelné složky,4,Náklady celkem,60 410 852
+2022,50,2,Využitelné složky,5,Na osobu,213
+2022,50,3,Z toho papír,2,Nádobový sběr,26 917 369
+2022,50,3,Z toho papír,4,Náklady celkem,26 917 369
+2022,50,3,Z toho papír,5,Na osobu,95
+2022,50,4,"Z toho plast, NK ,obaly",2,Nádobový sběr,28 917 458
+2022,50,4,"Z toho plast, NK ,obaly",4,Náklady celkem,28 917 458
+2022,50,4,"Z toho plast, NK ,obaly",5,Na osobu,102
+2022,50,5,Z toho sklo,2,Nádobový sběr,4 576 025
+2022,50,5,Z toho sklo,4,Náklady celkem,4 576 025
+2022,50,5,Z toho sklo,5,Na osobu,16
+2022,50,6,Biologické odpady,2,Nádobový sběr,22 035 150
+2022,50,6,Biologické odpady,3,Sběrný dvůr,7 666 200
+2022,50,6,Biologické odpady,4,Náklady celkem,29 701 350
+2022,50,6,Biologické odpady,5,Na osobu,105
+2022,50,7,Jedlé oleje a tuky,4,Náklady celkem,0
+2022,50,7,Jedlé oleje a tuky,5,Na osobu,0
+2022,50,8,"Textil, oděvy",4,Náklady celkem,0
+2022,50,8,"Textil, oděvy",5,Na osobu,0
+2022,50,9,Směsný komunální odpad,2,Nádobový sběr,127 678 374
+2022,50,9,Směsný komunální odpad,4,Náklady celkem,127 678 374
+2022,50,9,Směsný komunální odpad,5,Na osobu,450
+2022,50,10,Objemný odpad,2,Nádobový sběr,7 458 321
+2022,50,10,Objemný odpad,3,Sběrný dvůr,33 015 250
+2022,50,10,Objemný odpad,4,Náklady celkem,40 473 571
+2022,50,10,Objemný odpad,5,Na osobu,143
+2022,50,11,Nebezpečný odpad,3,Sběrný dvůr,482 250
+2022,50,11,Nebezpečný odpad,4,Náklady celkem,482 250
+2022,50,11,Nebezpečný odpad,5,Na osobu,2
+2022,50,12,CELKEM,2,Nádobový sběr,217 582 697
+2022,50,12,CELKEM,3,Sběrný dvůr,40 681 450
+2022,50,12,CELKEM,4,Náklady celkem,258 746 397
+2022,50,12,CELKEM,5,Na osobu,913
+2022,50,13,Odpadkové koše,4,Náklady celkem,14 679 771
+2022,50,13,Odpadkové koše,5,Na osobu,52
+2022,50,14,Littering (úklid prostranství),4,Náklady celkem,52 639 133
+2022,50,14,Littering (úklid prostranství),5,Na osobu,186
+2022,50,15,Nepovolené skládky,4,Náklady celkem,2 799 305
+2022,50,15,Nepovolené skládky,5,Na osobu,10
+2022,50,16,ÚKLID CELKEM,4,Náklady celkem,70 118 206
+2022,50,16,ÚKLID CELKEM,5,Na osobu,248
+2022,50,17,Gastroodpad z jídelen,2,Nádobový sběr,3 668 377
+2022,50,17,Gastroodpad z jídelen,4,Náklady celkem,3 688 377
+2022,50,17,Gastroodpad z jídelen,5,Na osobu,13
+2022,50,18,Osvěta a propagace,4,Náklady celkem,1 500 000
+2022,50,18,Osvěta a propagace,5,Na osobu,5
+2022,50,19,Administrativa a ostatní,4,Náklady celkem,16 552 674
+2022,50,19,Administrativa a ostatní,5,Na osobu,58
+2022,50,20,OSTATNÍ CELKEM,4,Náklady celkem,21 741 051
+2022,50,20,OSTATNÍ CELKEM,5,Na osobu,76
+2022,50,22,CELKOVÉ NÁKLADY,4,Náklady celkem,350 605 657
+2022,50,22,CELKOVÉ NÁKLADY,5,Na osobu,1 237
+2022,52,2,Poplatek za obecní systém od občanů,2,Příjem,131 177 121
+2022,52,3,Odměna za sběr textilu,2,Příjem,0
+2022,52,4,Odměna za sběr jedlého oleje a tuků,2,Příjem,0
+2022,52,5,Odměna od AOS za sběr obalů (EKO-KOM),2,Příjem,57 497 595
+2022,52,6,Odměna za zpětný odběr elektrozařízení,2,Příjem,755 435
+2022,52,7,Odměna za zajištění úklidů (littering),2,Příjem,0
+2022,52,8,Příspěvek na obnovu zeleně (Reuse centrum),2,Příjem,1 000 000
+2022,52,9,Příjem poplatku za uložení odpadu na skládku,2,Příjem,36 280 246
+2022,52,10,CELKOVÉ PŘÍJMY,2,Příjem,226 710 397
+2022,52,12,Výše poplatku za obecní systém v Kč/osoba/rok,2,Příjem,498
+2023,27,2,Směsný komunální odpad (SKO),2,Produkce v t,50 851
+2023,27,3,Sklo,2,Produkce v t,3 102
+2023,27,4,"Plast, nápojový karton, kovové obaly",2,Produkce v t,4 543
+2023,27,5,Papír,2,Produkce v t,6 997
+2023,27,6,Kovy,2,Produkce v t,2 564
+2023,27,7,Objemný odpad,2,Produkce v t,15 258
+2023,27,8,Nebezpečné odpady,2,Produkce v t,205
+2023,27,9,Odpad ze zeleně (bio odpad),2,Produkce v t,20 810
+2023,27,10,Stavební odpad,2,Produkce v t,5 254
+2023,27,11,Ostatní odpady,2,Produkce v t,1 237
+2023,27,12,CELKEM,2,Produkce v t,110 821
+2023,27,14,Procento využitelných odpadů,2,Produkce v t,"49,6 %"
+2023,28,2,Směsný komunální odpad,2,Náklady v Kč,184 328 654
+2023,28,3,"Tříděný odpad (papír, plast, sklo, NK, obaly)",2,Náklady v Kč,60 997 738
+2023,28,4,Objemný odpad,2,Náklady v Kč,745641 186
+2023,28,5,Nebezpečný odpad,2,Náklady v Kč,562 000
+2023,28,6,Odpad ze zeleně,2,Náklady v Kč,41 939 727
+2023,28,7,Nepovolené skládky,2,Náklady v Kč,2 732 730
+2023,28,8,Osvěta a propagace,2,Náklady v Kč,4 452 000
+2023,28,9,Gastroodpad ze škol,2,Náklady v Kč,4 496 640
+2023,28,10,"Úklid veřejného prostranství, odpadkové koše",2,Náklady v Kč,67 970 058
+2023,28,11,Administrativní a ostatní náklady,2,Náklady v Kč,14 919 217
+2023,28,12,CELKEM,2,Náklady v Kč,456 962 957
+2023,29,2,Poplatek za obecní systém od občanů,2,Příjem v Kč,124 380 513
+2023,29,3,Odměny za zpětný odběr EKO-KOM a elektro,2,Příjem v Kč,65 521 314
+2023,29,4,Poplatek za uložení odpadu na skládku,2,Příjem v Kč,37 033 480
+2023,29,5,Příspěvek na úklid veřejného prostoru,2,Příjem v Kč,1 389 311
+2023,29,6,Výnos z Reuse centra do obnovy zeleně,2,Příjem v Kč,1 000 000
+2023,29,7,CELKEM,2,Příjem v Kč,229 324 618
+2023,36,2,Směsný komunální odpad (SKO),2,Skládka,Ano
+2023,36,2,Směsný komunální odpad (SKO),3,ZEVO,Ne
+2023,36,2,Směsný komunální odpad (SKO),4,Spoluspalování,Ne
+2023,36,2,Směsný komunální odpad (SKO),5,Mechanická úprava,Ne
+2023,36,3,Objemný odpad (VO),2,Skládka,Ano
+2023,36,3,Objemný odpad (VO),3,ZEVO,Ne
+2023,36,3,Objemný odpad (VO),4,Spoluspalování,Ano
+2023,36,3,Objemný odpad (VO),5,Mechanická úprava,Ano
+2023,36,4,Množství SKO v t,2,Skládka,45 661
+2023,36,5,Množství VO v t,2,Skládka,15 258
+2023,36,6,Cena za odstranění SKO v Kč,2,Skládka,1 420
+2023,36,7,Cena za odstranění VO v Kč,2,Skládka,1 830
+2023,37,2,Využitelné složky,2,Nádobový sběr,60 997 738
+2023,37,2,Využitelné složky,4,Náklady celkem,60 997 738
+2023,37,2,Využitelné složky,5,Na osobu,205
+2023,37,3,Z toho papír,2,Nádobový sběr,19 779 941
+2023,37,3,Z toho papír,4,Náklady celkem,19 779 941 67
+2023,37,3,Z toho papír,5,Na osobu,67
+2023,37,4,"Z toho plast, NK ,obaly",2,Nádobový sběr,35 851 102
+2023,37,4,"Z toho plast, NK ,obaly",4,Náklady celkem,35 851 102
+2023,37,4,"Z toho plast, NK ,obaly",5,Na osobu,121
+2023,37,5,Z toho sklo,2,Nádobový sběr,5 366 695
+2023,37,5,Z toho sklo,4,Náklady celkem,5 366 695
+2023,37,5,Z toho sklo,5,Na osobu,18
+2023,37,6,Biologické odpady,2,Nádobový sběr,25 639 903
+2023,37,6,Biologické odpady,3,Sběrný dvůr,16 299 824
+2023,37,6,Biologické odpady,4,Náklady celkem,41 939 727
+2023,37,6,Biologické odpady,5,Na osobu,141
+2023,37,7,Jedlé oleje a tuky,4,Náklady celkem,0
+2023,37,7,Jedlé oleje a tuky,5,Na osobu,0
+2023,37,8,"Textil, oděvy",4,Náklady celkem,0
+2023,37,8,"Textil, oděvy",5,Na osobu,0
+2023,37,9,Směsný komunální odpad,2,Nádobový sběr,184 328 654
+2023,37,9,Směsný komunální odpad,4,Náklady celkem,184 328 654
+2023,37,9,Směsný komunální odpad,5,Na osobu,621
+2023,37,10,Objemný odpad,2,Nádobový sběr,15 822 723
+2023,37,10,Objemný odpad,3,Sběrný dvůr,58 741 463
+2023,37,10,Objemný odpad,4,Náklady celkem,74 564 186
+2023,37,10,Objemný odpad,5,Na osobu,251
+2023,37,11,Nebezpečný odpad,3,Sběrný dvůr,562 000
+2023,37,11,Nebezpečný odpad,4,Náklady celkem,562 000
+2023,37,11,Nebezpečný odpad,5,Na osobu,2
+2023,37,12,CELKEM,2,Nádobový sběr,286 789 018
+2023,37,12,CELKEM,3,Sběrný dvůr,75 603 287
+2023,37,12,CELKEM,4,Náklady celkem,362 392 305
+2023,37,12,CELKEM,5,Na osobu,1 220
+2023,37,13,Odpadkové koše,4,Náklady celkem,13 066 429
+2023,37,13,Odpadkové koše,5,Na osobu,44
+2023,37,14,Littering (úklid prostranství),4,Náklady celkem,54 903 629
+2023,37,14,Littering (úklid prostranství),5,Na osobu,185
+2023,37,15,Nepovolené skládky,4,Náklady celkem,2 732 737
+2023,37,15,Nepovolené skládky,5,Na osobu,9
+2023,37,16,ÚKLID CELKEM,4,Náklady celkem,70 702 795
+2023,37,16,ÚKLID CELKEM,5,Na osobu,238
+2023,37,17,Gastroodpad z jídelen,2,Nádobový sběr,4 496 640
+2023,37,17,Gastroodpad z jídelen,4,Náklady celkem,4 496 640
+2023,37,17,Gastroodpad z jídelen,5,Na osobu,15
+2023,37,18,Osvěta a propagace,4,Náklady celkem,4 452 000
+2023,37,18,Osvěta a propagace,5,Na osobu,15
+2023,37,19,Administrativa a ostatní,4,Náklady celkem,14 919 217
+2023,37,19,Administrativa a ostatní,5,Na osobu,50
+2023,37,20,OSTATNÍ CELKEM,4,Náklady celkem,23 867 857
+2023,37,20,OSTATNÍ CELKEM,5,Na osobu,80
+2023,37,22,CELKOVÉ NÁKLADY,4,Náklady celkem,456 962 957
+2023,37,22,CELKOVÉ NÁKLADY,5,Na osobu,1 538
+2023,39,2,Poplatek za obecní systém od občanů,2,Příjem,124 380 513
+2023,39,3,Odměna za sběr textilu,2,Příjem,0
+2023,39,4,Odměna za sběr jedlého oleje a tuků,2,Příjem,0
+2023,39,5,Odměna od AOS za sběr obalů (EKO-KOM),2,Příjem,64 294 231
+2023,39,6,Odměna za zpětný odběr elektrozařízení,2,Příjem,1 227 083
+2023,39,7,Odměna za zajištění úklidů (littering),2,Příjem,1 389 311
+2023,39,8,Příspěvek na obnovu zeleně (Reuse centrum),2,Příjem,1 000 000
+2023,39,9,Příjem poplatku za uložení odpadu na skládku,2,Příjem,37 033 480
+2023,39,10,CELKOVÉ PŘÍJMY,2,Příjem,229 324 618
+2023,39,12,Výše poplatku za obecní systém v Kč/osoba/rok,2,Příjem,498
+2024,14,2,Směsný komunální odpad (SKO),2,Produkce v t,52 474
+2024,14,3,Sklo,2,Produkce v t,3 038
+2024,14,4,"Plast, nápojový karton, kovové obaly",2,Produkce v t,4 997
+2024,14,5,Papír,2,Produkce v t,7 667
+2024,14,6,Kovy,2,Produkce v t,2 308
+2024,14,7,Objemný odpad,2,Produkce v t,27 651
+2024,14,8,Nebezpečné odpady,2,Produkce v t,224
+2024,14,9,Odpad ze zeleně (bio odpad),2,Produkce v t,22 698
+2024,14,10,Stavební odpad,2,Produkce v t,5 320
+2024,14,11,Ostatní odpady,2,Produkce v t,1 395
+2024,14,12,CELKEM,2,Produkce v t,127 772
+2024,14,14,Procento využitelných odpadů,2,Produkce v t,"45,84 %"
+2024,15,2,Směsný komunální odpad,2,Náklady v Kč,167 692 550
+2024,15,3,"Tříděný odpad (papír, plast, sklo, NK, obaly)",2,Náklady v Kč,62 601 172
+2024,15,4,Objemný odpad,2,Náklady v Kč,79 702 107
+2024,15,5,Nebezpečný odpad,2,Náklady v Kč,582 000
+2024,15,6,Odpad ze zeleně,2,Náklady v Kč,25 622 912
+2024,15,7,Nepovolené skládky,2,Náklady v Kč,3 514 117
+2024,15,8,Osvěta a propagace,2,Náklady v Kč,1 930 665
+2024,15,9,Gastroodpad ze škol,2,Náklady v Kč,5 043 059
+2024,15,10,"Úklid veřejného prostranství, odpadkové koše",2,Náklady v Kč,91 549 430
+2024,15,11,Administrativní a ostatní náklady,2,Náklady v Kč,39 060 727
+2024,15,12,CELKEM,2,Náklady v Kč,477 298 739
+2024,16,2,Poplatek za obecní systém od občanů,2,Příjem v Kč,156 071 158
+2024,16,3,Odměny za zpětný odběr EKO-KOM a elektro,2,Příjem v Kč,73 664 129
+2024,16,4,Poplatek za uložení odpadu na skládku,2,Příjem v Kč,25 023 540
+2024,16,5,Příspěvek na úklid veřejného prostoru,2,Příjem v Kč,5 712 989
+2024,16,6,Výnos z Reuse centra do obnovy zeleně,2,Příjem v Kč,1 000 000
+2024,16,7,CELKEM,2,Příjem v Kč,261 471 816
+2024,23,2,Směsný komunální odpad (SKO),2,Skládka,Ano
+2024,23,2,Směsný komunální odpad (SKO),3,ZEVO,Ne
+2024,23,2,Směsný komunální odpad (SKO),4,Spoluspalování,Ne
+2024,23,2,Směsný komunální odpad (SKO),5,Mechanická úprava,Ne
+2024,23,3,Objemný odpad (VO),2,Skládka,Ano
+2024,23,3,Objemný odpad (VO),3,ZEVO,Ne
+2024,23,3,Objemný odpad (VO),4,Spoluspalování,Ano
+2024,23,3,Objemný odpad (VO),5,Mechanická úprava,Ano
+2024,23,4,Množství SKO v t,2,Skládka,50 851
+2024,23,5,Množství VO v t,2,Skládka,22 651
+2024,23,6,Cena za odstranění SKO v Kč,2,Skládka,1 275
+2024,23,7,Cena za odstranění VO v Kč,2,Skládka,2 384
+2024,24,2,Využitelné složky,2,Nádobový sběr,62 601 172
+2024,24,2,Využitelné složky,4,Náklady celkem,62 601 172
+2024,24,2,Využitelné složky,5,Na osobu,212
+2024,24,3,Z toho papír,2,Nádobový sběr,20 420 050
+2024,24,3,Z toho papír,4,Náklady celkem,20 420 050
+2024,24,3,Z toho papír,5,Na osobu,69
+2024,24,4,"Z toho plast, NK ,obaly",2,Nádobový sběr,36 812 202
+2024,24,4,"Z toho plast, NK ,obaly",4,Náklady celkem,36 812 202
+2024,24,4,"Z toho plast, NK ,obaly",5,Na osobu,125
+2024,24,5,Z toho sklo,2,Nádobový sběr,5 368 920
+2024,24,5,Z toho sklo,4,Náklady celkem,5 368 920
+2024,24,5,Z toho sklo,5,Na osobu,18
+2024,24,6,Biologické odpady,2,Nádobový sběr,25 622 912
+2024,24,6,Biologické odpady,4,Náklady celkem,25 622 912
+2024,24,6,Biologické odpady,5,Na osobu,87
+2024,24,7,Jedlé oleje a tuky,4,Náklady celkem,0
+2024,24,7,Jedlé oleje a tuky,5,Na osobu,0
+2024,24,8,"Textil, oděvy",4,Náklady celkem,0
+2024,24,8,"Textil, oděvy",5,Na osobu,0
+2024,24,9,Směsný komunální odpad,2,Nádobový sběr,167 692 550
+2024,24,9,Směsný komunální odpad,4,Náklady celkem,167 692 550
+2024,24,9,Směsný komunální odpad,5,Na osobu,568
+2024,24,10,Objemný odpad,2,Nádobový sběr,17 623 545
+2024,24,10,Objemný odpad,3,Sběrný dvůr,62 078 562
+2024,24,10,Objemný odpad,4,Náklady celkem,79 702 107
+2024,24,10,Objemný odpad,5,Na osobu,270
+2024,24,11,Nebezpečný odpad,3,Sběrný dvůr,582 000
+2024,24,11,Nebezpečný odpad,4,Náklady celkem,582 000
+2024,24,11,Nebezpečný odpad,5,Na osobu,2
+2024,24,12,CELKEM,2,Nádobový sběr,273 540 179
+2024,24,12,CELKEM,3,Sběrný dvůr,62 660 562
+2024,24,12,CELKEM,4,Náklady celkem,336 200 741
+2024,24,12,CELKEM,5,Na osobu,1 138
+2024,24,13,Odpadkové koše,4,Náklady celkem,13 066 429
+2024,24,13,Odpadkové koše,5,Na osobu,44
+2024,24,14,Littering (úklid prostranství),4,Náklady celkem,78 483 001
+2024,24,14,Littering (úklid prostranství),5,Na osobu,266
+2024,24,15,Nepovolené skládky,4,Náklady celkem,3 514 117
+2024,24,15,Nepovolené skládky,5,Na osobu,12
+2024,24,16,ÚKLID CELKEM,4,Náklady celkem,95 063 547
+2024,24,16,ÚKLID CELKEM,5,Na osobu,322
+2024,24,17,Gastroodpad z jídelen,2,Nádobový sběr,5 043 059
+2024,24,17,Gastroodpad z jídelen,4,Náklady celkem,5 043 059
+2024,24,17,Gastroodpad z jídelen,5,Na osobu,17
+2024,24,18,Osvěta a propagace,4,Náklady celkem,1 930 665
+2024,24,18,Osvěta a propagace,5,Na osobu,7
+2024,24,19,Administrativa a ostatní,4,Náklady celkem,39 060 723
+2024,24,19,Administrativa a ostatní,5,Na osobu,132
+2024,24,20,OSTATNÍ CELKEM,2,Nádobový sběr,5 043 059
+2024,24,20,OSTATNÍ CELKEM,4,Náklady celkem,46 034 447
+2024,24,20,OSTATNÍ CELKEM,5,Na osobu,158
+2024,24,22,CELKOVÉ NÁKLADY,4,Náklady celkem,477 298 735
+2024,24,22,CELKOVÉ NÁKLADY,5,Na osobu,1 618
+2024,26,2,Poplatek za obecní systém od občanů,2,Příjem,136 071 158
+2024,26,3,Odměna za sběr textilu,2,Příjem,266 000
+2024,26,4,Odměna za sběr jedlého oleje a tuků,2,Příjem,133 000
+2024,26,5,Odměna od AOS za sběr obalů (EKO-KOM),2,Příjem,71 954 054
+2024,26,6,Odměna za zpětný odběr elektrozařízení,2,Příjem,1 710 075
+2024,26,7,Odměna za zajištění úklidů (littering),2,Příjem,5 712 989
+2024,26,8,Příspěvek na obnovu zeleně (Reuse centrum),2,Příjem,1 000 000
+2024,26,9,Příjem poplatku za uložení odpadu na skládku,2,Příjem,25 023 540
+2024,26,10,CELKOVÉ PŘÍJMY,2,Příjem,261 870 816
+2024,26,12,Výše poplatku za obecní systém v Kč/osoba/rok,2,Příjem,720
+2025,1,2,Směsný komunální odpad (SKO),2,Produkce v t,52 331
+2025,1,3,Sklo,2,Produkce v t,2 909
+2025,1,4,"Plast, nápojový karton, kovové obaly",2,Produkce v t,5 201
+2025,1,5,Papír,2,Produkce v t,6 631
+2025,1,6,Kovy,2,Produkce v t,133
+2025,1,7,Objemný odpad,2,Produkce v t,15 454
+2025,1,8,Nebezpečné odpady,2,Produkce v t,163
+2025,1,9,Odpad ze zeleně (bio odpad),2,Produkce v t,27 434
+2025,1,10,Stavební odpad,2,Produkce v t,3 392
+2025,1,11,Ostatní odpady,2,Produkce v t,2 599
+2025,1,12,CELKEM,2,Produkce v t,116 247
+2025,1,14,Procento využitelných odpadů,2,Produkce v t,"48,55 %"
+2025,2,2,Směsný komunální odpad,2,Náklady v Kč,159 750 726
+2025,2,3,"Tříděný odpad (papír, plast, sklo, NK, obaly)",2,Náklady v Kč,60 240 394
+2025,2,4,Objemný odpad,2,Náklady v Kč,64 808 530
+2025,2,5,Nebezpečný odpad,2,Náklady v Kč,423 509
+2025,2,6,Odpad ze zeleně,2,Náklady v Kč,29 451 920
+2025,2,7,Nepovolené skládky,2,Náklady v Kč,11 493 672
+2025,2,8,Osvěta a propagace,2,Náklady v Kč,5 231 202
+2025,2,9,Gastroodpad ze škol,2,Náklady v Kč,5 294 326
+2025,2,10,"Úklid veřejného prostranství, odpadkové koše",2,Náklady v Kč,86 048 503
+2025,2,11,Administrativní a ostatní náklady,2,Náklady v Kč,35 431 318
+2025,2,12,CELKEM,2,Náklady v Kč,458 174 100
+2025,3,2,Poplatek za obecní systém od občanů,2,Příjem v Kč,154 005 916
+2025,3,3,Odměny za zpětný odběr EKO-KOM a elektro,2,Příjem v Kč,75 798 326
+2025,3,4,Poplatek za uložení odpadu na skládku,2,Příjem v Kč,34 712 023
+2025,3,5,Příspěvek na úklid veřejného prostoru,2,Příjem v Kč,8 180 361
+2025,3,6,Výnos z Reuse centra do obnovy zeleně,2,Příjem v Kč,1 500 000
+2025,3,7,CELKEM,2,Příjem v Kč,274 196 626
+2025,10,2,Směsný komunální odpad (SKO),2,Skládka,Ano
+2025,10,2,Směsný komunální odpad (SKO),3,ZEVO,Ne
+2025,10,2,Směsný komunální odpad (SKO),4,Spoluspalování,Ne
+2025,10,2,Směsný komunální odpad (SKO),5,Mechanická úprava,Ne
+2025,10,3,Objemný odpad (VO),2,Skládka,Ano
+2025,10,3,Objemný odpad (VO),3,ZEVO,Ne
+2025,10,3,Objemný odpad (VO),4,Spoluspalování,Ano
+2025,10,3,Objemný odpad (VO),5,Mechanická úprava,Ano
+2025,10,4,Množství SKO v t,2,Skládka,31 438
+2025,10,5,Množství VO v t,2,Skládka,12 547
+2025,10,6,Cena za odstranění SKO v Kč,2,Skládka,2 344
+2025,10,7,Cena za odstranění VO v Kč,2,Skládka,2 643
+2025,11,2,Využitelné složky,2,Nádobový sběr,60 240 394
+2025,11,2,Využitelné složky,4,Náklady celkem,60 240 394
+2025,11,2,Využitelné složky,5,Na osobu,213
+2025,11,3,Z toho papír,2,Nádobový sběr,19 064 217
+2025,11,3,Z toho papír,4,Náklady celkem,19 064 217
+2025,11,3,Z toho papír,5,Na osobu,67
+2025,11,4,"Z toho plast, NK ,obaly",2,Nádobový sběr,36 381 036
+2025,11,4,"Z toho plast, NK ,obaly",4,Náklady celkem,36 381 036
+2025,11,4,"Z toho plast, NK ,obaly",5,Na osobu,128
+2025,11,5,Z toho sklo,2,Nádobový sběr,4 795 141
+2025,11,5,Z toho sklo,4,Náklady celkem,4 795 141
+2025,11,5,Z toho sklo,5,Na osobu,17
+2025,11,6,Biologické odpady,2,Nádobový sběr,26 851 960
+2025,11,6,Biologické odpady,3,Sběrný dvůr,2 599 960
+2025,11,6,Biologické odpady,4,Náklady celkem,29 451 920
+2025,11,6,Biologické odpady,5,Na osobu,104
+2025,11,7,Jedlé oleje a tuky,4,Náklady celkem,0
+2025,11,7,Jedlé oleje a tuky,5,Na osobu,0
+2025,11,8,"Textil, oděvy",4,Náklady celkem,0
+2025,11,8,"Textil, oděvy",5,Na osobu,0
+2025,11,9,Směsný komunální odpad,2,Nádobový sběr,159 750 726
+2025,11,9,Směsný komunální odpad,4,Náklady celkem,159 750 726
+2025,11,9,Směsný komunální odpad,5,Na osobu,568
+2025,11,10,Objemný odpad,2,Nádobový sběr,60 552 004
+2025,11,10,Objemný odpad,3,Sběrný dvůr,4 256 526
+2025,11,10,Objemný odpad,4,Náklady celkem,64 808 530
+2025,11,10,Objemný odpad,5,Na osobu,229
+2025,11,11,Nebezpečný odpad,3,Sběrný dvůr,423 509
+2025,11,11,Nebezpečný odpad,4,Náklady celkem,423 509
+2025,11,11,Nebezpečný odpad,5,Na osobu,2
+2025,11,12,CELKEM,2,Nádobový sběr,307 395 084
+2025,11,12,CELKEM,3,Sběrný dvůr,7 279 995
+2025,11,12,CELKEM,4,Náklady celkem,314 675 079
+2025,11,12,CELKEM,5,Na osobu,1 112
+2025,11,13,Odpadkové koše,4,Náklady celkem,19 129 214
+2025,11,13,Odpadkové koše,5,Na osobu,68
+2025,11,14,Littering (úklid prostranství),4,Náklady celkem,66 919 289
+2025,11,14,Littering (úklid prostranství),5,Na osobu,236
+2025,11,15,Nepovolené skládky,4,Náklady celkem,11 493 672
+2025,11,15,Nepovolené skládky,5,Na osobu,41
+2025,11,16,ÚKLID CELKEM,2,Nádobový sběr,0
+2025,11,16,ÚKLID CELKEM,3,Sběrný dvůr,0
+2025,11,16,ÚKLID CELKEM,4,Náklady celkem,97 542 175
+2025,11,16,ÚKLID CELKEM,5,Na osobu,344
+2025,11,17,Gastroodpad z jídelen,2,Nádobový sběr,5 294 326
+2025,11,17,Gastroodpad z jídelen,4,Náklady celkem,5 294 326
+2025,11,17,Gastroodpad z jídelen,5,Na osobu,19
+2025,11,18,Osvěta a propagace,4,Náklady celkem,5 231 202
+2025,11,18,Osvěta a propagace,5,Na osobu,18
+2025,11,19,Administrativa a ostatní,4,Náklady celkem,35 431 318
+2025,11,19,Administrativa a ostatní,5,Na osobu,125
+2025,11,20,OSTATNÍ CELKEM,2,Nádobový sběr,5 294 326
+2025,11,20,OSTATNÍ CELKEM,3,Sběrný dvůr,0
+2025,11,20,OSTATNÍ CELKEM,4,Náklady celkem,45 956 846
+2025,11,20,OSTATNÍ CELKEM,5,Na osobu,162
+2025,11,22,CELKOVÉ NÁKLADY,2,Nádobový sběr,312 689 410
+2025,11,22,CELKOVÉ NÁKLADY,3,Sběrný dvůr,7 729 995
+2025,11,22,CELKOVÉ NÁKLADY,4,Náklady celkem,458 174 100
+2025,11,22,CELKOVÉ NÁKLADY,5,Na osobu,1 618
+2025,13,2,Poplatek za obecní systém od občanů,2,Příjem,154 005 916
+2025,13,3,Odměna za sběr textilu,2,Příjem,183 315
+2025,13,4,Odměna za sběr jedlého oleje a tuků,2,Příjem,90 409
+2025,13,5,Odměna od AOS za sběr obalů (EKO-KOM),2,Příjem,74 343 160
+2025,13,6,Odměna za zpětný odběr elektrozařízení,2,Příjem,1 181 442
+2025,13,7,Odměna za zajištění úklidů (littering),2,Příjem,4 068 486
+2025,13,8,Příspěvek na obnovu zeleně (Reuse centrum),2,Příjem,1 500 000
+2025,13,9,Příspěvek na úklid cigaretových nedopalků,2,Příjem,4 111 875
+2025,13,10,Příjem poplatku za uložení odpadu na skládku,2,Příjem,34 712 023
+2025,13,11,CELKOVÉ PŘÍJMY,2,Příjem,274 196 626
+2025,13,13,Výše poplatku za obecní systém v Kč/osoba/rok,2,Příjem,720

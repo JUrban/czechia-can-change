@@ -1,0 +1,5 @@
+MAFU22 https://ostrava.cz/cs/urad/magistrat/odbory-magistratu/odbor-financi-a-rozpoctu/oddeleni-rozpoctove/odkazy/zpravy/zaverecny-ucet-statutarniho-mesta-ostravy-za-rok-2022-bez-obvodu
+MAFU222 https://ostrava.cz/cs/urad/magistrat/odbory-magistratu/odbor-financi-a-rozpoctu/oddeleni-rozpoctove/odkazy/zpravy/zaverecny-ucet-statutarniho-mesta-ostravy-za-rok-2022-mestske-obvody
+MAFU23 https://ostrava.cz/cs/urad/magistrat/odbory-magistratu/odbor-financi-a-rozpoctu/oddeleni-rozpoctove/odkazy/zpravy/zaverecny-ucet-statutarniho-mesta-ostravy-za-rok-2023
+MAFU24 https://ostrava.cz/cs/urad/magistrat/odbory-magistratu/odbor-financi-a-rozpoctu/oddeleni-rozpoctove/odkazy/zpravy/zaverecny-ucet-statutarniho-mesta-ostravy-za-rok-2024
+MAFU25 https://ostrava.cz/cs/urad/magistrat/odbory-magistratu/odbor-financi-a-rozpoctu/oddeleni-rozpoctove/odkazy/zpravy/zaverecny-ucet-statutarniho-mesta-ostravy-za-rok-2025
