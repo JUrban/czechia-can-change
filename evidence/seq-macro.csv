@@ -1,0 +1,15 @@
+source,publication,year,balance_pct_gdp,debt_pct_gdp,nov_mf_gdp_bn,balance_minus_june_bp,illustrative_difference_bn
+SEPLAN1,plan,2025,-2.1,44.3,8573,0,0
+SEPLAN1,plan,2026,-2.6,45.6,8957,0,0
+SEPLAN1,plan,2027,-2.8,46.9,9527,0,0
+SEPLAN1,plan,2028,-2,46.6,10029,0,0
+SEPLAN1,plan,2029,-1.6,46.8,10541,0,0
+SEPLAN1,plan,2030,-1.2,46.6,,0,
+CZ30,outlook,2025,-2.2,44.2,8573,-10,-8.573
+CZ30,outlook,2026,-2.8,45.8,8957,-20,-17.914
+CZ30,outlook,2027,-3.5,47.4,9527,-70,-66.689
+CZ30,outlook,2028,-3,49.1,10029,-100,-100.29
+CZ30,outlook,2029,-2.9,49.7,10541,-130,-137.033
+SEEC2,forecast,2026,-2.7,45.9,8957,-10,-8.957
+SEEC2,forecast,2027,-3.3,47.5,9527,-50,-47.635
+SEEC2,forecast,2028,-3.3,49.5,10029,-130,-130.377

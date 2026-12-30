@@ -1,8 +1,8 @@
-# Editorial status after the hospital discharge paper, edition 0.19.0
+# Editorial status after the first funding calendar, edition 0.20.0
 
 This is a work record. It distinguishes evidence already in the handbook from work still owed. No workstream has passed final legal, cost and editorial review.
 
-The paired review files 00c and 00e cover decisions 01, the government programme 02, strengths and counterevidence 03, shared expertise 04, pension age 05, continuity of screening 06, care after discharge 06l1, packaging deposits 07, taxation and housing 08, housing supply 08h1, childcare 09, school selection 09s1, scientific funding 10, public media 10m1, defence finance 10s1 and a dated bulletin 11. The register below tracks the underlying work. The queue includes unpriced proposals.
+The paired review files 00c and 00e cover decisions 01, financing through 2030 in 01p1, the government programme 02, strengths and counterevidence 03, shared expertise 04, pension age 05, continuity of screening 06, care after discharge 06l1, packaging deposits 07, taxation and housing 08, housing supply 08h1, childcare 09, school selection 09s1, scientific funding 10, public media 10m1, defence finance 10s1 and a dated bulletin 11. The register below tracks the underlying work. The queue includes unpriced proposals.
 
 |Register|Draft to inspect|Next substantive investigation|
 |---|---|---|
@@ -27,8 +27,8 @@ The paired review files 00c and 00e cover decisions 01, the government programme
 |19|18a–18i, 18w–18x|Emergency services and health continuity during floods. Verify current warning capability, emergency access, police accountability and household preparedness.|
 |20|18zzzn1–18zzzn1y|Reconcile the 2025 ratio, 2026 financial close and 2027 EU flexibility. Verify the current exceptions policy and settlement dates. Test Dutch scope and Singapore follow-up. Add diplomacy, EU negotiations, alliances, aid and economic resilience.|
 |21|18zzzm1–18zzzm1y|Track bills 201 and 231, State aid, funding, legal review of dismissals and regulator findings. Check local ownership, commercial media, civil society and public participation. Add culture, libraries, sport and religion.|
-|22|01, 02, 09zzy, 16v, 18w, 18zzzn1j, 19–20 including 19c|Consolidate actions, remove overlaps, price the critical path and test scale-up against staff supply.|
+|22|01, 02, 09zzy, 16v, 18w, 18zzzn1j, 19–20 including 19c and 19d1–19d1y|Obtain institution-level shift, commitment and settlement evidence for the 2027–30 calendar. Confirm eligibility, price missing startup and exit costs, publish the provider-payment bridge and estimate national costs separately.|
 
 ## Sequence for subsequent iterations
 
-Test care constraints against household records. Integrate delivery costs and a funded plan through 2030. Keep the housing appraisal and optional reviews of media funding and supplier advances separate from the existing central preparation allowance. Continue the recorded work on farm policy and protection of soil, forests and species. Revisit municipal waste after the announced 2027 decisions. Revisit open civic institutions, police and defence, education, courts, public health, media and culture. Earlier material needs more three-country tests and an integrated fiscal and legislative review.
+Test care constraints against household records. Reconcile calendar scenarios against actual budgets and commitments. Refresh late-provider figures and the parliamentary comparisons. Keep the housing appraisal and optional reviews of media funding and supplier advances separate from the existing central preparation allowance. Continue the recorded work on farm policy and protection of soil, forests and species. Revisit municipal waste after the announced 2027 decisions. Revisit open civic institutions, police and defence, education, courts, public health, media and culture. Earlier material needs more three-country tests and an integrated fiscal and legislative review.
