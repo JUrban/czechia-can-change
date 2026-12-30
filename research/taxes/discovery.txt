@@ -1,0 +1,13 @@
+TXNL https://commission.europa.eu/topics/economy-and-euro/european-semester/european-semester-your-country/european-semester-documents-netherlands_en
+TXSG https://www.mom.gov.sg/employment-practices/schemes-for-employers-and-employees/workfare
+TXNLC https://economy-finance.ec.europa.eu/economic-surveillance-eu-member-states/country-pages/country-report-netherlands_en
+TXSGC https://www.govbenefits.gov.sg/government-benefits-schemes/workfare-income-supplement/
+TXPAQC https://www.paqresearch.cz/post/chytrejsi-daneni-zamestnancu/
+TXNLD https://economy-finance.ec.europa.eu/document/download/d6bd96e0-5264-41f3-b7dd-fc3bb7ecd2dd_nl
+TXPAQD https://www.paqresearch.cz/content/files/2024/11/PAQ_Zamestnanci_Daneni_Reforma-3.pdf
+TXIDEA https://idea.cerge-ei.cz/files/IDEA_Studie_4_2022_Dopady_zruseni_superhrube_mzdy/IDEA_Studie_4_2022_Dopady_zruseni_superhrube_mzdy.pdf
+TXNERV https://vlada.gov.cz/assets/ppov/NERV/aktuality/navrhy-NERV.pdf
+TXSGD https://www.cpf.gov.sg/wis
+TXNLEN https://economy-finance.ec.europa.eu/document/download/d6bd96e0-5264-41f3-b7dd-fc3bb7ecd2dd_en?filename=NL_SWD_2026_219_1_EN_autre_document_travail_service_part1_v5.pdf
+RVRPT https://economy-finance.ec.europa.eu/document/download/3f5af374-4872-4b57-ac99-8507c5420083_en?filename=CZ_SWD_2026_203_1_EN_autre_document_travail_service_part1_v3.pdf
+RVPAQL https://www.paqresearch.cz/post/nizkoprijmovi-plati-v-cesku-vyssi-dane-nez-vysokoprijmovi-ukazujeme-roli-jednotlivych-dani/
