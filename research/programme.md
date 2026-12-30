@@ -1,6 +1,10 @@
 # Research programme
 
-**Question.** Which changes could a Czech decision maker implement, with what authority, instead of which existing activity, and how would residents know whether they worked?
+**Central question**
+
+Why do the Netherlands, Singapore and some other countries achieve better results than Czechia in particular areas? How much can be attributed to starting conditions, industry, ownership and hours? Which explanations survive evidence of Czech successes and comparator failures? Which changes could Czech decision makers implement, with what authority, at whose expense and with what evidence of benefit to residents?
+
+Begin with [the four hypotheses and their limits](causes/README.md). Check specialised production, public expertise, the timing of costing and responsibility for service completion. Test alternative explanations in each area. Leave a case outside the four when the evidence points elsewhere.
 
 The unit of comparison is a function or a resident's journey. A Dutch province, a Singapore town council and a Czech kraj cannot be exchanged by name. National averages guide the search. Where possible, compare Czech regions and municipalities facing similar demand first. A country can be an example, an alternative or a warning on different measures.
 

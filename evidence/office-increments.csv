@@ -1,0 +1,559 @@
+year,quarter,authority,office,proceedings,ownership,lien_added,lien_removed
+2025,1,Hlavní město Praha,Praha,19274,9706,4517,4206
+2025,1,Jihočeský kraj,České Budějovice,3959,2093,615,768
+2025,1,Jihočeský kraj,Český Krumlov,1331,663,187,294
+2025,1,Jihočeský kraj,Jindřichův Hradec,1733,1002,221,318
+2025,1,Jihočeský kraj,Písek,1232,751,159,203
+2025,1,Jihočeský kraj,Prachatice,878,534,113,158
+2025,1,Jihočeský kraj,Strakonice,1266,738,160,202
+2025,1,Jihočeský kraj,Tábor,1984,1160,258,296
+2025,1,Jihomoravský kraj,Blansko,876,478,156,153
+2025,1,Jihomoravský kraj,Boskovice,932,540,163,136
+2025,1,Jihomoravský kraj,Brno-město,5692,3067,1161,1191
+2025,1,Jihomoravský kraj,Brno-venkov,4385,2336,772,809
+2025,1,Jihomoravský kraj,Břeclav,1756,993,276,292
+2025,1,Jihomoravský kraj,Hodonín,1780,1136,244,272
+2025,1,Jihomoravský kraj,Hustopeče,937,490,153,152
+2025,1,Jihomoravský kraj,Kyjov,1150,748,151,169
+2025,1,Jihomoravský kraj,Vyškov,1755,958,275,311
+2025,1,Jihomoravský kraj,Znojmo,2354,1339,384,448
+2025,1,Karlovarský kraj,Cheb,1662,903,259,303
+2025,1,Karlovarský kraj,Karlovy Vary,2135,1141,350,388
+2025,1,Karlovarský kraj,Sokolov,1464,804,208,292
+2025,1,Královéhradecký kraj,Hradec Králové,2816,1495,485,516
+2025,1,Královéhradecký kraj,Jičín,1577,847,163,246
+2025,1,Královéhradecký kraj,Náchod,1766,951,271,262
+2025,1,Královéhradecký kraj,Rychnov nad Kněžnou,1548,843,234,264
+2025,1,Královéhradecký kraj,Trutnov,2295,1137,365,418
+2025,1,Liberecký kraj,Česká Lípa,1768,846,274,386
+2025,1,Liberecký kraj,Frýdlant,373,188,39,80
+2025,1,Liberecký kraj,Jablonec nad Nisou,1702,886,272,289
+2025,1,Liberecký kraj,Liberec,2793,1333,497,542
+2025,1,Liberecký kraj,Semily,1362,769,168,225
+2025,1,Moravskoslezský kraj,Bruntál,937,515,132,131
+2025,1,Moravskoslezský kraj,Frýdek-Místek,2242,1056,394,413
+2025,1,Moravskoslezský kraj,Karviná,1716,876,313,285
+2025,1,Moravskoslezský kraj,Krnov,640,355,72,125
+2025,1,Moravskoslezský kraj,Nový Jičín,2272,1154,328,431
+2025,1,Moravskoslezský kraj,Opava,2587,1290,396,468
+2025,1,Moravskoslezský kraj,Ostrava,4469,2295,798,833
+2025,1,Moravskoslezský kraj,Třinec,1026,552,132,197
+2025,1,Olomoucký kraj,Hranice,647,376,84,109
+2025,1,Olomoucký kraj,Jeseník,679,362,85,128
+2025,1,Olomoucký kraj,Olomouc,4067,2059,731,836
+2025,1,Olomoucký kraj,Prostějov,1807,981,319,301
+2025,1,Olomoucký kraj,Přerov,1763,1131,217,249
+2025,1,Olomoucký kraj,Šumperk,2040,1108,310,370
+2025,1,Pardubický kraj,Chrudim,2007,1093,344,334
+2025,1,Pardubický kraj,Pardubice,3059,1537,534,609
+2025,1,Pardubický kraj,Svitavy,2118,1152,304,331
+2025,1,Pardubický kraj,Ústí nad Orlicí,2371,1264,365,392
+2025,1,Plzeňský kraj,Domažlice,1191,646,145,209
+2025,1,Plzeňský kraj,Klatovy,1831,1077,258,268
+2025,1,Plzeňský kraj,Kralovice,553,325,77,80
+2025,1,Plzeňský kraj,Plzeň-jih,1341,776,190,206
+2025,1,Plzeňský kraj,Plzeň-město,2960,1388,537,620
+2025,1,Plzeňský kraj,Plzeň-sever,1260,658,208,240
+2025,1,Plzeňský kraj,Rokycany,865,433,140,164
+2025,1,Plzeňský kraj,Tachov,1051,476,199,227
+2025,1,Středočeský kraj,Benešov,2307,1370,284,335
+2025,1,Středočeský kraj,Beroun,1972,1002,289,369
+2025,1,Středočeský kraj,Kladno,2065,951,433,460
+2025,1,Středočeský kraj,Kolín,2387,1293,393,421
+2025,1,Středočeský kraj,Kutná Hora,1652,925,247,264
+2025,1,Středočeský kraj,Mělník,1907,988,310,374
+2025,1,Středočeský kraj,Mladá Boleslav,2581,1329,406,536
+2025,1,Středočeský kraj,Nymburk,2167,1102,379,405
+2025,1,Středočeský kraj,Praha-východ,3821,1740,717,932
+2025,1,Středočeský kraj,Praha-západ,3152,1611,573,711
+2025,1,Středočeský kraj,Příbram,2367,1241,338,366
+2025,1,Středočeský kraj,Rakovník,1387,741,192,220
+2025,1,Středočeský kraj,Slaný,869,419,159,158
+2025,1,Ústecký kraj,Chomutov,1864,914,348,390
+2025,1,Ústecký kraj,Děčín,1214,642,215,238
+2025,1,Ústecký kraj,Litoměřice,2304,1203,360,487
+2025,1,Ústecký kraj,Louny,873,499,132,152
+2025,1,Ústecký kraj,Most,1684,900,325,352
+2025,1,Ústecký kraj,Rumburk,778,394,128,150
+2025,1,Ústecký kraj,Teplice,1489,767,230,291
+2025,1,Ústecký kraj,Ústí nad Labem,1806,960,311,342
+2025,1,Ústecký kraj,Žatec,838,403,117,189
+2025,1,Vysočina,Havlíčkův Brod,1718,927,229,302
+2025,1,Vysočina,Jihlava,2020,1154,305,359
+2025,1,Vysočina,Moravské Budějovice,483,330,66,56
+2025,1,Vysočina,Pelhřimov,1630,988,188,255
+2025,1,Vysočina,Třebíč,1488,913,234,197
+2025,1,Vysočina,Žďár + Velké Meziříčí,1855,1135,253,284
+2025,1,Zlínský kraj,Holešov,635,336,111,108
+2025,1,Zlínský kraj,Kroměříž,1309,681,239,226
+2025,1,Zlínský kraj,Uherské Hradiště,1606,1007,228,241
+2025,1,Zlínský kraj,Uherský Brod,868,575,109,127
+2025,1,Zlínský kraj,Valašské Klobouky,676,435,90,92
+2025,1,Zlínský kraj,Valašské Meziříčí,1138,607,143,204
+2025,1,Zlínský kraj,Vsetín,1030,618,120,138
+2025,1,Zlínský kraj,Zlín,2552,1440,432,460
+2025,2,Hlavní město Praha,Praha,19764,9963,4736,4117
+2025,2,Jihočeský kraj,České Budějovice,4319,2262,689,705
+2025,2,Jihočeský kraj,Český Krumlov,1555,753,273,287
+2025,2,Jihočeský kraj,Jindřichův Hradec,2098,1068,260,335
+2025,2,Jihočeský kraj,Písek,1652,872,231,205
+2025,2,Jihočeský kraj,Prachatice,1132,568,143,151
+2025,2,Jihočeský kraj,Strakonice,1521,834,170,205
+2025,2,Jihočeský kraj,Tábor,2332,1326,298,269
+2025,2,Jihomoravský kraj,Blansko,1024,508,174,183
+2025,2,Jihomoravský kraj,Boskovice,1064,582,179,144
+2025,2,Jihomoravský kraj,Brno-město,6610,3461,1432,1132
+2025,2,Jihomoravský kraj,Brno-venkov,5029,2515,943,853
+2025,2,Jihomoravský kraj,Břeclav,1938,988,340,336
+2025,2,Jihomoravský kraj,Hodonín,2154,1260,304,268
+2025,2,Jihomoravský kraj,Hustopeče,1054,563,157,147
+2025,2,Jihomoravský kraj,Kyjov,1325,780,202,166
+2025,2,Jihomoravský kraj,Vyškov,2117,1066,394,309
+2025,2,Jihomoravský kraj,Znojmo,2969,1527,422,431
+2025,2,Karlovarský kraj,Cheb,1963,972,325,424
+2025,2,Karlovarský kraj,Karlovy Vary,2551,1365,429,452
+2025,2,Karlovarský kraj,Sokolov,1697,925,268,305
+2025,2,Královéhradecký kraj,Hradec Králové,2960,1542,543,536
+2025,2,Královéhradecký kraj,Jičín,1964,1201,276,227
+2025,2,Královéhradecký kraj,Náchod,1726,930,293,287
+2025,2,Královéhradecký kraj,Rychnov nad Kněžnou,1768,968,259,287
+2025,2,Královéhradecký kraj,Trutnov,2352,1222,419,420
+2025,2,Liberecký kraj,Česká Lípa,1845,956,351,381
+2025,2,Liberecký kraj,Frýdlant,456,210,96,92
+2025,2,Liberecký kraj,Jablonec nad Nisou,1581,825,268,275
+2025,2,Liberecký kraj,Liberec,2593,1200,543,569
+2025,2,Liberecký kraj,Semily,1419,776,201,236
+2025,2,Moravskoslezský kraj,Bruntál,996,538,148,144
+2025,2,Moravskoslezský kraj,Frýdek-Místek,2561,1196,483,459
+2025,2,Moravskoslezský kraj,Karviná,1982,1038,394,320
+2025,2,Moravskoslezský kraj,Krnov,742,373,127,152
+2025,2,Moravskoslezský kraj,Nový Jičín,2370,1184,433,424
+2025,2,Moravskoslezský kraj,Opava,2735,1274,540,499
+2025,2,Moravskoslezský kraj,Ostrava,5044,2484,1043,931
+2025,2,Moravskoslezský kraj,Třinec,1173,682,185,171
+2025,2,Olomoucký kraj,Hranice,625,363,106,92
+2025,2,Olomoucký kraj,Jeseník,691,349,112,134
+2025,2,Olomoucký kraj,Olomouc,4634,2269,926,876
+2025,2,Olomoucký kraj,Prostějov,2247,1110,388,366
+2025,2,Olomoucký kraj,Přerov,2008,1188,321,275
+2025,2,Olomoucký kraj,Šumperk,2330,1188,396,390
+2025,2,Pardubický kraj,Chrudim,2235,1232,356,322
+2025,2,Pardubický kraj,Pardubice,3676,1807,649,672
+2025,2,Pardubický kraj,Svitavy,2296,1259,346,338
+2025,2,Pardubický kraj,Ústí nad Orlicí,2606,1314,469,405
+2025,2,Plzeňský kraj,Domažlice,1194,646,187,187
+2025,2,Plzeňský kraj,Klatovy,2029,1279,253,257
+2025,2,Plzeňský kraj,Kralovice,589,311,90,62
+2025,2,Plzeňský kraj,Plzeň-jih,1679,929,260,251
+2025,2,Plzeňský kraj,Plzeň-město,3359,1726,664,586
+2025,2,Plzeňský kraj,Plzeň-sever,1434,666,273,248
+2025,2,Plzeňský kraj,Rokycany,897,444,162,150
+2025,2,Plzeňský kraj,Tachov,1260,562,224,254
+2025,2,Středočeský kraj,Benešov,2425,1412,331,323
+2025,2,Středočeský kraj,Beroun,2254,1089,438,416
+2025,2,Středočeský kraj,Kladno,2382,1157,492,482
+2025,2,Středočeský kraj,Kolín,2660,1384,494,414
+2025,2,Středočeský kraj,Kutná Hora,1856,1018,317,262
+2025,2,Středočeský kraj,Mělník,2225,1222,404,365
+2025,2,Středočeský kraj,Mladá Boleslav,2871,1525,529,490
+2025,2,Středočeský kraj,Nymburk,2401,1201,439,424
+2025,2,Středočeský kraj,Praha-východ,3966,1860,835,822
+2025,2,Středočeský kraj,Praha-západ,3505,1706,708,694
+2025,2,Středočeský kraj,Příbram,2593,1412,422,417
+2025,2,Středočeský kraj,Rakovník,1464,821,216,231
+2025,2,Středočeský kraj,Slaný,956,470,214,184
+2025,2,Ústecký kraj,Chomutov,1888,1016,358,342
+2025,2,Ústecký kraj,Děčín,1301,690,227,243
+2025,2,Ústecký kraj,Litoměřice,2721,1419,488,536
+2025,2,Ústecký kraj,Louny,963,546,131,166
+2025,2,Ústecký kraj,Most,1824,978,330,337
+2025,2,Ústecký kraj,Rumburk,921,467,143,181
+2025,2,Ústecký kraj,Teplice,1900,1011,316,314
+2025,2,Ústecký kraj,Ústí nad Labem,2170,1202,366,343
+2025,2,Ústecký kraj,Žatec,941,481,173,170
+2025,2,Vysočina,Havlíčkův Brod,2126,1077,314,321
+2025,2,Vysočina,Jihlava,2496,1235,433,384
+2025,2,Vysočina,Moravské Budějovice,513,266,73,59
+2025,2,Vysočina,Pelhřimov,1790,971,196,278
+2025,2,Vysočina,Třebíč,1796,925,269,264
+2025,2,Vysočina,Žďár + Velké Meziříčí,2200,1198,356,264
+2025,2,Zlínský kraj,Holešov,758,360,133,122
+2025,2,Zlínský kraj,Kroměříž,1607,802,283,250
+2025,2,Zlínský kraj,Uherské Hradiště,1850,992,301,289
+2025,2,Zlínský kraj,Uherský Brod,1019,568,152,155
+2025,2,Zlínský kraj,Valašské Klobouky,781,458,116,120
+2025,2,Zlínský kraj,Valašské Meziříčí,1440,742,238,253
+2025,2,Zlínský kraj,Vsetín,1266,734,199,171
+2025,2,Zlínský kraj,Zlín,3007,1581,537,484
+2025,3,Hlavní město Praha,Praha,20909,9844,5468,4742
+2025,3,Jihočeský kraj,České Budějovice,4122,1979,745,712
+2025,3,Jihočeský kraj,Český Krumlov,1510,702,265,268
+2025,3,Jihočeský kraj,Jindřichův Hradec,1908,1039,294,298
+2025,3,Jihočeský kraj,Písek,1611,892,249,232
+2025,3,Jihočeský kraj,Prachatice,970,534,149,169
+2025,3,Jihočeský kraj,Strakonice,1590,835,210,214
+2025,3,Jihočeský kraj,Tábor,2106,1231,288,304
+2025,3,Jihomoravský kraj,Blansko,1016,537,195,156
+2025,3,Jihomoravský kraj,Boskovice,1059,543,199,152
+2025,3,Jihomoravský kraj,Brno-město,6801,3455,1671,1243
+2025,3,Jihomoravský kraj,Brno-venkov,4912,2376,963,856
+2025,3,Jihomoravský kraj,Břeclav,1851,960,334,333
+2025,3,Jihomoravský kraj,Hodonín,2005,1188,282,271
+2025,3,Jihomoravský kraj,Hustopeče,932,490,183,159
+2025,3,Jihomoravský kraj,Kyjov,1373,792,177,196
+2025,3,Jihomoravský kraj,Vyškov,2187,1031,441,368
+2025,3,Jihomoravský kraj,Znojmo,2764,1448,521,482
+2025,3,Karlovarský kraj,Cheb,2088,1151,355,362
+2025,3,Karlovarský kraj,Karlovy Vary,2426,1301,431,450
+2025,3,Karlovarský kraj,Sokolov,1760,950,315,311
+2025,3,Královéhradecký kraj,Hradec Králové,2821,1413,534,535
+2025,3,Královéhradecký kraj,Jičín,1684,922,235,288
+2025,3,Královéhradecký kraj,Náchod,1859,929,333,360
+2025,3,Královéhradecký kraj,Rychnov nad Kněžnou,1641,823,300,293
+2025,3,Královéhradecký kraj,Trutnov,2317,1168,422,433
+2025,3,Liberecký kraj,Česká Lípa,1904,979,368,331
+2025,3,Liberecký kraj,Frýdlant,448,215,87,83
+2025,3,Liberecký kraj,Jablonec nad Nisou,1744,879,360,304
+2025,3,Liberecký kraj,Liberec,2844,1282,649,591
+2025,3,Liberecký kraj,Semily,1471,821,247,241
+2025,3,Moravskoslezský kraj,Bruntál,903,487,132,147
+2025,3,Moravskoslezský kraj,Frýdek-Místek,2624,1253,496,513
+2025,3,Moravskoslezský kraj,Karviná,1933,976,367,366
+2025,3,Moravskoslezský kraj,Krnov,736,415,102,129
+2025,3,Moravskoslezský kraj,Nový Jičín,2456,1155,475,492
+2025,3,Moravskoslezský kraj,Opava,2743,1295,523,529
+2025,3,Moravskoslezský kraj,Ostrava,5335,2533,1198,1060
+2025,3,Moravskoslezský kraj,Třinec,1175,635,188,190
+2025,3,Olomoucký kraj,Hranice,552,300,92,106
+2025,3,Olomoucký kraj,Jeseník,721,408,124,119
+2025,3,Olomoucký kraj,Olomouc,4621,2288,992,895
+2025,3,Olomoucký kraj,Prostějov,2090,1064,410,361
+2025,3,Olomoucký kraj,Přerov,1837,1079,295,273
+2025,3,Olomoucký kraj,Šumperk,2413,1295,436,435
+2025,3,Pardubický kraj,Chrudim,2226,1194,404,350
+2025,3,Pardubický kraj,Pardubice,3674,1786,763,704
+2025,3,Pardubický kraj,Svitavy,2338,1263,368,346
+2025,3,Pardubický kraj,Ústí nad Orlicí,2574,1275,467,414
+2025,3,Plzeňský kraj,Domažlice,1160,655,170,184
+2025,3,Plzeňský kraj,Klatovy,1919,1121,273,289
+2025,3,Plzeňský kraj,Kralovice,681,356,109,84
+2025,3,Plzeňský kraj,Plzeň-jih,1580,891,242,222
+2025,3,Plzeňský kraj,Plzeň-město,3413,1743,707,624
+2025,3,Plzeňský kraj,Plzeň-sever,1517,735,289,248
+2025,3,Plzeňský kraj,Rokycany,951,517,172,159
+2025,3,Plzeňský kraj,Tachov,1207,599,245,199
+2025,3,Středočeský kraj,Benešov,2670,1530,434,332
+2025,3,Středočeský kraj,Beroun,2298,1120,451,432
+2025,3,Středočeský kraj,Kladno,2462,1112,597,547
+2025,3,Středočeský kraj,Kolín,2719,1402,539,489
+2025,3,Středočeský kraj,Kutná Hora,2057,1104,393,316
+2025,3,Středočeský kraj,Mělník,2141,1081,406,401
+2025,3,Středočeský kraj,Mladá Boleslav,2928,1454,586,492
+2025,3,Středočeský kraj,Nymburk,2435,1188,499,444
+2025,3,Středočeský kraj,Praha-východ,4241,1893,962,911
+2025,3,Středočeský kraj,Praha-západ,3519,1760,732,734
+2025,3,Středočeský kraj,Příbram,2625,1400,426,492
+2025,3,Středočeský kraj,Rakovník,1522,844,253,241
+2025,3,Středočeský kraj,Slaný,933,436,199,201
+2025,3,Ústecký kraj,Chomutov,2306,1210,477,383
+2025,3,Ústecký kraj,Děčín,1368,714,290,245
+2025,3,Ústecký kraj,Litoměřice,2566,1408,450,478
+2025,3,Ústecký kraj,Louny,936,542,147,156
+2025,3,Ústecký kraj,Most,1754,919,378,314
+2025,3,Ústecký kraj,Rumburk,876,426,169,168
+2025,3,Ústecký kraj,Teplice,1715,866,342,307
+2025,3,Ústecký kraj,Ústí nad Labem,2111,1027,444,422
+2025,3,Ústecký kraj,Žatec,1027,546,186,179
+2025,3,Vysočina,Havlíčkův Brod,1898,1027,282,272
+2025,3,Vysočina,Jihlava,2280,1208,385,375
+2025,3,Vysočina,Moravské Budějovice,548,323,70,58
+2025,3,Vysočina,Pelhřimov,1769,1092,208,181
+2025,3,Vysočina,Třebíč,1750,852,322,296
+2025,3,Vysočina,Žďár + Velké Meziříčí,2010,1105,337,286
+2025,3,Zlínský kraj,Holešov,769,373,138,141
+2025,3,Zlínský kraj,Kroměříž,1477,791,271,251
+2025,3,Zlínský kraj,Uherské Hradiště,1882,1063,303,275
+2025,3,Zlínský kraj,Uherský Brod,1089,645,177,161
+2025,3,Zlínský kraj,Valašské Klobouky,815,498,117,112
+2025,3,Zlínský kraj,Valašské Meziříčí,1395,715,244,266
+2025,3,Zlínský kraj,Vsetín,1218,701,185,194
+2025,3,Zlínský kraj,Zlín,3105,1591,602,520
+2026,1,Hlavní město Praha,Praha,21456,9679,5558,5166
+2026,1,Jihočeský kraj,České Budějovice,4254,2048,682,748
+2026,1,Jihočeský kraj,Český Krumlov,1368,673,218,263
+2026,1,Jihočeský kraj,Jindřichův Hradec,1693,930,257,307
+2026,1,Jihočeský kraj,Písek,1517,824,213,212
+2026,1,Jihočeský kraj,Prachatice,931,477,150,152
+2026,1,Jihočeský kraj,Strakonice,1363,714,187,223
+2026,1,Jihočeský kraj,Tábor,2015,1052,295,280
+2026,1,Jihomoravský kraj,Blansko,888,447,175,178
+2026,1,Jihomoravský kraj,Boskovice,960,527,161,155
+2026,1,Jihomoravský kraj,Brno-město,6708,3286,1596,1350
+2026,1,Jihomoravský kraj,Brno-venkov,4793,2227,959,901
+2026,1,Jihomoravský kraj,Břeclav,1915,1015,338,332
+2026,1,Jihomoravský kraj,Hodonín,2000,1120,367,330
+2026,1,Jihomoravský kraj,Hustopeče,807,411,137,145
+2026,1,Jihomoravský kraj,Kyjov,1164,676,191,174
+2026,1,Jihomoravský kraj,Vyškov,1961,901,347,410
+2026,1,Jihomoravský kraj,Znojmo,2838,1244,429,429
+2026,1,Karlovarský kraj,Cheb,1712,870,304,343
+2026,1,Karlovarský kraj,Karlovy Vary,2363,1205,448,429
+2026,1,Karlovarský kraj,Sokolov,1599,816,300,296
+2026,1,Královéhradecký kraj,Hradec Králové,2862,1443,570,530
+2026,1,Královéhradecký kraj,Jičín,1389,761,212,236
+2026,1,Královéhradecký kraj,Náchod,1803,901,310,345
+2026,1,Královéhradecký kraj,Rychnov nad Kněžnou,1603,831,292,301
+2026,1,Královéhradecký kraj,Trutnov,2371,1164,431,469
+2026,1,Liberecký kraj,Česká Lípa,1885,922,384,379
+2026,1,Liberecký kraj,Frýdlant,415,201,76,81
+2026,1,Liberecký kraj,Jablonec nad Nisou,1784,883,350,351
+2026,1,Liberecký kraj,Liberec,3004,1429,613,674
+2026,1,Liberecký kraj,Semily,1334,733,221,211
+2026,1,Moravskoslezský kraj,Bruntál,956,486,173,158
+2026,1,Moravskoslezský kraj,Frýdek-Místek,2258,1053,448,460
+2026,1,Moravskoslezský kraj,Karviná,1772,913,334,321
+2026,1,Moravskoslezský kraj,Krnov,701,356,116,136
+2026,1,Moravskoslezský kraj,Nový Jičín,2340,1152,440,439
+2026,1,Moravskoslezský kraj,Opava,2788,1372,506,513
+2026,1,Moravskoslezský kraj,Ostrava,4788,2183,1094,987
+2026,1,Moravskoslezský kraj,Třinec,1054,561,178,196
+2026,1,Olomoucký kraj,Hranice,602,305,114,104
+2026,1,Olomoucký kraj,Jeseník,680,375,98,109
+2026,1,Olomoucký kraj,Olomouc,4202,1945,938,916
+2026,1,Olomoucký kraj,Prostějov,1832,856,375,355
+2026,1,Olomoucký kraj,Přerov,1696,922,283,286
+2026,1,Olomoucký kraj,Šumperk,2157,1184,354,396
+2026,1,Pardubický kraj,Chrudim,2077,1013,388,314
+2026,1,Pardubický kraj,Pardubice,3204,1460,695,645
+2026,1,Pardubický kraj,Svitavy,2099,1081,335,384
+2026,1,Pardubický kraj,Ústí nad Orlicí,2441,1208,444,434
+2026,1,Plzeňský kraj,Domažlice,1158,629,173,194
+2026,1,Plzeňský kraj,Klatovy,1843,1053,267,272
+2026,1,Plzeňský kraj,Kralovice,618,343,88,84
+2026,1,Plzeňský kraj,Plzeň-jih,1461,806,241,257
+2026,1,Plzeňský kraj,Plzeň-město,3276,1545,728,708
+2026,1,Plzeňský kraj,Plzeň-sever,1354,623,240,261
+2026,1,Plzeňský kraj,Rokycany,996,510,184,175
+2026,1,Plzeňský kraj,Tachov,1135,536,203,248
+2026,1,Středočeský kraj,Benešov,2542,1496,394,372
+2026,1,Středočeský kraj,Beroun,2069,972,435,397
+2026,1,Středočeský kraj,Kladno,2462,1144,611,506
+2026,1,Středočeský kraj,Kolín,2559,1352,479,509
+2026,1,Středočeský kraj,Kutná Hora,1732,911,293,296
+2026,1,Středočeský kraj,Mělník,2127,1048,411,428
+2026,1,Středočeský kraj,Mladá Boleslav,2686,1316,536,526
+2026,1,Středočeský kraj,Nymburk,2338,1108,487,460
+2026,1,Středočeský kraj,Praha-východ,4238,1831,953,945
+2026,1,Středočeský kraj,Praha-západ,3582,1724,721,806
+2026,1,Středočeský kraj,Příbram,2233,1166,415,396
+2026,1,Středočeský kraj,Rakovník,1374,714,230,241
+2026,1,Středočeský kraj,Slaný,927,440,193,166
+2026,1,Ústecký kraj,Chomutov,1854,964,392,353
+2026,1,Ústecký kraj,Děčín,1214,614,218,277
+2026,1,Ústecký kraj,Litoměřice,2496,1232,384,490
+2026,1,Ústecký kraj,Louny,946,544,144,170
+2026,1,Ústecký kraj,Most,1611,809,369,279
+2026,1,Ústecký kraj,Rumburk,811,423,137,162
+2026,1,Ústecký kraj,Teplice,1525,738,270,307
+2026,1,Ústecký kraj,Ústí nad Labem,1898,936,379,385
+2026,1,Ústecký kraj,Žatec,871,482,157,159
+2026,1,Vysočina,Havlíčkův Brod,1882,1019,302,291
+2026,1,Vysočina,Jihlava,2209,1089,395,441
+2026,1,Vysočina,Moravské Budějovice,442,286,58,50
+2026,1,Vysočina,Pelhřimov,1678,933,198,204
+2026,1,Vysočina,Třebíč,1619,873,269,230
+2026,1,Vysočina,Žďár + Velké Meziříčí,2201,1247,367,319
+2026,1,Zlínský kraj,Holešov,719,374,136,122
+2026,1,Zlínský kraj,Kroměříž,1285,645,218,234
+2026,1,Zlínský kraj,Uherské Hradiště,1620,852,245,315
+2026,1,Zlínský kraj,Uherský Brod,1009,568,170,162
+2026,1,Zlínský kraj,Valašské Klobouky,769,424,90,120
+2026,1,Zlínský kraj,Valašské Meziříčí,1210,573,217,216
+2026,1,Zlínský kraj,Vsetín,956,533,166,168
+2026,1,Zlínský kraj,Zlín,2790,1400,527,535
+2026,2,Hlavní město Praha,Praha,22066,10041,6024,5098
+2026,2,Jihočeský kraj,České Budějovice,4297,2000,954,838
+2026,2,Jihočeský kraj,Český Krumlov,1417,708,253,255
+2026,2,Jihočeský kraj,Jindřichův Hradec,2166,1088,317,367
+2026,2,Jihočeský kraj,Písek,1724,885,283,245
+2026,2,Jihočeský kraj,Prachatice,1154,549,182,176
+2026,2,Jihočeský kraj,Strakonice,1580,777,261,248
+2026,2,Jihočeský kraj,Tábor,2195,1187,369,356
+2026,2,Jihomoravský kraj,Blansko,1076,517,189,204
+2026,2,Jihomoravský kraj,Boskovice,1201,654,244,169
+2026,2,Jihomoravský kraj,Brno-město,7018,3292,1753,1497
+2026,2,Jihomoravský kraj,Brno-venkov,5543,2473,1202,1066
+2026,2,Jihomoravský kraj,Břeclav,2115,991,424,419
+2026,2,Jihomoravský kraj,Hodonín,2316,1323,396,425
+2026,2,Jihomoravský kraj,Hustopeče,1021,496,182,181
+2026,2,Jihomoravský kraj,Kyjov,1412,792,237,198
+2026,2,Jihomoravský kraj,Vyškov,2256,1082,488,415
+2026,2,Jihomoravský kraj,Znojmo,3076,1447,510,501
+2026,2,Karlovarský kraj,Cheb,2003,970,432,384
+2026,2,Karlovarský kraj,Karlovy Vary,2732,1384,516,445
+2026,2,Karlovarský kraj,Sokolov,1766,938,338,319
+2026,2,Královéhradecký kraj,Hradec Králové,3194,1607,645,599
+2026,2,Královéhradecký kraj,Jičín,1820,923,333,294
+2026,2,Královéhradecký kraj,Náchod,2061,1063,353,321
+2026,2,Královéhradecký kraj,Rychnov nad Kněžnou,1647,788,349,317
+2026,2,Královéhradecký kraj,Trutnov,2483,1165,540,473
+2026,2,Liberecký kraj,Česká Lípa,2062,982,416,372
+2026,2,Liberecký kraj,Frýdlant,478,215,93,105
+2026,2,Liberecký kraj,Jablonec nad Nisou,1999,1014,426,377
+2026,2,Liberecký kraj,Liberec,2664,1133,635,617
+2026,2,Liberecký kraj,Semily,1516,831,254,251
+2026,2,Moravskoslezský kraj,Bruntál,960,494,169,152
+2026,2,Moravskoslezský kraj,Frýdek-Místek,3028,1353,651,583
+2026,2,Moravskoslezský kraj,Karviná,2163,960,512,394
+2026,2,Moravskoslezský kraj,Krnov,800,394,132,183
+2026,2,Moravskoslezský kraj,Nový Jičín,2654,1231,567,502
+2026,2,Moravskoslezský kraj,Opava,3026,1410,585,584
+2026,2,Moravskoslezský kraj,Ostrava,6022,2689,1515,1159
+2026,2,Moravskoslezský kraj,Třinec,1361,651,248,235
+2026,2,Olomoucký kraj,Hranice,702,324,159,130
+2026,2,Olomoucký kraj,Jeseník,733,393,103,119
+2026,2,Olomoucký kraj,Olomouc,5016,2273,1196,1017
+2026,2,Olomoucký kraj,Prostějov,2222,1117,403,381
+2026,2,Olomoucký kraj,Přerov,1937,1048,370,324
+2026,2,Olomoucký kraj,Šumperk,2581,1262,471,540
+2026,2,Pardubický kraj,Chrudim,2350,1209,421,399
+2026,2,Pardubický kraj,Pardubice,3779,1617,868,797
+2026,2,Pardubický kraj,Svitavy,2409,1212,446,394
+2026,2,Pardubický kraj,Ústí nad Orlicí,2805,1299,554,495
+2026,2,Plzeňský kraj,Domažlice,1280,706,191,182
+2026,2,Plzeňský kraj,Klatovy,2048,1142,299,347
+2026,2,Plzeňský kraj,Kralovice,661,338,119,97
+2026,2,Plzeňský kraj,Plzeň-jih,1619,864,305,237
+2026,2,Plzeňský kraj,Plzeň-město,3575,1623,908,734
+2026,2,Plzeňský kraj,Plzeň-sever,1576,721,347,280
+2026,2,Plzeňský kraj,Rokycany,1127,587,224,173
+2026,2,Plzeňský kraj,Tachov,1203,542,253,234
+2026,2,Středočeský kraj,Benešov,2933,1651,517,397
+2026,2,Středočeský kraj,Beroun,2285,1078,473,488
+2026,2,Středočeský kraj,Kladno,2636,1142,701,622
+2026,2,Středočeský kraj,Kolín,2851,1387,627,534
+2026,2,Středočeský kraj,Kutná Hora,1966,980,387,329
+2026,2,Středočeský kraj,Mělník,2286,1051,496,482
+2026,2,Středočeský kraj,Mladá Boleslav,2926,1387,667,572
+2026,2,Středočeský kraj,Nymburk,2532,1168,594,491
+2026,2,Středočeský kraj,Praha-východ,4341,1875,1063,989
+2026,2,Středočeský kraj,Praha-západ,3676,1685,858,740
+2026,2,Středočeský kraj,Příbram,2643,1367,529,476
+2026,2,Středočeský kraj,Rakovník,1430,765,266,249
+2026,2,Středočeský kraj,Slaný,859,410,190,168
+2026,2,Ústecký kraj,Chomutov,2205,1050,486,479
+2026,2,Ústecký kraj,Děčín,1320,629,264,277
+2026,2,Ústecký kraj,Litoměřice,2785,1378,538,499
+2026,2,Ústecký kraj,Louny,1009,565,183,170
+2026,2,Ústecký kraj,Most,1856,961,402,347
+2026,2,Ústecký kraj,Rumburk,914,446,169,183
+2026,2,Ústecký kraj,Teplice,1860,923,396,320
+2026,2,Ústecký kraj,Ústí nad Labem,2096,1018,519,360
+2026,2,Ústecký kraj,Žatec,982,470,191,218
+2026,2,Vysočina,Havlíčkův Brod,2020,1029,351,345
+2026,2,Vysočina,Jihlava,2518,1197,486,463
+2026,2,Vysočina,Moravské Budějovice,469,280,74,70
+2026,2,Vysočina,Pelhřimov,1740,895,249,236
+2026,2,Vysočina,Třebíč,1822,918,332,334
+2026,2,Vysočina,Žďár + Velké Meziříčí,2339,1184,422,389
+2026,2,Zlínský kraj,Holešov,856,393,169,182
+2026,2,Zlínský kraj,Kroměříž,1598,730,293,326
+2026,2,Zlínský kraj,Uherské Hradiště,1825,927,334,313
+2026,2,Zlínský kraj,Uherský Brod,1099,627,182,155
+2026,2,Zlínský kraj,Valašské Klobouky,938,514,149,129
+2026,2,Zlínský kraj,Valašské Meziříčí,1536,707,280,307
+2026,2,Zlínský kraj,Vsetín,1298,668,223,194
+2026,2,Zlínský kraj,Zlín,3169,1530,654,617
+2026,3,Hlavní město Praha,Praha,20263,9230,5189,5007
+2026,3,Jihočeský kraj,České Budějovice,3711,1779,700,786
+2026,3,Jihočeský kraj,Český Krumlov,1389,703,230,277
+2026,3,Jihočeský kraj,Jindřichův Hradec,2002,992,283,341
+2026,3,Jihočeský kraj,Písek,1620,932,224,244
+2026,3,Jihočeský kraj,Prachatice,1007,514,130,151
+2026,3,Jihočeský kraj,Strakonice,1428,693,199,220
+2026,3,Jihočeský kraj,Tábor,1918,1043,305,312
+2026,3,Jihomoravský kraj,Blansko,1144,497,236,241
+2026,3,Jihomoravský kraj,Boskovice,1148,592,187,191
+2026,3,Jihomoravský kraj,Brno-město,6729,3198,1632,1450
+2026,3,Jihomoravský kraj,Brno-venkov,5223,2270,1004,1018
+2026,3,Jihomoravský kraj,Břeclav,1908,935,355,392
+2026,3,Jihomoravský kraj,Hodonín,1979,1115,313,372
+2026,3,Jihomoravský kraj,Hustopeče,836,439,152,152
+2026,3,Jihomoravský kraj,Kyjov,1296,702,218,212
+2026,3,Jihomoravský kraj,Vyškov,2604,1049,483,406
+2026,3,Jihomoravský kraj,Znojmo,2724,1265,470,487
+2026,3,Karlovarský kraj,Cheb,1834,945,353,341
+2026,3,Karlovarský kraj,Karlovy Vary,2425,1207,463,470
+2026,3,Karlovarský kraj,Sokolov,1608,807,342,306
+2026,3,Královéhradecký kraj,Hradec Králové,2934,1450,608,557
+2026,3,Královéhradecký kraj,Jičín,1617,856,266,272
+2026,3,Královéhradecký kraj,Náchod,1811,882,331,325
+2026,3,Královéhradecký kraj,Rychnov nad Kněžnou,1652,803,310,340
+2026,3,Královéhradecký kraj,Trutnov,2202,1019,474,438
+2026,3,Liberecký kraj,Česká Lípa,1744,826,352,365
+2026,3,Liberecký kraj,Frýdlant,481,235,84,103
+2026,3,Liberecký kraj,Jablonec nad Nisou,1794,888,338,372
+2026,3,Liberecký kraj,Liberec,2778,1171,609,670
+2026,3,Liberecký kraj,Semily,1544,791,216,302
+2026,3,Moravskoslezský kraj,Bruntál,970,515,137,176
+2026,3,Moravskoslezský kraj,Frýdek-Místek,2743,1234,561,562
+2026,3,Moravskoslezský kraj,Karviná,2124,964,459,396
+2026,3,Moravskoslezský kraj,Krnov,744,383,129,141
+2026,3,Moravskoslezský kraj,Nový Jičín,2477,1164,478,516
+2026,3,Moravskoslezský kraj,Opava,2658,1162,476,566
+2026,3,Moravskoslezský kraj,Ostrava,5467,2508,1213,1162
+2026,3,Moravskoslezský kraj,Třinec,1143,549,213,213
+2026,3,Olomoucký kraj,Hranice,736,407,111,118
+2026,3,Olomoucký kraj,Jeseník,749,417,135,115
+2026,3,Olomoucký kraj,Olomouc,4763,2195,1069,979
+2026,3,Olomoucký kraj,Prostějov,2067,959,417,339
+2026,3,Olomoucký kraj,Přerov,1786,918,329,324
+2026,3,Olomoucký kraj,Šumperk,2414,1247,451,440
+2026,3,Pardubický kraj,Chrudim,2212,1082,382,389
+2026,3,Pardubický kraj,Pardubice,3495,1605,743,760
+2026,3,Pardubický kraj,Svitavy,2294,1260,363,377
+2026,3,Pardubický kraj,Ústí nad Orlicí,2575,1233,441,509
+2026,3,Plzeňský kraj,Domažlice,1232,620,217,213
+2026,3,Plzeňský kraj,Klatovy,1597,908,248,282
+2026,3,Plzeňský kraj,Kralovice,568,317,80,81
+2026,3,Plzeňský kraj,Plzeň-jih,1483,742,295,257
+2026,3,Plzeňský kraj,Plzeň-město,3401,1528,844,697
+2026,3,Plzeňský kraj,Plzeň-sever,1440,703,265,274
+2026,3,Plzeňský kraj,Rokycany,1008,503,193,179
+2026,3,Plzeňský kraj,Tachov,1164,527,249,248
+2026,3,Středočeský kraj,Benešov,2560,1384,430,430
+2026,3,Středočeský kraj,Beroun,2197,1054,472,437
+2026,3,Středočeský kraj,Kladno,2608,1177,634,579
+2026,3,Středočeský kraj,Kolín,2675,1320,497,558
+2026,3,Středočeský kraj,Kutná Hora,1944,965,340,369
+2026,3,Středočeský kraj,Mělník,2179,1038,484,429
+2026,3,Středočeský kraj,Mladá Boleslav,2845,1296,657,633
+2026,3,Středočeský kraj,Nymburk,2433,1159,471,519
+2026,3,Středočeský kraj,Praha-východ,4262,1868,1001,970
+2026,3,Středočeský kraj,Praha-západ,3430,1641,734,729
+2026,3,Středočeský kraj,Příbram,2364,1264,438,414
+2026,3,Středočeský kraj,Rakovník,1343,694,239,235
+2026,3,Středočeský kraj,Slaný,885,424,180,170
+2026,3,Ústecký kraj,Chomutov,2075,1025,422,458
+2026,3,Ústecký kraj,Děčín,1219,595,228,228
+2026,3,Ústecký kraj,Litoměřice,2670,1358,453,483
+2026,3,Ústecký kraj,Louny,856,492,125,155
+2026,3,Ústecký kraj,Most,1814,979,408,287
+2026,3,Ústecký kraj,Rumburk,806,405,149,150
+2026,3,Ústecký kraj,Teplice,1804,880,330,362
+2026,3,Ústecký kraj,Ústí nad Labem,1962,925,426,394
+2026,3,Ústecký kraj,Žatec,955,447,192,183
+2026,3,Vysočina,Havlíčkův Brod,2027,1006,355,309
+2026,3,Vysočina,Jihlava,2250,1054,437,437
+2026,3,Vysočina,Moravské Budějovice,477,265,76,62
+2026,3,Vysočina,Pelhřimov,1634,915,231,212
+2026,3,Vysočina,Třebíč,1848,953,335,316
+2026,3,Vysočina,Žďár + Velké Meziříčí,2069,1047,333,381
+2026,3,Zlínský kraj,Holešov,701,340,133,121
+2026,3,Zlínský kraj,Kroměříž,1580,701,267,226
+2026,3,Zlínský kraj,Uherské Hradiště,1732,938,280,315
+2026,3,Zlínský kraj,Uherský Brod,1031,540,184,180
+2026,3,Zlínský kraj,Valašské Klobouky,733,411,137,120
+2026,3,Zlínský kraj,Valašské Meziříčí,1343,606,229,256
+2026,3,Zlínský kraj,Vsetín,1219,637,190,169
+2026,3,Zlínský kraj,Zlín,2769,1311,535,607

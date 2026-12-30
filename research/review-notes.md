@@ -1,6 +1,6 @@
 # Policy review • editorial record, 30 December 2026
 
-A reader of 0.10.0 asked for a sharper account of national choices, longer arguments and a Czech route through the evidence. The editorial decisions below are the project's. The private notes are outside the repository. No body mentioned in these pages has been approached for a response as part of this review.
+An AI reader of 0.10.0 asked for a sharper account of national choices, longer arguments and a Czech route through the evidence. The editorial decisions below are the project's. The private notes are outside the repository. No body mentioned in these pages has been approached for a response as part of this review.
 
 ## Decisions on the evidence
 
@@ -28,3 +28,17 @@ These are unsent questions. Publish any authorised response with the matching ev
 ## Reproduction
 
 The text lists here are discovery records and include unsuccessful requests. Only entries in evidence/sources.csv and the separate statistical register count as reviewed. Work from a matching cache. Run python3 tools/policy.py, then python3 tools/validate.py --raw. Programme rows are extracted from paired columns using the PDF layout. The five review tables are documented in the evidence guide. The public release contains no individual health records.
+## Decision review · 30 December 2026
+
+An AI assistant commented on the published 0.20.0 draft. The review supplied leads and arithmetic. It did not independently verify sources, run a build or provide expert assurance. Removed the named example from the front links. Keep the case evidence and publication notes in the annex so that readers can still check the contracts, disputed interpretations and source limits. No personal role is inferred from hosting.
+
+**Changes after replication.** The Prague balance of 79 combines 80 below and one above. First-choice pressure is uneven even within one founder group. A reported place can disappear or be reallocated between extracts. The source does not establish a reason in each case. The education ministry reports 5,320 sixth-grade classes on both classifications. Scaling an additional teacher across all of them gives about CZK 515m before local costs. Test recruitment and adaptation separately.
+
+**Review of the threshold.** With 2,400 in each arm and independent outcomes, the old minimum accepts a true five-point improvement over 60% about half the time. Five points remains a useful planning scenario. Before launch, the payer should specify a maximum incremental cost using the value of the next service it could buy, reconcile that with the budget and publish the harm limits. The new comparison uses CZK 18,000 only to show the implication of an illustrative ceiling. The 78 additional completions follow from 780,000 divided by (18,000 minus 8,000). If the ceiling is at or below the marginal procedure cost, this funding test cannot pass with positive support costs. Include implementation costs and secure a clinically safe alternative before expanding. Neither tested minimum is a clinical recommendation.
+
+**Scope for this revision.** Move decisions and national scale ahead of more sector surveys. Check the rules that govern public appointments and the pending court challenge. Carry forward separate work on the 2027 wage calculation, the 2028 health financing risk and competing national commitments through 2030. Keep agricultural research in the working tree for its own evidence review. No external outreach has taken place.
+### Cross-checks used in the national review
+
+- ČTK on 9 March, OF9, gives the path 2.2, 18.2, 57.6, 128.7 and 190.7 billion. We have the report, not the underlying calculation. Price base and the claim that extra risky-work contributions fall short require the original ministry worksheets. OF10 documents the May dispute. Keep the occupational relief cost open.
+- Slovakia provides two nearby counterexamples. Use the actual 1967 decree alongside the American historical account. In deposits, prefer the text of §5 to inconsistent wording in the administrator’s description of voluntary shops. Retain the reported return rate with attribution and withhold a claim about weight-based compliance or rural access.
+- Act 273/2026, Article II, explicitly restarts the formula with the calculation for 2029. In the 2027 comparison the six-million illustration makes the rate effect 12.96 billion against the prior year and 7.992 billion below the first proposal. This holds membership constant. A 0.25% increase on 340 billion is 850 million. The November report on the VZP draft therefore implies a small tolerance for an adverse surprise with no offset. Treat it as a lead until final accounts and the approved plan are available.

@@ -1,0 +1,23 @@
+key,row,label,grade6,special,other
+OFC31,5,Česko,5320,392,4928
+OFC31,7,Hlavní město Praha,609,51,558
+OFC31,9,Středočeský kraj,760,36,724
+OFC31,11,Jihočeský kraj,321,18,303
+OFC31,13,Plzeňský kraj,274,20,254
+OFC31,15,Karlovarský kraj,141,13,128
+OFC31,17,Ústecký kraj,421,51,370
+OFC31,19,Liberecký kraj,225,21,204
+OFC31,21,Královéhradecký kraj,271,22,249
+OFC31,23,Pardubický kraj,260,20,240
+OFC31,25,Kraj Vysočina,258,13,245
+OFC31,27,Jihomoravský kraj,599,33,566
+OFC31,29,Olomoucký kraj,323,30,293
+OFC31,31,Zlínský kraj,276,16,260
+OFC31,33,Moravskoslezský kraj,582,48,534
+OFC32,5,Celkem,5320,392,4928
+OFC32,7,MŠMT,31,14,17
+OFC32,9,Obec,4698,80,4618
+OFC32,11,Kraj,270,266,4
+OFC32,13,Jiný resort,0,0,0
+OFC32,15,Privátní sektor,270,21,249
+OFC32,17,Církev,51,11,40
