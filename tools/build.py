@@ -6,7 +6,7 @@ from decimal import Decimal as D, ROUND_HALF_UP
 from collections import defaultdict
 escape=html.escape
 date='30 December 2026'
-version='0.8.0'
+version='0.9.0'
 def rows(name):
     with open('evidence/'+name+'.csv') as f:return list(csv.DictReader(f))
 def f(value,places=2):
@@ -71,6 +71,8 @@ from power_tables import tables as power_tables
 extras.update(power_tables(rows,f,table))
 from science_tables import tables as science_tables
 extras.update(science_tables(rows,f,table))
+from flood_tables import tables as flood_tables
+extras.update(flood_tables(rows,f,table))
 from road_chart import chart as road_chart
 extras['roadgraph'],road_series=road_chart(rows('road-burden'))
 chart_script=Path('tools/road_chart.js').read_text().replace('@@ROAD_DATA@@',road_series)
@@ -111,12 +113,18 @@ shutil.copy('research/roads/README.md',out/'research/road-notes.md')
 shutil.copy('research/digital/README.md',out/'research/digital-notes.md')
 shutil.copy('research/power/README.md',out/'research/power-notes.md')
 shutil.copy('research/science/README.md',out/'research/science-notes.md')
+shutil.copy('research/water/README.md',out/'research/water-notes.md')
 pages=[]
 def page(key,category,label,title,contents,cls=''):
     num=len(pages)+1
-    lang='cs' if key in ['02','05c','09m','09ra','09wa','09yg','09yn','09zj','09zr','09zza','09zzq','09zzr','16x','16y'] else 'en'
+    lang='cs' if key in ['02','05c','09m','09ra','09wa','09yg','09yn','09zj','09zr','09zza','09zzq','09zzr','16x','16y','18x','18y','18z'] else 'en'
     back=index_by_key.get(key,index_by_key['data'])
     tool=''
+    if key in ('18b','18c','18d','18l','18n','18o','18x','18y','18z'):
+        link='flood.html'+('#obnova' if key in ('18l','18n','18o','18y','18z') else '')
+        action='Otevřít přehled pro obce' if lang=='cs' else 'Search the Czech records'
+        tool=f'<a class="tool" href="{link}">{action} →</a>'
+        if key=='18x':tool+='<a class="tool" href="evidence/kontrola-spa.csv" download>Stáhnout kontrolní list ↓</a>'
     if key in ['16d','16e','16x']:
         label_calc='Vyzkoušet jiné bodové hodnocení' if lang=='cs' else 'Change the score in the Czech calculator'
         tool=f'<a class="tool" href="selection.html">{label_calc} →</a>'
@@ -190,6 +198,10 @@ style=Path('tools/book.css').read_text()
 doc=f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>What Czechia can change · Working handbook</title><style>{style}</style></head>
 <body><nav aria-label="Handbook"><a href="#contents">Contents</a><a href="find.html">Find</a><a href="#s02">Česky</a><a href="#sdata">Sources</a><a href="data.zip">Data</a><a href="handbook.pdf">PDF ↓</a></nav>
 <main>{''.join(pages)}</main><script>{chart_script}</script></body></html>'''
+from collections import Counter
+from lxml import html as html_parser
+duplicates=[k for k,n in Counter(html_parser.fromstring(doc).xpath('//@id')).items() if n>1]
+assert not duplicates,('Repeated anchors',duplicates)
 (out/'index.html').write_text(doc)
 links={r['id']:escape(r['url'],quote=True) for r in sources}
 model=Path('tools/cash-model.html').read_text().replace('@@CALL@@',links['CZOP1']).replace('@@MANUAL@@',links['CZOPMAN'])
@@ -209,6 +221,11 @@ items+=[['ref-'+r['id'],'Source '+references[r['id']],r['title'],r['id']+' · '+
 pool=[[r['id_suffix'],int(r['ford']),int(r['final_points']),int(D(r['approved_eligible_czk'])*100),r['decision'] in ('field','general')] for r in rows('science-opjak') if r['recommended']=='1']
 selection_page=Path('tools/selection.html').read_text().replace('@@POOL@@',embed(pool))
 (out/'selection.html').write_text(selection_page)
+flood_page=Path('tools/flood.html').read_text()
+for token,name in [('SPA','declarations'),('GRANTS','recovery'),('PAIRS','pairs')]:
+    flood_page=flood_page.replace('@@'+token+'@@',embed(rows('flood-'+name)))
+assert '@@' not in flood_page
+(out/'flood.html').write_text(flood_page)
 finder=Path('tools/find.html').read_text().replace('@@ITEMS@@',embed(items))
 (out/'find.html').write_text(finder)
 power=Path('tools/power.html').read_text().replace('@@HOME@@',embed(rows('power-distribution'))).replace('@@PLANT@@',embed(rows('power-vn')))
@@ -353,6 +370,8 @@ with sync_playwright() as pw:
     verify(browser,power,rows)
     from science_tables import verify as test_selection
     test_selection(browser.new_page(),selection_page,rows)
+    from flood_tables import verify as test_flood
+    test_flood(browser.new_page(),flood_page,rows)
     browser.close()
 from zipfile import ZipFile, ZIP_DEFLATED
 for name,files in [('site/data.zip',list(out.glob('evidence/*'))+list(out.glob('research/*.md'))),('output/github-pages.zip',list(out.rglob('*')))]:

@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Povodně v září 2024 · Pro obce</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#102f3f;background:#f8f6ee;font:16px/1.53 "Open Sans",sans-serif}main{max-width:1070px;margin:auto;padding:2rem 5% 5rem}
+a{color:#145e60;text-underline-offset:4px}h1{font:normal clamp(38px,6.1vw,69px)/1.07 "Liberation Serif",serif;margin:.28em 0}p{margin:.5rem 0}header p{max-width:47rem}.flag{margin-top:2rem;color:#80603b;letter-spacing:1.75px;font-size:.81rem;font-weight:bold;text-transform:uppercase}
+nav,form,.pager,footer{display:flex;flex-wrap:wrap;gap:.68rem;align-items:end}nav{margin:1.7rem 0 1.3rem}button,select,input{font:inherit;color:inherit;padding:.63rem .85rem;min-height:46px;background:#fff;border:1px solid #6b8281;border-radius:4px}button{cursor:pointer;font-weight:600}button[aria-pressed=true]{color:white;background:#123949;border-color:#123949}button:hover:not([aria-pressed=true]):enabled{background:#e2eee9}button:disabled{opacity:.55;cursor:default}summary{cursor:pointer}label{min-width:0;font-size:.93rem;font-weight:600}select,input{display:block;width:100%;margin-top:.28rem;font-size:1rem;font-weight:400}label:first-child{flex:2 1 17rem}label:nth-child(2){flex:1 1 14rem}
+:focus-visible{outline:3px solid #a84202;outline-offset:3px}
+#note{font-size:.92em;max-width:54rem;margin-top:1rem}#total{background:#123949;color:white;border-left:6px solid #59cbb2;margin:1.5rem 0 0;padding:1rem 1.25rem;font-weight:600;font-variant-numeric:tabular-nums}
+article{border-bottom:1px solid #becdc8;padding:1.3rem .6rem;overflow-wrap:anywhere;break-inside:avoid}
+h2{font-size:1.18em;line-height:1.3;margin:0 0 .45rem}small{display:block;font-size:.88rem;color:#385663}
+aside{background:#e3efea;padding:.52rem .88rem;margin:.5rem 0;font-size:.93rem}aside.issue{background:#f6e2ce;color:#713908}
+.pager{justify-content:center;align-items:center;margin:1.8rem 0}footer{gap:1em;font-size:.93rem;border-top:1px solid #bcc9c3;padding-top:1.5rem}footer p{flex-basis:100%}details{margin:1.4rem 0;max-width:47rem}summary{color:#145e60;font-weight:600}
+@media(max-width:600px){main{padding-top:1rem}nav button{flex-grow:1}article{padding:1rem .23rem}.pager{justify-content:space-between}#total{padding:.8rem}form button{padding-inline:.6rem}}
+@media print{body{background:white}nav,.pager,form button{display:none}#total{background:white;color:black;border:1px solid}}
+</style></head>
+<body><main>
+<header><a href="index.html#s18x">← Podklad pro povodňovou komisi</a>
+<p class="flag">Archiv · září 2024</p>
+<h1>Povodně a obnova obcí</h1>
+<p>Historické záznamy pro jednání obce. Aktuální výstrahy zde nenajdete. Hledat lze i bez diakritiky.</p></header>
+<nav aria-label="Datový soubor"><button id="spa" aria-pressed="true" type="button">Povodňová aktivita</button><button type="button" id="obnova" aria-pressed="false">Žádosti ŽIVEL 1</button></nav>
+<form id="search" role="search">
+<label><span id="label">Obec, ORP nebo tok</span><input id="q" type="search" autocomplete="off" placeholder="např. Zátor"></label>
+<label>Omezit výběr<select id="filter"></select></label>
+<button type="button" id="clear">Vymazat</button>
+<label id="whoBox" style="flex:1 0 100%;max-width:100%" hidden>Přesný název žadatele<select id="who"></select></label>
+</form>
+<p id="note"></p>
+<div id="total" role="status" tabindex="-1"></div>
+<section aria-label="Výsledky" id="results"></section>
+<div class="pager"><button type="button" id="prev">Zpět</button><span id="page"></span><button type="button" id="next">Další</button></div>
+<details><summary>Jak číst záznamy a ověřit sporné údaje</summary>
+<p>SPA označuje stupeň povodňové aktivity. Vyhlášení může platit pro více míst nebo toků. Regionální rozhodnutí se mohou opakovat. Znak ** znamená, že podklady tok blíže neurčují. Časy ponecháváme podle tisku. Číslo řádku je pořadí při zpracování tabulky na dané straně.</p>
+<p>U místních záznamů se shodným názvem místa a toku a právě jedním odpovídajícím profilem ukazujeme dva přepočty. Kladné číslo udává minuty do kulminace, záporné minuty po ní. Tabulka kulminací používá SEČ. Místní údaj může být v letním čase. Shoda názvu nezaručuje stejný úsek. Dobu doručení výstrahy z těchto údajů určit nelze.</p>
+<p>Částky sčítáme podle vybraných řádků a doporučení odděleně. Názvy žadatelů přebíráme ze sešitu MMR. Přesné datum stavu seznamu není doloženo. Pro kontrolu částky vyžádejte aktuální rozhodnutí, jeho změny a platby. Vyhledávání probíhá v tomto prohlížeči.</p>
+</details>
+<footer>
+<a href="evidence/kontrola-spa.csv" download>Kontrolní list pro 24 záznamů</a>
+<a href="evidence/flood-declarations.csv" download>Všechny stupně II a III</a>
+<a href="evidence/flood-recovery.csv" download>Všechny žádosti v sešitu</a>
+<a href="index.html#s18y">Rozpočet obce</a>
+<a href="index.html#s18z">Kontrola zastupitelstvem</a>
+<p>Prameny &nbsp; <a href="index.html#ref-F24">Závěrečná zpráva, tab. 2.2.1 a příloha 7.4</a> · <a href="index.html#ref-FZL">Seznam MMR</a> · <a href="index.html#ref-FZC">Výzva, bod 6.3</a></p>
+</footer>
+<noscript>Pro hledání je nutný JavaScript. Data můžete stáhnout z odkazů výše.</noscript>
+</main>
+<script>
+const spa=@@SPA@@, grants=@@GRANTS@@, pairs=@@PAIRS@@;
+const byId=id=>document.getElementById(id);
+const pairFor=new Map(pairs.map(r=>[r.annex_page+'-'+r.line,r]));
+const fmt=x=>Number(x).toLocaleString('cs-CZ');
+const clean=x=>x.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').trim();
+const scopes={region:'Celý kraj',district:'Obvod ORP',local:'Místní záznam',repeated:'Odkaz na krajskou komisi'};
+const reason={'missing time':'chybí čas odvolání',month:'prověřit měsíc',year:'prověřit rok',order:'prověřit pořadí'};
+const q=byId('q'), filter=byId('filter'), total=byId('total'), results=byId('results');
+const who=byId('who');
+who.replaceChildren(new Option('Všichni žadatelé',''),...Array.from(new Set(grants.map(r=>r.applicant))).sort((a,b)=>a.localeCompare(b,'cs')).map(k=>new Option(k,k)));
+let mode='',offset=0;
+const size=10;
+function node(parent,tag,text,kind=''){
+ const e=document.createElement(tag);e.textContent=text;e.className=kind;parent.appendChild(e);return e;
+}
+function item(r){
+ const a=node(results,'article','');
+ if(mode==='spa'){
+  node(a,'h2',r.location+' · '+r.water+' · '+r.printed_spa+' SPA');
+  node(a,'small',r.region+' · '+scopes[r.scope]+' · '+(r.orp==='celý kraj'?r.orp:'ORP '+r.orp));
+  node(a,'p','Vyhlášení '+r.declared+' → odvolání '+r.withdrawn);
+  if(r.timing!=='complete')node(a,'aside','K ověření v povodňové knize · '+reason[r.timing],'issue');
+  const g=pairFor.get(r.page+'-'+r.line);
+  if(g){
+   const times=g.if_declared_cet_min===''?'Rozdíl nelze spolehlivě určit.':'Minuty do kulminace při vyhlášení v SEČ / SELČ · '+g.if_declared_cet_min+' / '+g.if_declared_cest_min;
+   node(a,'aside','Profil '+g.station+' · kulminace '+g.peak_cet+' SEČ (str. '+g.peak_page+'). '+times);
+  }
+  node(a,'small','Příloha 7.4 · str. '+r.page+' · ř. '+r.line);
+ }else{
+  node(a,'h2',r.applicant+' · '+fmt(r.requested_czk)+' Kč');
+  node(a,'small',r.region+' · č. '+r.application+' · list „'+r.sheet+'“ · ř. '+r.excel_row);
+  node(a,'p',r.title);
+  if(r.outside_range==='1')node(a,'aside','Uvedená žádost překračuje 500 mil. Kč. Ověřit význam pole a změny u MMR. Skutečná výplata není doložena.','issue');
+ }
+}
+function render(){
+ const first=mode==='spa';
+ const words=clean(q.value).split(/\s+/);
+ const data=(first?spa:grants).filter(r=>{
+  const key=filter.value;
+  if(first){
+   if(key==='flag'&&r.timing==='complete'||key==='match'&&!pairFor.has(r.page+'-'+r.line)||['2','3'].includes(key)&&r.stage!==key)return false;
+  }else if((key&&r.sheet!==key)||(who.value&&r.applicant!==who.value))return false;
+  const s=clean((first?[r.region,r.location,r.orp,r.water]:[r.region,r.title,r.applicant,r.application]).join(' '));
+  return words.every(w=>s.includes(w));
+ });
+ results.replaceChildren();
+ total.dataset.count=String(data.length);
+ const sum=s=>data.reduce((v,r)=>v+(r.sheet===s?Number(r.requested_czk):0),0);
+ if(first){
+  total.textContent='Řádků '+data.length+'  ·  II. SPA '+data.filter(r=>r.stage==='2').length+'  ·  III. SPA '+data.filter(r=>r.stage==='3').length+'  ·  čas k ověření '+data.filter(r=>r.timing!=='complete').length;
+ }else{
+  total.dataset.recommended=String(sum('doporučené'));
+  total.textContent='Žádostí '+data.length+'  ·  Doporučené '+fmt(sum('doporučené'))+' Kč  ·  Nedoporučené '+fmt(sum('nedoporučené'))+' Kč';
+ }
+ if(!data.length)node(results,'p','Výběru neodpovídá žádný řádek. Zkuste kratší název nebo zrušte omezení.');
+ data.slice(offset,offset+size).forEach(item);
+ byId('page').textContent=data.length?(offset+1)+'–'+Math.min(offset+size,data.length)+' z '+data.length:'0';
+ byId('prev').disabled=offset===0;
+ byId('next').disabled=offset+size>=data.length;
+}
+function restart(){offset=0;render()}
+function choose(name){
+ mode=name;
+ const first=name==='spa';
+ byId('whoBox').hidden=first;
+ who.value='';
+ for(const id of ['spa','obnova'])byId(id).setAttribute('aria-pressed',String(name===id));
+ byId('label').textContent=first?'Obec, ORP nebo tok':'Žadatel, záměr nebo číslo žádosti';
+ byId('note').textContent=first?'Řádky v příloze se mohou překrývat. Čas vyhlášení neříká, kdy obdrželi lidé pokyn. Rozdíly uvádíme pro dvě varianty časového pásma.':'Požadované částky podle seznamu MMR. O schválení ani platbě tento údaj nerozhoduje. Datum stavu seznamu není spolehlivě určeno.';
+ const opts=first?[['','Všechny záznamy'],['2','II. SPA'],['3','III. SPA včetně extrémů'],['flag','Čas k ověření'],['match','Shodný profil a tok']]:[['','Oba listy'],['doporučené','Doporučené'],['nedoporučené','Nedoporučené']];
+ filter.replaceChildren(...opts.map(([k,t])=>new Option(t,k)));
+ restart();
+}
+q.addEventListener('input',restart);who.addEventListener('change',restart);filter.addEventListener('change',restart);
+byId('search').onsubmit=e=>{e.preventDefault();restart();total.focus()};
+byId('clear').onclick=()=>{q.value='';filter.value='';who.value='';restart();q.focus()};
+for(const id of ['spa','obnova'])byId(id).onclick=()=>choose(id);
+for(const [id,n] of [['prev',-1],['next',1]])byId(id).onclick=()=>{offset+=n*size;render();total.focus();total.scrollIntoView()};
+choose(location.hash==='#obnova'?'obnova':'spa');
+</script>
+</body></html>
