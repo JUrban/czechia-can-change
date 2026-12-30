@@ -67,3 +67,30 @@ if '--raw' in sys.argv:
               'v NRHZS', '71,3 %', '182 dní', '1 543 pacientů'):
         assert s in report,s
     print('Original sources, programme language, local booking and pilot text checked. Figure 55 uses manual transcription.')
+
+# Dutch monitor 2025, pp. 5–6 and Singapore discussion exercise.
+assert round(61456 / 72860 * 100,1)==84.3
+assert round(1432 / 72860 * 100,1)==2.0
+assert 72860-61456==11404
+assert 200+194==394 and round(394/824*100,1)==47.8
+assert 600*10*60==36*10000 and 400*10*80==32*10000
+assert 450*10*80==36*10000
+if '--raw' in sys.argv:
+    import json
+    for t in ('72.860 personen','61.456 personen','84,3%','1.432 personen','94,1%','5,5%', '86,2%','1 juli 2026'):
+        assert t in source('HFN25'),t
+    for t in ('binnen één week','na zes weken alleen','nog dezelfde dag actief benaderen','landelijk vanuit het informatiesysteem gepland'):
+        assert t in source('HFN15'),t
+    assert 'geen contract heeft' in source('HFNK')
+    assert all(t in source('HFNQ') for t in ('The 17 participants','(R05)','(R13)'))
+    assert '21 July 2025' in source('HFSAM')
+    assert 'Ho Kheng Tiong' in source('HFSLH') and 'Daniel Yao' in source('HFSLY')
+    assert '$0, $2 or $5' in source('HFSCP')
+    assert 'one follow-up consultation' in source('HFSHP')
+    assert all(t in source('HFSQ') for t in ('394 out of 824','(N = 200)','(N = 194)','up to 3 days'))
+    article=json.loads((cache/'HFSVQ').read_text())['resultList']['result'][0]
+    assert article['doi']=='10.1001/jamainternmed.2026.4827'
+    abstract=' '.join(article['abstractText'].split())
+    for item in ('21 studies','19 613','1.24','1.15-1.33','57.1','1.68','1.09-2.60','91.9'):
+        assert item in abstract,item
+print('Dutch programme, Singapore study margins and teaching illustration checked.')

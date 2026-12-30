@@ -2,6 +2,8 @@
 
 Research note, Czechia, 30 December 2026. A change to the recommendation in the 0.25.0 working edition. Based on programme documents, a hospital's instructions, a pilot and public descriptions of the systems. We did not examine a clinical file, contact a patient, request an appointment or test any hospital's live systems. Keys refer to [the reading register](readings.csv) and [the handbook register](../../evidence/sources.csv). The examples for the service test are fictional.
 
+Two comparisons change the design. [The Dutch intake](netherlands.md) explains who makes dates available and why a missed discussion differs from a missed examination. [Singapore’s switch to clinic distribution](singapore.md) follows the argument between a former organiser and a ministry responsible for results. To reproduce the bounds and illustrations run `python3 research/clinical-return/check.py` from the repository root. Add `--raw` for direct checks against the local acquisition cache.
+
 ## Start at the doctor who gave the test
 
 Imagine a woman who accepts a stool test from her gynaecologist. She receives a positive result, discusses it and wants the recommended examination. Who at that surgery can tell her that a centre has accepted her referral? Who will see the conclusion, including a finding that arrives after the visit?
