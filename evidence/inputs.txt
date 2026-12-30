@@ -51,3 +51,8 @@ CZB26Q https://www.sydos.cz/cs/prehledy/cz_02_dop304_26.xlsx
 CZF25Q https://www.sydos.cz/cs/prehledy/cz_03_dop299_25.xlsx
 CZF26Q https://www.sydos.cz/cs/prehledy/cz_03_dop299_26.xlsx
 CZGTFS https://data.pid.cz/PID_GTFS.zip
+CZPLZF https://www.hlidacstatu.cz/Detail/36618885
+CZCDFR https://www.hlidacstatu.cz/Detail/20855111
+CZEX6 https://www.hlidacstatu.cz/Detail/40872831
+CZVYR https://www.hlidacstatu.cz/Detail/40823906
+CZZNO https://www.hlidacstatu.cz/Detail/40429469

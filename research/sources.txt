@@ -195,3 +195,4 @@ CZTIM|PID · Bus 650 timetable from 4 January 2027|Line timetable in both direct
 GTFREF|MobilityData · GTFS Schedule Reference|stops, trips, stop_times, calendar and calendar_dates. Boarding, accessibility and stop method codes.
 CZPHL|PID Haló · Poptávková doprava|How to order, virtual stops and PID fares. See coverage and operating times before recommending.
 SGCONN|Singapore MOT · Bus Connectivity Enhancement Programme|Tampines North remarks, paras 3–7. Plans for services, vehicles, depots and staffing.
+CZZNO|Hlídač státu · Znojemsko 102, version 40429469|Register metadata, contract ID 38029357. Agreement date 5 November 2026. Operating date follows from the attachment.
