@@ -457,3 +457,44 @@ RITI|CZAI, special call for public organisations|Karolina allocation, limits, re
 RSUA|SURF, access to compute services|Small and large requests, processing times and support.
 RNSP|NSCC Singapore, resource allocation policy|Quarterly projections and discretionary recovery of low-use capacity.
 RIMD|IMDA, Singapore Digital Economy Report 2026|PDF pp. 12–14, AI use by firms and survey coverage.
+F24|ČHMÚ, Vyhodnocení povodně v září 2024|Final assessment, pp. 8, 54–64, 127–128, 232–247, 258–282, 287–289, 342, 406, 537–588.
+F262|Czech Act 262/2024 on the public hydrometeorological service|Sections 6–7 and commencement, enacted text.
+FDPI|Czech national flood plan, central information flows|Standing plans, operational reports and basin summaries.
+FHSK|72 hodin, Informace a komunikace|Czech public guidance on municipal and broadcast channels.
+FNE|Rijkswaterstaat, water monitoring and warnings|Coasts, lakes and rivers, information for water managers.
+FNK|KNMI, weather warnings|Public mandate and flexible areas from November 2026.
+FNSR|Dutch government, security regions|25 regions and statutory division of responsibility.
+FNTE|NL-Alert, test messages|June and December schedule.
+FNAPP|NL-Alert app|Coverage at borders and accessibility.
+FNT4|NIPV, Jaaroverzicht NL-Alert 2024|Methods, Table 2.1 and Figure 2.1.
+FNT5|NIPV, Jaaroverzicht NL-Alert 2025|Methods, Table 2.1, Figures 2.1–2.2 and component definitions.
+FNTNY|NIPV, NL-Alert and New Year 2025–26|Survey on 112 congestion, pp. 6–8, Figure 2.1.
+FSM|PUB, Singapore flood monitoring|Joint Operations Centre, sensors, radar and response teams.
+FSSM|PUB, canal water levels and heavy rain SMS|Subscription thresholds and weather service.
+FSAT|SCDF, first SG Alert public test|10 May 2026, Singtel network.
+FSAW|SCDF, SG Alert|Cell broadcast, mobile operators and target dates.
+FSNE|PUB, northeast monsoon advisory, 23 November 2026|Coincident rain and high tide, drainage constraints.
+FSA|PUB, inland flood protection|On-site detention, drain design and building protection.
+FSUP|PUB, Upper Bukit Timah Canal, 23 October 2026|Final 900 metres, conveyance, upstream works and catchment.
+FSCF|PUB, flood research allocation, 21 October 2026|RIE2030 funding, planned calls and earlier awards.
+FSLAB|PUB, five coastal living lab awards, 17 June 2026|Site trials and modular systems.
+FNL7|National Delta Programme 2027, outlines|Delta Fund budget, time horizon and cost uncertainty, p. 13.
+FNHO|Hoogwaterbeschermingsprogramma, partnership|Water boards, annual contributions and 50/40/10 shares.
+FNHN|HWBP, Cijfers en resultaten|Scope and stage of proposed, programmed and completed reinforcement.
+FNHR|HWBP, Herijking|Cost growth, delivery and risks in the programme review.
+FNHWB|HWBP, Integratie- en overdrachtsdocument, October 2026|Programme review, pp. 22–25, budget and future decision date.
+FM25|Czech water management report 2025|PDF pp. 27–28, Morava works and restoration programmes.
+FODR|Povodí Odry, 8 December 2026|Flood recovery spending, 2027 investments and separate repairs.
+FMM1|MMR, ŽIVEL 1 call and changes|Applications closed 7 October 2026. Revised terms and archive.
+FZCR3|CRR, Živel 1|Intake, appraisal and implementation checks.
+FZCA|MMR, ŽIVEL 1 original call, 20 December 2024|Sections 6, 7 and 9.
+FZCA3|MMR, ŽIVEL 1 revision, 4 April 2025|Allocation change and timetable.
+FZC|MMR, ŽIVEL 1 revision, 7 September 2026|Sections 2–11, eligibility, timing, maximums, decisions and payments.
+FZR|ŽIVEL 1, Zásady podprogramu|Sections 6.30, 7–9, repeat submissions, confirmation and payment.
+FZX|MMR, Živel 1 exception worksheet|Budget receipts, earmarked funds and own eligible contribution.
+FZDS|MMR, administration of ŽIVEL calls, 15 September 2025|Line 117D7601, late August 2025 or later.
+FCAP|MMR, Akční plán Strategie obnovy území, November 2025|ŽIVEL 1, applications, tender prices and disbursements, p. 60.
+FZL|MMR, ŽIVEL 1 assessed applications|Recommended and non-recommended worksheets, A–F. No clear effective date.
+FZMP|MMR, settlement guidance 1/2026, 29 January 2026|Points 1–4 and addendum, multi-activity cases.
+FWWC|Agriculture Ministry, programme 129 320, call V|2025 intake, additional conditions and deadlines.
+FWWR|Agriculture Ministry, subprogramme 129 322 rules|Articles II, V and VI. Applicants, eligible cost and support formula.

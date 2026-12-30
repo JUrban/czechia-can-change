@@ -66,12 +66,33 @@ def validate(read,raw):
         for m,v in enumerate(cash):
             assert v==2000000+sum(5000000*(m>=t)-50000*rate*(m>=t+lag) for t in [1,4,7,10])
         assert peak==max(cash) and cash[-1]==final and extra==peak-final
+    impact=read('flood-impact')
+    assert sum(int(x['estimate_czk']) for x in impact)==58891842000
+    assert sum(int(x['municipalities']) for x in impact)==578
+    history=read('flood-history')
+    assert [sum(int(r[k] or 0) for r in history) for k in list(history[0])[1:]]==[578,141,188,111,166,114,357,72,355,51]
+    for r in history:
+        n=int(r['in_2024'])
+        for cut,a,b in [(7,'at_least_one','at_least_two'),(6,'one_post_1997','two_post_1997')]:
+            c=[int(v) for v in list(r.values())[2:cut] if v]
+            assert int(r[a])==max(c)
+            # If at most m places are repeated, can the remaining counts fit in n-m singletons?
+            assert int(r[b])==next(m for m in range(n+1) if sum(max(0,x-m) for x in c)<=n-m)
+    assert sum(int(r['requested_czk']) for r in yes if r['applicant']=='Obec Zátor')==70215324
+    assert sum(int(r['requested_czk']) for r in yes if r['application'] in ('142280','145651'))==31181643
     if raw:
         import openpyxl
         def pdf(k,a,b):
             return sp.check_output(['pdftotext','-layout','-f',str(a),'-l',str(b),'.cache/'+k,'-']).decode().split('\f')
         compact=lambda s:''.join(s.split())
         text={start+i:compact(page) for start,end in [(54,61),(578,588)] for i,page in enumerate(pdf('F24',start,end))}
+        for i,k in [(288,'flood-impact'),(289,'flood-places'),(406,'flood-history')]:
+            page=compact(pdf('F24',i,i)[0])
+            for r in read(k):
+                if i==406:line=''.join(list(r.values())[:7])
+                elif i==289:line=r['place']+r['estimate_czk'][:-3]+r['orp']+r['region']
+                else:line=r['territory']+r['municipalities']+r['estimate_czk'][:-3]
+                assert compact(line) in page,line
         shifted=[]
         for r in lines:
             page=text[int(r['page'])]
