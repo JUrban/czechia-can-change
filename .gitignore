@@ -1,0 +1,7 @@
+.cache/
+.venv/
+__pycache__/
+output/
+tmp/
+site/
+*.bundle

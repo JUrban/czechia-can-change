@@ -1,0 +1,48 @@
+"""Fetch the declared public sources for inspection. Cache bodies outside Git."""
+import csv, subprocess, hashlib, sys, json, concurrent.futures, re
+from pathlib import Path
+from datetime import datetime, timezone
+from urllib.parse import urljoin
+from lxml import html
+cache = Path(".cache")
+cache.mkdir(exist_ok=True)
+def extract(key, url):
+    body = (cache/key).read_bytes()
+    if body.startswith(b'%PDF'):
+        subprocess.run(["pdftotext","-layout",cache/key,cache/(key+".txt")],check=True)
+        return 'PDF'
+    if body.lstrip()[:1] in (b'{',b'['):
+        return "JSON"
+    try:
+        tree=html.fromstring(body.decode('utf8'))
+    except UnicodeDecodeError:
+        tree=html.fromstring(body)
+    def clean(e):
+        return " ".join(e.text_content().split())
+    for item in tree.xpath('//script|//style|//svg|//nav|//footer|//noscript'):
+        item.drop_tree()
+    (cache/(key+".links")).write_text('\n'.join(clean(a)[:110]+" "+urljoin(url,a.get('href')) for a in tree.xpath('//a[@href]')))
+    for e in tree.xpath('//p|//div|//h1|//h2|//h3|//h4|//li|//tr|//br|//section|//article'):
+        e.tail = '\n'+(e.tail or '')
+        if e.tag in ('div','section','article','li','p'):
+            e.text='\n'+(e.text or '')
+    (cache/(key+".txt")).write_text('\n'.join(' '.join(t.split()) for t in tree.text_content().splitlines() if t.strip()))
+    return tree.xpath('string(//title)')[:120].strip()
+def fetch(pair):
+    key, url = pair
+    assert re.fullmatch('[A-Za-z0-9_-]+',key) and url.startswith('https://')
+    dest=cache/key
+    metadata=cache/(key+".meta")
+    if not metadata.exists() or not dest.exists() or json.loads(metadata.read_text())['url'] != url:
+        p = subprocess.run(['curl','-sSL','--max-time','55','--max-filesize','75000000','--proto','=https','--retry','1','-o',dest.with_suffix('.part'),'-w','%{http_code} %{url_effective}',url],capture_output=True,text=True)
+        if p.returncode or not p.stdout.startswith('200 '):
+            print(key,p.stdout,p.stderr.strip(),flush=True)
+            return
+        dest.with_suffix('.part').replace(dest)
+        metadata.write_text(json.dumps(dict(url=url,final=p.stdout[4:],date=datetime.now(timezone.utc).date().isoformat(),sha256=hashlib.sha256(dest.read_bytes()).hexdigest())))
+    print(key, dest.stat().st_size, extract(key,json.loads(metadata.read_text())['final']),flush=True)
+if __name__=="__main__":
+    with open(sys.argv[1]) as input_file:
+        jobs = [line.strip().split(maxsplit=1) for line in input_file if line.strip() and not line.startswith('#')]
+    with concurrent.futures.ThreadPoolExecutor(5) as pool:
+        list(pool.map(fetch,jobs))
