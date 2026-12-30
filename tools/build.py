@@ -6,7 +6,7 @@ from decimal import Decimal as D, ROUND_HALF_UP
 from collections import defaultdict
 escape=html.escape
 date='30 December 2026'
-version='0.11.0'
+version='0.12.0'
 def rows(name):
     with open('evidence/'+name+'.csv') as f:return list(csv.DictReader(f))
 def f(value,places=2):
@@ -120,11 +120,17 @@ shutil.copy('research/science/README.md',out/'research/science-notes.md')
 shutil.copy('research/utilities/README.md',out/'research/utility-notes.md')
 shutil.copy('research/water/README.md',out/'research/water-notes.md')
 shutil.copy('research/materials/README.md',out/'research/waste-notes.md')
+shutil.copy('research/review/README.md',out/'research/review-notes.md')
 pages=[]
 def page(key,category,label,title,contents,cls=''):
     num=len(pages)+1
-    lang='cs' if key in ['02','05c','09m','09ra','09wa','09yg','09yn','09zj','09zr','09zza','09zzq','09zzr','16x','16y','18x','18y','18z','18zx','18zy','18zz','18zzx','18zzy','18zzz','18zzza'] else 'en'
+    lang='cs' if key.startswith('00c') or key in ['02','05c','09m','09ra','09wa','09yg','09yn','09zj','09zr','09zza','09zzq','09zzr','16x','16y','18x','18y','18z','18zx','18zy','18zz','18zzx','18zzy','18zzz','18zzza'] else 'en'
     back=index_by_key.get(key,index_by_key['data'])
+    alternate=''
+    if key.startswith('00'):
+        pair=('00e' if lang=='cs' else '00c')+key[3:]
+        name='English' if lang=='cs' else 'Česky'
+        alternate=f'<a href="#s{pair}">{name} · {locations[pair]} →</a>'
     tool=''
     if key in ('18zi','18zj','18zk','18zl','18zz'):
         action='Spočítat účet za vodu' if lang=='cs' else 'Compare household bills in Czech'
@@ -168,30 +174,54 @@ def page(key,category,label,title,contents,cls=''):
     pages.append(f'''<article class="sheet {cls}" id="s{key}" lang="{lang}">
     <div class="running"><a href="#{back}">{category}</a><span>{label}</span></div>
     {tool}<div class="copy"><h1>{title}</h1>{contents}</div>
-    <div class="foot"><a href="#{back}">What Czechia can change</a><span>{num:02d}</span></div></article>''')
-pages.append(f'''<article id="start" class="sheet cover"><div class="running"><span>Public policy handbook</span><span>Working edition &nbsp; {version}</span></div>
-<div class="copy"><p class="issue">Czechia &nbsp; / &nbsp; Netherlands &nbsp; / &nbsp; Singapore</p>
-<h1>What Czechia<br>can change</h1>
-<p class="subtitle">Decisions for government, Parliament<br>and public services</p>
+    <div class="foot"><a href="#{back}">{"Co může Česko změnit" if lang=="cs" else "What Czechia can change"}</a>{alternate}<span>{num:02d}</span></div></article>''')
+pages.append(f'''<article id="start" lang="cs" class="sheet cover"><div class="running"><span>Veřejná politika</span><span>Pracovní vydání &nbsp; {version}</span></div>
+<div class="copy"><p class="issue">Česko &nbsp; / &nbsp; Nizozemsko &nbsp; / &nbsp; Singapur</p>
+<h1>Co může Česko<br>změnit</h1>
+<p class="subtitle" lang="en">What Czechia can change</p>
+<p class="choices"><a href="#s00c01">Doporučení pro vládu →</a><a href="#s00e01" lang="en">English review →</a></p>
 {graphic()}
-<p class="covernote">Institutions &nbsp; · &nbsp; Public money &nbsp; · &nbsp; Services</p></div>
-<div class="foot"><a href="#contents">Contents &nbsp; →</a><span>{date}</span></div></article>''')
+<p class="covernote"><a href="#guide">Obsah a autorství</a> &nbsp; / &nbsp; <a href="#guide" lang="en">Guide and authorship</a></p>
+<p class="credit">Text a výpočty vytvořil OpenAI Codex (AI). Nezávislé odborné posouzení dosud chybí.<br><span lang="en">Written by OpenAI Codex (AI). Independent expert review is outstanding.</span><br>josefurban.eu &nbsp; · &nbsp; JUrban/czechia-can-change</p></div>
+<div class="foot"><a href="#contents">Příloha &nbsp; / &nbsp; Evidence annex →</a><span>30. 12. 2026</span></div></article>''')
 from math import ceil
-entries=[(k,cat,title) for k,cat,_,title,_ in parts]
+review=[p for p in parts if p[0].startswith('00')]
+annex=[p for p in parts if p not in review]
+assert [r[0][3:] for r in review if r[0][2]=='c']==[r[0][3:] for r in review if r[0][2]=='e']
+locations={p[0]:i+3 for i,p in enumerate(review)}
+outline=''
+for k,cat,label,title,body in review:
+    if not k.startswith('00c') or not k.endswith(tuple('0123456789')): continue
+    partner='00e'+k[3:]
+    english=next(s[2] for s in review if s[0]==partner)
+    outline+=f'<div><a lang="cs" href="#s{k}">{label.split(" · ")[0]} <b>{locations[k]}</b></a><a lang="en" href="#s{partner}">{english.split(" · ")[0]} <b>{locations[partner]}</b></a></div>'
+pages.append(f'''<article id="guide" class="sheet guide" lang="cs"><div class="running"><a href="#start">Co může Česko změnit</a><span>{version} &nbsp; · &nbsp; 30. 12. 2026</span></div>
+<div class="copy"><h1>Obsah &nbsp; / &nbsp; Reader’s guide</h1>
+<p>Začněte třemi rozhodnutími. Čísla v hranatých závorkách vedou k pramenům.<br><span lang="en">Start with the three decisions. Numbered links lead to the evidence.</span></p>
+<div class="outline"><div><strong>Česky</strong><strong lang="en">English</strong></div>{outline}</div>
+<h2>Příloha &nbsp; / &nbsp; Evidence annex</h2>
+<p><a href="#contents">{len(annex)} krátkých kapitol / short chapters · {3+len(review)}</a> &nbsp; · &nbsp; <a href="#sdata">Data</a> &nbsp; · &nbsp; <a href="#snotes0">Prameny / References</a></p>
+<h2>Autorství a kontrola &nbsp; / &nbsp; Authorship and review</h2>
+<p>Výzkum, výpočty a text připravil OpenAI Codex (AI). Vydání je na josefurban.eu z repozitáře JUrban/czechia-can-change. Část o vědě zahrnuje <a href="#s16i">případ Josefa Urbana</a>. K dřívější verzi se vyjádřil externí čtenář. Nezávislé odborné posouzení dosud chybí.</p>
+<p lang="en">OpenAI Codex (AI) prepared the research, calculations and text. This publication is hosted at josefurban.eu from JUrban/czechia-can-change. The research section includes a <a href="#s16i">case about Josef Urban</a>. An external reader commented on a previous draft. Independent expert review is outstanding.</p></div>
+<div class="foot"><a href="#s00c01">Doporučení →</a><a href="#s00e01">English →</a><span>02</span></div></article>''')
+entries=[(k,cat,title) for k,cat,_,title,_ in annex]
 entries.append(('data','Evidence','Data, methods and source notes'))
 nindex=ceil(len(entries)/20)
 page_size=ceil(len(entries)/nindex)
 def contents_id(i):return 'contents'+(str(i+1) if i else '')
 index_by_key={k:contents_id(j//page_size) for j,(k,*_) in enumerate(entries)}
+index_by_key.update({r[0]:'guide' for r in review})
+for part in review:page(*part,cls='paper'+(' continued' if part[0][-1].isalpha() else ''))
 for idx in range(nindex):
     toc=''
     for ix,(k,cat,title) in enumerate(entries[idx*page_size:(idx+1)*page_size],idx*page_size):
-        toc+=f'<a href="#s{k}"><small>{cat}</small><span>{title}</span><b>{ix+2+nindex:02d}</b></a>'
-    prev=f'<a href="#{contents_id(idx-1)}">← Earlier chapters</a>' if idx else '<a href="#start">Reader’s guide</a>'
+        toc+=f'<a href="#s{k}"><small>{cat}</small><span>{title}</span><b>{ix+3+len(review)+nindex:02d}</b></a>'
+    prev=f'<a href="#{contents_id(idx-1)}">← Earlier chapters</a>' if idx else '<a href="#guide">Reader’s guide</a>'
     more=f'<a href="#{contents_id(idx+1)}">More chapters →</a>' if idx+1<nindex else '<a href="#snotes0">Source notes →</a>'
-    intro=('Begin with the decisions, or go straight to a service. Numbered links lead to the source notes. Tables use published figures or calculations from the accompanying evidence files.' if not idx else 'Select a title to open a chapter. Use the data download to inspect the calculations. Select any numbered reference to find the original source.')
-    pages.append(f'''<article id="{contents_id(idx)}" class="sheet"><div class="running">{prev}<span>Contents &nbsp; {idx+1} / {nindex}</span></div><div class="copy"><h1>Contents</h1><p>{intro}</p><div class="toc">{toc}</div></div><div class="foot">{more}<span>{idx+2:02d}</span></div></article>''')
-for part in parts:page(*part)
+    intro=('Read the <a href="#guide">policy review</a> first or select a service below. Numbered links lead to the source notes. Tables use published figures or calculations from the accompanying evidence files.' if not idx else 'Select a title to open a chapter. Use the data download to inspect the calculations. Select any numbered reference to find the original source.')
+    pages.append(f'''<article id="{contents_id(idx)}" class="sheet"><div class="running">{prev}<span>Contents &nbsp; {idx+1} / {nindex}</span></div><div class="copy"><h1>Evidence annex</h1><p>{intro}</p><div class="toc">{toc}</div></div><div class="foot">{more}<span>{idx+3+len(review):02d}</span></div></article>''')
+for part in annex:page(*part)
 codes=[]
 for code,r in series.items():
     link='https://data.worldbank.org/indicator/'+code
@@ -212,8 +242,8 @@ for n in range(groups):
         blocks+=f'''<div class="ref" id="ref-{r['id']}"><b>{references[r['id']]}</b><div><a href="{link}">{escape(r['title'])}</a><p>{escape(r['locator'])} <span>{host}</span></p></div></div>'''
     page('notes'+str(start),'Evidence',f'Sources {start+1:02d} to {start+len(group):02d}','Source notes',f'<p class="muted">Select a title to open its source. Accessed {date}.</p>'+blocks,'references')
 style=Path('tools/book.css').read_text()
-doc=f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>What Czechia can change · Working handbook</title><style>{style}</style></head>
-<body><nav aria-label="Handbook"><a href="#contents">Contents</a><a href="find.html">Find</a><a href="#s02">Česky</a><a href="#sdata">Sources</a><a href="data.zip">Data</a><a href="handbook.pdf">PDF ↓</a></nav>
+doc=f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Co může Česko změnit · What Czechia can change</title><style>{style}</style></head>
+<body><nav aria-label="Handbook"><a href="#guide">Obsah</a><a href="#s00c01">Česky</a><a href="#s00e01">English</a><a href="find.html">Find</a><a href="#contents">Annex</a><a href="data.zip">Data</a><a href="handbook.pdf">PDF ↓</a></nav>
 <main>{''.join(pages)}</main><script>{chart_script}</script></body></html>'''
 from collections import Counter
 from lxml import html as html_parser
@@ -283,8 +313,9 @@ with sync_playwright() as pw:
     p.pdf(path=dest,prefer_css_page_size=True,print_background=True,tagged=True,outline=True)
     shutil.copy(dest,out/dest.name)
     p.emulate_media(media='screen')
-    for w in [380,768,1280]:
+    for w in [320,380,768,1280]:
         p.set_viewport_size(dict(width=w,height=880))
+        assert p.evaluate("[...document.querySelectorAll('.outline b')].every(e=>e.offsetHeight<1.6*parseFloat(getComputedStyle(e).fontSize))")
         assert p.evaluate("document.documentElement.scrollWidth <= innerWidth")
         assert p.evaluate("""[...document.querySelectorAll('a[href^="#"]')].every(a=>document.getElementById(a.hash.slice(1)))""")
         if w==380:p.screenshot(path='output/mobile.png')

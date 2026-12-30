@@ -1,7 +1,7 @@
 Industry | Versions and extensions
 # Seventy later plans need a file check
 
-On 1 December, 70 project numbers carried plans after 31 October 2026. They account for CZK 1.411 billion in EU contributions in legal acts. Forty-two crossed that date between first observation and December. The other 28 already had later plans when first seen. Fourteen show 31 December 2026. Check imminent dates today. [DGJUN] [DGDEC]
+On 1 December, 70 project numbers carried plans after 31 October 2026. They account for CZK 1.411 billion in EU contributions in legal acts. Forty-two crossed that date between first observation and December. The other 28 already had later plans when first seen. Fourteen show 31 December 2026. Verify later extensions before declaring a delay. [DGJUN] [DGDEC]
 
 A further 205 had a plan on or before 31 October and no recorded actual end. Confirm project status first. Missing dates do not prove a breach. Applications for an extension can be valid. [PWCAL] [PWAID]
 

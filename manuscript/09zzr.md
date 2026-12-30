@@ -1,7 +1,7 @@
 Průmysl | Podklad pro zaměstnavatele
 # Než změníte rezervovaný příkon
 
-**Dnes.** U odběrných míst na hladině VN nebo VVN zjistěte, jaká hodnota rezervovaného příkonu platí od 1. ledna 2027. Ověřte datum účinnosti poslední změny smlouvy. Podle ERÚ může zpracování žádosti u distributora trvat až 30 dní. Případnou změnu nezapočítejte do úspor před potvrzením. [PWINN]
+**Před rozhodnutím.** U odběrných míst na hladině VN nebo VVN zjistěte, jaká hodnota rezervovaného příkonu platí od 1. ledna 2027. Ověřte datum účinnosti poslední změny smlouvy. Podle ERÚ může zpracování žádosti u distributora trvat až 30 dní. Případnou změnu nezapočítejte do úspor před potvrzením. [PWINN]
 
 ## Přepočtěte celý provozní cyklus
 

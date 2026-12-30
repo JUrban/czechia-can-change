@@ -110,6 +110,24 @@ for extra_file in ['cash-model.html','clinic.html','grants.html','power.html','s
         assert len(items)==len(list(Path('manuscript').glob('*.md')))+len(read('sources'))+1
         assert all(item[0] in ids for item in items)
 articles=tree.xpath('//article')
+# Every opening section must be reachable in both languages and numbered correctly.
+guide=tree.getroot().get_element_by_id('guide')
+assert len(guide.xpath('.//div[@class="outline"]//a'))==22
+for link in guide.xpath('.//div[@class="outline"]//a'):
+    assert articles[int(link.xpath('./b')[0].text)-1].get('id')==link.get('href')[1:]
+front=[a for a in articles if a.get('id').startswith('s00')]
+assert len(front)==34
+for n,a in enumerate(front):
+    k=a.get('id')
+    expected=front[(n+len(front)//2)%len(front)]
+    assert a.get('lang')==('cs' if k.startswith('s00c') else 'en')
+    assert expected.get('id')[4:]==k[4:]
+    assert a.xpath('./div[@class="foot"]/a/@href')==['#guide','#'+expected.get('id')]
+    assert a.xpath('./div[@class="running"]/a/@href')==['#guide']
+for k in ('start','guide','s16b','s16i','s16j','s16k'):
+    note=tree.getroot().get_element_by_id(k).text_content()
+    assert all(word in note for word in ('josefurban.eu','JUrban/czechia-can-change','OpenAI Codex (AI)','expert review'))
+print('Bilingual outline, language pairs and disclosure locations verified.')
 for a in tree.xpath('//div[@class="toc"]/a'):
     target=tree.getroot().get_element_by_id(a.get('href')[1:])
     toc=a.getparent().getparent().getparent().get('id')

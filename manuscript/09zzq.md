@@ -3,7 +3,7 @@ Průmysl | Podklad pro řídicí orgán OP TAK
 
 Od 1. ledna 2027 se Ministerstvo průmyslu a obchodu přejmenuje na Ministerstvo hospodářství. Řídicí orgán a Agentura pro podnikání a inovace mohou kontrolu zahájit ještě před změnou názvu. Původní rozhodnutí ponechte v evidenci pod názvem platným při vydání. [PW215]
 
-## Ještě dnes zkontrolujte nejbližší termíny
+## Termíny z podkladů k 30. prosinci 2026
 
 Ve výzvě 01_24_049 je k 1. prosinci 2026 celkem 479 různých registračních čísel. Sedmdesát projektů má plánovaný konec po 31. říjnu 2026, z toho čtrnáct k 31. prosinci 2026. U každého vyhledejte rozhodnutí a schválené změny. Ze samotného data v seznamu nelze rozhodnout, zda příjemce porušil podmínky. [DGDEC] [PWCAL]
 

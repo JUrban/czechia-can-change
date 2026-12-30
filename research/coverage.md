@@ -1,6 +1,8 @@
-# Editorial status after the municipal waste review, edition 0.11.0
+# Editorial status after the first national policy review, edition 0.12.0
 
 This is a work record. It distinguishes evidence already in the handbook from work still owed. No workstream has passed final legal, cost and editorial review.
+
+The paired review files 00c and 00e cover decisions 01, the government programme 02, strengths and counterevidence 03, shared expertise 04, pension age 05, continuity of screening 06, packaging deposits 07, taxation and housing 08, families and schools 09, scientific funding 10 and a dated bulletin 11. The register below tracks the underlying work. The queue includes unpriced proposals.
 
 |Register|Draft to inspect|Next substantive investigation|
 |---|---|---|
@@ -29,4 +31,4 @@ This is a work record. It distinguishes evidence already in the handbook from wo
 
 ## Sequence for subsequent iterations
 
-Move to farm policy and protection of soil, forests and species. Revisit municipal waste after the announced 2027 decisions. Revisit open civic institutions, police and defence, education, courts, public health, media and culture. Earlier material needs more three-country tests and an integrated fiscal and legislative review.
+Prioritise distribution of tax and contribution changes, household care constraints, housing supply, school selection and a funded plan through 2030. Continue the recorded work on farm policy and protection of soil, forests and species. Revisit municipal waste after the announced 2027 decisions. Revisit open civic institutions, police and defence, education, courts, public health, media and culture. Earlier material needs more three-country tests and an integrated fiscal and legislative review.

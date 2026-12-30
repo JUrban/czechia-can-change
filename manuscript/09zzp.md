@@ -3,7 +3,7 @@ Industry | Moravskoslezský kraj
 
 The Just Transition Programme's call 33 was amended on 21 December 2026. Applications now close at **noon on 31 March 2027**. The latest physical completion date is 30 September 2028. CZK 360 million is the published allocation. Ask the fund for uncommitted funds before spending on preparation. [PWWC] [PW33]
 
-## This week
+## Before submission
 
 The regional employment pact, Moravskoslezský pakt zaměstnanosti, can offer a consultation. The employer should submit its transformation plan for assessment against the regional sector training strategy first. Confirmation is a mandatory attachment to the electronic application in IS KP21+. Check the timetable with the pact. A partially completed online application does not cure missing confirmation. [PWPAC] [PW33]
 
