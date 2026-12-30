@@ -332,7 +332,7 @@ PWZERO|ERÚ · Change of 2026 regulated prices|29 Dec 2025, updated 6 Jan 2026. 
 PWB26|ERÚ · Cenový výměr 15/2025|Amends 13/2025. POZE and commencement. Do not rely on the original schedule alone.
 PWNEW|ERÚ · Regulated prices for 2027|30 Nov 2026. POZE funding, coal, low-voltage average, change of tariff structure and differing effects.
 PWFIN|Act 295/2026 Sb. · Annex 4 to the budget, via Sagit|Chapter 322, printed p. 26, PDF p. 20. Six expenditure headings and nested nuclear subitem. Scanned table. Chapters 306, 334 and 398, PDF pp. 6, 28–29 and 58. Foreign broadcasting, media contributions and reserve. All 48 defence rows, see defence-enacted.csv. Chapter 313, PDF p. 13.
-PW215|Act 215/2026 Sb. · Promulgated text via Sagit|Art I pts 10, 12, 79, 689, Arts II–IV, LXXXIV–V. Competence, transition, renaming and effective dates.
+PW215|Act 215/2026 Sb. · Promulgated text via Sagit|Art I pts 10, 12, 79, 398–405, 632–640, 689, Arts II (incl. 40, 49)–IV, LXXXIV–V. Powers, opinions, systems, transition and dates.
 PWLX26|ERÚ · 2026 low-voltage distribution workbook|Distribuce, rows 274–307. D01d and D02d. Pre-tax. Separate from the price of electricity.
 PWLX|ERÚ · 2027 low-voltage distribution workbook|First three sheets. Rows 5, 7 and 11–18. Category D, monthly and energy-linked charges, before VAT.
 PWL27|ERÚ · Cenový výměr 12/2026|PDF pp. 4, 29–31, 46. Condition 7, D01d, D02d, eligibility, timing and effective date.
@@ -733,7 +733,7 @@ EDSGPUB|Singapore MOE · Education Statistics Digest 2026|Table 23, p. 34. Secon
 EDSGDEY|Schoolbag · A day at Deyi Secondary School|13 February 2023. Form class, movement to subject classes and time with friends. Illustration from early implementation.
 EDSG3Y|Schoolbag · Three years on, Full Subject-Based Banding|8 February 2023. Preparation at Deyi, mixed classes and staff experience. School account, before national rollout.
 ELCZGRE|Greger · Víceletá gymnázia jako problém vzdělávací politiky ČR|Tables 1–2. PIRLS 2001, fourth-grade parent intentions, parental education, reasons and most important reason. Historical attitudes.
-HLAW|Act 283/2021 Sb. · Building Act via Práce a mzda|December text, §§5, 32, 329 and 333. Read with Act 215/2026 by effective date.
+HLAW|Act 283/2021 Sb. · Building Act via Práce a mzda|December text, §§5, 32, 177–179, 329, 333, 334b. Read with Act 215/2026 by effective date.
 HMMRT|MMR · Účinnost a přechodná ustanovení novely stavebního zákona|pp. 1–2 and 25–27. Authority, commencement and proceedings in progress.
 HMMRH|MMR · Určení stavby pro hromadné bydlení|pp. 1–5. Related buildings, floor area, mixed use, disputed cases and pending files.
 HMMRD|MMR · Předkládání dokumentací podle zákona č. 215/2026 Sb.|pp. 1–2. Older formats and two distinct submission windows.
@@ -1070,3 +1070,41 @@ TZV|MV a Úřad vlády · Státní služba 2.0|December 2025, pp. 7–8 and 25�
 TZW|Pohled úředníka/ce · Zpráva z průzkumu 2024|Pp. 2 and 19–20. Population, participation and constructive feedback. Anonymous responses.
 TZK|Úřad vlády · Akční plán pro rozvoj lidských zdrojů|Adoption on 29 June 2026 by government resolution 433. Preceding pilots and scope for 2026–29.
 TZH|Úřad vlády · Akční plán pro rozvoj lidských zdrojů, červen 2026|Printed pp. 23–24, 29–30 and 44–45. P1.6 selection, P2.1 development, P4.5 shared work on succession and rotation.
+PZA1|František Konečný · Zprávy a informace ČKAIT 2024/04|Jeden z mnoha konkrétních problémů. First-person professional account of the request to KHS and a grant at risk.
+PVN562|Frymburský zpravodaj · June 2024|p. 23, ČOV Přední Výtoň, mayor on planning and the intended 2025 grant.
+PVN566|Frymburský zpravodaj · September 2024|p. 12, ČOV Přední Výtoň. Mayor on retrieval at the building authority and help from Český Krumlov.
+PVN608|Frymburský zpravodaj · December 2024|p. 23, permit pending, rough budget and procurement preparation.
+PVN612|Frymburský zpravodaj · March 2025|p. 22, ČOV Přední Výtoň, permit attached and decision pending.
+PVR25|Jihočeský kraj · KIF 2025|First round through 24 February and full allocation. Use the date in the resolution itself.
+PVKD|Zastupitelstvo Jihočeského kraje · 88/2025/ZK-5|Meeting 10 April 2025, II.1, approval and reference to annex 2 to proposal 93/ZK/25.
+PVKA|Jihočeský kraj · KIF 2025, district decisions|pp. 1 and 6, Český Krumlov, line 14, ČOV Přední Výtoň. Requested amount, budget, approved amount.
+PVM635|Přední Výtoň · council meeting 25/2025, 23 June|pp. 2–3, resolution 54/2025 on procurement N006/25/V00012786, conditional agreement.
+PVINFO|Přední Výtoň · ČOV project notice|Single-page KIF funding notice. Announced costs and grant share, before settlement.
+PVN642|Frymburský zpravodaj · June 2026|pp. 25–26, mayor on loan decision of 16 March and risk to other work.
+PVN658|Frymburský zpravodaj · December 2026|p. 35, Nová čistírna odpadních vod v Přední Výtoni slavnostně otevřena, ceremony and cost claim.
+PCOB|Public Defender of Rights · 4656/2024/VOP/MH|6 August 2024, letter to the minister, main text and note 2. Complaints and risk of deemed opinions.
+PCE2|Public Defender of Rights · 1389/2023/VOP|29 January 2024, especially section C.2 on participation, timing and good faith under the earlier Act.
+PCO1967|Public Defender of Rights · factory follow-up|2 October 2025, last paragraphs on annulment and opening removal proceedings.
+PNL4246|IPLO · Einde TAM-IMRO|1 January 2026 change, converting existing plans, scope of alternative arrangements.
+PNL5420|IPLO · TAM gerelateerde verzoeken|11 December 2025, extension, search by location and future options.
+PNL4546|IPLO · Verzoekenmonitor DSO as a paid service|5 March 2026, costs, collective discount examples, exception for national incidents.
+PSEV|Singapore · CORENET X industry seminar|3 September 2026, speaker list and materials 3 and 4.
+PSARC|Markus Cheng · ADDP Architects, Norwood Grand|3 September 2026, slides 3–5, 7, 9–10. Voluntary project, amendments and claimed benefits.
+PSBU|Eileen Lee · Woh Hup, contractor’s perspective|3 September 2026, slides 3, 12–16 and 18. Conditions, procurement, staffing and external works.
+DZM5|MMR · April and June 2024 press archive|28 April Brno event and 27 June manuals entry.
+DZZA|MMR · Brno demonstration|April 2024, applicant demonstration and official interface.
+DZZB|MMR · Příručky k práci v ISSŘ|Operating rules and manuals. See archive for listing date.
+DZM4|MMR · August 2024 press archive|14 August entry on changes to the portal.
+DZZD|MMR · Aktuality k Portálu stavební správy|New functions, documentation references and version changes.
+DZB30|Chamber · 10 September 2024, item 224|Part 30, Ivan Bartoš on workshops, training and first-month support.
+DZK6|Chamber · 6 November 2024, part 6|Martin Kupka on copying decisions from existing tools.
+DZK10|Chamber · 6 November 2024, part 10|Martin Kupka on retrieving records and Ivan Bartoš on summer training places.
+DZK16|Chamber · 6 November 2024, part 16|Ivan Bartoš on team capacity.
+DZLAW|Chamber · print 832/0|Explanatory memorandum pp. 3–4, portal, documentation and internal systems.
+DZ832|Chamber · print 832|Legislative history and promulgation in December 2024.
+DZ437|Act 437/2024 Sb. · via Sagit|Arts I–III, initial transition, treatment of earlier acts and commencement.
+DZAD3|Adviescollege ICT-toetsing · DSO-LV|Senate advice, 10 October 2022, A on testing across organisations and B on alternatives.
+DZAD5|Adviescollege ICT-toetsing · DSO-LV, fifth advice|22 December 2022, summary and analysis of 19 measures.
+DZNLS|IPLO · Temporary alternatives|17 April 2025, planned 1 January 2026 end. Read with subsequent tool-specific notices.
+DZSG25|Singapore BCA and URA · CORENET X|23 January 2025, paras 6–11. Small firms and original planned dates.
+DZSG25A|Singapore BCA and URA · CORENET X|10 September 2025, phasing table and para 7 on scope.
