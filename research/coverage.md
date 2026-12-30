@@ -1,4 +1,4 @@
-# Editorial status after the housing review, edition 0.3.0
+# Editorial status after the transport review, edition 0.4.0
 
 This is a work record. It distinguishes evidence already in the handbook from work still owed. No workstream has passed final legal, cost and editorial review.
 
@@ -8,8 +8,8 @@ This is a work record. It distinguishes evidence already in the handbook from wo
 |02|05, 06–06b|Map central analytical units, career and pay rules, turnover, recruitment and oversight of appointments.|
 |03|07|Compare legal aid, prosecutors, case ageing, prison outcomes and probation with local evidence.|
 |04|06, 09|Audit follow-through, whistleblowing, access to information, remedies and ombuds institutions.|
-|05|05a–05c, 06c–06k, 09b, 17, 19a|Verify April follow-through. Add the revenue system, state ownership register, tax expenditures, distribution and municipal tax formula.|
-|06|08–09b|Verify school coefficient by host town, regional registers, Prague, rural reach and delegated functions.|
+|05|05a–05c, 06c–06k, 09b, 09q–09ra, 17, 19a|Verify April follow-through. Add the revenue system, state ownership register, tax expenditures, distribution and municipal tax formula.|
+|06|08–09b, 09w–09x|Verify school coefficient by host town, regional registers, Prague, rural reach and delegated functions.|
 |07|07, 12|Check digital service completion, assisted channels, agency responsibilities and actual duplication.|
 |08|10-13|Confirm 2024 maturity, 2026 policy and insurer practices. Add mental health, dentistry, medicine access and workforce.|
 |09|13, 18|Investigate home care, residential alternatives, disability benefits, child protection and informal care.|
@@ -19,7 +19,7 @@ This is a work record. It distinguishes evidence already in the handbook from wo
 |13|17, 18|Quantify distribution, childcare interaction, benefits, migration, inclusion and marginal tax rates.|
 |14|03 baseline only|Entry barriers, scale-up, market competition and productivity, trade and investment.|
 |15|09c–09n, 19b|Check operative transition clauses for individual building cases, waiting lists, rents by location, local cash flows and the implementation of new support rules. Verify status before any application.|
-|16|Older data in panel only|Update road safety. Assess asset maintenance, rail, transit, freight and broadband.|
+|16|09q–09x|Road safety, bridge risk and broadband coverage. Check the operative price ruling, signed amendments, settlement statements and railway residuals. Test a second region and actual accessibility.|
 |17|03, 09o–09p|Quantify tariff incidence, industrial transition, grid and generation, carbon commitments and geographic exposure. Review air quality and adaptation.|
 |18|Open|Flood protection, drinking water quality, farming, forestry, waste and biodiversity.|
 |19|Open|Police, rescue, emergency continuity, accountability and household readiness.|
@@ -29,4 +29,4 @@ This is a work record. It distinguishes evidence already in the handbook from wo
 
 ## Sequence for subsequent iterations
 
-Start the next pass with transport and communications. Trace the fare compensation decision into contracts, check maintenance and service reliability and quantify the trade-offs in regional access. Then investigate power supply and industrial transition. Follow with the safeguards and wider public sphere, then deepen education, care, research and public safety. Keep a separate account of enacted reforms versus proposals. Before publication revisit every numbered source, legal date and headline calculation and run a Czech-language terminology and accessibility check. Keep a dated, versioned record of rejected recommendations.
+Start the next pass with road safety and communications. Separate exposure from population rates, and advertised coverage from use. Then investigate power supply and industrial transition. Follow with the safeguards and wider public sphere, then deepen education, care, research and public safety. Keep a separate account of enacted reforms versus proposals. Before publication revisit every numbered source, legal date and headline calculation and run a Czech-language terminology and accessibility check. Keep a dated, versioned record of rejected recommendations.

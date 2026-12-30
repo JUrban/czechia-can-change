@@ -11,6 +11,8 @@ from check_finance import validate
 validate(read,'--raw' in sys.argv)
 from check_homes import validate as validate_homes
 validate_homes(read,'--raw' in sys.argv)
+from check_travel import validate as validate_travel
+validate_travel(read,'--raw' in sys.argv)
 wdi=defaultdict(dict)
 for r in read('wdi'):
     k=r['country'],r['year']
@@ -79,15 +81,23 @@ assert len(ids)==len(set(ids))
 for link in tree.xpath('//a/@href'):
     if link.startswith('#'):assert link[1:] in ids, link
     elif not link.startswith('https://'): assert (site/link.split('#')[0]).is_file()
-for extra_file in ['cash-model.html','clinic.html']:
+for extra_file in ['cash-model.html','clinic.html','find.html']:
     calculator=html.parse(str(site/extra_file))
     for link in calculator.xpath('//a/@href'):
         if link.startswith('https://'):continue
         dest,_,anchor=link.partition('#')
         if dest:assert (site/dest).is_file()
         if anchor:assert anchor in (ids if dest else calculator.xpath('//@id'))
+    if extra_file=='find.html':
+        import json
+        items=json.loads(calculator.getroot().get_element_by_id('items').text)
+        assert len(items)==len(list(Path('manuscript').glob('*.md')))+len(read('sources'))+1
+        assert all(item[0] in ids for item in items)
 articles=tree.xpath('//article')
 for a in tree.xpath('//div[@class="toc"]/a'):
+    target=tree.getroot().get_element_by_id(a.get('href')[1:])
+    toc=a.getparent().getparent().getparent().get('id')
+    assert target.xpath('./div[@class="running"]/a/@href')==['#'+toc]
     assert articles[int(a.xpath('./b')[0].text)-1].get('id')==a.get('href')[1:]
 pdf=PdfReader('output/pdf/handbook.pdf')
 assert len(pdf.pages)==len(articles)

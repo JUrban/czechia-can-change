@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Find a chapter or source · What Czechia can change</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:#142d40;background:#f7f6f1;font:16px/1.5 "DejaVu Sans",sans-serif}
+header{background:#132d41;color:white;border-bottom:5px solid #61c9b0}
+header div,main{max-width:51rem;margin:auto;padding:1.55rem 5%}
+header a{color:white;text-underline-offset:.3rem}
+a{color:#095761}
+a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #db7841;outline-offset:3px}
+h1{font:normal clamp(1.7rem,4vw,2.4rem)/1.2 Georgia,serif;margin:1.6rem 0 1rem}
+.search{display:flex;flex-wrap:wrap;gap:14px}
+input,select{color:#132d41;background:#fff;padding:.7rem;border:1px solid #aeb9bd;border-radius:4px;font:inherit;width:100%}
+input{flex:3;min-width:min(100%,15rem)}
+select{flex:1;min-width:10rem}
+#count{margin:0 0 .75rem;font-weight:bold}
+article{border-top:1px solid #b3c2c3;padding:1rem 0;overflow-wrap:anywhere}
+article small{color:#79421d;font-weight:bold}
+article a{display:block;font:bold 1.24rem/1.4 Georgia,serif;margin:.24rem 0;text-underline-offset:.2rem}
+p{margin:.5rem 0}
+</style></head>
+<body><header><div><a href="index.html#contents">← What Czechia can change</a>
+<h1>Find a chapter or source</h1>
+<div role="search" class="search"><input aria-label="Search terms" type="search" id="q" placeholder="Try Kladno or rail fares"><select id="scope" aria-label="Limit search"><option value="all">All results</option><option value="chapters">Chapters</option><option value="sources">Sources</option></select></div>
+<p>Enter one or more words. Czech accents are optional.</p>
+</div></header>
+<main><p id="count" aria-live="polite"></p><div id="results"></div>
+<noscript>Search needs JavaScript. You can also use your browser’s Find command in the <a href="index.html">full handbook</a>.</noscript></main>
+<script id="items" type="application/json">@@ITEMS@@</script>
+<script>
+const input=document.querySelector('#q'),scope=document.querySelector('#scope')
+const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()
+const records=JSON.parse(document.querySelector('#items').textContent).map(
+ ([key,area,title,body])=>({key,area,title,body,section:key.startsWith('ref-')?'sources':'chapters',head:norm(area+' '+title),text:norm(body)}))
+function render(){
+ const words=norm(input.value).split(/\s+/).filter(Boolean)
+ const found=records.filter(r=>(scope.value==='all'||scope.value===r.section)
+   &&words.every(w=>r.head.includes(w)||r.text.includes(w)))
+ const rank=r=>words.filter(w=>r.head.includes(w)).length
+ found.sort((a,b)=>rank(b)-rank(a))
+ const target=document.getElementById('results')
+ target.replaceChildren()
+ document.getElementById('count').textContent=found.length===0?'No matches. Try fewer words.':found.length===1?'1 match':found.length+' matches'
+ for(const r of found){
+  const block=document.createElement('article')
+  function add(tag,text){
+    const child=document.createElement(tag)
+    child.textContent=text
+    block.append(child)
+    return child
+  }
+  add('small',r.area)
+  add('a',r.title).href='index.html#'+r.key
+  const match=words.find(w=>r.text.includes(w))
+  const offset=match?Math.max(0,r.text.indexOf(match)-65):0
+  const start=offset?r.body.lastIndexOf(' ',offset)+1:0
+  const last=r.body.lastIndexOf(' ',start+230)
+  const end=r.body.length>start+230&&last>start+150?last:start+230
+  const snippet=r.body.slice(start,end)
+  add('p',(start?'…':'')+snippet+(start+snippet.length<r.body.length?'…':''))
+  target.append(block)
+ }
+}
+input.addEventListener('input',render)
+scope.addEventListener('change',render)
+window.addEventListener('pageshow',render)
+render()
+</script></body></html>

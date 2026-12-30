@@ -102,3 +102,4 @@ nav{display:none}
 }
 .tool{display:inline-block;background:var(--pale);color:var(--teal);font-weight:700;padding:.65rem 1rem;margin:0 0 1.3rem}
 @media print{.tool{display:none}}
+@media screen and (max-width:440px){nav{gap:10px;font-size:clamp(11px,3.3vw,14px)}}

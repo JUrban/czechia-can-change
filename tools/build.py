@@ -98,6 +98,7 @@ pages=[]
 def page(key,category,label,title,contents,cls=''):
     num=len(pages)+1
     lang='cs' if key in ['02','05c','09m','09ra','09wa'] else 'en'
+    back=index_by_key.get(key,index_by_key['data'])
     tool=''
     if key in ['09w','09wa']:
         action='Vyzkoušet cestu do Kladna a zpět' if key=='09wa' else 'Test the journey to Kladno and back'
@@ -107,9 +108,9 @@ def page(key,category,label,title,contents,cls=''):
         action='Otevřít model nájemného v angličtině' if key=='09m' else 'Run the rental project calculator'
         tool=f'<a class="tool" href="cash-model.html">{action} →</a>'
     pages.append(f'''<article class="sheet {cls}" id="s{key}" lang="{lang}">
-    <div class="running"><a href="#contents">{category}</a><span>{label}</span></div>
+    <div class="running"><a href="#{back}">{category}</a><span>{label}</span></div>
     {tool}<div class="copy"><h1>{title}</h1>{contents}</div>
-    <div class="foot"><a href="#contents">What Czechia can change</a><span>{num:02d}</span></div></article>''')
+    <div class="foot"><a href="#{back}">What Czechia can change</a><span>{num:02d}</span></div></article>''')
 pages.append(f'''<article id="start" class="sheet cover"><div class="running"><span>Public policy handbook</span><span>Working edition &nbsp; {version}</span></div>
 <div class="copy"><p class="issue">Czechia &nbsp; / &nbsp; Netherlands &nbsp; / &nbsp; Singapore</p>
 <h1>What Czechia<br>can change</h1>
@@ -123,6 +124,7 @@ entries.append(('data','Evidence','Data, methods and source notes'))
 nindex=ceil(len(entries)/20)
 page_size=ceil(len(entries)/nindex)
 def contents_id(i):return 'contents'+(str(i+1) if i else '')
+index_by_key={k:contents_id(j//page_size) for j,(k,*_) in enumerate(entries)}
 for idx in range(nindex):
     toc=''
     for ix,(k,cat,title) in enumerate(entries[idx*page_size:(idx+1)*page_size],idx*page_size):
@@ -137,6 +139,7 @@ for code,r in series.items():
     link='https://data.worldbank.org/indicator/'+code
     codes.append([f'<a href="{link}">{code}</a>',r['indicator'].replace('between exact ages','between ages'),r['year']])
 page('data','Evidence','Comparative data','How to check the numbers','<p id="ref-WDI"><b>[W] World Bank, World Development Indicators.</b> The table gives each series, its original unit and our last common year. The archive contains the full panel from 2000, where available. Country codes are CZE, NLD and SGP. Release field 16 December 2026.</p>'+table(['Series','Measure','Year'],codes,'codes')+'<p>For each series select the latest year in which all three countries have non-missing values. Calculate gaps before rounding. Never fill gaps using a neighbouring year. Click a series code for its data page. Original queries and snapshot identifiers are in the data files.</p>')
+contracts={r['reviewed_source']:escape(r['official_record'],quote=True) for r in rows('transport-contracts')}
 groups=ceil(len(sources)/10)
 for n in range(groups):
     start=n*len(sources)//groups
@@ -145,11 +148,12 @@ for n in range(groups):
     for r in group:
         link=escape(r['url'],quote=True)
         host=urlparse(r['url']).netloc.removeprefix('www.')
+        if r['id'] in contracts:host+=f' · <a href="{contracts[r["id"]]}">Official record</a>'
         blocks+=f'''<div class="ref" id="ref-{r['id']}"><b>{references[r['id']]}</b><div><a href="{link}">{escape(r['title'])}</a><p>{escape(r['locator'])} <span>{host}</span></p></div></div>'''
     page('notes'+str(start),'Evidence',f'Sources {start+1:02d} to {start+len(group):02d}','Source notes',f'<p class="muted">Select a title to open its source. Accessed {date}.</p>'+blocks,'references')
 style=Path('tools/book.css').read_text()
 doc=f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>What Czechia can change · Working handbook</title><style>{style}</style></head>
-<body><nav aria-label="Handbook"><a href="#contents">Contents</a><a href="#s02">Česky</a><a href="#sdata">Sources</a><a href="data.zip">Data</a><a href="handbook.pdf">PDF ↓</a></nav>
+<body><nav aria-label="Handbook"><a href="#contents">Contents</a><a href="find.html">Find</a><a href="#s02">Česky</a><a href="#sdata">Sources</a><a href="data.zip">Data</a><a href="handbook.pdf">PDF ↓</a></nav>
 <main>{''.join(pages)}</main></body></html>'''
 (out/'index.html').write_text(doc)
 links={r['id']:escape(r['url'],quote=True) for r in sources}
@@ -162,6 +166,13 @@ def minutes(clock):
     assert s==0
     return h*60+m
 def embed(data):return json.dumps(data,ensure_ascii=False,separators=(',',':')).replace('<',r'\u003c')
+def plain(s):
+    return ' '.join(html.unescape(re.sub(r'<[^>]+>',' ',s)).split())
+items=[['s'+key,cat,title,plain(body)] for key,cat,label,title,body in parts]
+items+=[['ref-WDI','Source W','World Development Indicators',' '.join(r['indicator']+' '+k for k,r in series.items())]]
+items+=[['ref-'+r['id'],'Source '+references[r['id']],r['title'],r['id']+' · '+r['locator']] for r in sources]
+finder=Path('tools/find.html').read_text().replace('@@ITEMS@@',embed(items))
+(out/'find.html').write_text(finder)
 schedules=[[r['origin'],int(r['direction']=='home'),r['weekdays'],r['line'],minutes(r['depart']),minutes(r['arrive'])] for r in rows('pid-direct')]
 clinic=Path('tools/clinic.html').read_text().replace('@@PID@@',links['CZPOD']).replace('@@TIM@@',links['CZTIM'])
 clinic=clinic.replace('@@DATA@@',embed(schedules)).replace('@@ORIGINS@@',embed([r['origin'] for r in rows('pid-origins')]))
@@ -228,6 +239,20 @@ with sync_playwright() as pw:
     assert p.evaluate('document.documentElement.lang')=='cs'
     assert '6 / 48'==p.inner_text('#count')
     print('Kladno schedule browser checks including',len(tests),'comparisons passed.')
+    p=browser.new_page()
+    p.set_content(finder)
+    p.fill('#q','Zlonice')
+    assert {'index.html#s09w','index.html#s09wa'}<=set(p.locator('#results a').evaluate_all("aa=>aa.map(a=>a.getAttribute('href'))"))
+    for w in [380,1180]:
+        p.set_viewport_size(dict(width=w,height=880))
+        assert p.evaluate("document.documentElement.scrollWidth <= innerWidth")
+        p.screenshot(path=f'output/find-{w}.png')
+    p.select_option('#scope','sources')
+    p.fill('#q','Vysocina')
+    assert p.locator('a[href="index.html#ref-CZVYRT1"]').count()==1
+    p.fill('#q','xyz_no_matches')
+    assert p.locator('#results a').count()==0
+    print('Chapter and reference search checked.')
     browser.close()
 from zipfile import ZipFile, ZIP_DEFLATED
 for name,files in [('site/data.zip',list(out.glob('evidence/*'))+list(out.glob('research/*.md'))),('output/github-pages.zip',list(out.rglob('*')))]:
