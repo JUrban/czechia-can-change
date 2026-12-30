@@ -1,0 +1,8 @@
+input,unit_czk,months,units,employer_multiplier,total_czk
+outside_assessment,750,1,80,1,60000
+task_design,750,1,80,1,60000
+mentor_time,750,1,480,1,360000
+analyst_adjustment,6000,12,100,1.338,9633600
+analyst_adjustment,10000,12,100,1.338,16056000
+analyst_adjustment,6000,12,1000,1.338,96336000
+graduate_gross,45000,12,12,1.338,8670240

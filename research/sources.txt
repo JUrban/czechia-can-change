@@ -677,7 +677,7 @@ KICZDN|MPSV · Denní normativy pro dětské skupiny 2026|Operating amounts per 
 KICZF|MPSV · Financování dětských skupin|Monthly payments, notice dates, conditions and exceptions. Read alongside §§20a–e.
 KICZK|MPSV · Standardy kvality péče|11 December 2025. Care planning, adjustment, development, staff and parental contact.
 KICZ350|Decree 350/2021 Sb. · Childcare standards|Via Práce a mzda. §1 and Annex 1. Assessment for each criterion. Check current provider and premises requirements.
-KICZLAB|Act 262/2006 Sb. · Labour Code|Via Práce a mzda. §§47, 196, 241. Job and workplace, leave request, shifts and written reasons for refusing adjustments. Also §191a, long-term care.
+KICZLAB|Act 262/2006 Sb. · Labour Code|Via Práce a mzda. §§47, 196, 241. Job and workplace, leave request, shifts and written reasons for refusing adjustments. Also §191a, long-term care. Also §§52(f), 66, 72 and 73a on performance and termination.
 KICZRD|Act 117/1995 Sb. · State social support|Via Práce a mzda. §31(3), attendance condition under age two, alternative personal care and limits of monitoring.
 KICZRPP2|MPSV · Rodičovský příspěvek|Conditions of personal care, 120 hours in a calendar month and the age limit. Use the applicable birth cohort.
 KICZJAN|MPSV · Changes from 1 January 2027|22 December 2026. Part I, parental allowance, cohort rule and minimum wage. Separate approved changes from draft regulations.
@@ -995,3 +995,31 @@ OFSLY|Slovak deposit administrator · 2025 activities|Paragraph on alternative c
 OFSLM|Slovak deposit administrator · Site finder|Search filters including mandatory, voluntary, manual, automated and alternative collection.
 OF13|Advokátní deník · State health payments|5 November 2026. Original rate, Chamber amendment and expected changes in other receipts. Check subsequent enactment.
 OF14|Zdravé zprávy · VZP draft plan for 2027|30 November 2026. Report following board meeting, annual spending and projected surplus. Verify final approved plan.
+OFH76|Chamber of Deputies · Print 76, employment in state administration|Senate resolution 511, presidential return 17 September, Chamber vote 14 October and publication 22 October 2026.
+OFL195|State Employees Act 195/2026 Sb. via Práce a mzda|§§24–45, 58–61, 70–72, 95–97. Recruitment, renewal, probation, removal, orders, pay, examinations, appraisal and transition.
+OFL197|Companion Act 197/2026 Sb. via Práce a mzda|Part 54, Articles LXI–LXII, especially transition point 2, and commencement. Existing local office heads.
+OFL312|Act 312/2002 Sb. on local officials via Práce a mzda|§§2, 11 and 12. Definition, council option, other employment and removal.
+OFUS|Czech Constitutional Court · Pending plenary cases|Entry Pl. ÚS 30/26. Check for decisions before acting.
+OFPL|Czech Constitutional Court · Senators’ application, Pl. ÚS 30/26|PDF pp. 1–2. Filing stamp 30 November 2026, requests concerning Part 54 and alternative narrower relief. Pleading only.
+OF6|Czech Academy of Sciences and IDEA · Public employment, 2 July 2026|PDF pp. 1–2. 2025 employees, earnings, regional comparator, real and relative trends.
+OF1|A. Fenizia · Managers and Productivity in the Public Sector|Econometrica 90(3), 2022. Publisher abstract, Italian rotations, retirement and simulated reassignment.
+OF2|M. Best, J. Hjort and D. Szakonyi · Individuals and Organizations as Sources of State Effectiveness|American Economic Review 113(8), 2023. Publisher abstract. Procurement price variation in Russia.
+OF4|Utrecht University · Quality of Mobility|Research team account, 15 January 2021. Evaluation findings on development, mobility, transparency and expertise.
+OF5|Estonian Government Office · Succession of top civil servants|Newton and Leadership Talent, organisers, finance and cohorts. Updated 7 November 2025.
+OFNL4|Dutch government · Rijkstraineeprogramma|Two-year temporary appointment, assignments, development and pay scale 10 step 0. Check the current call.
+OFNL6|CAO Rijk · Annex 10|Gesprekscyclus Rijk, annual documented staff conversation and goals.
+OFNL8|CAO Rijk · Annex 11|Beoordelingsformulier. Formal appraisal initiated by worker or manager.
+OFNL11|Dutch central government · When can an employer dismiss a worker?|General guidance, underperformance, opportunity to improve and reassignment. Verify post-specific rules.
+OFSG1|Singapore Public Service Commission · Scholarships|Career paths, table 3 service bonds and separate medicine and dentistry terms.
+OFSG2|Singapore Public Service Division · Developing careers|Competencies, short-term immersion from one day to four weeks.
+OFSG5|Singapore Public Service Division · Salary adjustments|20 February 2026, paragraphs 1–4. Eligible schemes, market gaps and effective date.
+OFSGR25|Singapore Public Service Commission · Annual Report 2025|PDF pp. 9–10. Appointments, promotions, appeals, procedures and outcome table for 37 cases under the Regulations.
+OFCUY|ČÚZK · Registration statistics, 2025|ZIP, V workbooks for Q1, first half and first nine months. Cumulative proceedings and rights by workplace.
+OFCUQ1|ČÚZK · Registrations through March 2026|Workbook V, columns A–O, national, regional and workplace rows. Two separate offices in Vysočina.
+OFCUQ2|ČÚZK · Registrations through June 2026|Workbook V, columns A–O. Change in published workplace labels.
+OFCUQ|ČÚZK · Registrations through September 2026|Workbook V, columns A–O. National total row 19 and 93 workplaces.
+OFCUC|ČÚZK · November 2026 operations|3 December release. Filed, processed and mean time to registration. Compare dates before subtracting statutory days.
+OFVYSP|Vysočina cadastral authority · Organisation rules, amendment 1|PDF pp. 1, 13 and 28. Effective 1 April 2026. Jurisdiction of Žďár nad Sázavou including Velké Meziříčí.
+OFVYSZ|ČÚZK · Žďár nad Sázavou office|Velké Meziříčí contact point and notice of closures in December 2026.
+OFCLAW|Cadastral Act 256/2013 Sb. via Práce a mzda|§§16 and 18, protection period after dispatch, decisions, inadmissible remedies and judicial action after refusal.
+OFYR|ČÚZK · Departmental report 2025|Printed pp. 4–6, 12. Applications, decisions, entries, other work and inspectorates.

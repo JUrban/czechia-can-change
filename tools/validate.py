@@ -43,6 +43,8 @@ from check_defence import validate as validate_defence
 validate_defence(read,"--raw" in sys.argv)
 from check_longcare import validate as validate_longcare
 validate_longcare(read,"--raw" in sys.argv)
+from check_offices import validate as validate_offices
+validate_offices(read,"--raw" in sys.argv)
 from check_reach import validate as validate_reach
 validate_reach(read,"--raw" in sys.argv)
 from check_sequence import validate as validate_sequence
@@ -132,11 +134,11 @@ for extra_file in ['cash-model.html','clinic.html','grants.html','power.html','s
 articles=tree.xpath('//article')
 # Every opening section must be reachable in both languages and numbered correctly.
 guide=tree.getroot().get_element_by_id('guide')
-assert len(guide.xpath('.//div[@class="outline"]//a'))==34
+assert len(guide.xpath('.//div[@class="outline"]//a'))==36
 for link in guide.xpath('.//div[@class="outline"]//a'):
     assert articles[int(link.xpath('./b')[0].text)-1].get('id')==link.get('href')[1:]
 front=[a for a in articles if a.get('id').startswith('s00')]
-assert len(front)==174
+assert len(front)==190
 for lang in 'ce':
     spread=[tree.getroot().get_element_by_id('s00'+lang+'01'+suffix) for suffix in 'ab']
     assert [len(a.xpath('.//tbody/tr')) for a in spread]==[7,7]
@@ -171,7 +173,7 @@ assert sha(site/'handbook.pdf')==sha('output/pdf/handbook.pdf')
 for zfile in ['output/github-pages.zip','site/data.zip']:
     with zipfile.ZipFile(zfile) as z:
         assert z.testzip()==None
-        for path in [*Path('research/defence').iterdir(),*Path('research/longcare').iterdir(),*Path('research/sequence').iterdir()]:
+        for path in [*Path('research/defence').iterdir(),*Path('research/longcare').iterdir(),*Path('research/sequence').iterdir(),*Path('research/officials').iterdir()]:
             if path.is_file():assert z.read(str(path))==path.read_bytes()
         for file in z.namelist():
             assert z.read(file)==(site/file).read_bytes()
