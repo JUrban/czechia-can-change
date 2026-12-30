@@ -119,3 +119,28 @@ CZMORT|CNB · Requirements for LTV, DSTI and DTI limits|Binding LTV ceiling, pru
 CZMORI|CNB · Implementation of mortgage recommendation|25 March 2026. Scope from April, including third and subsequent property and purpose tests.
 SGCAP|MoneySense · Home loans|Mortgage servicing ratio and total debt servicing ratio. Check type of purchase and exceptions.
 NLMO27|Dutch government · Leennormen 2027, 2 November 2026|CPB, AFM and DNB advice about credit, house prices and access. Changes for 2027.
+CZMSTART|Czech Statistical Office · Zahájené byty, table 3|Cumulative monthly starts. January–October rows in 2025 and 2026 sheets. See national residuals.
+CZMDONE|Czech Statistical Office · Dokončené byty, table 4.1|Completions by building office. January–October rows in 2025 and 2026 sheets.
+CZOCT|Czech Statistical Office · Construction, October 2026|Standalone monthly figures for dwellings started and completed. Check vs cumulative differences.
+CZFDONE|Czech Statistical Office · Dokončené byty, table 4.2|Completions by building location. Annual blocks in sheet od roku 2020.
+CZTDONE|Czech Statistical Office · Dwelling completions, table 14|Sheet roky. Municipality codes and annual values. Note on RÚIAN from 2025.
+CZSTDD|MMR · Stav stavební výstavby a její evidence (March 2026)|p. 1 and table on p. 11. ISSŘ coverage, software, definitions and ČSÚ comparison.
+CZLEG|Chamber of Deputies · 215/2026 Sb.|Statutory record for the building law amendment. Confirm operative text before transferring cases.
+CZLAWSB|MMR · Novela stavebního zákona, 19 November 2026|Publication, appointment and implementation steps. Ministry account of amended legislation.
+CZURC|MMR · New construction administration timetable|Implementation steps from 2027, establishment of URU, integration and local network.
+SGCORE|Singapore · CORENET X, 3-Gateway Process|Scope and sequence of design, construction and completion checks.
+SGCORE26|Singapore BCA and URA · CORENET X circular, 23 July 2026|p. 1. New projects, threshold and requirement from 1 October. Smaller projects treated separately.
+NLREGH|Dutch housing ministry · Regionale versnellingstafels|Participants and remit. Staffing, financing and grid congestion examples.
+CZVAC|MMR · Neobydlené byty v České republice (2023)|PDF p. 4. 2021 census total, family houses and municipal blocks. See also table 1.
+CZTERM|MMR · Nájemní vztahy, tenant survey (2024)|PDF pp. 3–4. June 2023 responses, contract length and repeated fixed terms.
+NLHA|Dutch housing ministry · Wet betaalbare huur|WWS limit, middle rents and municipal intervention. Stated expected savings are projections.
+NLTRIB|Huurcommissie · Information for tenants|Disputes over rent and maintenance, subject to tenancy type and scope.
+CZHOME|SocioFactor · Sčítání osob z vybraných kategorií klasifikace ETHOS|PDF pp. 5–8. Sources, reference periods, rounded estimates and regional rates. See table on p. 7.
+CZHV|MMR · Zákon o podpoře bydlení|Statutory timetable, sections on KMB and support measures after Act 129/2026.
+CZLABH|Úřad práce ČR · Housing support|Application at a competent workplace and administrative assessment. Follow current instructions.
+CZKLIM|MMR · Kalkulačka nejvyššího přípustného nájemného|§9 of Act 175/2025. Calculator for housing support measures.
+CZBR1|University of Ostrava · Rapid Re-Housing, Brno (2018)|PDF pp. 6–7. Intervention, comparison group and outcomes at twelve months.
+CZBR5|Housing First Brno · Dosledování dopadů po pěti letech|PDF pp. 3, 8–10. Interview counts and pp. 18–19 in print, especially note 14 on follow-up.
+NLHQSC|Housing First Nederland · Kwaliteitsscan|Joint assessment with local government, housing associations and care providers. Process tool.
+SGPR6|Singapore MSF · 2025 street count, 8 January 2026|Count on 18 July 2025 and earlier count in 2022. Single-night scope.
+SGPR2|Singapore MSF · Outcomes for rough sleepers, 9 September 2026|Parliamentary answer, paras 1–3. Central database, destinations and missing follow-up.
