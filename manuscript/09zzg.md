@@ -13,6 +13,6 @@ At 2 MW reserved and 1.3 MW peak, T2 uses CZK 24,401 per reserved MW plus 244,01
 
 ## What the finance director should require
 
-Replay each month of a full production cycle and the planned expansion. Include the cost and likely wait to regain surrendered capacity. Verify the separate rules for connection and delivery points, especially §4.17 of the order. The table excludes energy, volume charges, other services and tax.
+Replay each month of a full production cycle and the planned expansion. Include the cost and likely wait to regain surrendered capacity. Verify the separate rules for connection and delivery points, especially clause 4.17 of the order. The table excludes energy, volume charges, other services and tax.
 
 A public investor should reject a proposal that depends on an unconfirmed contract change. Confirm the forecast against the first three invoices and revisit it after the seasonal peak.

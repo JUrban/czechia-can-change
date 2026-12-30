@@ -87,7 +87,7 @@ assert len(ids)==len(set(ids))
 for link in tree.xpath('//a/@href'):
     if link.startswith('#'):assert link[1:] in ids, link
     elif not link.startswith('https://'): assert (site/link.split('#')[0]).is_file()
-for extra_file in ['cash-model.html','clinic.html','grants.html','find.html']:
+for extra_file in ['cash-model.html','clinic.html','grants.html','power.html','find.html']:
     calculator=html.parse(str(site/extra_file))
     for link in calculator.xpath('//a/@href'):
         if link.startswith('https://'):continue

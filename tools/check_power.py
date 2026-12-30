@@ -1,7 +1,7 @@
 """Independent checks for comparisons, plant scenarios and project file triage."""
 from decimal import Decimal as D
 from collections import Counter
-import csv, json, re, datetime, zipfile, subprocess
+import json, datetime, zipfile, subprocess
 from pathlib import Path
 import openpyxl
 rawdir=Path('.cache')
@@ -112,6 +112,21 @@ def check_raw(get,grants):
         assert r['region']==wb['4.3'].cell(3+i,1).value
         assert D(r['industry'])==round(D(str(wb['4.3'].cell(3+i,2).value))/1000,6)
     assert D(get('flow')[-1]['gross_gwh'])==round(D(str(wb['3.1']['N5'].value)),6)
+    # Cross-check the separate workbook against the two published low-voltage orders.
+    charges={(a['year'],a['tariff'],a['breaker_upper_a'],a['area']):a for a in get('distribution')}
+    for year,first in [('2026',30),('2027',29)]:
+        pages=(rawdir/('PWL'+year[2:]+'.txt')).read_text().split('\f')
+        for rate,num in [('D01d',first),('D02d',first+2)]:
+            page=' '.join(pages[num-1].split())
+            assert 'Sazba D '+rate[1:] in page and 'ČEZ EG.D PRE jistič' in page
+            for breaker in ('3x10/1x25','3x16','3x20','3x25','3x32','3x40','3x50','3x63'):
+                parts=[charges.pop((year,rate,breaker,area)) for area in ('ČEZ','EG.D','PRE')]
+                price=' '.join(r['czk_month'] for r in parts)
+                amp=breaker.replace('/',' A a do ')
+                assert f'do {amp} A včetně [Kč/měsíc] {price} ' in page,(num,year,amp,price)
+                prices=' '.join(format(D(r['czk_mwh']),',.2f').replace(',',' ').replace('.',',') for r in parts)
+                assert 'ČEZ EG.D PRE [Kč/MWh] '+prices in page,(num,year,prices)
+    assert not charges
     pages=(rawdir/'PWH27.txt').read_text().split('\f')
     for idx,cols in [(12,[2,3]),(13,[4,5]),(15,[6]),(16,[6])]:
         offset=0
@@ -137,7 +152,7 @@ def check_raw(get,grants):
         path,=[f for f in z.namelist() if f.endswith('obecna-cast-verze-10.pdf')]
         s=subprocess.run(['pdftotext','-','-'],input=z.read(path),stdout=subprocess.PIPE,check=True).stdout.decode()
         assert '23. 3. 2026' in s and '9.9' in s
-    print('Checked 12,078 European values, Singapore records, all VN/VVN prices, region names and 7 efficiency workbooks.')
+    print('Checked 12,078 European values, Singapore records, 96 household rows, selected VN/VVN prices, region names and 7 efficiency workbooks.')
 if __name__=='__main__':
     import sys
     from roads import read

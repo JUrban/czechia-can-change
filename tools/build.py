@@ -114,6 +114,10 @@ def page(key,category,label,title,contents,cls=''):
     lang='cs' if key in ['02','05c','09m','09ra','09wa','09yg','09yn','09zj','09zr','09zza','09zzq','09zzr'] else 'en'
     back=index_by_key.get(key,index_by_key['data'])
     tool=''
+    if key in ['09zw','09zza','09zzg','09zzr','09zzi']:
+        link='power.html#'+('byt' if key in ['09zw','09zza'] else 'podnik')
+        action='Spočítat rozdíl v Kč' if lang=='cs' else 'Run the Czech tariff comparison'
+        tool=f'<a class="tool" href="{link}">{action} →</a>'
     if key in ['09zzk','09zzl','09zzq']:
         label='Stáhnout kontrolní list pro 479 projektů' if key=='09zzq' else 'Download the Czech review sheet for 479 projects'
         tool=f'<a class="tool" href="evidence/kontrola-uspor.csv" download>{label} ↓</a>'
@@ -197,6 +201,9 @@ items+=[['ref-WDI','Source W','World Development Indicators',' '.join(r['indicat
 items+=[['ref-'+r['id'],'Source '+references[r['id']],r['title'],r['id']+' · '+r['locator']] for r in sources]
 finder=Path('tools/find.html').read_text().replace('@@ITEMS@@',embed(items))
 (out/'find.html').write_text(finder)
+power=Path('tools/power.html').read_text().replace('@@HOME@@',embed(rows('power-distribution'))).replace('@@PLANT@@',embed(rows('power-vn')))
+assert '@@' not in power
+(out/'power.html').write_text(power)
 grants=[]
 grant_rows=[r for r in rows('broadband-projects') if r['snapshot']=='2026-12-01']
 for r in sorted(grant_rows,key=lambda r:(r['planned_end'],r['project'])):
@@ -332,6 +339,8 @@ with sync_playwright() as pw:
     p.fill('#q','xyz_no_matches')
     assert p.locator('#results a').count()==0
     print('Chapter and reference search checked.')
+    from check_calculator import verify
+    verify(browser,power,rows)
     browser.close()
 from zipfile import ZipFile, ZIP_DEFLATED
 for name,files in [('site/data.zip',list(out.glob('evidence/*'))+list(out.glob('research/*.md'))),('output/github-pages.zip',list(out.rglob('*')))]:
