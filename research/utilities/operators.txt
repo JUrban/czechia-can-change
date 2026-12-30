@@ -1,0 +1,21 @@
+
+URK https://www.vakrk.cz/
+URK2 https://www.vak-rychnov.cz/
+URKM https://www.rychnov-city.cz/
+UHL https://www.vakhlucin.cz/
+UHLM https://www.hlucin.cz/
+UPVK https://www.pvk.cz/
+UPVS https://www.pvs.cz/
+UBVK https://www.bvk.cz/
+UCZP https://www.mfcr.cz/cs/kontrola-a-regulace/cenova-regulace/vodarenstvi
+UVE https://www.vestnikverejnychzakazek.cz/
+UAL https://www.zakonyprolidi.cz/cs/2001-274
+UAP https://www.zakonyprolidi.cz/cs/2001-428
+UAC https://www.e-sbirka.cz/sb/2001/274
+UDW https://www.waternet.nl/service-en-contact/drinkwater/kosten/
+UDV https://www.vitens.nl/tarieven
+UDM https://www.amsterdam.nl/belastingen/rioolheffing/
+UDP https://www.rijksoverheid.nl/onderwerpen/drinkwater
+USREV https://www.mof.gov.sg/
+USU https://www.govbenefits.gov.sg/about-usave/
+USPR https://www.spgroup.com.sg/our-services/utilities/tariff-information
