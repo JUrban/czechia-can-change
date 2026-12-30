@@ -76,3 +76,31 @@ if "--raw" in sys.argv:
                                          "78,5 mld.", "11,7 mld.", "48,2 mld."))
     print("Source hashes, 1,200 recorded positions, overlaps and account figures verified.")
 print("Print 910 aggregate cross-tabulation and fiscal arithmetic checked.")
+# Dutch revisions against the previous proposal, EUR millions.
+rows = list(csv.DictReader((here / "dutch.csv").open()))
+assert len(rows) == 11
+assert [sum(int(r[y]) for r in rows) for y in ("2019", "2020", "2021")] == [23, 27, -25]
+assert sum(int(r["2021"]) for r in rows[1:]) == -1936
+assert sum(int(rows[i]["2021"]) for i in [4, 5, 6, 7, 8, 10]) == -87
+
+def scheduled(profit):
+    # Evaluate all three enactments for the same hypothetical 2021 base.
+    return [(150 * min(profit, t) + rate * max(0, profit - t)) / 1000
+            for t, rate in ((200000, 205), (200000, 217), (245000, 250))]
+
+assert scheduled(220000) == [34100, 34340, 33000]
+assert scheduled(400000) == [71000, 73400, 75500]
+if "--raw" in sys.argv:
+    table = norm("KPNR2").split("Handhaven dividendbelasting ", 1)[1].split("Totaal", 1)[0]
+    table = table.replace("– ", "-").replace(".", "")
+    for r in rows:
+        values = " ".join(r[y] for y in ("2019", "2020", "2021"))
+        assert values in table, r
+        table = table.split(values, 1)[1]
+    assert "15% in 2020" in norm("KPNR1") and "in 2021 15% en 20,5%" in norm("KPNR1")
+    assert "-191 -1911 -1911 -1911 Hoog" in norm("KPNCERT")
+    for k, s in (("KPNL505", "€ 200.000 – 15% € 200.000 – € 30.000 20,5%"),
+                 ("KPNL19", "€ 200 000 – 15% € 200 000 – € 30 000 21,7%"),
+                 ("KPNL20", "€ 245 000 – 15% € 245 000 – € 36 750 25%")):
+        assert s in norm(k), k
+print("Dutch cabinet table and three prospective 2021 tax schedules checked.")

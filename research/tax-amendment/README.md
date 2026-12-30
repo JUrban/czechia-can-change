@@ -2,6 +2,8 @@
 
 Working case for Parliament, Finance and territorial government. Czech evidence checked 30 December 2026. A research note ahead of the comparative paper. [Reading list with links and locators](readings.csv) · [Roll-call aggregates](rolls.csv) · [Reproduction](check.py).
 
+[How the Dutch cabinet reassigned €1.9 billion](netherlands.md)
+
 At about a quarter past one in the morning, with amendments disposed of, Marian Jurečka wanted to know what the House had just done to the state, municipal and regional budgets. He asked for ten minutes for his group. After the break Alena Schillerová came to the microphone with rough numbers. The final resolution went through at 01.58. [KPD39] [KPD41] [KPC3END] [KPC3V]
 
 This is an awkward case for our own suggestion that Parliament ask for costs. Here a sponsor supplied a table in advance, the independent fiscal council drew attention to a major omission, a minister updated the total on the floor, MPs voted on an explicit end date and the Senate changed who paid. Which of those things would an extra form improve?
