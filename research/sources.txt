@@ -443,7 +443,7 @@ RCHH|ČSÚ, higher education R&D time series|Tables 3.1, 3.3 and 4.1. Researcher
 RCHG|ČSÚ, government R&D time series|Tables 3.1, 3.3 and 4.1. Researchers and financing.
 RNMA|Rathenau Instituut, international mobility in AI|Netherlands publication affiliations, 1996–2019.
 RNCO|Rathenau Instituut, university contracts|Table 2, temporary employment by staff category, 2025.
-RNAF|Singapore NRF Fellowship|Host appointment, five-year research grant and eligible costs.
+RNAF|Singapore NRF Fellowship|Host longlist, selection panel, eligible costs and tenure-track offer. Compare actual award and host records.
 RNRP|Dutch government, sector plans|University research and teaching, permanent posts and specialisation.
 RNAH|Singapore NRF, Horizon Europe Complementary Fund|Singapore-based activity and eligibility.
 RMNS|Czech national AI strategy to 2030|MPO, research, education and application priorities.
@@ -968,10 +968,10 @@ SEPLAN1|Finance Ministry · Czech fiscal-structural plan for 2027–2030|22 June
 SEEU10|Council of the EU · ECOFIN meeting on 9 October 2026|Economic governance, endorsement of Czech revised plan and linked recommendation.
 SEEU14|Rada EU · Dokument 13212/26 v češtině|Body 1–5 a příloha na s. 25. Maximální tempo růstu čistých výdajů.
 SEEC2|European Commission · Economic forecast for Czechia|17 November 2026, indicators for 2026–28 and fiscal discussion.
-SELAW|Act 111/1998 Sb. via Práce a mzda|§§9, 15, 18. Public university budgets, designated funds and carry-over.
+SELAW|Act 111/1998 Sb. via Práce a mzda|§§9, 15, 18. Public university budgets, designated funds and carry-over. §68(1)–(5) student appeals. §91a, particularly (1) through (4) and (6) through (9) on qualifying employment, formula, dates, reductions and information.
 SEMU4|Masaryk University · Statut MU|Arts 47, 49–50, especially 50(5), (7) and (8).
 SEMU6|Masaryk University · Výroční zpráva o hospodaření 2025|Table 11, printed p. 66. Movement in funds in CZK thousand.
-SEMU7|MU Faculty of Informatics · 2025 activity and financial report|Final page, income composition, future financing and cost headings. Check signature year.
+SEMU7|MU Faculty of Informatics · 2025 activity and financial report|Final page, income composition, future financing and cost headings. Check signature year. PDF p. 3, doctoral funding. PDF p. 6, ended employment relationships and awards. Separate from the prior financial comparison.
 SENL4|Dutch Finance Ministry · Letter 2023-0000159765|17 July 2023, pp. 1–3. Scope and findings on Beleidskeuzes uitgelegd.
 SENL7|Dutch Finance Ministry · Evaluatie Beleidskeuzes uitgelegd|July 2023, summary, pp. 14–16 and section 3.2. Presence, counting rules and selection.
 SESG12|Singapore · FY2026/27 Revenue and Expenditure Estimates|Head O, printed pp. 129–130. Expansion project, readmission, life expectancy and notes 1, 2 and 9.
@@ -1108,3 +1108,64 @@ DZAD5|Adviescollege ICT-toetsing · DSO-LV, fifth advice|22 December 2022, summa
 DZNLS|IPLO · Temporary alternatives|17 April 2025, planned 1 January 2026 end. Read with subsequent tool-specific notices.
 DZSG25|Singapore BCA and URA · CORENET X|23 January 2025, paras 6–11. Small firms and original planned dates.
 DZSG25A|Singapore BCA and URA · CORENET X|10 September 2025, phasing table and para 7 on scope.
+LACZ4|Masaryk University · MASH|Overview, 2027 timetable and list of holders. Retain the difference between appointment and award dates.
+LACZ8|GAMU · MASH call for 2027|pp. 2–7. Host declaration, award authority, partial years, asset purchases, carry-over, shared costs and review.
+LACZ14|Masaryk University · Kráľ recruitment|13 March 2018, announcement and intended arrival.
+LACZ9|Ema Wiesnerová · Kráľ interview, MU|19 October 2018. Questions on Brno, freedom to change subjects and doctoral teaching.
+LACZ24|Masaryk University · course record|Daniel Kráľ, courses in 2023 and 2024 including the DIMEA seminar. Coverage limited to entries shown.
+LAD285|Alexander von Humboldt Foundation · Kráľ|2025 professorship, nominating institutions and intended links in Leipzig. Announcement alone cannot establish performance.
+LABR5|Faculty of Informatics MU · DIMEA|Co-founders, former researchers, active groups and participation by students. Distinguish a lab role from a grant period.
+LABR10|Faculty of Informatics MU · Seminar on Foundations of Computing|Co-organisers and autumn 2026 programme. The series builds on earlier FORMELA activity.
+LABR19|Faculty of Informatics MU · Spring 2026 seminar|DIMEA, FORMELA and LIVE collaboration and schedule.
+LABR11|Faculty of Informatics MU · AlgoMaNet|Origins and participating universities, archived schedules 2019/20–2025/26. Check each local notice for terms.
+LABR16|AlgoMaNet · Brno 2023|June 26–30 schedule, dates for support and normal registration.
+LABR18|AlgoMaNet · Prague 2025|June 30 to July 4, local support and advice to prospective participants.
+LABR15|AlgoMaNet · Leipzig 2026|June 30 to July 3, accommodation assistance and two deadlines.
+LACZ16|Faculty of Informatics MU · interview with Jan Křetínský|Questions on early student participation and experience teaching in Munich. Personal account of access.
+LABR2|Faculty of Informatics MU · student R&D projects|Purpose, preliminary results, supervisor, stipends, annual support, continuity and proposal errors.
+LANL10|Dutch sector plan committee · science and technology, final review|June 2025, PDF pp. 9–13, 23 and 34. Appointment packages, recommendations, sec. 3.6 interviews on workload.
+LANL8|Dutch sector plan committee · second plan interim review|29 May 2026, PDF pp. 5, 28, 41. Scope of review, external funding pressure and advice to minister.
+LAIPA1|Institute for Programming research and Algorithmics · educational programme|Advanced courses, events, credits, frequency and PhD workshops.
+LAIPA2|IPA · PhD Council|Nominations, advisory remit and frequency of meetings.
+LAIPA4|IPA · Fall Days on AI|2–6 November 2026, programme, doctoral participation, capacity and cancellation rules.
+LASG1|Singapore NRF · Fellowship awards|Class of 2026, p. 1, Yatao Bian and host.
+LACOMP220|NUS Computing · Bian Yatao|Appointment type, fellowship and recruitment. Institutional profile.
+LASG8|Blue Whale Lab · NUS|Acknowledgement of support from several schemes. No breakdown by funding source.
+LAUG274|NUS Computing · Undergraduate Research Opportunities Programme|Duration, independent project and optional upgrade.
+LAUG2|NUS Computing · UROP Details|CP3209, eligibility, vacation, credits, progress and final reports, optional REx grant.
+LAUG3|NUS Computing · UROP FAQ|Questions 12, 14, 15, 18, 22 and 23. External work, exceptions, alternatives and internal supervision.
+LAUG54|NUS Computing · ECCV 2024|Undergraduate work under CP2107. A different course from CP3209.
+LABR22|FI MU · Studentské výzkumné a vývojové projekty|Eligibility, grant procedure and current call, 8 and 22 January and 1 February 2027.
+LABR21|FI MU · Schválené projekty k financování|Czech project register, January 2025, July 2025 and February 2026, teams and evaluation entries.
+LABR9|FI MU · Approved projects for funding|English page returned on 30 December 2026. Compare available coverage to Czech page before using.
+LARA1|FI MU · RationAI|Group register for MUNI/33/0038/2026, 1863/2024 and 0025/2026 and named teaching link.
+LARA5|ECDP 2026 · Summer School|Two-day programme and Building trust session. Tools named in some other sessions. No confirmation here of the software used by this class.
+LARA7|Masaryk University · Digital pathology workshop tutorials|MUNI/33/0038/2026, activity dates and intended ECDP use.
+LARA8|Masaryk University · Digital Pathology AI toolkit|MUNI/33/1863/2024. Implementation in calendar 2025.
+LARA9|Masaryk University · Development of xOpat II|MUNI/33/0025/2026. February 2026 through January 2027.
+LARA10|RationAI · public training page|Documentation and a link to a tutorial. Establishes availability on the date accessed only.
+LMUS601|Masaryk University · Stipendijní řád MU|Article 8, arts. 11 and transitional provisions. Authority, previous study, timing and discretion.
+LMUD18|PhD Centre MU · Financování studia|Doktorské stipendium. Application, employment type, payment and transitions.
+LMUF|Faculty of Informatics MU · Financing of doctoral studies, English|2026/27, students starting from September 2025, basic amount, employment and summary, change overview. Internal inconsistency.
+LMUFC|Faculty of Informatics MU · Financování doktorského studia, Czech|2026/27, studies from September 2025 and earlier, publication shares under overview of changes from September 2025.
+LAIPA3|IPA · 2027 Dutch Winter School|Member coverage subject to availability, early and late fees, accommodation arrangements.
+LDNU|Universiteiten van Nederland · Cao Nederlandse Universiteiten 2026–27|1 July 2026 to 30 June 2027. Arts 1.1(u), 1.4, 2.3(8), 2.5(1–4), 3.9, 6.9. Dutch final text, not the older English translation.
+LDSA|Universiteiten van Nederland · pay table|1 July 2026. Column P, steps 0–3. Read with Art. 3.9. Gross scale, before taxes and separate benefits.
+LDKF1385|UKrant · One supervisor, too many PhDs|7–8 April 2026. Pseudonymous doctoral accounts, views of the Young Academy and GRIN on supervisor time and limits.
+LDK54|UKrant · science laboratory access after a contract|21 May 2024. Groningen Faculty of Science and Engineering, guest agreements and computer access. Historical reporting.
+LDAP|Gerechtshof Arnhem-Leeuwarden · UMCG, ECLI NL GHARL 2023 3701|2 May 2023, §§4.19–4.48, especially 4.29–4.44. The parties’ arguments, work, pay, instructions and discretion.
+LDHR|Hoge Raad · ECLI NL HR 2025 483|28 March 2025. §§2, 3.4–3.5 and disposition. Employment status, former public sector provision and limits of the reasoning.
+LDK1260|UKrant · UMCG settlement|15 October 2025. Parties’ confirmation of compensation agreement, terms undisclosed. Use the actual judgment for date and scope.
+LMRUL|Masaryk University · Studijní a zkušební řád|Amended 1 March 2026. Arts 27, 28(3–10), 30(2–7), transitional clause for pedagogical skills and dates.
+LMHELP|MU PhD Centre · Kam se obrátit|Konflikty a problematické situace, contacts beyond the supervisor, ombuds and formal bodies.
+LMISP|MU PhD Centre · Individuální studijní plán|Consultations, exceptional changes for funding, approval, semester assessment and grounds.
+LMTAC|MU PhD Centre · Thesis Advisory Committee|Voluntary advisory forum, composition, unpaid members and opportunity for conversation without supervisor.
+LMOB25|Masaryk University · university rights protection office 2025 report|pp. 14, 23. Doctoral stipend questions, expectations, attendance, absence and remote work. University-wide.
+LMCOR|FI MU · Průběh doktorského studia|Students entering from September 2025. Full-time teaching, supervision and separate faculty duties. Public summary.
+LMSCH|FI MU · 2026/27 doctoral calendar|Academic year, spring semester plan, January publication entry and February board date.
+LSCS|NUS Computing · PhD in Computer Science|Qualifying Examination, timing, attempts and funding consequences. Verify treatment after the first unsuccessful sitting.
+LSSO|NUS Computing · scholarships for computer science doctorates|Research Scholarships, initial term, review, fee subsidy and qualifying examination addition. Distinguish the other awards.
+LSSTU|Nanyang Technological University · NTU Research Scholarship|Terms, progress, funding availability, January 2026 rates and application information. Identify the doctorate column.
+LSGAP|NTU Research Scholarship · Graduate Assistantship Programme|Annex A, printed pp. 4–5. International scholars, totals, allowable tasks, completion deadline and consequences.
+LSMZ1861|Singapore Ministry of Education · PhD scholarships and bonds|Parliamentary answer, 3 February 2026. Institutional scope, example rates and timing of duties. No breakdown of defaults.
+LSNU1|NUS Computing · Duan Jiafei returns|19 October 2026. Undergraduate fellowship, co-authored survey, doctoral supervisors, appointment and subsequent national grant. Host profile.

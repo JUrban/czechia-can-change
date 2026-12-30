@@ -1,6 +1,6 @@
 # What did the university keep when a professor moved?
 
-Working research, 30 December 2026. A second reading of [the recruitment proposal](../../manuscript/16q.md). See the [reading register](readings.csv) for sources, page references and digests. Source IDs here identify records in that register. Distinguish the programme a university advertises from the actual offer a particular researcher signed.
+Working research, 30 December 2026. A second reading of [the recruitment proposal](https://josefurban.eu/czechia-can-change/#s16q). See the [reading register](readings.csv) for sources, page references and digests. Source IDs here identify records in that register. Distinguish the programme a university advertises from the actual offer a particular researcher signed.
 
 Read [the supervision case](supervision.md) for what happens when support breaks down and [the doctoral offer](doctoral-offer.md) for the decision on salary, publication incentives and the funding transition. Use `python3 research/labs/check.py --raw` on the acquired inputs, or omit `--raw` for arithmetic checks. Print the collection URLs with `python3 research/labs/check.py --manifest`.
 
@@ -30,7 +30,7 @@ This changes the one-page offer proposed in the handbook. Alongside the grant to
 
 The science and technology sector committee's 2025 final review describes start-up packages including junior staff or equipment. It also reports high perceived workloads in conversations with new hires despite better student-to-staff ratios. Reporting and pressure to obtain more grants came up. Its recommendation to deans to coach and reduce emphasis on grant acquisition is important because the local promotion standard can undo the point of a central investment. In 2026 the committee reviewing the **second** plan again worried about access to competitive project money. It recommended continuing funding. These are assessments by bodies involved in the plans. A recommendation is distinct from a ministerial appropriation. LANL10, especially §3.6, LANL8.
 
-The Dutch Institute for Programming research and Algorithmics gives doctoral students a different kind of protection. It sets an expected frequency for foundation courses and assigns credits to repeated events. Universities can nominate up to two doctoral representatives each to a council advising the board. The 2026 AI meeting credits that council in organising the programme. Its policy on first-come places, shared rooms and costs for unjustified non-attendance also makes the practical limits visible. This is neither a right to attend any particular course nor proof that student advice changed a decision. LAIPA1, LAIPA2, LAIPA4.
+The Dutch Institute for Programming research and Algorithmics gives doctoral students a different kind of protection. It sets an expected frequency for advanced courses and assigns credits to repeated events. Universities can nominate up to two doctoral representatives each to a council advising the board. The 2026 AI meeting credits that council in organising the programme. Its policy on first-come places, shared rooms and costs for unjustified non-attendance also makes the practical limits visible. This is neither a right to attend any particular course nor proof that student advice changed a decision. LAIPA1, LAIPA2, LAIPA4.
 
 ## Singapore from two ends of the laboratory
 

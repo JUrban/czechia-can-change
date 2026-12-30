@@ -69,4 +69,7 @@ assert supplements(80)==(3360,2240)
 assert sum(supplements(100))-sum(supplements(80))==1400
 assert (416-320)//12==8 and (416-320)%12==0
 assert 6*7000==42000 and 63000-42000==21000
+assert 6*40*250==60000 and (6*6+12)*750==36000
+assert 60000+36000==96000 and 100000-85000==15000
+assert 700000-5000000//10==200000
 print(len(records),'source entries, two dated floors, two salary examples and four publication shares checked.')
