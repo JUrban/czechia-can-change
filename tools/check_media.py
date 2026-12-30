@@ -104,7 +104,7 @@ def validate(read,raw=False):
             ("METVB",5,["7 050 000","7 206 000"]),("METVB",20,["141 671","32 598","109 073"]),
             ("MERA27",13,["2 476 200","2 451 000","2 523 000","80 700","26 250"]),
             ("MERAD25",193,["2 260 925 184","2 070 933"]),("MERAD25",301,["2 316 180","2 065 766"]),
-            ("CZPACKD",43,["2461","8 750 000"]),("MESGQ",9,["79.8","77.9","78.5","75.0"])]:
+            ("MECZEXP3",69,["174,2 mld.", "8 mld."]),("CZPACKD",43,["2461","8 750 000"]),("MESGQ",9,["79.8","77.9","78.5","75.0"])]:
             s=" ".join(subprocess.check_output(["pdftotext","-f",str(p),"-l",str(p),".cache/"+key,"-"],stderr=subprocess.DEVNULL).decode().split())
             for target in targets:assert target in s,(key,p,target)
         doc=etree.fromstring(zipfile.ZipFile(".cache/MENLDO").read("word/document.xml"))

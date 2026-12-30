@@ -787,7 +787,7 @@ MEEXCTV|ČT · Osvobození od platby|Households, scope, CZK 150, income test, ti
 MEEXCR|ČRo · Osvobození|Social grounds, 2.15 multiplier, repeat application and income definitions.
 MERHH|ČRo · Domácnosti|Household rule, example, CZK 55 and devices.
 MECZBD|Act 218/2000 Sb. · via Práce a mzda|Budget rules §§23, 24 and 27. Changes, thresholds, reserve exception and reporting. Check operative consolidation.
-MECZEXP3|Chamber of Deputies · Budget print 324/0, t0324l0|Report on proposed 2027 budget, PDF p. 68. Government reserve and health insurance payment.
+MECZEXP3|Chamber of Deputies · Budget print 324/0, t0324l0|Report on proposed 2027 budget, printed p. 68, PDF p. 69. Government reserve and health insurance payment.
 MECTF|ČT · Financial indicators|Table of receipts from television fees, 2024–25. Thousands of CZK.
 METV25|ČT · Annual report 2025|PDF pp. 70–71, 128–29, 138 and 149. Reach, accessibility, complaint outcomes and fee receipts.
 METVB2|ČT · Budget for 2026|PDF p. 5. Planned television fee receipts, thousands of CZK.

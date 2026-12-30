@@ -1,8 +1,8 @@
-# Editorial status after the housing supply paper, edition 0.16.0
+# Editorial status after the public media paper, edition 0.17.0
 
 This is a work record. It distinguishes evidence already in the handbook from work still owed. No workstream has passed final legal, cost and editorial review.
 
-The paired review files 00c and 00e cover decisions 01, the government programme 02, strengths and counterevidence 03, shared expertise 04, pension age 05, continuity of screening 06, packaging deposits 07, taxation and housing 08, housing supply 08h1, childcare 09, school selection 09s1, scientific funding 10 and a dated bulletin 11. The register below tracks the underlying work. The queue includes unpriced proposals.
+The paired review files 00c and 00e cover decisions 01, the government programme 02, strengths and counterevidence 03, shared expertise 04, pension age 05, continuity of screening 06, packaging deposits 07, taxation and housing 08, housing supply 08h1, childcare 09, school selection 09s1, scientific funding 10, public media 10m1 and a dated bulletin 11. The register below tracks the underlying work. The queue includes unpriced proposals.
 
 |Register|Draft to inspect|Next substantive investigation|
 |---|---|---|
@@ -26,7 +26,7 @@ The paired review files 00c and 00e cover decisions 01, the government programme
 |18|18a–18zzza|Check Ostrava tickets, municipal returns, packaging clauses and study outcomes. Follow grants, renewals and price filings to settlement. Resolve VAT basis, utility and zone linkage, notice duration, treatment compliance and drought. Add farming, forestry, industrial and hazardous waste and biodiversity.|
 |19|18a–18i, 18w–18x|Emergency services and health continuity during floods. Verify current warning capability, emergency access, police accountability and household preparedness.|
 |20|Open|EU obligations, diplomacy, defence budgets, alliances, aid and economic resilience.|
-|21|Open|Media independence, civil society and public participation. Then culture, libraries, sport and religion.|
+|21|18zzzm1–18zzzm1y|Track bills 201 and 231, State aid, funding, legal review of dismissals and regulator findings. Check local ownership, commercial media, civil society and public participation. Add culture, libraries, sport and religion.|
 |22|01, 02, 09zzy, 16v, 18w, 19–20 including 19c|Consolidate actions, remove overlaps, price the critical path and test scale-up against staff supply.|
 
 ## Sequence for subsequent iterations
