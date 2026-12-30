@@ -8,6 +8,8 @@ Begin with [the four hypotheses and their limits](causes/README.md). Check speci
 
 The unit of comparison is a function or a resident's journey. A Dutch province, a Singapore town council and a Czech kraj cannot be exchanged by name. National averages guide the search. Where possible, compare Czech regions and municipalities facing similar demand first. A country can be an example, an alternative or a warning on different measures.
 
+Use the [decision histories](mechanisms.md) to challenge the mechanism in each area. First trace the development of senior officials in actual work. Then follow costly advice, the transfer of a case, and the ability to keep valuable work and staff in firms and research groups.
+
 ## Coverage register
 
 The register assigns a lead question. Inclusion here does not mean research is complete. A draft advances to review only after a Czech baseline, evidence for both peers, a serious competing explanation and a decision with an owner and a test. Review then requires a current-law check, cost challenge, distribution check and source audit.

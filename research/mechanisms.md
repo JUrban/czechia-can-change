@@ -1,0 +1,52 @@
+# Why did a reasonable person take that decision?
+
+## Revision of the research method, 30 December 2026
+
+A waiting time tells us where to look. It cannot tell us whether the patient waited because there was no bed, because nobody could book it or because accepting a complex patient would cost the provider money. Those explanations can lead to three different decisions. We will revisit the earlier chapters in that spirit. Until then, a numerical comparison is a starting point.
+
+For the next chapter in each area follow a consequential decision from the first sign of a problem to the last person affected. Find the original instruction, a contemporaneous objection where available, a decision, the experience of people doing the work and evidence of the outcome. State where the trail ends. Distinguish a requirement from reported practice, and an account by a successful official from evidence about all employees. Read audit reports and appeals alongside ministerial explanations. Protect personal details. Do not invent a conversation or use a composite story as evidence of actual conduct.
+
+Ask what each side knew then, what it risked by acting, what it could not do and what would make a different choice rational. Include the price of being right too early, admitting a mistake or losing an excellent employee. Trace the memory of the decision after a new minister, manager or contractor arrives. Look for an instance inside Czechia where the same rule works. Give the best case against the proposed change to someone who would have to live with it.
+
+The other countries need to put pressure on this account. Find how the arrangement came into being, who can stop it, a case where it worked and a case where it hurt someone or failed. Spell out what Czech authorities can reproduce under a change of government, judicial oversight, local autonomy and EU law. If the evidence falls short, report the disagreement. An existing Czech effort has first claim on any new recommendation. Explain precisely what would change in that effort or why it should end.
+
+## Questions that cross institutions
+
+1. **Who learns to decide?** Follow the person who wrote the first draft. Who gave that person the task, discussed the mistakes, defended a difficult judgement and assigned more responsibility afterwards? Who never got the chance?
+2. **Can unwelcome news reach the person with power?** Follow a cost increase or safety warning through successive drafts. Did somebody remove it, settle it, seek another opinion or knowingly accept the risk? A correction in the final record alone cannot tell us which.
+3. **Who can act and who pays?** Test the authority to move a worker, change a contract or refuse an unsafe transfer. A body with responsibility but no money, staff or legal power needs a different remedy from one choosing not to act.
+4. **Who remembers?** Follow the decision after a leadership change or the end of the grant. What tacit knowledge left? Can the successor reproduce the choice and recognise when its assumptions have expired?
+5. **How does valuable knowledge travel?** Trace a skill or discovery through a teaching hospital, laboratory or supplier to the next independent user. A purchase can accompany learning. It cannot establish that the buyer could do it again.
+
+## Where to look next
+
+These are research questions and suggested records. The list makes no claim that all records exist, are public or have been obtained. Each line names one decision on which the diagnosis could turn.
+
+|Area|What to reconstruct|Competing explanation to take seriously|
+|---|---|---|
+|01 Parliament|A costly late amendment, the rapporteur's advice and the executed account under the next minister|Members knew the price and preferred the trade-off|
+|02 Executive|Who selected a future director, who released them from a busy team and who corrected the first consequential mistake|A manager picks a strong candidate who would have succeeded anyway|
+|03 Justice|A case returned on appeal, the judge's reasoning, staff discretion and the next hearing|Legitimate time for a defence, rather than avoidable delay|
+|04 Oversight|One audit objection through remedial action and the next purchase|The recommendation transferred risk to a less visible group|
+|05 Public money|An estimate that changed between the finance ministry and a vote, then the year of first payment|The forecast changed with new information|
+|06 Local government|A mayor's decision to lend an engineer and the cost of cover at home|The problem was the asset's age or geology|
+|07 Digital public services|One promise made before launch, evidence of testing and the route for a person excluded by the change|The constraint lay in delegated authority or law|
+|08 Health|A referral that never became a booking and a similar one that did|Clinical judgement, refusal or an incomplete link|
+|09 Care|A Friday discharge and the worker's authority to arrange a visit on Saturday|The provider was fully informed but could not staff the shift|
+|10 Schools|The principal's choice of a teacher for an advanced class and the timetable of those left behind|Travel time or another class's loss outweighs the gain|
+|11 Workforce skills|A trainee's last workplace task and the first task entrusted to them unaided|The employer selected workers with prior skill|
+|12 Universities and AI|A reviewer's assignment, disputed fact, decision, grant gap and supervisor's next contract|Budget, research priorities or a better outside offer dominate the review issue|
+|13 Benefits|A real reassessment after a raise, the claimant's explanation and the first correction|A household change coincided with the raise|
+|14 Firms|A rejected part, the buyer's test and the next paid order|Finance, price or buyer power held the supplier back|
+|15 Housing|A permit case as a new system went live and the workaround staff could lawfully offer|An incomplete application caused the wait|
+|16 Transport|A maintenance warning and the decision to postpone work to protect a new project|A later possession of the line avoided greater disruption|
+|17 Energy|A landlord's retrofit vote and the next winter bill paid by tenants|Weather and tariffs dominate the physical saving|
+|18 Land and water|An upstream intervention, tenant incentives and the downstream beneficiary's willingness to pay|The weather, lease term or site rules determine participation|
+|19 Safety|One warning from the first signal to evacuation and return home|The hazard or loss of access exceeded local capacity|
+|20 External affairs|An advance, the negotiating mandate, advice on delivery risk and the actual settlement|A reserved place in a production queue had genuine security value|
+|21 Public life|A funding change, the editorial safeguard, dissent in the council and a later complaint|Protection of incumbents is being confused with editorial independence|
+|22 Delivery|A programme that stopped, the objections that mattered and where staff and money went|An apparent saving was only payment deferred|
+
+## What counts as progress
+
+A new chapter should change a recommendation, narrow it to the people and circumstances where it can work, or explain why a tempting intervention deserves rejection. Preserve the earlier judgement in Git and identify the evidence that changed it. Report only checks actually performed. A new dashboard or a fresh reporting burden requires an explicit case for the time it consumes.
