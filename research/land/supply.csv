@@ -1,0 +1,161 @@
+source_row,czech,english,year,output_to_consumption_pct
+5,Pšeničná mouka,Wheat flour,2016,95.35
+5,Pšeničná mouka,Wheat flour,2017,93.93
+5,Pšeničná mouka,Wheat flour,2018,90.86
+5,Pšeničná mouka,Wheat flour,2019,94.19
+5,Pšeničná mouka,Wheat flour,2020,96.00
+5,Pšeničná mouka,Wheat flour,2021,94.21
+5,Pšeničná mouka,Wheat flour,2022,94.09
+5,Pšeničná mouka,Wheat flour,2023,93.78
+5,Pšeničná mouka,Wheat flour,2024,92.35
+5,Pšeničná mouka,Wheat flour,2025,94.56
+6,Hovězí a telecí maso,Beef and veal meat,2016,116.43
+6,Hovězí a telecí maso,Beef and veal meat,2017,111.55
+6,Hovězí a telecí maso,Beef and veal meat,2018,113.30
+6,Hovězí a telecí maso,Beef and veal meat,2019,104.49
+6,Hovězí a telecí maso,Beef and veal meat,2020,105.04
+6,Hovězí a telecí maso,Beef and veal meat,2021,100.13
+6,Hovězí a telecí maso,Beef and veal meat,2022,107.99
+6,Hovězí a telecí maso,Beef and veal meat,2023,102.32
+6,Hovězí a telecí maso,Beef and veal meat,2024,107.15
+6,Hovězí a telecí maso,Beef and veal meat,2025,115.80
+7,Vepřové maso,Pigmeat,2016,47.68
+7,Vepřové maso,Pigmeat,2017,45.61
+7,Vepřové maso,Pigmeat,2018,45.77
+7,Vepřové maso,Pigmeat,2019,43.42
+7,Vepřové maso,Pigmeat,2020,43.24
+7,Vepřové maso,Pigmeat,2021,44.15
+7,Vepřové maso,Pigmeat,2022,41.14
+7,Vepřové maso,Pigmeat,2023,39.91
+7,Vepřové maso,Pigmeat,2024,38.49
+7,Vepřové maso,Pigmeat,2025,39.53
+8,Drůbeží maso,Poultrymeat,2016,63.03
+8,Drůbeží maso,Poultrymeat,2017,65.48
+8,Drůbeží maso,Poultrymeat,2018,63.28
+8,Drůbeží maso,Poultrymeat,2019,63.16
+8,Drůbeží maso,Poultrymeat,2020,59.78
+8,Drůbeží maso,Poultrymeat,2021,61.06
+8,Drůbeží maso,Poultrymeat,2022,63.65
+8,Drůbeží maso,Poultrymeat,2023,60.74
+8,Drůbeží maso,Poultrymeat,2024,59.19
+8,Drůbeží maso,Poultrymeat,2025,53.98
+9,Mléko a mléčné výrobky v hodnotě mléka (bez másla),Milk and milk products in terms of milk equivalent (excl. butter),2016,117.55
+9,Mléko a mléčné výrobky v hodnotě mléka (bez másla),Milk and milk products in terms of milk equivalent (excl. butter),2017,118.32
+9,Mléko a mléčné výrobky v hodnotě mléka (bez másla),Milk and milk products in terms of milk equivalent (excl. butter),2018,121.41
+9,Mléko a mléčné výrobky v hodnotě mléka (bez másla),Milk and milk products in terms of milk equivalent (excl. butter),2019,119.13
+9,Mléko a mléčné výrobky v hodnotě mléka (bez másla),Milk and milk products in terms of milk equivalent (excl. butter),2020,116.66
+9,Mléko a mléčné výrobky v hodnotě mléka (bez másla),Milk and milk products in terms of milk equivalent (excl. butter),2021,120.27
+9,Mléko a mléčné výrobky v hodnotě mléka (bez másla),Milk and milk products in terms of milk equivalent (excl. butter),2022,120.75
+9,Mléko a mléčné výrobky v hodnotě mléka (bez másla),Milk and milk products in terms of milk equivalent (excl. butter),2023,125.74
+9,Mléko a mléčné výrobky v hodnotě mléka (bez másla),Milk and milk products in terms of milk equivalent (excl. butter),2024,125.49
+9,Mléko a mléčné výrobky v hodnotě mléka (bez másla),Milk and milk products in terms of milk equivalent (excl. butter),2025,115.37
+10,Sýry a tvaroh,Cheese and curd and cottage cheese,2016,87.42
+10,Sýry a tvaroh,Cheese and curd and cottage cheese,2017,85.42
+10,Sýry a tvaroh,Cheese and curd and cottage cheese,2018,85.70
+10,Sýry a tvaroh,Cheese and curd and cottage cheese,2019,88.29
+10,Sýry a tvaroh,Cheese and curd and cottage cheese,2020,89.54
+10,Sýry a tvaroh,Cheese and curd and cottage cheese,2021,100.69
+10,Sýry a tvaroh,Cheese and curd and cottage cheese,2022,101.66
+10,Sýry a tvaroh,Cheese and curd and cottage cheese,2023,102.50
+10,Sýry a tvaroh,Cheese and curd and cottage cheese,2024,96.44
+10,Sýry a tvaroh,Cheese and curd and cottage cheese,2025,92.87
+11,Vejce,Eggs,2016,82.25
+11,Vejce,Eggs,2017,84.92
+11,Vejce,Eggs,2018,82.06
+11,Vejce,Eggs,2019,84.76
+11,Vejce,Eggs,2020,87.45
+11,Vejce,Eggs,2021,89.07
+11,Vejce,Eggs,2022,88.42
+11,Vejce,Eggs,2023,83.82
+11,Vejce,Eggs,2024,85.36
+11,Vejce,Eggs,2025,84.07
+12,Máslo*,Butter*,2016,88.47
+12,Máslo*,Butter*,2017,91.25
+12,Máslo*,Butter*,2018,83.43
+12,Máslo*,Butter*,2019,65.83
+12,Máslo*,Butter*,2020,62.77
+12,Máslo*,Butter*,2021,72.92
+12,Máslo*,Butter*,2022,73.46
+12,Máslo*,Butter*,2023,72.18
+12,Máslo*,Butter*,2024,72.17
+12,Máslo*,Butter*,2025,70.48
+13,Jablka,Apples,2016,83.84
+13,Jablka,Apples,2017,73.66
+13,Jablka,Apples,2018,99.95
+13,Jablka,Apples,2019,75.29
+13,Jablka,Apples,2020,79.86
+13,Jablka,Apples,2021,78.46
+13,Jablka,Apples,2022,84.07
+13,Jablka,Apples,2023,66.97
+13,Jablka,Apples,2024,36.80
+13,Jablka,Apples,2025,77.55
+14,Zelí,Cabbage (red and white),2016,64.68
+14,Zelí,Cabbage (red and white),2017,63.13
+14,Zelí,Cabbage (red and white),2018,49.03
+14,Zelí,Cabbage (red and white),2019,51.72
+14,Zelí,Cabbage (red and white),2020,56.70
+14,Zelí,Cabbage (red and white),2021,58.00
+14,Zelí,Cabbage (red and white),2022,59.82
+14,Zelí,Cabbage (red and white),2023,61.16
+14,Zelí,Cabbage (red and white),2024,58.15
+14,Zelí,Cabbage (red and white),2025,62.73
+15,Cibule,Onion,2016,47.05
+15,Cibule,Onion,2017,45.16
+15,Cibule,Onion,2018,37.31
+15,Cibule,Onion,2019,43.15
+15,Cibule,Onion,2020,47.23
+15,Cibule,Onion,2021,45.69
+15,Cibule,Onion,2022,43.93
+15,Cibule,Onion,2023,50.72
+15,Cibule,Onion,2024,41.82
+15,Cibule,Onion,2025,52.46
+16,Mrkev,Carrots,2016,48.58
+16,Mrkev,Carrots,2017,55.72
+16,Mrkev,Carrots,2018,45.26
+16,Mrkev,Carrots,2019,48.15
+16,Mrkev,Carrots,2020,51.27
+16,Mrkev,Carrots,2021,51.22
+16,Mrkev,Carrots,2022,50.78
+16,Mrkev,Carrots,2023,52.69
+16,Mrkev,Carrots,2024,52.32
+16,Mrkev,Carrots,2025,52.36
+17,Rajčata,Tomatoes,2016,24.97
+17,Rajčata,Tomatoes,2017,16.61
+17,Rajčata,Tomatoes,2018,19.14
+17,Rajčata,Tomatoes,2019,19.31
+17,Rajčata,Tomatoes,2020,16.58
+17,Rajčata,Tomatoes,2021,17.76
+17,Rajčata,Tomatoes,2022,19.15
+17,Rajčata,Tomatoes,2023,22.55
+17,Rajčata,Tomatoes,2024,20.01
+17,Rajčata,Tomatoes,2025,21.20
+18,Cukr,Sugar,2016,172.65
+18,Cukr,Sugar,2017,160.05
+18,Cukr,Sugar,2018,157.47
+18,Cukr,Sugar,2019,136.73
+18,Cukr,Sugar,2020,134.67
+18,Cukr,Sugar,2021,165.75
+18,Cukr,Sugar,2022,156.96
+18,Cukr,Sugar,2023,164.82
+18,Cukr,Sugar,2024,179.77
+18,Cukr,Sugar,2025,185.46
+19,Včelí med,Honey,2016,107.55
+19,Včelí med,Honey,2017,93.09
+19,Včelí med,Honey,2018,92.99
+19,Včelí med,Honey,2019,86.99
+19,Včelí med,Honey,2020,74.13
+19,Včelí med,Honey,2021,60.40
+19,Včelí med,Honey,2022,66.26
+19,Včelí med,Honey,2023,73.81
+19,Včelí med,Honey,2024,69.53
+19,Včelí med,Honey,2025,54.28
+20,Minerální vody a nealkoholické nápoje,Mineral waters and non-alcoholic beverages,2016,69.21
+20,Minerální vody a nealkoholické nápoje,Mineral waters and non-alcoholic beverages,2017,65.78
+20,Minerální vody a nealkoholické nápoje,Mineral waters and non-alcoholic beverages,2018,64.71
+20,Minerální vody a nealkoholické nápoje,Mineral waters and non-alcoholic beverages,2019,65.88
+20,Minerální vody a nealkoholické nápoje,Mineral waters and non-alcoholic beverages,2020,67.24
+20,Minerální vody a nealkoholické nápoje,Mineral waters and non-alcoholic beverages,2021,70.85
+20,Minerální vody a nealkoholické nápoje,Mineral waters and non-alcoholic beverages,2022,75.23
+20,Minerální vody a nealkoholické nápoje,Mineral waters and non-alcoholic beverages,2023,75.07
+20,Minerální vody a nealkoholické nápoje,Mineral waters and non-alcoholic beverages,2024,72.13
+20,Minerální vody a nealkoholické nápoje,Mineral waters and non-alcoholic beverages,2025,68.42
