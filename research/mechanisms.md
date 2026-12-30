@@ -22,6 +22,8 @@ The other countries need to put pressure on this account. Find how the arrangeme
 
 The [leadership cases](leadership/README.md) led to a change in the proposed Czech assignment. Put the trainee back in front of the person who had to implement the decision. In [one village](permit-decisions/predni-vyton.md), the grant thought to be at risk came through and construction went ahead. We changed the proposed check in [six permit offices](permit-decisions/README.md) to start with correspondence. A successful handover between databases could still omit a filing or a person. The next test is whether those lessons apply where the employer has a reason to keep expertise inside one laboratory or office and another institution needs it.
 
+A [Czech research appointment](labs/README.md) made us reconsider the proposed six-month support. Check which contracts and payments the university already owes before funding a discretionary extension. A seminar can survive the move of one professor while an individual student's work stalls. Ask the next reader what was agreed before the handover and what new evidence would justify changing it. The same question applies to the director taking over a public decision. See the [procedures and unusual cases](labs/supervision.md).
+
 ## Where to look next
 
 These are research questions and suggested records. The list makes no claim that all records exist, are public or have been obtained. Each line names one decision on which the diagnosis could turn.
