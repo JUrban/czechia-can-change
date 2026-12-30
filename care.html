@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="cs">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jak sladit péči a práci na směny? · Co může Česko změnit</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#132d41;--teal:#02665e;--coral:#97371f;--muted:#435f6e;--line:#c7d6d7;--pale:#eaf4ef}
+body{margin:0;color:var(--ink);font:1rem/1.53 "Open Sans",Arial,sans-serif;background:#f4f7f6}
+nav{background:var(--ink);padding:.9rem 0}nav div,main{max-width:65rem;margin:auto;padding:0 clamp(1rem,3vw,2rem)}
+nav div{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+a{color:var(--teal);text-underline-offset:.2em}nav a{color:white;text-decoration:none}
+header{margin:2rem 0 1.4rem}header p{max-width:76ch;margin:.7rem 0}
+h1,h2{font:600 clamp(2rem,4vw,3rem)/1.1 Georgia,serif;margin:.5rem 0}
+h2{font-size:clamp(1.55rem,3vw,2rem);margin:.3rem 0 1.2rem}
+.kicker{font-size:.82rem;font-weight:bold;color:var(--teal);letter-spacing:.1em;text-transform:uppercase}
+button,input,select{background:white;border:1px solid #879eaa;font:inherit;color:inherit;padding:.45rem .6rem;border-radius:.32rem;min-height:44px}
+button{color:var(--teal);font-weight:bold;border-color:var(--teal);cursor:pointer}button:hover{background:var(--pale)}
+:focus-visible{outline:3px solid #db772f;outline-offset:3px}
+input,select{display:block;width:100%;margin-top:.22rem}
+label,legend{display:block;font-weight:600;margin:0 0 .85rem}
+label input,label select{font-weight:400}
+select{max-width:100%}small,footer{display:block;font-size:.88rem;color:var(--muted);font-weight:400}
+fieldset{border:0;display:flex;gap:.45rem;padding:0;margin:0;min-width:0;flex-wrap:wrap}
+fieldset label{display:flex;flex-direction:column;justify-content:center;align-items:center;border:1px solid var(--line);border-radius:.32rem;padding:.3rem .44rem;min-width:39px;cursor:pointer}
+fieldset label:has(:checked){background:var(--pale);border-color:var(--teal)}
+input[type=checkbox]{width:1.15rem;height:1.15rem;min-height:0;margin:.12rem;accent-color:var(--teal)}
+legend{padding:0;margin-bottom:.3rem}
+.grid{display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);gap:clamp(1rem,4vw,3rem);align-items:start}
+section{background:white;padding:clamp(1rem,2.4vw,1.75rem);border:1px solid var(--line);border-radius:.5rem;min-width:0;margin-bottom:1.6rem;scroll-margin:.8rem}
+.summary{background:var(--ink);color:white;padding:1rem 1.2rem;border-radius:.35rem;font-variant-numeric:tabular-nums}
+.summary strong{font:600 clamp(1.65rem,3vw,2.2rem)/1.3 Georgia,serif;display:block;color:#9ce7c9}
+.summary.warn strong{color:#ffc49c}
+.lines{margin:.65rem 0}.lines div{display:flex;gap:.35rem;justify-content:space-between;flex-wrap:wrap;border-bottom:1px solid var(--line);padding:.42rem 0}
+.lines b{font-variant-numeric:tabular-nums}
+p{margin:.6rem 0}
+.jump{display:flex;gap:1.25rem;flex-wrap:wrap;margin:1.15rem 0;font-weight:600}
+#yearly{display:grid;grid-template-columns:repeat(6,1fr);gap:.4rem;margin:.9rem 0}
+#yearly button{padding:.25rem .05rem;font-size:.86rem}
+#yearly button.over{color:var(--coral);border-color:var(--coral)}
+#yearly button[aria-pressed=true]{color:white;background:var(--ink);border-color:var(--ink)}
+#yearly b{display:block;font-size:1rem}
+.err{color:var(--coral);font-weight:bold}
+footer{padding-bottom:2rem}
+@media(max-width:780px){.grid{grid-template-columns:1fr}}
+@media(max-width:430px){#yearly{grid-template-columns:repeat(4,1fr)}section{padding:.85rem}fieldset{gap:.3rem}}
+@media print{body{background:white}nav,.jump,button.reset{display:none}section{break-inside:avoid}*{print-color-adjust:exact}}
+details{border-top:1px solid var(--line);margin-top:1.2rem;padding-top:.85rem}
+summary{font-weight:bold;cursor:pointer;color:var(--teal)}
+details .grid{margin-top:1.3rem}
+.times{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:.6rem}
+.times input{min-width:0}
+#transfer{margin-top:.65rem}
+@media(max-width:365px){.times{grid-template-columns:1fr}}
+</style>
+<body>
+<nav><div><a href="index.html#s00c09">← Co může Česko změnit</a><a href="index.html#s13x">Návrh pro obec</a></div></nav>
+<main>
+<header>
+<div class="kicker">Rodina a obec · prosinec 2026</div>
+<h1>Jak sladit péči a práci na směny?</h1>
+<p>Tři samostatné výpočty pro různé situace. Údaje zůstávají v prohlížeči. Výsledek je orientační. Podmínky konkrétního případu ověřte u Úřadu práce nebo obce.</p>
+<div class="jump"><a href="#hodiny">01 Docházka</a><a href="#ucet">02 Faktura</a><a href="#obec">03 Obec</a></div>
+</header>
+<noscript>Pro výpočty povolte JavaScript nebo si otevřete <a href="index.html#s00c09">příklady v příručce</a>.</noscript>
+<section id="hodiny">
+<div class="kicker">01 · Dítě mladší dvou let po celý měsíc</div>
+<h2>Hodiny pro rodičovský příspěvek</h2>
+<details id="cesta" style="border-top:0;margin:0 0 1.4rem;padding:0">
+<summary>Kolik hodin péče potřebuji včetně cesty do práce?</summary>
+<div class="grid">
+<div>
+<div class="times">
+<label>Začátek směny<input id="start" type="time" value="07:30" step="60" required></label>
+<label>Konec směny<input id="end" type="time" value="16:00" step="60" required></label>
+<label>Otevření<input id="open" type="time" value="07:45" step="60" required></label>
+<label>Zavření<input id="close" type="time" value="15:45" step="60" required></label>
+</div>
+<label>Cesta jedním směrem v minutách<input id="trip" type="number" value="30" min="0" max="240" required></label>
+<label>Předání při příchodu i odchodu v minutách<input id="handover" type="number" value="15" min="0" max="60" required></label>
+</div>
+<div>
+<div id="span" aria-live="polite"></div>
+<p>Počítáme denní směnu včetně přestávky. Stejná cesta a předání na obou koncích dne. Přenést lze 1 až 12 hodin po čtvrthodinách. Potřebná doba se může lišit od skutečné docházky.</p>
+<button type="button" id="transfer">Použít délku v rozvrhu a vynulovat odpočet</button>
+</div>
+</div>
+</details>
+<div class="grid">
+<div>
+<fieldset id="week"><legend>Pravidelná docházka v roce 2027</legend>
+<label>Po<input type="checkbox" value="1"></label>
+<label>Út<input type="checkbox" value="2" checked></label>
+<label>St<input type="checkbox" value="3" checked></label>
+<label>Čt<input type="checkbox" value="4" checked></label>
+<label>Pá<input type="checkbox" value="5"></label>
+</fieldset>
+<label>Hodin denně (1 až 12)<input id="hours" type="number" min="1" max="12" step=".25" required value="10"></label>
+<label>Měsíc<select id="month"></select></label>
+<label>Odečíst hodiny v tomto měsíci<input id="miss" type="number" required min="0" max="276" step=".25" value="0"><small>Například nemoc, svátky a uzavření. Při změně rozvrhu nebo měsíce se odpočet vynuluje.</small></label>
+<button type="button" class="reset" id="resetA">Příklad z příručky</button>
+</div>
+<div>
+<div id="calendar" aria-live="polite"></div>
+<div id="yearly" aria-label="Měsíce před odečtením absencí"></div>
+<small>Měsíc vyberete také zde. Čísla udávají hodiny před odpočtem, znaménko + označuje překročení 120 hodin.</small>
+<p>Počítáme běžný limit při docházce do jeslí, školky či obdobného zařízení. Započtěte všechny relevantní hodiny i v dalších zařízeních. Od dvou let se tato podmínka nesleduje. Hranice 150 hodin je pouze návrh.</p>
+<a href="index.html#s00c09b">Pravidla a jiné možnosti péče</a>
+</div>
+</div>
+</section>
+<section id="ucet">
+<div class="kicker">02 · Od třetích narozenin do konce srpna</div>
+<h2>Kolik musí rodina zaplatit předem?</h2>
+<div class="grid">
+<div>
+<label>Rok<select id="year"><option value="2026">2026</option><option value="2027">2027 při stejném vzorci</option></select></label>
+<label>Smluvené dny týdně (1 až 5)<input type="number" id="weekly" required min="1" max="5" value="3"></label>
+<label>Hrazené dny v měsíci (1 až 23)<input id="days" type="number" min="1" max="23" required value="12"></label>
+<label>Modelová cena za den v Kč<input id="price" type="number" value="500" step=".01" min="0" max="10000" required><small>Před uplatněním stropu. Počítáme s nejvyšším povoleným navýšením u kratšího týdne.</small></label>
+<button type="button" class="reset" id="resetB">Příklad z příručky</button>
+</div>
+<div>
+<div id="fees" aria-live="polite"></div>
+<p>Předpokládáme splnění § 13b, denní výpočet obce a dotovanou dětskou skupinu s péčí alespoň pět hodin denně. Do tří dnů týdně může poskytovatel zvýšit strop o 10 %. Obec při denním výpočtu vychází ze základní sazby.</p>
+<p>Bez jídla a dopravy. Ověřte skutečné dny, smlouvu, způsob úhrady a splatnost. Pro rok 2027 dosazujeme do stejného vzorce minimální mzdu 24 900 Kč.</p>
+<a href="index.html#s00c09d">Jak žádat obec</a> · <a href="index.html#s13b" lang="en">Fee rules</a>
+</div>
+</div>
+</section>
+<section id="obec">
+<div class="kicker">03 · Obec a stávající skupina pro dvanáct dětí</div>
+<h2>Vyplatí se otevřít o dvě hodiny déle?</h2>
+<div class="grid">
+<div>
+<label>Cena hodiny práce včetně odvodů, Kč<input type="number" id="rate" value="350" min="1" max="2000" required></label>
+<label>Rezerva na zastupování, %<input type="number" id="cover" min="0" max="100" value="20" required></label>
+<label>Dětí, které denně využijí obě hodiny<input type="number" id="users" min="1" max="12" value="6" required></label>
+<label>Jiná služba navíc na dítě a den, Kč<input type="number" id="alt" min="1" max="5000" value="290" required></label>
+<button type="button" class="reset" id="resetC">Příklad z příručky</button>
+</div>
+<div>
+<div id="shifts" aria-live="polite"></div>
+<p>Dvě pečující osoby navíc hodinu ráno a hodinu odpoledne po dvacet dní. Celkem 80 hodin. Stejná úhrada rodiče a příspěvek státu v obou případech. Počítáme jen přírůstek nákladů.</p>
+<p>Ceny jsou ilustrativní. Před hlasováním přičtěte režii a cestu, ověřte kvalifikaci, přestávky, obsazení směn, návaznost péče a skutečnou nabídku. Porovnávejte rovnocenné služby.</p>
+<a href="index.html#s13x">Návrh usnesení</a> · <a href="index.html#s13i" lang="en">Cost comparison</a>
+</div></div></section>
+<footer>Výpočty připravil OpenAI Codex (AI). Nezávislé odborné posouzení dosud chybí. <a href="index.html#guide">Autorství a obsah</a> · <a href="research/care-notes.md" lang="en">Source notes</a> · <a href="data.zip">Data ↓</a></footer>
+</main>
+<script>
+'use strict'
+const get=id=>document.getElementById(id)
+const num=id=>+get(id).value
+const fmt=x=>x.toLocaleString('cs-CZ',{maximumFractionDigits:2})
+const kc=x=>(x/100).toLocaleString('cs-CZ',{minimumFractionDigits:x%100?2:0,maximumFractionDigits:2})+' Kč'
+const names='leden únor březen duben květen červen červenec srpen září říjen listopad prosinec'.split(' ')
+const short='Led Úno Bře Dub Kvě Čvn Čvc Srp Zář Říj Lis Pro'.split(' ')
+const week=[...document.querySelectorAll('#week input')]
+const valid=(...ids)=>ids.every(id=>get(id).validity.valid)
+function report(id,title,key,rows,warning=false){
+ get(id).innerHTML='<div class="summary'+(warning?' warn':'')+'">'+title+'<strong>'+key+'</strong></div><div class="lines">'+
+ rows.map(([a,b])=>'<div><span>'+a+'</span><b>'+b+'</b></div>').join('')+'</div>'
+}
+function error(id,warning){
+ get(id).innerHTML='<p class="err">'+warning+'</p>'
+}
+function sameDay(){
+ const clock=t=>String(Math.floor(t/60)).padStart(2,'0')+':'+String(t%60).padStart(2,'0')
+ const minutes=id=>get(id).valueAsNumber/60000
+ const extra=num('trip')+num('handover')
+ const arrive=minutes('start')-extra, leave=minutes('end')+extra
+ const first=minutes('open'), last=minutes('close')
+ get('transfer').disabled=true
+ if(!valid('start','end','open','close','trip','handover') || arrive<0 || leave>=1440 ||
+    minutes('end')<=minutes('start') || last<=first){
+  return error('span','Zadejte časy v rámci jednoho dne, cestu do 240 a předání do 60 minut. Konec musí být po začátku.')
+ }
+ const length=leave-arrive, gap=length-Math.max(0,Math.min(last,leave)-Math.max(first,arrive))
+ report('span','Potřebuji péči od příchodu do odchodu',clock(arrive)+'–'+clock(leave),[
+  ['Délka',Math.floor(length/60)+' h '+length%60+' min'],
+  ['Před otevřením chybí',Math.min(length,Math.max(0,first-arrive))+' min'],
+  ['Po zavření chybí',Math.min(length,Math.max(0,leave-last))+' min'],
+  ['Bez zajištění péče celkem',gap+' min']],gap>0)
+ get('transfer').disabled=length<60 || length>720 || length%15!==0
+ return length/60
+}
+get('cesta').addEventListener('input',event=>{event.stopPropagation();sameDay()})
+get('transfer').onclick=()=>{
+ const length=sameDay()
+ if(get('transfer').disabled)return
+ get('hours').value=length
+ get('miss').value=0
+ calendar()
+ get('hours').focus()
+}
+sameDay()
+function attendance(pattern,month,hours){
+ let days=0
+ const end=new Date(Date.UTC(2027,month,0)).getUTCDate()
+ for(let day=1;day<=end;day++){
+  const n=new Date(Date.UTC(2027,month-1,day)).getUTCDay()
+  if(pattern.includes(String(n)))days++
+ }
+ return {days,hours:hours*days}
+}
+function invoice(year,weekly,days,price){
+ const base=Math.floor(4*(year===2026?22400:24900)/261)*100
+ const limit=weekly<=3?base*11/10:base
+ const unit=Math.min(limit,Math.round(price*100))
+ const bill=unit*days, repayment=Math.min(base*days,bill)
+ return {base,limit,unit,bill,repayment,net:bill-repayment}
+}
+function staffing(rate,cover,users,alt){
+ const cost=80*rate*(100+cover),days=users*20
+ const outside=100*alt*days
+ return {days,cost,unit:Math.round(cost/days),outside,delta:cost-outside,threshold:Math.ceil(cost/(100*alt))}
+}
+get('month').innerHTML=names.map((n,i)=>'<option value="'+(i+1)+'">'+n+'</option>').join('')
+function calendar(){
+ const pattern=week.filter(el=>el.checked).map(el=>el.value).join('')
+ if(!pattern || !valid('hours')){
+  get('yearly').replaceChildren()
+  return error('calendar','Vyberte den a zadejte 1 až 12 hodin po čtvrthodinách.')
+ }
+ const month=num('month')
+ const all=names.map((_,i)=>attendance(pattern,i+1,num('hours')))
+ const current=all[month-1], hours=current.hours-num('miss')
+ if(!get('yearly').childElementCount){
+  for(let i=0;i<12;i++){
+   const button=document.createElement('button')
+   button.type='button'
+   button.addEventListener('click',()=>{get('month').value=i+1;get('miss').value=0;calendar()})
+   get('yearly').appendChild(button)
+  }
+ }
+ all.forEach(({hours:h},i)=>{
+  const button=get('yearly').children[i]
+  button.className=h>120?'over':''
+  button.setAttribute('aria-pressed',String(month===i+1))
+  button.setAttribute('aria-label',names[i]+', '+fmt(h)+' h'+(h>120?', nad 120 hodin':''))
+  button.innerHTML=short[i]+'<b>'+fmt(h)+(h>120?'+':'')+'</b>'
+ })
+ if(!valid('miss') || hours<0)return error('calendar','Odečtěte nejvýše '+fmt(current.hours)+' hodin po čtvrthodinách.')
+ const compare=cap=>hours>cap?'O '+fmt(hours-cap)+' h více':hours===cap?'Přesně na hranici':'Zbývá '+fmt(cap-hours)+' h'
+ report('calendar','Docházka po odečtení · '+names[month-1],fmt(hours)+' h',[
+  ['Dny podle rozvrhu',current.days],['Před odpočtem',fmt(current.hours)+' h'],
+  ['Limit 120 h',compare(120)],['Návrh 150 h',compare(150)]],hours>120)
+}
+function fees(){
+ if(!valid('weekly','days','price'))return error('fees','Ověřte počty dnů a cenu 0 až 10 000 Kč na haléře.')
+ const days=num('days'),weekly=num('weekly')
+ if(days>4*weekly+Math.min(3,weekly))return error('fees','Tolik dní se do měsíce při těchto pevných dnech nevejde.')
+ const q=invoice(num('year'),weekly,days,num('price'))
+ report('fees','Předem bez jídla a dopravy',kc(q.bill),[
+  ['Základ za den',kc(q.base)],['Strop skupiny za den',kc(q.limit)],['Modelová cena po omezení',kc(q.unit)],
+  ['Obec vrátí',kc(q.repayment)],['Rodina nakonec zaplatí',kc(q.net)]])
+}
+function shifts(){
+ if(!valid('rate','cover','users','alt'))return error('shifts','Použijte celé koruny v rozmezí 1 až 2 000 za hodinu a 1 až 5 000 za službu, rezervu 0 až 100 % a 1 až 12 dětí.')
+ const q=staffing(num('rate'),num('cover'),num('users'),num('alt'))
+ report('shifts','Měsíčně za delší provoz',kc(q.cost),[
+  ['Na dítě a den',kc(q.unit)],['Jiná služba za měsíc',kc(q.outside)],
+  ['Delší provoz za měsíc',q.delta===0?'Stejná cena':(q.delta>0?'Dražší o ':'Levnější o ')+kc(Math.abs(q.delta))],
+  ['Dny péče za všechny děti',q.days],['Alespoň pro vyrovnání ceny',q.threshold>240?'Nad kapacitou':q.threshold+' dní péče']])
+}
+function resetA(){
+ week.forEach(el=>el.checked='234'.includes(el.value))
+ get('hours').value=10;get('month').value=3;get('miss').value=0
+ calendar()
+}
+function resetB(){
+ get('year').value=2026;get('weekly').value=3;get('days').value=12;get('price').value=500
+ fees()
+}
+function resetC(){
+ get('rate').value=350;get('cover').value=20;get('users').value=6;get('alt').value=290
+ shifts()
+}
+get('hodiny').addEventListener('input',event=>{if(event.target.id!=='miss')get('miss').value=0;calendar()})
+get('ucet').addEventListener('input',fees)
+get('obec').addEventListener('input',shifts)
+get('resetA').onclick=resetA
+get('resetB').onclick=resetB
+get('resetC').onclick=resetC
+resetA();resetB();resetC()
+</script>
+</body>
+</html>
