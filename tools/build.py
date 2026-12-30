@@ -6,7 +6,7 @@ from decimal import Decimal as D, ROUND_HALF_UP
 from collections import defaultdict
 escape=html.escape
 date='30 December 2026'
-version='0.13.0'
+version='0.14.0'
 def rows(name):
     with open('evidence/'+name+'.csv') as f:return list(csv.DictReader(f))
 def f(value,places=2):
@@ -79,6 +79,13 @@ from waste_tables import tables as waste_tables
 extras.update(waste_tables(rows,f,table))
 from pay_browser import plot as pay_plot
 extras.update(gaincs=pay_plot(rows,True),gainen=pay_plot(rows,False))
+from care_browser import chart as care_chart
+extras.update(caretimecs=care_chart(rows,True),caretimeen=care_chart(rows,False))
+age_counts=rows('care-admissions')
+extras['careareas']=table(['Region','Under 3','Refused','Of these, in catchment'],
+    [[r['name'].removesuffix(' kraj').replace('Hlavní město Praha','Praha').replace('Česko','Czechia'),
+      f(r['under3'],0),f(r['under3_refused'],0),f(r['overlap_low'],0)+'–'+f(r['overlap_high'],0)]
+      for r in age_counts[1:]+age_counts[:1]], 'regions')
 from road_chart import chart as road_chart
 extras['roadgraph'],road_series=road_chart(rows('road-burden'))
 chart_script=Path('tools/road_chart.js').read_text().replace('@@ROAD_DATA@@',road_series)
@@ -124,10 +131,11 @@ shutil.copy('research/water/README.md',out/'research/water-notes.md')
 shutil.copy('research/materials/README.md',out/'research/waste-notes.md')
 shutil.copy('research/review/README.md',out/'research/review-notes.md')
 shutil.copy('research/taxes/README.md',out/'research/pay-notes.md')
+shutil.copy('research/care/README.md',out/'research/care-notes.md')
 pages=[]
 def page(key,category,label,title,contents,cls=''):
     num=len(pages)+1
-    lang='cs' if key.startswith('00c') or key in ['02','05c','09m','09ra','09wa','09yg','09yn','09zj','09zr','09zza','09zzq','09zzr','16x','16y','17x','18x','18y','18z','18zx','18zy','18zz','18zzx','18zzy','18zzz','18zzza'] else 'en'
+    lang='cs' if key.startswith('00c') or key in ['02','05c','09m','09ra','09wa','09yg','09yn','09zj','09zr','09zza','09zzq','09zzr','13x','16x','16y','17x','18x','18y','18z','18zx','18zy','18zz','18zzx','18zzy','18zzz','18zzza'] else 'en'
     back=index_by_key.get(key,index_by_key['data'])
     alternate=''
     if key.startswith('00'):
@@ -135,6 +143,10 @@ def page(key,category,label,title,contents,cls=''):
         name='English' if lang=='cs' else 'Česky'
         alternate=f'<a href="#s{pair}">{name} · {locations[pair]} →</a>'
     tool=''
+    if key.startswith(('00c09','00e09')) and not key.endswith('g') or key in ('13b','13g','13i','13x'):
+        action='Spočítat hodiny a úhrady' if lang=='cs' else 'Check care hours and costs in Czech'
+        link='care.html'+('#obec' if key in ('13i','13x','00c09f','00e09f') else '#ucet' if key in ('13b','00c09e','00e09e') else '')
+        tool=f'<a class="tool" href="{link}">{action} →</a>'
     if key in ['00c08','00c08a','00c08b','00e08','00e08a','00e08b','17c','17d','17x']:
         action='Vyzkoušet jiné zvýšení mzdy' if lang=='cs' else 'Check a wage change in Czech'
         tool=f'<a class="tool" href="pay.html">{action} →</a>'
@@ -286,6 +298,8 @@ waste_page=Path('tools/waste.html').read_text().replace('@@TOWNS@@',embed([[r['i
 from pay_browser import render as render_pay
 pay_page=render_pay(rows,embed)
 (out/'pay.html').write_text(pay_page)
+care_page=Path('tools/care.html').read_text()
+(out/'care.html').write_text(care_page)
 finder=Path('tools/find.html').read_text().replace('@@ITEMS@@',embed(items))
 (out/'find.html').write_text(finder)
 power=Path('tools/power.html').read_text().replace('@@HOME@@',embed(rows('power-distribution'))).replace('@@PLANT@@',embed(rows('power-vn')))
@@ -439,6 +453,8 @@ with sync_playwright() as pw:
     test_waste(browser.new_page(),waste_page,rows)
     from pay_browser import verify as test_pay
     test_pay(browser.new_page(),pay_page,rows)
+    from care_browser import verify as test_care
+    test_care(browser.new_page(),care_page,rows)
     browser.close()
 from zipfile import ZipFile, ZIP_DEFLATED
 for name,files in [('site/data.zip',list(out.glob('evidence/*'))+list(out.glob('research/*.md'))),('output/github-pages.zip',list(out.rglob('*')))]:

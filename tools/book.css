@@ -180,3 +180,8 @@ nav{display:none}
 .gain div:first-of-type b{flex:1}
 .gain svg{flex:1;min-width:0}
 @media screen and (max-width:480px){.gain div span,.gain div b{flex-basis:22%}}
+.caretime>div{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:.5em;margin:.7em 0;font-size:.86em;text-align:center}
+.caretime i{display:block;height:35px;width:55%;margin:.3em auto;transform:rotate(180deg);border-bottom:1px solid var(--ink)}
+.caretime b{display:block}
+.caretime small{color:var(--grey)}
+@media screen and (max-width:570px){.caretime>div{grid-template-columns:repeat(6,minmax(0,1fr))}}

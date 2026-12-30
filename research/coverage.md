@@ -1,4 +1,4 @@
-# Editorial status after the income paper, edition 0.13.0
+# Editorial status after the childcare paper, edition 0.14.0
 
 This is a work record. It distinguishes evidence already in the handbook from work still owed. No workstream has passed final legal, cost and editorial review.
 
@@ -14,11 +14,11 @@ The paired review files 00c and 00e cover decisions 01, the government programme
 |06|08–09b, 09w–09x, 09ye–09yh, 09z–09zj|Verify school coefficient by host town, regional registers, Prague, rural reach and delegated functions.|
 |07|07, 09z–09zj, 09zs, 12|Verify the live ID and address procedures, statutory consolidation, catalogue decisions, failed alerts and post-login accessibility. Seek evidence of completion and repeat visits.|
 |08|10-13|Confirm 2024 maturity, 2026 policy and insurer practices. Add mental health, dentistry, medicine access and workforce.|
-|09|13, 18|Investigate home care, residential alternatives, disability benefits, child protection and informal care.|
-|10|09a, 14|Quantify enrolment, staff workload, geography, inequality, segregation and child care provision.|
+|09|13–13x, 18|Investigate home care, residential alternatives, disability benefits, child protection and informal care.|
+|10|09a, 13a–13x, 14|Count actual §13b requests, hours, fees, staffing and refusals. Check expiry of allowance and the cost of 150 hours. Quantify school selection, staff workload, geography, inequality and segregation.|
 |11|09zzo–09zzp, 09zzr, 15|Verify the regional confirmation, binding aid limits, training starts and retained jobs. Trace transition cohorts to original sources. Add adult learning results and employer contributions.|
 |12|16–16y|Obtain itemised review files, reasons for five changes, the ministry judgment, final EXPRO settlement and any ERC amendments. Test reviewer fit, staff continuity and compute access. Study public university autonomy, governance, doctoral training, research outputs and applied routes.|
-|13|09zx–09zza, 09zzo–09zzp, 17–17x, 18|Refresh the Q4 examples for 2027. Verify §32 and §40 interpretations and counts including lost claims. Model short hours, multiple employers, self-employment, care, effective marginal rates and joint household income. Add migration and inclusion.|
+|13|13a–13x, 09zx–09zza, 09zzo–09zzp, 17–17x, 18|Refresh the Q4 examples for 2027. Verify §32 and §40 interpretations and counts including lost claims. Model short hours, multiple employers, self-employment, care, effective marginal rates and joint household income. Add migration and inclusion.|
 |14|03, 09zzg–09zzr|Verify signed deadlines, supported replacement investments, engineering comparisons and employment. Investigate entry barriers, scale-up, market competition and productivity, trade and investment.|
 |15|09c–09n, 09zw–09zza, 17c–17f, 19b|Check operative transition clauses for individual building cases, waiting lists, rents by location, local cash flows and the implementation of new support rules. Verify status before any application.|
 |16|09q–09yo, 09zk–09zs, 09zzd–09zzg|Reconcile grid refusals with local connection offers and interruption terms. Bridge risk and broadband grant implementation. Verify the December export definitions, grant terms, launches, wholesale offers, connection tests and RCR53 returns. Obtain the safety plan, annual owner returns and accepted inspection reports. Explain national and road-type discrepancies. Check the operative price ruling, signed amendments, settlement statements and railway residuals. Test a second region and actual accessibility.|
@@ -31,4 +31,4 @@ The paired review files 00c and 00e cover decisions 01, the government programme
 
 ## Sequence for subsequent iterations
 
-Extend the income paper with household care constraints, housing supply, school selection and a funded plan through 2030. Continue the recorded work on farm policy and protection of soil, forests and species. Revisit municipal waste after the announced 2027 decisions. Revisit open civic institutions, police and defence, education, courts, public health, media and culture. Earlier material needs more three-country tests and an integrated fiscal and legislative review.
+Test care constraints against household records. Develop school selection, housing supply and a funded plan through 2030. Continue the recorded work on farm policy and protection of soil, forests and species. Revisit municipal waste after the announced 2027 decisions. Revisit open civic institutions, police and defence, education, courts, public health, media and culture. Earlier material needs more three-country tests and an integrated fiscal and legislative review.
