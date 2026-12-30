@@ -53,6 +53,8 @@ if '--raw' in sys.argv:
     print("Independent SQL replication for all residence groups, 2019-24, passed.")
     print("Year / positive / linked by week 4, 8, 13, six months / latest week")
     for result in db.execute('select y,count(*),sum(firstweek<=4),sum(firstweek<=8),sum(firstweek<=13),count(firstweek),max(firstweek) from cases group by y order by y'):
+        entry=next(r for r in read('screening-timing') if int(r['year'])==result[0])
+        assert tuple(map(int,entry.values()))==result[:-1]
         print(result)
     db.close()
     # Check manually transcribed education values against text extracted from the OECD PDF tables.

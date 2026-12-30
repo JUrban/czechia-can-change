@@ -1,0 +1,3 @@
+CZPILOT https://nsc.uzis.cz/cs/pilotni-projekty-casny-zachyt-onemocneni/
+CZLOCAL https://msmt.gov.cz/media/wp-content/uploads/2026/10/Model-kvalitni-mistni-skolske-spravy_.pdf
+CZLNEWS https://www.spolecenstviobci.gov.cz/aktualni-informace

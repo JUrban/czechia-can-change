@@ -1,0 +1,3 @@
+CZMAIL https://nsc.uzis.cz/projekt/16-optimalizace-programu-screeningu-kolorektalniho-karcinomu/
+CZMP https://nsc.uzis.cz/res/file/projekty/fit/krk-analyticka_zprava_optimalizace.pdf
+CZMF https://statis.msmt.gov.cz/nepedagogove/

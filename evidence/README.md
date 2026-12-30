@@ -21,3 +21,9 @@ Czech Ministry of Health and ÚZIS, Národní zdravotnický informační portál
 ## How to reproduce
 
 Install Python 3 and lxml, curl and pdftotext. Run `python3 tools/collect.py evidence/inputs.txt` from the repository root, followed by `python3 tools/indicators.py` and `python3 tools/regional.py`. The latter reads public data locally and writes aggregate tables. The large source files are intentionally absent. Recalculate in a fresh folder if a source changes. The book can be built offline from the committed tables.
+
+screening-timing.csv counts the first linked procedure cumulatively. Weeks 4, 8 and 13 are inclusive of those week categories, corresponding to elapsed time under 28, 56 and 91 days. The six-month column includes every linked record in scope, up to week category 27. The separate validation query processes only 2019 onwards. No patient-level data are published. The 2024 unknown-residence count is 292. National figures include it.
+
+scenario.csv is an authored illustration. Every unit price and quantity is an assumption. Its CZK 6,789,000 sum is a limited package for testing and excludes the recurring school administration team and clinical expansion. The 25% price sensitivity multiplies the same quantities by 1.25.
+
+The main register is sources.csv. The ID in the first column is the key used in the manuscript. The PDF numbers follow the order of its rows. raw-inputs.csv also preserves the input addresses and digests for tabulations. The digest on the Jager record refers to the Europe PMC search payload containing its abstract, while the reader links to the article DOI. For inspection with a fresh local cache, use the fetch_url column for sources and the url column for raw inputs. A live website may since have changed.

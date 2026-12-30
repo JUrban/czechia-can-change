@@ -36,7 +36,7 @@ with open('.cache/CZCOVERD') as f:
 save('screening-coverage','year code residence population covered crude_pct std_age_sex_pct',rates(data))
 # ID is confined to this file. Collapse multiple colonoscopies to one indicator.
 positive={}
-linked=set()
+linked={}
 with gzip.open('.cache/CZFOLLOWD','rt') as f:
     rows=csv.reader(f)
     header=next(rows)
@@ -49,8 +49,15 @@ with gzip.open('.cache/CZFOLLOWD','rt') as f:
             names.setdefault(r[7],r[8])
         else:
             assert r[1]=='K'
-            linked.add(key)
-assert linked<=positive.keys()
+            week=int(r[12])
+            assert 1<=week<=27
+            linked[key]=min(week,linked.get(key,28))
+assert linked.keys()<=positive.keys()
+by_year=defaultdict(Counter)
+for key in positive:
+    earliest=linked.get(key,99)
+    by_year[key[1]].update([w for w in [4,8,13,27,99] if earliest<=w])
+save('screening-timing','year positive wk4 wk8 wk13 linked',([y,c[99],c[4],c[8],c[13],c[27]] for y,c in sorted(by_year.items())))
 data=newcounts()
 for key,(region,age,sex) in positive.items():
     add(data,key[1],region,(age,sex),1,int(key in linked))

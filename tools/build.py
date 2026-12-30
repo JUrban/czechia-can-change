@@ -6,7 +6,7 @@ from decimal import Decimal as D, ROUND_HALF_UP
 from collections import defaultdict
 escape=html.escape
 date='30 December 2026'
-version='0.1'
+version='0.1.1'
 def rows(name):
     with open('evidence/'+name+'.csv') as f:return list(csv.DictReader(f))
 def f(value,places=2):
@@ -51,6 +51,7 @@ r=follow['CZ']
 n=int(r['positive'])
 y=int(r['linked_colonoscopy'])
 extras['funnel']=f'''<figure><figcaption>Positive screening records in Czechia &nbsp; / &nbsp; 2024</figcaption><div class="rail"><i style="width:{y/n*100}%"></i></div><div class="keys"><div><b>{y:,} &nbsp;·&nbsp; {100*y/n:.1f}%</b>Linked procedure</div><div><b>{n-y:,} &nbsp;·&nbsp; {100-100*y/n:.1f}%</b>No procedure linked in time</div></div></figure>'''
+extras['timing']=table(['Year','Positive','By week 4','By week 8','By week 13','Six months'],[[r['year'],f(r['positive'],0)]+[f(100*D(r[k])/D(r['positive']),1)+'%' for k in ('wk4','wk8','wk13','linked')] for r in rows('screening-timing') if int(r['year'])>=2019])
 extras['pisa']=table(['PISA 2022','Maths','Reading','Science','Maths gap','Low in all three'],[[nm]+[r[k] for k in ['math','reading','science','math_quartile_gap']]+[r['below_level2_all_pct']+'%'] for r,nm in zip(rows('pisa'),['Czechia','Netherlands*','Singapore'])])
 extras['exit']=table(['Entry cohort','Entrants','Early exits','Share'],[[r['entry_year'],f(r['entrants'],0),f(r['early_exit'],0),f(r['pct'])+'%'] for r in rows('early-exit')[-5:]])
 costs=rows('scenario')
@@ -109,8 +110,8 @@ for code,r in series.items():
     link='https://data.worldbank.org/indicator/'+code
     codes.append([f'<a href="{link}">{code}</a>',r['indicator'].replace('between exact ages','between ages'),r['year']])
 page('data','Evidence','Comparative data','How to check the numbers','<p id="ref-WDI"><b>[W] World Bank, World Development Indicators.</b> The table gives each series, its original unit and our last common year. The archive contains the full panel from 2000, where available. Country codes are CZE, NLD and SGP. Release field 16 December 2026.</p>'+table(['Series','Measure','Year'],codes,'codes')+'<p>For each series select the latest year in which all three countries have non-missing values. Calculate gaps before rounding. Never fill gaps using a neighbouring year. Click a series code for its data page. Original queries and snapshot identifiers are in the data files.</p>')
-for start in range(0,len(sources),8):
-    group=sources[start:start+8]
+for start in range(0,len(sources),10):
+    group=sources[start:start+10]
     blocks=''
     for r in group:
         link=escape(r['url'],quote=True)
@@ -132,7 +133,9 @@ with sync_playwright() as pw:
     p.set_content(doc)
     p.emulate_media(media='print')
     p.evaluate('document.fonts.ready')
-    print('Free space in pixels',p.evaluate('''() => [...document.querySelectorAll("article")].map(s=>[s.id,Math.round(s.querySelector(".foot").getBoundingClientRect().top-s.querySelector(".copy").getBoundingClientRect().bottom)])'''))
+    free=p.evaluate('''() => [...document.querySelectorAll("article")].map(s=>[s.id,Math.round(s.querySelector(".foot").getBoundingClientRect().top-s.querySelector(".copy").getBoundingClientRect().bottom)])''')
+    print('Minimum footer clearance',min(free,key=lambda pair:pair[1]))
+    assert all(x>8 for key,x in free),free
     dest=Path('output/pdf/handbook.pdf')
     dest.parent.mkdir(parents=True,exist_ok=True)
     p.pdf(path=dest,prefer_css_page_size=True,print_background=True,tagged=True,outline=True)

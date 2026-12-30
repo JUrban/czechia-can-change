@@ -6,3 +6,27 @@ A working handbook for Czech public decision makers. Written in English, with Cz
 - Start with the [work programme](research/programme.md) and [research log](research/log.md).
 - Research inputs are in `evidence/`. The text is in `manuscript/`. Keep working notes separate from publishable findings.
 - Maintain a local history. A new draft must preserve contrary evidence, acknowledge missing tests and document changed recommendations.
+
+## Working edition 0.1.1
+
+The first volume includes a Czech briefing, 22 short chapters and decision notes, the comparative baseline and source notes. See [coverage and outstanding work](research/coverage.md), the [evidence guide](evidence/README.md) and the [reviewed source register](evidence/sources.csv). It is too early to treat this as comprehensive or legally cleared.
+
+### Build and verify
+
+To recover a downloaded Git bundle, use `git clone czechia-handbook.bundle czechia-handbook` and change into that folder. The source ZIP is an alternative without Git history.
+
+The offline build uses Python 3, Pandoc, Chromium with Open Sans and Liberation Serif, and the Python packages in requirements.txt. A system Chromium executable called `chromium` is used when available. Otherwise install Playwright's Chromium. No web credentials are needed.
+
+```sh
+python3 -m pip install -r requirements.txt
+python3 tools/build.py
+python3 tools/validate.py
+```
+
+Open `site/index.html` in a browser. The printable edition is `output/pdf/handbook.pdf`. The archive `output/github-pages.zip` contains the contents of the static document root. Extract it to the publishing folder of your choice, preserving the relative paths and .nojekyll. There is no remote, Pages deployment or automatic upload in this repository. For a publication review, render with `pdftoppm -scale-to 950 -png output/pdf/handbook.pdf page` and inspect the pages.
+
+### Revise
+
+Each manuscript file starts with a section and short label separated by a vertical bar, then the main heading. Cite a source by its bracketed key. Include a matching source in research/sources.txt and the register. Use a new file, rather than crowding the page, if the build detects a footer collision. The data tables are generated in tools/build.py. To prepare only the HTML text for an editorial check, use `python3 tools/build.py --html-only`.
+
+`python3 tools/validate.py --raw` additionally checks the full local acquisition cache against the supplied digests, independently aggregates the recent screening cohorts in memory and checks PISA against the source PDF. Populate this cache with `python3 tools/collect.py evidence/reviewed-inputs.txt` if needed. This is a vintage check. Any changed source must be inspected before updating hashes. Use `tools/catalogue.py` only when intentionally freezing a new reviewed vintage. Keep raw research downloads and rendered files outside Git. Only publish data you have the right to redistribute and retain all source attribution.

@@ -20,3 +20,12 @@ with open('evidence/raw-inputs.csv','w') as f:
         key,url=line.split()
         item=meta(key)
         out.writerow([key,url,item['date'],item['sha256']])
+
+with open('evidence/reviewed-inputs.txt','w') as f:
+    keys=set()
+    for name in ['sources','raw-inputs']:
+        with open('evidence/'+name+'.csv') as stream:
+            for row in csv.DictReader(stream):
+                if row['id'] not in keys:
+                    print(row['id'],row.get('fetch_url',row['url']),file=f)
+                keys.add(row['id'])
