@@ -1,0 +1,10 @@
+RO1 https://opjak.cz/wp-content/uploads/2023/06/ZAPIS-z-HK-OP-JAK_SV.pdf
+RO1R https://opjak.cz/wp-content/uploads/2023/07/Zapis-z-opravne-HK-OP-JAK_SV_4584_4612.pdf
+RO2 https://opjak.cz/wp-content/uploads/2023/08/Prehled-projednavanych-projektu-dle-data-jednani-HK.pdf
+ROS https://opjak.cz/wp-content/uploads/2023/02/Vzor-Statutu-Hodnotici-komise_SV_1.-krok.pdf
+ROE https://opjak.cz/wp-content/uploads/2023/02/Rules-of-procedure-of-the-Evaluation-Committee_1st-step.pdf
+ROK https://opjak.cz/wp-content/uploads/2022/10/Priloha_c.1_Hodnoticikriteria_Spickovyvyzkum_verze2.pdf
+ROG https://opjak.cz/wp-content/uploads/2022/05/PpZP_obecna_cast_OP_JAK.pdf
+ROA https://opjak.cz/wp-content/uploads/2023/10/PpZP-specificka-OP-JAK_Spickovy-vyzkum-_-verze-3-web.pdf
+ROB https://opjak.cz/wp-content/uploads/2022/10/PpZP-specificka-OP-JAK_Spickovy-vyzkum_verze2.pdf
+ROQ https://opjak.cz/wp-content/uploads/2026/04/Priloha_c_1_Zadost_o_prezkum.docx

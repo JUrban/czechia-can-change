@@ -1,0 +1,13 @@
+RDS https://www.hlidacstatu.cz/Detail/36260197?qs=NextReason
+RDA https://www.hlidacstatu.cz/Detail/32324792?qs=NextReason
+RDC https://www.hlidacstatu.cz/Dotace/Detail/IsRed-510B1117D55B7B2DD8E7F979ABE892D34D5E5A5473928B2C2C57D0DE0466D558?qs=NextReason
+RDD https://www.hlidacstatu.cz/Dotace/Detail/IsVavai-567587FD6A9CD54FBDEB3194D3203F007FF627453EF87F0F5EF0A4A91F5FAD8C?qs=NextReason
+RNED https://www.nationaalgroeifonds.nl/overzicht-lopende-projecten/thema-veiligheid-en-digitalisering/ained
+RNIE https://icai.ai/lab/ai-for-energy-grids-lab/
+RDSR https://smlouvy.gov.cz/smlouva/36260197
+RDAR https://smlouvy.gov.cz/smlouva/32324792
+RSTAR https://starfos.tacr.cz/projekty/GA25-17929X
+RST https://starfos.tacr.cz/cs/project/GA25-17929X
+RGAIS https://www.isvavai.cz/projectDetail.do?rowId=GA25-17929X
+RDGAR https://gacr.cz/wp-content/uploads/2025/03/EXPRO-2025.pdf
+RHM https://www.hlidacstatu.cz/Hledat?q=%2225-17929X%22

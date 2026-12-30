@@ -1,0 +1,17 @@
+RXS https://smlouvy.gov.cz/smlouva/soubor/43954061/25-17929X%20Urban%20-Dohoda%20o%20ukon%C4%8Den%C3%AD_anonym.pdf
+RXSC https://www.hlidacstatu.cz/KopiePrilohy/36260197?hash=c872095a6aea166d36e46e9c9f2d7279bf68c87aa464652f0f129674ea96586c
+RXST https://www.hlidacstatu.cz/Home/TextSmlouvy/36260197?hash=c872095a6aea166d36e46e9c9f2d7279bf68c87aa464652f0f129674ea96586c
+RXA https://smlouvy.gov.cz/smlouva/soubor/39414064/2459254_smlouva_anonym.pdf
+RXAC https://www.hlidacstatu.cz/KopiePrilohy/32324792?hash=a9ba1cdae18133666b889e6e9ce77634532d7200ed71e7ef518f19b84499d544
+RXAT https://www.hlidacstatu.cz/Home/TextSmlouvy/32324792?hash=a9ba1cdae18133666b889e6e9ce77634532d7200ed71e7ef518f19b84499d544
+ROPJ https://opjak.cz/
+ROPJS https://opjak.cz/vyzvy/vyzva-c-02_22_008-spickovy-vyzkum/
+ROPJA https://opjak.cz/vyzvy/
+ROPJVH https://opjak.cz/vysledky-hodnoceni/
+ROPL https://opjak.cz/hodnoceni-a-vyber-projektu/
+RBOT https://www.bottlecapai.com/
+RBT https://bottlecapai.com/
+RBC https://bottlecap.ai/
+RNET https://www.gu.se/en/research/ai4reason
+RMRT https://www.ciirc.cvut.cz/en/?s=grant
+RPRA https://www.cvut.cz/povinne-zverejnovane-informace
