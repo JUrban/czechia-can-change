@@ -1041,3 +1041,8 @@ CAAUD|Dutch Court of Audit · Evidence behind policy|21 April 2021. All 26 gover
 CA8|Singapore Ministry of Finance · Protection of Past Reserves|Presidential powers in the annual budget process and on proposed transactions.
 CANLT|Dutch House of Representatives · Ongekend onrecht, 35 510 no. 2|Parliamentary inquiry into childcare benefits. Conclusions under Grondbeginselen van de rechtsstaat geschonden.
 CA3|OECD · Public Governance Reviews, Czech Republic 2023|Centre-of-government chapter. Competing strategies, oversight, co-ordination and use of evaluations.
+AXV2|Agentura pro podnikání a inovace · Inovační vouchery, výzva IV|Call status, notices of 25 March and 24 September 2026, beneficiaries, cost range, support rate and location.
+AXV3|MPO · Inovační vouchery IV, 01_24_043|Original call, pp. 1 and 11. Initial deadline and allocation revised by notices. Rule protecting submitted applications.
+AXV4|MPO · Inovační vouchery IV, annex 1|Evaluation model, p. 2 and review procedure. Rolling applications, single round, checks and review.
+AXV5|MPO · Inovační vouchery IV, annex 3|Eligible costs, pp. 2–3. Conditions for product testing, exclusions and verification at payment.
+AXV6|MPO · Inovační vouchery IV, annex 2|Specific rules, p. 6. Scope and evidence of laboratory accreditation.

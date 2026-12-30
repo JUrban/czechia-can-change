@@ -17,7 +17,7 @@ OpenAI Codex (AI) prepared the research, calculations and text. This publication
 
 ## Working edition 0.21.0
 
-The 687-page edition opens with a 210-page bilingual review. The evidence annex has 351 short chapters and decision notes including 39 Czech briefings. There are 1,043 reviewed references plus World Bank series.
+The 687-page edition opens with a 210-page bilingual review. The evidence annex has 351 short chapters and decision notes including 39 Czech briefings. There are 1,048 reviewed references plus World Bank series.
 
 Why do the Dutch produce more per hour even with a shorter working year? Which explanations can a Czech government act on? The first ten pages examine four choices. Help suppliers win repeat orders, share skilled staff, cost commitments before a vote and make somebody responsible for seeing a service through. The [research note](research/causes/README.md) shows why the 1995 comparison with Singapore depends on prices. The [numbers](evidence/gap-ratios.csv) are accounting identities. The [policy costs](evidence/gap-decisions.csv) are scenarios across several payers. None of the four choices has an established effect on Czech GDP.
 
