@@ -19,7 +19,9 @@ A working handbook for Czech public decision makers. The national policy review 
 
 OpenAI Codex (AI) prepared the research, calculations and text. This publication is hosted at josefurban.eu from JUrban/czechia-can-change. A second AI assistant commented on earlier drafts. Independent expert review is outstanding.
 
-## Working edition 0.23.0
+## Working edition 0.23.1
+
+Use v0.23.1 or later for a clean build. In v0.23.0 the first run could omit data.zip from the site archive. A publication check caught it before deployment. The build now includes the evidence download on the first run and verifies every site file.
 
 The 749-page edition opens with a 266-page bilingual review. The evidence annex has 351 short chapters and decision notes including 39 Czech briefings. There are 1,110 reviewed references plus World Bank series.
 

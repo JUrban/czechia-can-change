@@ -213,6 +213,10 @@ assert sha(site/'handbook.pdf')==sha('output/pdf/handbook.pdf')
 for zfile in ['output/github-pages.zip','site/data.zip']:
     with zipfile.ZipFile(zfile) as z:
         assert z.testzip()==None
+        if zfile=='output/github-pages.zip':
+            expected={p.relative_to(site).as_posix() for p in site.rglob('*') if p.is_file()}
+            assert 'data.zip' in expected and '.nojekyll' in expected
+            assert len(z.namelist())==len(expected) and set(z.namelist())==expected,expected.symmetric_difference(z.namelist())
         for path in [*Path('research/defence').iterdir(),*Path('research/longcare').iterdir(),*Path('research/sequence').iterdir(),*Path('research/officials').iterdir(),*Path('research/causes').iterdir(),*Path('research/leadership').iterdir(),*Path('research/permit-decisions').iterdir(),Path('research/mechanisms.md')]:
             if path.is_file():assert z.read(str(path))==path.read_bytes()
         for file in z.namelist():

@@ -6,7 +6,7 @@ from decimal import Decimal as D, ROUND_HALF_UP
 from collections import defaultdict
 escape=html.escape
 date='30 December 2026'
-version='0.23.0'
+version='0.23.1'
 def rows(name):
     with open('evidence/'+name+'.csv') as f:return list(csv.DictReader(f))
 def f(value,places=2):
@@ -568,7 +568,8 @@ with sync_playwright() as pw:
     test_schools(browser.new_page(),schools_page,rows)
     browser.close()
 from zipfile import ZipFile, ZIP_DEFLATED
-for name,files in [('site/data.zip',list(out.glob('evidence/*'))+list(out.glob('research/*.md'))+list(out.glob('research/defence/*'))+list(out.glob('research/longcare/*'))+list(out.glob('research/sequence/*'))+list(out.glob('research/officials/*'))+list(out.glob('research/causes/*'))+list(out.glob('research/leadership/*'))+list(out.glob('research/permit-decisions/*'))),('output/github-pages.zip',list(out.rglob('*')))]:
+# Resolve the site contents only after data.zip is written, including on the first build.
+for name,files in [('site/data.zip',list(out.glob('evidence/*'))+list(out.glob('research/*.md'))+list(out.glob('research/defence/*'))+list(out.glob('research/longcare/*'))+list(out.glob('research/sequence/*'))+list(out.glob('research/officials/*'))+list(out.glob('research/causes/*'))+list(out.glob('research/leadership/*'))+list(out.glob('research/permit-decisions/*'))),('output/github-pages.zip',out.rglob('*'))]:
     with ZipFile(name,'w',compression=ZIP_DEFLATED) as z:
         for file in files:
             if file.is_file():z.write(file,file.relative_to(out))
