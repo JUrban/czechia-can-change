@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="cs">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vyplatí se záloha? · Co může Česko změnit</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#122f43;--sea:#006b62;--line:#c5d5d3;--clay:#9c381d;color:var(--ink);background:#f7f8f5;font:16px/1.53 "Open Sans",Arial,sans-serif}
+body,h1,h2,p{margin:0}header{background:var(--ink);color:white}
+main,nav{max-width:980px;margin:auto;padding:28px 4vw}nav{display:flex;gap:12px 24px;flex-wrap:wrap;justify-content:space-between;padding-block:17px}
+a{color:var(--sea);text-underline-offset:.2em}header a{color:white}
+h1,h2{font:500 clamp(2.1rem,4vw,3rem)/1.13 Georgia,"Liberation Serif",serif;margin:.26em 0}
+p{max-width:78ch;margin:.7em 0}
+.over{font-size:.77rem;letter-spacing:.13em;text-transform:uppercase;color:var(--sea);font-weight:bold}
+section{padding:10px 0 34px}section+section{padding-top:32px;border-top:2px solid var(--ink)}
+.two,.inputs,.output{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px 28px;align-items:end}
+.inputs{grid-template-columns:repeat(3,minmax(0,1fr));margin:1em 0}
+input,button{font:inherit;background:white;border:1px solid #6f8883;color:var(--ink);border-radius:3px;padding:.55em .75em;max-width:100%}
+button{color:var(--sea);border-color:var(--sea);cursor:pointer;font-weight:600}
+input[type=text]{width:100%;margin-top:.35em;font-variant-numeric:tabular-nums}input[type=checkbox]{width:18px;height:18px;vertical-align:middle}
+input:disabled{background:#e8eeed;color:#6b7877}input[aria-invalid=true]{border:2px solid var(--clay)}
+label{font-weight:600;font-size:.95rem;display:block}button:hover{background:var(--ink);color:white}
+:focus-visible{outline:3px solid #da6433;outline-offset:3px}
+.output{align-items:stretch;margin:1.6em 0 .45em}.output div{padding:18px;background:white;border-top:4px solid var(--sea)}
+.output div.loss{border-color:var(--clay)}.loss strong,.alert{color:var(--clay)}
+.output strong{display:block;font:normal clamp(1.42rem,2.7vw,2rem)/1.35 Georgia,serif;overflow-wrap:anywhere}
+.slider{display:flex;gap:8px;flex-wrap:wrap;margin:1em 0}
+[hidden]{display:none!important}.note,small,summary{font-size:.91em}summary{cursor:pointer;color:var(--sea);font-weight:700}
+.time{display:grid;grid-template-columns:4em minmax(0,1fr) 13em;align-items:center;font-size:.92em;gap:12px;border-top:1px solid var(--line);padding:.5em 0;font-variant-numeric:tabular-nums}
+.time span:last-child{text-align:right;overflow-wrap:anywhere}.time i{height:.75em;background:linear-gradient(90deg,transparent 49.8%,#456 49.8%,#456 50.2%,transparent 50.2%)}
+.time b{display:block;height:100%}.chosen{font-weight:bold;background:#e7efec}
+.alert{font-weight:bold}.alert:empty{margin:0}
+@media(max-width:680px){.inputs{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.output{grid-template-columns:1fr;gap:10px}}
+@media(max-width:440px){.inputs,.two{grid-template-columns:minmax(0,1fr)}.time{font-size:.81em;grid-template-columns:3.85em minmax(0,1fr) 10em;gap:6px}main{padding:16px}}
+@media print{body{background:white}header,.slider{display:none}section+section{break-before:page}*{print-color-adjust:exact}}
+</style>
+<header><nav><a href="index.html#s00c10s1">← Obrana a rozpočet</a><a href="#ucty">Kontrola zůstatku</a><a href="index.html#s18zzzn1x">Návrh usnesení</a></nav></header>
+<main>
+<noscript>Pro výpočet zapněte JavaScript nebo si stáhněte <a href="evidence/defence-terms.csv">tabulku příkladů</a>.</noscript>
+<section id="cena">
+<p class="over">01 &nbsp; / &nbsp; Veřejné nákupy &nbsp; · &nbsp; Cvičný příklad</p>
+<h1>Vyplatí se záloha?</h1>
+<p>Za stejnou dodávku ve stejný den můžete zaplatit celou cenu při převzetí, nebo část poslat dnes a získat slevu. Zkuste, za jak dlouho náklady na dřívější platbu slevu převýší.</p>
+<p class="note">Zadávejte pouze smyšlené údaje v celých Kč. Výpočet běží v prohlížeči. Údaje se nikam neodesílají.</p>
+<div class="inputs">
+<label>Cena bez zálohy (Kč)<input type="text" inputmode="numeric" id="later" value="100 000 000"></label>
+<label>Celá cena se zálohou (Kč)<input type="text" inputmode="numeric" id="price" value="96 000 000"></label>
+<label>Z toho záloha dnes (Kč)<input type="text" inputmode="numeric" id="advance" value="40 000 000"></label>
+<label>Další náklady dnes (Kč)<input type="text" inputmode="numeric" id="fee" value="200 000"></label>
+<label>Roční sazba (%)<input type="text" inputmode="decimal" id="rate" value="4,9"></label>
+<label>Měsíců do převzetí<input type="text" inputmode="numeric" id="months" value="24"></label>
+</div>
+<label><input type="checkbox" id="absent"> Dodavatel cenu bez zálohy nenabídl.</label>
+<div class="slider"><button id="early">Za 18 měsíců</button><button id="late">Za 24 měsíců</button><button id="reset">Původní příklad</button></div>
+<p class="alert" id="error" role="alert"></p>
+<div id="results">
+<div class="output" aria-live="polite">
+<div id="finding"><span id="label">Výhoda zálohy při převzetí</span><strong id="delta"></strong></div>
+<div><span>Náklady dřívější platby</span><strong id="cost"></strong></div>
+</div>
+<p id="verdict"></p>
+<div id="series"></div>
+<p class="note" id="legend">Vlevo od nuly je výhodnější zaplatit později, vpravo vychází levněji záloha. Každý řádek předpokládá stejný termín u obou nabídek.</p>
+</div>
+<details><summary>Výpočet, zdroj sazby a omezení</summary>
+<p>Koeficient růstu je (1 + roční sazba / 100) umocněno na počet měsíců dělený dvanácti. Náklady dřívější platby získáte tak, že součet zálohy a nákladů placených dnes vynásobíte tímto koeficientem a odečtete zálohu. Výsledek porovnejte se slevou v okamžiku převzetí. Zaokrouhlujeme až na konci na koruny.</p>
+<p>Výchozích 4,9 % vychází z listopadové predikce MF pro rok 2027. Výnos desetiletého dluhopisu používáme jako příklad roční efektivní sazby. Zadejte sazbu 0 až 50 %, dobu 1 až 120 měsíců a částky do 100 miliard. U rozdílných harmonogramů, daní nebo měn přepočtěte všechny platby zvlášť. Riziko neplnění a přínos dřívější dodávky musí posoudit člověk.</p>
+<a href="index.html#s18zzzn1i">Postup a omezení</a> · <a href="evidence/defence-terms.csv">720 variant v CSV</a></details>
+</section>
+<section id="ucty">
+<p class="over">02 &nbsp; / &nbsp; Účetní kontrola &nbsp; · &nbsp; Cvičný příklad</p>
+<h2>Co ještě zbývá vyúčtovat?</h2>
+<p>Zkontrolujte dva nezávislé součty. Nejprve dopočítejte konečný stav z pohybů. Pak rozdělte otevřené zálohy podle termínu. Každou částku uveďte v jedné skupině. Hodnoty v tomto příkladu jsou v <b>milionech Kč</b>.</p>
+<div class="inputs">
+<label>Počáteční stav<input type="text" inputmode="decimal" id="opening" value="100"></label>
+<label>Nové zálohy<input type="text" inputmode="decimal" id="issued" value="25"></label>
+<label>Vyúčtováno dodávkou<input type="text" inputmode="decimal" id="cleared" value="40"></label>
+<label>Vráceno v penězích<input type="text" inputmode="decimal" id="refund" value="3"></label>
+<label>Jiné pohyby (+/−)<input type="text" id="other" value="-2"></label>
+<label>Vykázaný konečný stav<input type="text" inputmode="decimal" id="stated" value="80"></label>
+</div>
+<div class="two">
+<label>V původní lhůtě<input type="text" inputmode="decimal" id="current" value="50"></label>
+<label>V platné prodloužené lhůtě<input type="text" inputmode="decimal" id="revised" value="15"></label>
+<label>Po platné lhůtě<input type="text" inputmode="decimal" id="overdue" value="10"></label>
+<label>Lhůta neověřena<input type="text" inputmode="decimal" id="unknown" value="5"></label>
+</div>
+<div class="slider"><button id="mismatch">Příklad s chybějící vratkou</button><button id="restore">Obnovit součty</button></div>
+<p class="alert" id="error2" role="alert"></p>
+<div id="audit">
+<div class="output" aria-live="polite"><div><span>Pohyby minus konečný stav</span><strong id="flows"></strong></div><div><span>Čtyři skupiny minus konečný stav</span><strong id="groups"></strong></div></div>
+<p id="next"></p>
+</div>
+<p class="note">V jiných pohybech vykazujte zvlášť doložené kurzové změny, odpisy a opravy v čistém součtu. U platného prodloužení rozlište v příloze dodatky sjednané včas a pozdě. Uchovejte i původní termín. Při sporu o platnost použijte skupinu „Lhůta neověřena“. Shoda součtů sama o sobě neověří ani oprávněnost platby, ani splnění smlouvy.</p>
+<a href="index.html#s18zzzn1y">Kontrolní list</a> · <a href="evidence/defence-stock.csv">Skutečné zůstatky 2021–2025</a> · <a href="research/defence/README.md">Metodika</a>
+</section>
+</main>
+<script>
+const el=id=>document.getElementById(id)
+const num=(n,d=0)=>new Intl.NumberFormat('cs-CZ',{maximumFractionDigits:d}).format(n).replaceAll('\u00a0',' ')
+const cz=n=>num(Math.round(Math.abs(n)))+' Kč'
+function input(id,scale=0,limit=1e11){
+ const node=el(id),s=node.value.trim().replace(/[\s\u00a0]/g,'').replace(',','.')
+ const x=Number(s), ok=/^-?\d+(\.\d+)?$/.test(s)&& (s.split('.')[1]||'').length<=scale&&
+ Math.abs(x)<=limit&&(id==='other'||x>=0)
+ node.setAttribute('aria-invalid',String(!ok))
+ return ok?x:NaN
+}
+function terms(p,q,a,f,r,m){
+ const cost=(a+f)*Math.expm1(m*Math.log1p(r/100)/12)+f
+ return [cost,p-q-cost]
+}
+function calculate(){
+ const unavailable=el('absent').checked
+ el('later').disabled=unavailable
+ if(unavailable)el('later').setAttribute('aria-invalid','false')
+ const p=unavailable?0:input('later'),q=input('price'),a=input('advance'),f=input('fee'),r=input('rate',2,50),m=input('months',0,120)
+ let error=''
+ if(![p,q,a,f,r,m].every(Number.isFinite)) error='Opravte označené pole. Použijte celé nezáporné částky do 100 miliard, sazbu do 50 % s nejvýše dvěma desetinnými místy a 1 až 120 měsíců.'
+ else if(m<1||q<1||a>q||(!unavailable&&p<1)) {
+  error='Záloha smí být nejvýše rovna celé ceně. Zadejte kladné ceny a alespoň jeden měsíc.'
+  for(const [id,bad] of [['months',m<1],['price',q<1],['advance',a>q],['later',!unavailable&&p<1]])el(id).setAttribute('aria-invalid',String(bad))
+ }
+ el('error').textContent=error
+ el('results').hidden=!!error
+ if(error)return
+ const [cost,delta]=terms(p,q,a,f,r,m)
+ const zero=Math.abs(delta)<.5
+ el('label').textContent=unavailable?'Porovnání cen':zero?'Rozdíl při převzetí':delta<0?'Platba při převzetí je levnější o':'Záloha je levnější o'
+ el('delta').textContent=unavailable?'Chybí nabídka':cz(delta)
+ el('finding').classList.toggle('loss',unavailable||delta<-.499999)
+ el('cost').textContent=cz(cost)
+ el('verdict').textContent='Po záloze zbývá doplatit '+cz(q-a)+'. Po započtení ceny času a dalších nákladů vychází nákup na '+cz(q+cost)+' k datu převzetí. '+(unavailable?'Bez druhé ceny nelze určit úsporu. Vyžádejte si srovnání nebo doložte, jaké jiné nabídky byly dostupné.':'')
+ el('series').replaceChildren()
+ el('legend').hidden=unavailable
+ if(unavailable)return
+ const steps=[...new Set([6,12,18,24,36,m])].sort((a,b)=>a-b).map(t=>[t,terms(p,q,a,f,r,t)[1]])
+ const max=Math.max(1,...steps.map(v=>Math.abs(v[1])))
+ for(const [t,value] of steps){
+  const row=document.createElement('div')
+  row.className='time'+(t===m?' chosen':'')
+  const txt=document.createElement('span'),bar=document.createElement('i'),b=document.createElement('b'),out=document.createElement('span')
+  txt.textContent=t+' měs.'
+  const w=Math.abs(value)*50/max
+  b.style.cssText='width:'+w+'%;margin-left:'+(value<0?50-w:50)+'%;background:'+(value<0?'var(--clay)':'var(--sea)')
+  bar.setAttribute('aria-hidden','true')
+  bar.append(b)
+  out.textContent=(Math.abs(value)<.5?'':value>0?'+':'−')+cz(value)
+  row.append(txt,bar,out)
+  el('series').append(row)
+ }
+}
+function check(){
+ const vals=['opening','issued','cleared','refund','other','stated','current','revised','overdue','unknown'].map(k=>Math.round(input(k,3,1e6)*1000))
+ const [o,n,c,r,f,end,current,revised,due,unknown]=vals
+ const error=vals.some(x=>!Number.isFinite(x))?'Zadejte nezáporná čísla do milionu s nejvýše třemi desetinnými místy. Pouze jiné pohyby mohou být záporné.':''
+ el('error2').textContent=error
+ el('audit').hidden=!!error
+ if(error)return
+ const x=o+n-c-r+f-end,y=current+revised+due+unknown-end
+ for(const [key,d] of [['flows',x],['groups',y]]){
+   el(key).textContent=num(d/1000,3)+' mil. Kč'
+   el(key).parentNode.classList.toggle('loss',!!d)
+ }
+ el('next').textContent=(x||y?'Prověřte '+(x?'pohyby a doklady':'')+(x&&y?' i ':'')+(y?'rozdělení do skupin':'')+'. ':'Oba součty souhlasí. ')+
+ 'Po lhůtě je '+num(due/1000,3)+' mil. Kč. U dalších '+num(unknown/1000,3)+' mil. Kč ověřte datum.'
+}
+function restore(id){
+ for(const i of el(id).querySelectorAll('input')){
+  if(i.type==='checkbox')i.checked=false
+  else i.value=i.defaultValue
+ }
+}
+el('cena').oninput=calculate
+el('ucty').oninput=check
+el('early').onclick=()=>{el('months').value=18;calculate()}
+el('late').onclick=()=>{el('months').value=24;calculate()}
+el('reset').onclick=()=>{restore('cena');calculate()}
+el('mismatch').onclick=()=>{restore('ucty');el('refund').value=0;check()}
+el('restore').onclick=()=>{restore('ucty');check()}
+calculate()
+check()
+</script>
+</html>

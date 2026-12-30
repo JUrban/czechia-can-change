@@ -166,3 +166,13 @@ Prints 201 and 231 ask different questions. The paired paper 10m1–10m1g and an
 The Dutch November update reconciles proposed spending to the reserve change. We checked the dates and amounts in the local law against the service-area annexes. Singapore’s 2025 parliamentary reply supplies an operations figure that the wider Information Programme cannot. The viewer guide reflects the different wording on copies of earlier correspondence in the website and Council procedure. Verify current law and actual timeliness with counsel, auditors and users before relying on the guide.
 
 The online Czech model tests 39 switch cases, 60 household cases and 324 uniform-rate index cases. It can also take a new price path. No new beneficiary counts, savings estimates or appropriations follow from these examples. Recheck both proposed agendas and the State aid response before the next parliamentary update.
+
+## 30 December 2026 · Defence budgets and supplier advances
+
+The 10s1 paper and 18zzzn1 annex follow the budget vote to the final account. All 48 chapter indicators agree with the reported total. The headline 3.93% includes an estimated wider category. Limiting only that category yields 3.54% on the same GDP. Neither calculation determines what will qualify. Keep the 2025 ministry figure of 2.02% open for reconciliation.
+
+Five year-end balances reveal a rise of CZK 40.799 billion in 2025. They do not establish lateness. Dutch accounts prompted a second, independent check by year of origin. The Singapore audit led us to ask who verified the underlying quotation. One written authorisation in the Dutch record still left the necessity of the advance in dispute.
+
+The proposed trial lasts one quarter. Its central estimate of CZK 160,000 values staff time outside the existing allowance. Test for duplication first. Check each transaction where the statute requires it, regardless of sampling. A later valid extension changes the current date group. Flag a past delay separately.
+
+Checking the narrative against the 720 price scenarios caught a duplicated CZK 200,000 in the two-year explanation before release. Both languages now have automatic checks on the tables, the financed sum and the amount including final payment. A missing refund is a separate accounting exercise.
