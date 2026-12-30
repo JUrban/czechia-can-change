@@ -1,0 +1,10 @@
+option,assumed_czk_hour,setup_hours,files,hours_each,close_hours,hours,cost_czk
+ledger,750,24,0,0,16,40,30000
+sample,750,40,24,4,24,160,120000
+expanded,750,60,60,5,40,400,300000
+ledger,1000,24,0,0,16,40,40000
+sample,1000,40,24,4,24,160,160000
+expanded,1000,60,60,5,40,400,400000
+ledger,1250,24,0,0,16,40,50000
+sample,1250,40,24,4,24,160,200000
+expanded,1250,60,60,5,40,400,500000

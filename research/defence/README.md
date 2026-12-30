@@ -56,3 +56,27 @@ python3 tools/defence_first.py
 ```
 
 Before publication check the latest internal policy and government follow-up on 23/30, the authority and confidentiality rules for committees, a representative review sample, civilian alternatives to the same funding, current Czech and EU fiscal clauses, and the peer institutions' responses. Test cost and approval time against a lighter option. A signed form alone is weak evidence of a better bargain.
+
+## Second investigation · tests of the first recommendation
+
+### Check the existing safeguards first
+
+Act 155/2026 changed the reference forecast in Act 177/2023 §1(2). Use the latest nominal GDP projection for the following fiscal year published by the Ministry of Finance no later than April of the current year and assessed by the Committee for Budgetary Forecasts. The committee assessed the April forecast on 16 April, five members finding it realistic and one optimistic. The amendment took effect on 29 August. The 2027 proposal reports the same April basis. The newer GDP projection cannot simply replace it. The excess over the floor and the size of the ministry budget answer different questions.
+
+The relevant statutory authority for supplier advances on strategic military material in the ministry report is Act 219/1999 §44a(2). It expressly permits more than one quarter and gives the ministry the settlement deadline. A general rule about advances under the budget rules cannot be applied in isolation. DEFCZ25, section 11 (PDF p. 184), asserts that price advantage or maximum attainable non-financial advantage was a condition. It names the current Finance Ministry forecast as the reference for the long rate. The public text does not supply enough detail to replicate the actual test file by file. Obtain the operative internal rule, scope, date of each approval and evidence on exceptions before treating the finding in audit 23/30 as current practice.
+
+Act 231/2025 §§8–16 and 41–43 changes the minimum from January 2027. In particular, §15(2) requires a subsequent management check where §14(3) displaced preliminary control. **Do not sample away a mandatory check.** Select the discretionary pilot separately. Internal audit stays independent. Complete checks begun before commencement under the prior rules. A retrospective pilot cannot impose a new legal test on older decisions.
+
+### A second reading of the Dutch accounts
+
+The two annual accounts, ministry X and fund K, each give four flows or balances by year of origin. From 2022 through 2025 the eight headline identities reconcile exactly at published precision. The K table in 2024 has a EUR 1,000 difference in each of two column totals. Printed components give EUR 1,000 more settled and EUR 1,000 less outstanding than the total line. Preserve both. The 2025 first row says *<2021*, followed by 2022. For X the first 2025 opening of 61,535 thousand euros equals 24,200 plus 37,335 thousand at end 2024, the cohorts up to 2020 and 2021. K opens at 949,620 against 651,817 plus 297,802. The evidence suggests inclusion of 2021. An exact boundary requires the compiler's confirmation.
+
+The ministry narrative gives EUR 6.1 billion to EUR 12.0 billion for advances to third parties. Adding the two gross closing rows gives 7.600 and 13.450 billion to three decimal places. Subtracting the separately described pensions and waiting allowances from X produces 6.113 and 11.971 billion, consistent with the rounded narrative. The scope test is a hypothesis. A matching rounded number cannot prove exclusions or consolidation. Do not rank national advance shares on these denominators.
+
+### What the price model does
+
+Consider a no-advance price P, a total advance-contract price Q including the deposit A, up-front incremental cost F, annual effective rate r and a single common settlement at month m. Both quotes include the same taxes, quantity, dates, currency and enforceable terms. The factor g is (1 + r) raised to m/12. At settlement the advance contract costs Q − A + (A + F)g. Subtract that from P. Positive values favour the advance on financing and quoted price alone. The code rounds at output. Use consistent discounted cash flows for staged payments. No market rate, loss rate, avoided delay or benefit for a specific supplier is imputed.
+
+The separate public reports at DEFCZ25 p. 184 and DEMNO p. 23 motivate the 4.9% illustration. This is the November forecast of the average ten-year bond yield, treated here as an annual effective rate for illustration. Other rates test sensitivity. The cost of the staff review is outside the transaction model. The nine staffing cases are mutually exclusive estimates of opportunity cost. They do not add statutory checks to discretionary hours.
+
+To reproduce the second pass, repeat the commands above with replication.csv and tools/defence.py in place of first-inputs.csv and tools/defence_first.py. The expanded register covers numeric extraction. The handbook source register separately includes the authorities and reports used for interpretation. The pilot has no observed cost, saving or effect on timeliness.
