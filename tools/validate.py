@@ -1,0 +1,91 @@
+"""Offline publication and aggregate checks. Pass --raw for separate query of public NZIP data."""
+import unicodedata, csv, gzip, hashlib, sqlite3, sys, zipfile, re
+from collections import defaultdict
+from pathlib import Path
+from lxml import html
+
+def read(name):
+    with open('evidence/'+name+'.csv') as stream: return list(csv.DictReader(stream))
+def sha(file):return hashlib.sha256(Path(file).read_bytes()).hexdigest()
+wdi=defaultdict(dict)
+for r in read('wdi'):
+    k=r['country'],r['year']
+    assert k not in wdi[r['series']]
+    wdi[r['series']][k]=r['value']
+for s in read('common-year'):
+    data=wdi[s['series']]
+    dates=[{year for code,year in data if code==c} for c in ('CZE','NLD','SGP')]
+    assert max(set.intersection(*dates))==s['year']
+    for c in ('CZE','NLD','SGP'):assert data[c,s['year']]==s[c]
+assert len(wdi)==len(read("common-year"))==16
+for name,total,hit in [('screening-coverage','population','covered'),('screening-followup','positive','linked_colonoscopy')]:
+    aggregates=defaultdict(dict)
+    for row in read(name):
+        n,y=int(row[total]),int(row[hit])
+        assert n>=100 and 0<=y<=n and abs(float(row['crude_pct'])-100*y/n)<.00051
+        aggregates[row['year']][row['code']]=(n,y)
+    for year,regions in aggregates.items():
+        national=regions.pop('CZ')
+        assert tuple(map(sum,zip(*regions.values())))==national
+for r in read('early-exit'):
+    assert abs(float(r['pct'])-100*int(r['early_exit'])/int(r['entrants']))<.00051
+assert sum(int(r['units'])*int(r['czk_per_unit']) for r in read('scenario'))==6789000
+print("WDI common dates and values, Czech national totals, early exits and cost cross-checks passed.")
+if '--raw' in sys.argv:
+    for r in read('raw-inputs')+read('sources'):
+        assert sha('.cache/'+r['id'])==r['sha256'],r['id']
+    db=sqlite3.connect(':memory:')
+    db.execute('pragma temp_store=memory')
+    db.execute('create table events(k text, y int, region text, event text, week int)')
+    with gzip.open('.cache/CZFOLLOWD','rt') as f:
+        reader=csv.reader(f)
+        next(reader)
+        db.executemany('insert into events values(?,?,?,?,?)',((r[0],r[9],r[7],r[1],int(r[12]) if r[1]=='K' else None) for r in reader if int(r[9])>=2019))
+    db.execute("""create temp table cases as
+    select k,y,max(case when event='T' then region end) as home,
+           sum(event='T') as positive, min(week) as firstweek
+    from events group by y,k""")
+    assert db.execute('select count(*) from cases where positive<>1').fetchone()[0]==0
+    rates={(str(y),code):(n,done) for y,code,n,done in db.execute('select y,home,count(*),count(firstweek) from cases group by y,home')}
+    for row in read('screening-followup'):
+        if int(row['year'])>=2019 and row['code']!='CZ':
+            assert rates[row['year'],row['code']]==(int(row['positive']),int(row['linked_colonoscopy']))
+    print("Independent SQL replication for all residence groups, 2019-24, passed.")
+    print("Year / positive / linked by week 4, 8, 13, six months / latest week")
+    for result in db.execute('select y,count(*),sum(firstweek<=4),sum(firstweek<=8),sum(firstweek<=13),count(firstweek),max(firstweek) from cases group by y order by y'):
+        print(result)
+    db.close()
+    # Check manually transcribed education values against text extracted from the OECD PDF tables.
+    raw=Path('.cache/PISA.txt').read_text().split('\f')
+    for country,row in zip(['Czech Republic','Netherlands*','Singapore'],read('pisa')):
+        def fields(page):
+            return next(line.strip()[len(country):].split() for line in raw[page+1].splitlines() if line.strip().startswith(country))
+        a,b=fields(28),fields(31)
+        assert a[:3]==[row['math'],row['reading'],row['science']] and a[-1]==row['below_level2_all_pct']
+        assert [b[0],b[1],b[3]]==[row['coverage_index3'],row['math_variance_escs_pct'],row['math_quartile_gap']]
+    print("All PISA numeric fields and source file hashes checked.")
+    sys.exit()
+from pypdf import PdfReader
+site=Path('site')
+tree=html.parse(str(site/'index.html'))
+ids=tree.xpath('//@id')
+assert len(ids)==len(set(ids))
+for link in tree.xpath('//a/@href'):
+    if link.startswith('#'):assert link[1:] in ids, link
+    elif not link.startswith('https://'): assert (site/link).is_file()
+articles=tree.xpath('//article')
+pdf=PdfReader('output/pdf/handbook.pdf')
+assert len(pdf.pages)==len(articles)
+def norm(s):return ''.join(unicodedata.normalize('NFKC',s).split())
+for p,article in zip(pdf.pages,articles):
+    t=norm(p.extract_text())
+    assert norm(article.xpath('.//h1')[0].text_content()) in t
+    assert norm(article.xpath('./div[@class="copy"]')[0].text_content())[-32:] in t
+    assert not any(c in t for c in ['�','{{','}}'])
+assert sha(site/'handbook.pdf')==sha('output/pdf/handbook.pdf')
+for zfile in ['output/github-pages.zip','site/data.zip']:
+    with zipfile.ZipFile(zfile) as z:
+        assert z.testzip()==None
+        for file in z.namelist():
+            assert z.read(file)==(site/file).read_bytes()
+print(len(articles),"page texts, HTML destinations, PDF identity and archive contents checked.")

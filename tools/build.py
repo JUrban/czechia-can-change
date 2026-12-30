@@ -1,0 +1,151 @@
+"""Generate the static reader and a matching print edition from reviewed sources."""
+import csv, html, re, shutil, subprocess, sys
+from pathlib import Path
+from urllib.parse import urlparse
+from decimal import Decimal as D, ROUND_HALF_UP
+from collections import defaultdict
+escape=html.escape
+date='30 December 2026'
+version='0.1'
+def rows(name):
+    with open('evidence/'+name+'.csv') as f:return list(csv.DictReader(f))
+def f(value,places=2):
+    return f"{D(str(value)).quantize(D(1).scaleb(-places),rounding=ROUND_HALF_UP):,.{places}f}"
+def table(titles,data,cls=''):
+    return '<div class="scroll"><table class="'+cls+'"><thead><tr>'+''.join(f'<th scope="col">{s}</th>' for s in titles)+'</tr></thead><tbody>'+''.join('<tr>'+''.join(f'<td>{x}</td>' for x in row)+'</tr>' for row in data)+'</tbody></table></div>'
+def markdown(text):
+    return subprocess.check_output(['pandoc','-f','markdown-smart-implicit_header_references','-t','html5','--wrap=none','--strip-comments'],input=text,text=True).strip()
+def graphic():
+    # Original linework: three styles of line organised into a common grid.
+    lines=''
+    for i in range(19):
+        x=i*36
+        lines+=f'<path d="M{x-20} 214 L{x+65} 128 L{x+92} 128 L{x+192} 28" stroke="#61c9b0" stroke-width="2.3" fill="none"/>'
+        lines+=f'<path d="M{x-48} 14 V69 Q{x-48} 97 {x-20} 97 H{x+3} Q{x+19} 97 {x+19} 113 V213" stroke="#99b7f4" stroke-width="2" fill="none"/>'
+        lines+=f'<circle cx="{x+19}" cy="175" r="4.3" fill="#ffae72"/>'
+    return '<svg aria-hidden="true" viewBox="0 0 640 225" width="100%">'+lines+'</svg>'
+
+series={r['series']:r for r in rows('common-year')}
+baseline=[]
+selectors=[
+ ('NY.GDP.PCAP.PP.KD','Output per person, PPP',0),('SP.POP.65UP.TO.ZS','Population aged 65+, %',1),
+ ('SP.DYN.LE00.IN','Life expectancy, years',2),('SH.DYN.MORT','Deaths under 5 per 1,000 births',1),
+ ('SL.UEM.TOTL.ZS','Unemployment, % of labour force',2),('SE.TER.ENRR','Gross tertiary enrolment, %',1),
+ ('IT.NET.USER.ZS','Population using the internet, %',1),('EN.ATM.PM25.MC.M3','Exposure to PM2.5, µg/m³',2)]
+for code,label,places in selectors:
+    v=series[code]
+    baseline.append([label,v['year']]+[f(v[c],places) for c in ('CZE','NLD','SGP')])
+extras={'baseline':table(['Indicator','Year','Czechia','Netherlands','Singapore'],baseline)}
+def screen(file,year='2024'):
+    return {i['code']:i for i in rows('screening-'+file) if i['year']==year and i.get('quarter','Q4')=='Q4' and i['code']!='CZ999'}
+reach=screen('coverage')
+follow=screen('followup')
+wait=screen('wait')
+regions=[]
+for code in list(reach)[1:]+['CZ']:
+    r=follow[code]
+    label=r['residence'].replace('Hlavní město Praha','Praha').replace('Česko','Czechia').removesuffix(' kraj')
+    regions.append([label,f(reach[code]['crude_pct'],1)+'%',f(r['positive'],0),f(r['crude_pct'],1)+'%',f(r['std_age_sex_pct'],1)+'%',wait[code]['published_mean_days']])
+extras['regions']=table(['Region','Reach','Positive','Follow-up','Adjusted','Days'],regions,'regions')
+r=follow['CZ']
+n=int(r['positive'])
+y=int(r['linked_colonoscopy'])
+extras['funnel']=f'''<figure><figcaption>Positive screening records in Czechia &nbsp; / &nbsp; 2024</figcaption><div class="rail"><i style="width:{y/n*100}%"></i></div><div class="keys"><div><b>{y:,} &nbsp;·&nbsp; {100*y/n:.1f}%</b>Linked procedure</div><div><b>{n-y:,} &nbsp;·&nbsp; {100-100*y/n:.1f}%</b>No procedure linked in time</div></div></figure>'''
+extras['pisa']=table(['PISA 2022','Maths','Reading','Science','Maths gap','Low in all three'],[[nm]+[r[k] for k in ['math','reading','science','math_quartile_gap']]+[r['below_level2_all_pct']+'%'] for r,nm in zip(rows('pisa'),['Czechia','Netherlands*','Singapore'])])
+extras['exit']=table(['Entry cohort','Entrants','Early exits','Share'],[[r['entry_year'],f(r['entrants'],0),f(r['early_exit'],0),f(r['pct'])+'%'] for r in rows('early-exit')[-5:]])
+costs=rows('scenario')
+totals=[int(r['units'])*int(r['czk_per_unit']) for r in costs]
+extras['budget']=table(['Work item','Assumed units','CZK per unit','CZK'],[[r['purpose'],f(r['units'],0)+' '+r['unit']+'s',f(r['czk_per_unit'],0),f(t,0)] for r,t in zip(costs,totals)]+[['Total, limited scope','','',f(sum(totals),0)]],'budget')
+sources=rows('sources')
+references={r['id']:str(i) for i,r in enumerate(sources,1)}
+references['WDI']='W'
+cited=set()
+def citation(m):
+    key=m[1]
+    cited.add(key)
+    return '<a class="cite" aria-label="Source '+references[key]+'" href="#ref-'+key+'">['+references[key]+']</a>'
+parts=[]
+for path in sorted(Path('manuscript').glob('*.md')):
+    metadata,title,body=path.read_text().split('\n',2)
+    category,label=metadata.split(' | ')
+    title=title.removeprefix('# ')
+    contents=markdown(body)
+    for k,item in extras.items():contents=contents.replace('<p>{{'+k+'}}</p>',item)
+    assert '{{' not in contents
+    contents=re.sub(r'\[([A-Z][A-Z0-9]+)\]',citation,contents)
+    parts.append((path.stem,category,label,title,contents))
+assert cited==set(references),set(references)-cited
+out=Path('site')
+out.mkdir(exist_ok=True)
+(out/'.nojekyll').touch()
+for name in ['evidence','research']:
+    (out/name).mkdir(exist_ok=True)
+    for file in Path(name).glob('*.csv' if name=='evidence' else '*.md'):
+        shutil.copy(file,out/name/file.name)
+shutil.copy('evidence/README.md',out/'evidence/README.md')
+pages=[]
+def page(key,category,label,title,contents,cls=''):
+    num=len(pages)+1
+    lang='cs' if key=='02' else 'en'
+    pages.append(f'''<article class="sheet {cls}" id="s{key}" lang="{lang}">
+    <div class="running"><a href="#contents">{category}</a><span>{label}</span></div>
+    <div class="copy"><h1>{title}</h1>{contents}</div>
+    <div class="foot"><a href="#contents">What Czechia can change</a><span>{num:02d}</span></div></article>''')
+pages.append(f'''<article id="start" class="sheet cover"><div class="running"><span>Public policy handbook</span><span>Working edition &nbsp; {version}</span></div>
+<div class="copy"><p class="issue">Czechia &nbsp; / &nbsp; Netherlands &nbsp; / &nbsp; Singapore</p>
+<h1>What Czechia<br>can change</h1>
+<p class="subtitle">Decisions for government, Parliament<br>and public services</p>
+{graphic()}
+<p class="covernote">Volume I &nbsp; · &nbsp; Institutions and service delivery</p></div>
+<div class="foot"><a href="#contents">Contents &nbsp; →</a><span>{date}</span></div></article>''')
+toc=''
+for ix,(k,cat,label,title,body) in enumerate(parts):
+    toc+=f'<a href="#s{k}"><small>{cat}</small><span>{title}</span><b>{ix+3:02d}</b></a>'
+toc+=f'<a href="#sdata"><small>Evidence</small><span>Data, methods and source notes</span><b>{len(parts)+3:02d}</b></a>'
+pages.append(f'''<article id="contents" class="sheet"><div class="running"><a href="#start">Reader’s guide</a><span>Volume I</span></div><div class="copy"><h1>Contents</h1><p>Begin with the decisions, or go straight to a service. Numbered links lead to the source notes. Tables use published figures or calculations from the accompanying evidence files.</p><div class="toc">{toc}</div></div><div class="foot"><span>Working edition {version}</span><span>02</span></div></article>''')
+for part in parts:page(*part)
+codes=[]
+for code,r in series.items():
+    link='https://data.worldbank.org/indicator/'+code
+    codes.append([f'<a href="{link}">{code}</a>',r['indicator'].replace('between exact ages','between ages'),r['year']])
+page('data','Evidence','Comparative data','How to check the numbers','<p id="ref-WDI"><b>[W] World Bank, World Development Indicators.</b> The table gives each series, its original unit and our last common year. The archive contains the full panel from 2000, where available. Country codes are CZE, NLD and SGP. Release field 16 December 2026.</p>'+table(['Series','Measure','Year'],codes,'codes')+'<p>For each series select the latest year in which all three countries have non-missing values. Calculate gaps before rounding. Never fill gaps using a neighbouring year. Click a series code for its data page. Original queries and snapshot identifiers are in the data files.</p>')
+for start in range(0,len(sources),8):
+    group=sources[start:start+8]
+    blocks=''
+    for r in group:
+        link=escape(r['url'],quote=True)
+        host=urlparse(r['url']).netloc.removeprefix('www.')
+        blocks+=f'''<div class="ref" id="ref-{r['id']}"><b>{references[r['id']]}</b><div><a href="{link}">{escape(r['title'])}</a><p>{escape(r['locator'])} <span>{host}</span></p></div></div>'''
+    page('notes'+str(start),'Evidence',f'Sources {start+1:02d} to {start+len(group):02d}','Source notes',f'<p class="muted">Select a title to open its source. Accessed {date}.</p>'+blocks,'references')
+style=Path('tools/book.css').read_text()
+doc=f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>What Czechia can change · Volume I</title><style>{style}</style></head>
+<body><nav aria-label="Handbook"><a href="#contents">Contents</a><a href="#s02">Česky</a><a href="#sdata">Sources</a><a href="data.zip">Data</a><a href="handbook.pdf">PDF ↓</a></nav>
+<main>{''.join(pages)}</main></body></html>'''
+(out/'index.html').write_text(doc)
+print('Prepared',len(pages),'pages. Total example:',sum(totals))
+if '--html-only' in sys.argv: sys.exit()
+from playwright.sync_api import sync_playwright
+with sync_playwright() as pw:
+    browser=pw.chromium.launch(executable_path=shutil.which("chromium"))
+    p=browser.new_page()
+    p.route('https://**/*',lambda route:route.abort())
+    p.set_content(doc)
+    p.emulate_media(media='print')
+    p.evaluate('document.fonts.ready')
+    print('Free space in pixels',p.evaluate('''() => [...document.querySelectorAll("article")].map(s=>[s.id,Math.round(s.querySelector(".foot").getBoundingClientRect().top-s.querySelector(".copy").getBoundingClientRect().bottom)])'''))
+    dest=Path('output/pdf/handbook.pdf')
+    dest.parent.mkdir(parents=True,exist_ok=True)
+    p.pdf(path=dest,prefer_css_page_size=True,print_background=True,tagged=True,outline=True)
+    shutil.copy(dest,out/dest.name)
+    p.emulate_media(media='screen')
+    for w in [380,768,1280]:
+        p.set_viewport_size(dict(width=w,height=880))
+        assert p.evaluate("document.documentElement.scrollWidth <= innerWidth")
+        assert p.evaluate("""[...document.querySelectorAll('a[href^="#"]')].every(a=>document.getElementById(a.hash.slice(1)))""")
+        if w==380:p.screenshot(path='output/mobile.png')
+    browser.close()
+from zipfile import ZipFile, ZIP_DEFLATED
+for name,files in [('site/data.zip',list(out.glob('evidence/*'))+list(out.glob('research/*.md'))),('output/github-pages.zip',list(out.rglob('*')))]:
+    with ZipFile(name,'w',compression=ZIP_DEFLATED) as z:
+        for file in files:
+            if file.is_file():z.write(file,file.relative_to(out))
