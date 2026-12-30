@@ -304,13 +304,13 @@ DGVID|MPO · High speed internet I, call text|01_23_034, pp. 1, 8, 11–12. Earl
 DGVIR|MPO · Special rules for broadband I|Version 3.3, pp. 8–11, 15, 27 and 40–42. Indicators, activation and wholesale timing.
 DGWH|MPO · Annex 7b, wholesale offer for VHCN|Section II, reference offer contents and published terms. Check grant version.
 DGDOT|DotaceEU · Lists of Operations|Monthly series 2021–27. Projects with legal acts, archive, fields and scope.
-DGJUN|DotaceEU · 1 June 2026|Sheet1, Call 01_23_034. Registration number H, repeated project data AA–AI.
-DGJUL|DotaceEU · 1 July 2026|Sheet1, same 58 project numbers. Row locators in broadband-projects.csv.
-DGAUG|DotaceEU · 1 August 2026|Sheet1, Call 01_23_034. Repeated project amounts and missing claim fields.
-DGSEP|DotaceEU · 1 September 2026|Sheet1, Call 01_23_034. Group using the complete project identifier.
-DGOCT|DotaceEU · 1 October 2026|Sheet1, Call 01_23_034. Recheck legal act financing across months.
-DGNOV|DotaceEU · 1 November 2026|Sheet1, H and AA–AC. Wider register comparison uses consistent project records.
-DGDEC|DotaceEU · 1 December 2026|Sheet1, rows 5956–6406 and wider comparison. Status, dates, costs and EU shares.
+DGJUN|DotaceEU · 1 June 2026|Calls 01_23_034 and 01_24_049. Project numbers in H and financing in AA–AI.
+DGJUL|DotaceEU · 1 July 2026|Calls 01_23_034 and 01_24_049. Both project files contain row numbers.
+DGAUG|DotaceEU · 1 August 2026|Calls 01_23_034 and 01_24_049. Repeated project amounts and claim fields.
+DGSEP|DotaceEU · 1 September 2026|Calls 01_23_034 and 01_24_049. Group using complete project numbers.
+DGOCT|DotaceEU · 1 October 2026|Calls 01_23_034 and 01_24_049. Recheck financing across months.
+DGNOV|DotaceEU · 1 November 2026|Calls 01_23_034 and 01_24_049. Compare H, U and AA–AI across months.
+DGDEC|DotaceEU · 1 December 2026|Sheet1, rows 5956–6406 and 7319–7875. Dates, costs, EU amounts and claims.
 DGCZB4|Czech Act 300/2008 · Electronic acts|Sagit, enacted §17(3)–(5). Public authority delivery, exceptions and separate procedural remedies.
 DGDF|Czech data box service · Archiving FAQ|Jak se zprávy v datové schránce archivují? Storage for delivery by login and saving a copy.
 DGDS|DIA · Data box consultation, November 2025|PDF pp. 2–3. User concerns and features introduced 19 September 2025.
@@ -322,3 +322,65 @@ DGSMS|Singapore MDDI · Government SMS launch|13 June 2024, paras 1–5. Scope a
 DGSMS2|Singapore · Government SMS guidance|How to identify messages, agency identification, exceptions and reporting route.
 DGWEB|DIA · Accessibility monitoring 2022–24|English version, pp. 13, 15, 17–18, 30 and 32–33. Methods, scope and remedial action.
 DGWEBC|DIA · Monitoring přístupnosti 2022–2024|Czech version, pp. 13, 17–18 and 31. Login limitations and statement checks.
+PWU0|Eurostat · nrg_pc_204|2019–2026 S1, Czechia and Netherlands. Household bands, EUR and PPS per kWh, I_TAX and X_TAX.
+PWU1|Eurostat · nrg_pc_205|Non-household bands. X_VAT removes VAT and other recoverable taxes and levies. No Czech top-band value in 2026 S1.
+PWU2|Eurostat · nrg_pc_204_c|Annual household components to 2025. NRG_SUP, NETC, TAX_FEE_LEV_CHRG. Allowances reported separately.
+PWU3|Eurostat · nrg_pc_205_c|Annual non-household components to 2025. EUR, band IC. Some Czech subcomponents estimated.
+PWNTH|CBS · Aardgas en elektriciteit|Delivery, transport, connection, tax and end-user price definitions. Distinguish monthly offer and half-year series.
+PWNLT|Belastingdienst · Energiebelasting|Belasting op elektriciteit and Belastingvermindering per elektriciteitsaansluiting, 2025–26. Building use condition.
+PWZERO|ERÚ · Change of 2026 regulated prices|29 Dec 2025, updated 6 Jan 2026. POZE, government resolution, original and revised financing.
+PWB26|ERÚ · Cenový výměr 15/2025|Amends 13/2025. POZE and commencement. Do not rely on the original schedule alone.
+PWNEW|ERÚ · Regulated prices for 2027|30 Nov 2026. POZE funding, coal, low-voltage average, change of tariff structure and differing effects.
+PWFIN|Act 295/2026 Sb. · Annex 4 to the budget, via Sagit|Chapter 322, printed p. 26, PDF p. 20. Six expenditure headings and nested nuclear subitem. Scanned table.
+PW215|Act 215/2026 Sb. · Promulgated text via Sagit|Part Two, Arts III and IV, also Art LXXXV. Statutory renaming from 1 Jan 2027 and construction competences.
+PWLX26|ERÚ · 2026 low-voltage distribution workbook|Distribuce, rows 274–307. D01d and D02d. Pre-tax. Separate from the price of electricity.
+PWLX|ERÚ · 2027 low-voltage distribution workbook|First three sheets. Rows 5, 7 and 11–18. Category D, monthly and energy-linked charges, before VAT.
+PWL27|ERÚ · Cenový výměr 12/2026|PDF pp. 4, 29–31, 46. Condition 7, D01d, D02d, eligibility, timing and effective date.
+PWL26|ERÚ · Cenový výměr 14/2025|Category D, D01d and D02d monthly and volume prices for 2026. Compare like breaker sizes.
+PWSGH|SP Group · Historical Electricity Tariff|Both sheets, rows 3–5 and tariff without GST rows 9–15. Use quarters from Jan 2019 through Oct 2026 only.
+PWS2|SingStat M890991 · SP Group monthly tariffs|Series 1 and 3–6. Rates excluding GST to June 2026. Domestic and high tension small supplies.
+PWS3|SingStat M891001 · SP Group annual tariffs|Series 1. Annual low tension domestic rate, Singapore cents per kWh before GST. SP tariffs only.
+PWSGB|GovBenefits · Budget 2026 Measures|U-Save eligibility, FY schedule, automatic credit, unused balances and retailer payment order.
+PWLAB|MPSV · Dávka státní sociální pomoci|Application, Labour Office, benefit components, income and asset assessment. Check the effective date.
+PWSA|Act 151/2025 Sb. · Promulgated text via Sagit|§§2–3, 23, 26, 32–34, 40 and 44. Energy, housing, recalculation. Apply amendments and check current regulations.
+PWSAM1|Act 360/2025 Sb. · Via Sagit|Art XXX. Related changes to state social assistance, eligibility, incapacity and records.
+PWSAM2|Act 35/2026 Sb. · Via Sagit|Part One, transitional dates under §91. Read first before applying the regime to former beneficiaries.
+PWSAM3|Act 152/2026 Sb. · Via Sagit|Arts III–V and commencement. §7, district-level rent rules, transition from October 2026.
+PWLH|MPSV · Notice 169/2026 Sb.|District rent norms for 1 Oct–31 Dec 2026 only. Do not carry rates into a new period.
+PWU4|Eurostat · nrg_bal_peh|Gross electricity, GEP, GWh, 2019–25. Do not sum overlapping energy products or equate gross generation with end use.
+PWU5|Eurostat · nrg_bal_s|Electricity E7000 in GWh, 2019–25. Imports, exports, final energy consumption and sector splits.
+PWYR|ERÚ · Operation of the Czech electricity system, 2025|PDF p. 3 and sections 3, 4, 8, 9 and 10. Estimates and missing returns at the cut-off.
+PWYX|ERÚ · 2025 operating report workbook|Sheets 3.1, 4.3, 4.5, 8.1, 9.2, 10.6. Source units vary. Keep physical net flows signed.
+PWS0|SingStat M890841 · EMA annual electricity|Gross generation including solar from 2016, consumption, industrial-related and household series in GWh. SSIC break in 2021.
+PWS1|SingStat M891621 · EMA energy flows|Input to main producers and autoproducers in ktoe. Table footnote flags 2025 as at June. Use 2024 for fuel shares.
+PWENV|Singapore NCCS · Power|Reliance on imported gas, domestic solar, regional grids and diversification. Policy background.
+PWEND|ČEPS · Retirement assessment, 27 January 2026|PDF pp. 3, 5, 12–13. Three notifications, 2027 only. Resource adequacy and system findings. No cost appraisal.
+PWMPDF|ERÚ · Monitoring připojování výroben, 30 June 2026|Tables 1–9 and §2.4. Flows, alternative offers, reasons, realised connections and negative reported MW.
+PWDM|ČEZ Distribuce · Mapa pro odběry|15 Dec 2026. Indicative demand capacity for VN and VVN, application and limits.
+PWGS|ČEZ Distribuce · Mapa pro výrobny|15 Dec 2026. Generator map, NN, VN and VVN. Only an application can give a binding answer.
+PWSTO|ČEZ Distribuce · Mapa pro akumulace|15 Dec 2026. Storage layer for VN and VVN. Availability changes.
+PWINN|ERÚ · Inovace tarifní struktury na hladinách VN a VVN|7 Oct 2026. Processing times, estimates, contact with distributors and separate pending contracts.
+PWH27|ERÚ · Cenový výměr 11/2026|PDF pp. 12–16 and 145. §§4.1–4.18, T1, T2 and excess. Effective from 1 Jan 2027. Check special adjustments.
+PWACDOC|ACM · Overzicht congestiemaatregelen|11 November 2026, pp. 4–5 and 9. Alternative grid rights, group contracts and social priority.
+PWCT|RVO · Flexibele contracten|Congestion management, alternative rights, waiting list and limits on group contracting.
+PWPR|RVO · Voorrang bij een tekort op het elektriciteitsnet|27 October 2026. Eligible categories, application and transition for small connections.
+PWDU|RVO · Flex-e flexibiliteitsscan|21 Dec 2026. Large connection, scan cost share, grant maximum and application window.
+PWCF|Singapore NCCS · Carbon Tax|9 July 2026. Price path, transition framework and international credit ceiling.
+PWETS|European Commission · EU ETS free allocation|Manufacturing benchmarks, leakage and electricity generation. Check current sector law and State aid separately.
+PWNLE|RVO · Versnelde klimaatinvesteringen industrie|17 Dec 2026. VEKI budget status, eligible industries, payback, absolute reductions and nominal closing date.
+PWSFY|Enterprise Singapore · Energy Efficiency Grant|Base and advanced routes, pre-approved equipment and eligibility. Check sector and current window.
+PWSFAQ|Singapore · Energy Efficiency Grant FAQ|Base Generic equipment, deposits, non-retroactivity, company cap and time period.
+PWII|Agentura pro podnikání a inovace · Úspory energie II|Closed round. Notices of 19 March and 3 June 2026, call funding and audit remedies.
+PWCAL|OP TAK · Energy Savings II call, updated March 2026|pp. 1, 4–6 and 17. 01_24_049, eligible activities, physical completion and call changes.
+PWSC|OP TAK · Energy Savings II special rules|26 Jan 2026, pp. 8–12. Capacity evidence, mandatory indicators and pre-award extensions.
+PWCON|API · Alternative investment and control|pp. 1–2. Asset life, credible alternative, maintenance and replacement costs.
+PWAID|OP TAK · Model energy grant decision|Art 3.4 and change procedure. Planned end and actual end. The individual signed decision controls.
+PWRULE|API · Metodika OP TAK|Download links for rules through 31 December 2026 and from 1 January 2027. Check the cover inside the file.
+PWG26|OP TAK · General rules v10, archive|ZIP, PDF ending obecna-cast-verze-10.pdf, effective 23 March 2026. pp. 5 and 54–55. Version, extensions and completion.
+PWG27|OP TAK · General rules v11|Effective 1 January 2027. pp. 1, 5 and 55. Version and timing. File URL still contains verze-10.
+PWWS2|Singapore · Career Conversion Programmes for Individuals|Place-and-Train, Attach-and-Train, job redesign and eligibility. Programme rules, not a causal evaluation.
+PWMBOT|SNN · Just Transition Fund vocational pilot|6 March 2026. Groningen and Emmen, DCTerra, Noorderpoort and Alfa-college. Grant, age range and scope.
+PWWC|OP Spravedlivá transformace · Výzva 33|Moravskoslezský kraj. Current application and document index, 21 December 2026 revision.
+PW33|OPST · Call 33, updated 21 December 2026|pp. 2, 4–10. Deadline, eligible employers and workers, aid, regional confirmation, finance and exclusions.
+PWPAC|TRAUTOM · Vzdělávání ve firmách|Regional procedure, plan submission, review and application. Use the current call for governing provisions.
+PWA33|OPST · Assessment of a firm's transformation plan|Call 33, annex 2. Ten criteria, relevance, consequences and regional test for criterion 9.

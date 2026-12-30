@@ -17,6 +17,8 @@ from check_roads import validate as validate_roads
 validate_roads(read,'--raw' in sys.argv)
 from check_digital import validate as validate_digital
 validate_digital(read,'--raw' in sys.argv)
+from check_power import validate as validate_power
+validate_power(read,'--raw' in sys.argv)
 wdi=defaultdict(dict)
 for r in read('wdi'):
     k=r['country'],r['year']

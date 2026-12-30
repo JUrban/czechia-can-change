@@ -20,6 +20,8 @@ def combine(read):
         add('road-staff',purpose,'hour',[(int(r['units'])*int(r['hours_each']),int(r['estimated_czk'])) for r in road if r['stage']==n])
     for n,purpose in [('1','Four registration offices'),('2','Broadband grant review')]:
         add('digital-staff',purpose,'hour',[(int(r['units'])*int(r['hours_each']),int(r['estimated_czk'])) for r in read('digital-staff') if r['stage']==n])
+    for n,purpose in [('1','Benefit case review'),('2','Grid and efficiency review')]:
+        add('power-staff',purpose,'hour',[(int(r['units'])*int(r['hours_each']),int(r['estimated_czk'])) for r in read('power-staff') if r['stage']==n])
     return out
 
 if __name__=='__main__':

@@ -1,0 +1,8 @@
+stage,work,units,hours_each,rate_czk,estimated_czk
+1,Household case tests,12,2,720,17280
+1,Legal and benefit checks,2,10,1100,22000
+2,Network and price review,2,16,1150,36800
+2,Monthly grant comparison,1,16,850,13600
+2,Selected grant files,12,4,980,47040
+2,Engineering checks,6,6,1150,41400
+2,Joint review and report,2,8,900,14400

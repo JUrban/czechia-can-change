@@ -6,7 +6,7 @@ from decimal import Decimal as D, ROUND_HALF_UP
 from collections import defaultdict
 escape=html.escape
 date='30 December 2026'
-version='0.6.0'
+version='0.7.0'
 def rows(name):
     with open('evidence/'+name+'.csv') as f:return list(csv.DictReader(f))
 def f(value,places=2):
@@ -67,6 +67,8 @@ from road_tables import tables as road_tables
 extras.update(road_tables(rows,f,table))
 from digital_tables import tables as digital_tables
 extras.update(digital_tables(rows,f,table))
+from power_tables import tables as power_tables
+extras.update(power_tables(rows,f,table))
 from road_chart import chart as road_chart
 extras['roadgraph'],road_series=road_chart(rows('road-burden'))
 chart_script=Path('tools/road_chart.js').read_text().replace('@@ROAD_DATA@@',road_series)
@@ -105,12 +107,16 @@ shutil.copy('research/places/README.md',out/'research/housing-notes.md')
 shutil.copy('research/networks/README.md',out/'research/transport-notes.md')
 shutil.copy('research/roads/README.md',out/'research/road-notes.md')
 shutil.copy('research/digital/README.md',out/'research/digital-notes.md')
+shutil.copy('research/power/README.md',out/'research/power-notes.md')
 pages=[]
 def page(key,category,label,title,contents,cls=''):
     num=len(pages)+1
-    lang='cs' if key in ['02','05c','09m','09ra','09wa','09yg','09yn','09zj','09zr'] else 'en'
+    lang='cs' if key in ['02','05c','09m','09ra','09wa','09yg','09yn','09zj','09zr','09zza','09zzq','09zzr'] else 'en'
     back=index_by_key.get(key,index_by_key['data'])
     tool=''
+    if key in ['09zzk','09zzl','09zzq']:
+        label='Stáhnout kontrolní list pro 479 projektů' if key=='09zzq' else 'Download the Czech review sheet for 479 projects'
+        tool=f'<a class="tool" href="evidence/kontrola-uspor.csv" download>{label} ↓</a>'
     if key in ['09zn','09zp','09zr']:
         labelled='Vyhledat projekty podle kraje' if key=='09zr' else 'Find projects by region in Czech'
         tool=f'<a class="tool" href="grants.html">{labelled} →</a>'

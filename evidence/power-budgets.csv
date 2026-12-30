@@ -1,0 +1,4 @@
+coverage,per_month_czk,households,months,gross_cost_czk
+smaller,250,50000,6,75000000
+larger,250,200000,6,300000000
+full_year,250,200000,12,600000000

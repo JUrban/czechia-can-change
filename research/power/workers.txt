@@ -1,0 +1,11 @@
+PWWC https://opst.cz/dotace/33-vyzva/
+PWWL https://www.nrb.cz/produkt/uver-transformace/
+PWWB https://www.nrinvesticni.cz/investicni-programy/brownfield-fond-opst/
+PWWN https://www.snn.nl/zakelijke-subsidies/just-transition-fund
+PWWN2 https://www.snn.nl/jtf
+PWWN3 https://www.snn.nl/zakelijke-subsidies
+PWWNS https://www.uitvoeringvanbeleidszw.nl/subsidies-en-regelingen/just-transition-fund
+PWWS https://www.wsg.gov.sg/home/employers-industry-partners/workforce-development-job-redesign/career-conversion-programmes-employer
+PWWS2 https://www.wsg.gov.sg/home/individuals/attachment-placement-programmes/career-conversion-programmes-for-individuals
+PWWS3 https://www.wsg.gov.sg/home/employers-industry-partners
+PWWS4 https://conversion.mycareersfuture.gov.sg/Portal/ProgramListing.aspx
