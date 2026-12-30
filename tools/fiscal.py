@@ -68,7 +68,7 @@ for i,row in enumerate(data):
             assert all(v in [None,'',0] for v in values)
             continue
         income,cost,benefits,admin,balance=values
-        residual=round(cost-benefits-admin,6)
+        residual=round(cost-benefits-admin,6) or 0.0
         # Keep the published components even when the ministry totals do not reconcile.
         assert bool(residual)==(year==2018 and m<=7)
         assert abs(income-cost-balance)<1e-6

@@ -44,6 +44,7 @@ tbody tr:nth-child(even){background:#f2f6f7}
 .codes td:first-child{white-space:nowrap}
 figure{margin:.95em 0 1em;color:var(--ink);padding:1em;background:#f3f6f7}
 figcaption{font-size:.8em;font-weight:600}
+.debt-chart svg{width:100%;margin-top:.7em;display:block}
 .rail{height:1.45em;margin:.6em 0;background:#eb9967}
 .rail i{display:block;height:100%;background:#05756c}
 .keys{display:flex;justify-content:space-between;font-size:.87em}

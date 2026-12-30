@@ -7,6 +7,8 @@ from lxml import html
 def read(name):
     with open('evidence/'+name+'.csv') as stream: return list(csv.DictReader(stream))
 def sha(file):return hashlib.sha256(Path(file).read_bytes()).hexdigest()
+from check_finance import validate
+validate(read,'--raw' in sys.argv)
 wdi=defaultdict(dict)
 for r in read('wdi'):
     k=r['country'],r['year']
@@ -76,6 +78,8 @@ for link in tree.xpath('//a/@href'):
     if link.startswith('#'):assert link[1:] in ids, link
     elif not link.startswith('https://'): assert (site/link).is_file()
 articles=tree.xpath('//article')
+for a in tree.xpath('//div[@class="toc"]/a'):
+    assert articles[int(a.xpath('./b')[0].text)-1].get('id')==a.get('href')[1:]
 pdf=PdfReader('output/pdf/handbook.pdf')
 assert len(pdf.pages)==len(articles)
 def norm(s):return ''.join(unicodedata.normalize('NFKC',s).split())
