@@ -4,6 +4,8 @@ Research note, Czechia, 30 December 2026. A change to the recommendation in the 
 
 Two comparisons change the design. [The Dutch intake](netherlands.md) explains who makes dates available and why a missed discussion differs from a missed examination. [Singapore’s switch to clinic distribution](singapore.md) follows the argument between a former organiser and a ministry responsible for results. To reproduce the bounds and illustrations run `python3 research/clinical-return/check.py` from the repository root. Add `--raw` for direct checks against the local acquisition cache.
 
+**Payment and measurement update.** [The insurer's template](insurer.md) can reward coverage even when nobody can trace a positive result to a clinical conclusion. The claims field includes a code for partial examinations. The same note tests the public booking instructions in two hospitals in the same group.
+
 ## Start at the doctor who gave the test
 
 Imagine a woman who accepts a stool test from her gynaecologist. She receives a positive result, discusses it and wants the recommended examination. Who at that surgery can tell her that a centre has accepted her referral? Who will see the conclusion, including a finding that arrives after the visit?

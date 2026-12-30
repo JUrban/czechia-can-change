@@ -94,3 +94,46 @@ if '--raw' in sys.argv:
     for item in ('21 studies','19 613','1.24','1.15-1.33','57.1','1.68','1.09-2.60','91.9'):
         assert item in abstract,item
 print('Dutch programme, Singapore study margins and teaching illustration checked.')
+
+# Article V.3, interpretation using whole percentage points.
+def rate(previous,current,new=False,ceiling=False):
+    if current >= (30 if new else 60):
+        return 40
+    gain=current-previous
+    if new or gain<5:
+        return 0
+    return min(40,5*gain) if ceiling else 5*gain
+
+cases=(53,54,57,58,59,60,61)
+for prior,want in [(49,[0,25,40,45,50,40,40]), (55,[0,0,0,0,0,40,40])]:
+    assert [rate(prior,v) for v in cases]==want
+assert rate(0,29,new=True)==0 and rate(0,30,new=True)==40
+for prior in range(101):
+    assert all(rate(prior,x,ceiling=True)<=rate(prior,x+1,ceiling=True) for x in range(100))
+    assert (rate(prior,59)>rate(prior,60)) == (prior<=50)
+
+if '--raw' in sys.argv:
+    import re
+    article=source('HFCGYP').split('3. Bonifikace za účast pojištěnek',1)[1].split('Článek VI.',1)[0]
+    for t in ('od 45 let','74 let + 364 dní','40 Kč','od 1. 1. 2017','15120 nebo 15121','15403, 15404',
+              'alespoň 60 %','výši 30 %','není splněna podmínka','alespoň o 5 procentních bodů','5 Kč za každý dosažený procentní bod'):
+        assert t in article,t
+    for t in ('10 %','50 let (včetně)','20%','15403, 15404'):
+        assert t in source('HFCGPC'),t
+    def codes(k):
+        return {s[:5]:' '.join(s.split()) for s in (cache/(k+'.txt')).read_text().splitlines() if re.match(r'^1[0-9]{4}\s+',s)}
+    for k in ('HFC41A','HFC80A','HFC16','HFC31','HFC49','HFC83','HFC84'):
+        assert 'NEÚPLNÁ (NEBO SIGMOIDEOSKOPIE)' in codes(k)['15403']
+    dec,jan=codes('HFC83'),codes('HFC84')
+    assert dec['15118'].endswith(' 278') and jan['15118'].endswith(' 285')
+    assert '15404' in dec and '15404' not in jan
+    for t in ('15405','15407','15415','15417'):
+        assert t in jan and t not in dec
+    # Compare public listings locally without storing telephone numbers in Git.
+    def contact(k):
+        return re.search(r'Tel. \+420 (\d{3} \d{3} \d{3})',source(k))[1]
+    assert contact('HFCKV') in source('HFCKVP')
+    assert contact('HFCLB') in source('HFCLO').split('Recepce:')[1]
+    assert contact('HFCCH') != source('HFCCHP').split('Objednat se můžete na telefonním čísle: ')[1][:11]
+    assert 'každý pacient starší 50 let' in source('HFCCHP')
+print('VZP specimen examples and prospective ceiling checked for all integer coverage levels.')
