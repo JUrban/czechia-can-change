@@ -1,0 +1,13 @@
+DGCOU https://www.consilium.europa.eu/en/press/press-releases/2025/06/12/council-adopts-new-rules-to-make-id-cards-more-secure/
+DGJUD https://curia.europa.eu/jcms/upload/docs/application/pdf/2024-03/cp240050en.pdf
+DGEU25 https://eur-lex.europa.eu/eli/reg/2025/1208/oj/eng
+DGEUF https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202501208
+DGEUP https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32025R1208
+DGEUC https://op.europa.eu/en/publication-detail/-/publication/celex:32025R1208
+DGEUL https://eur-lex.europa.eu/eli/reg/2025/1208/oj
+DGEUID https://data.europa.eu/eli/reg/2025/1208/oj
+DGID https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/eu-citizenship-and-democracy/free-movement-and-residence/identity-cards-and-travel-documents_en
+DGEURO https://www.europarl.europa.eu/legislative-train/theme-promoting-our-european-way-of-life/file-strengthening-the-security-of-identity-cards
+DGOEIL https://oeil.secure.europarl.europa.eu/oeil/en/procedure-file?reference=2024/0187(CNS)
+DGVER https://www.consilium.europa.eu/en/press/press-releases/2025/06/12/
+DGODE https://op.europa.eu/o/opportal-service/download-handler?identifier=celex%3A32025R1208&format=PDF&language=en

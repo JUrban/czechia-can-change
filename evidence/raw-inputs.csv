@@ -112,3 +112,13 @@ DGST1,https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_c
 DGST2,https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_ci_in_h?lang=en&geo=CZ&geo=NL&sinceTimePeriod=2021,2026-12-30,98a8ffe78681e9af854df6b4ab48d286ed325e096dc7512edc45a6f9c6c48fd8
 DGST3,https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_ci_ifp_iu?lang=en&geo=CZ&geo=NL&sinceTimePeriod=2021,2026-12-30,713973e2e3df43eb4ea1c92f7ee7ef5210be48e9b7b4f6367ba4e8df77bf98b9
 DGST5,https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_sk_dskl_i21?lang=en&geo=CZ&geo=NL&sinceTimePeriod=2021,2026-12-30,c425252b6084339b75ddbcf6ad2a06c35c0e29349d7a0b0006119aa08c139466
+DG115,https://rpp-ais.egon.gov.cz/gen/agendy-detail/A115_09042026.xlsx,2026-12-30,af9df710577959080d769551272804ebf2ec916e096d62e85a762dce92141bb4
+DG115B,https://rpp-ais.egon.gov.cz/gen/agendy-detail/A115_01112025.xlsx,2026-12-30,a8601895f3bda5cf24d795613f0df09b9fd53f7fd797cc0777fc35ad64fe8595
+DG117,https://rpp-ais.egon.gov.cz/gen/agendy-detail/A117_15082026.xlsx,2026-12-30,f0252061a06ad108b6d9c0ae5c09481bdb2f1d59ae98a75cf239a3724c4de2c0
+DG117B,https://rpp-ais.egon.gov.cz/gen/agendy-detail/A117_22042026.xlsx,2026-12-30,4a5d5ecd9bb3768dc7fc4690f239a3544eaf337afc3b021dda3eb4d98659d862
+DGAUG,https://www.dotaceeu.cz/getmedia/e06f478c-d716-4dac-bfd7-48a8b6cc0d6b/2026_08_Seznam-operaci_List-of-Operations_21.xlsx.aspx?ext=.xlsx,2026-12-30,d3a242fc77cfc0ed654b572c74e625dc8f1b54e6c067cb03db181dcf7904194f
+DGCENX,https://ctu.gov.cz/sites/default/files/obsah/stranky/472018/soubory/zprava-o-vyvoji-cen-2021-2025-podkladova-data.xlsx,2026-12-30,4e6f5c1a588a6f2cfb93f2a7cbda62a7665a4249cef917b096327e03121e148e
+DGJUL,https://www.dotaceeu.cz/getmedia/0c275bd7-8a07-4700-ab94-318868e2f281/2026_07_Seznam-operaci_List-of-Operations_21.xlsx.aspx?ext=.xlsx,2026-12-30,ed6b32903ee2f64a125120b83c5a795b3a3be1879ea5ba237ffa9e0ba4cb7d22
+DGNOV,https://www.dotaceeu.cz/getmedia/56000692-e5fa-4105-80b9-9c716911ee88/2026_11_Seznam-operaci_List-of-Operations_21.xlsx.aspx?ext=.xlsx,2026-12-30,cde8412503aece10104ca34f72f5db84b358e971f5d2dc89a90c17b52efed5da
+DGOCT,https://www.dotaceeu.cz/getmedia/58e06ffc-d1a7-46ff-b926-54ae0683890a/2026_10_Seznam-operaci_List-of-Operations_21.xlsx.aspx?ext=.xlsx,2026-12-30,e806a9762c54c2706028ab5ad3fe0f39bf9195f7dda3f44d5d0c58aa7c0e2c47
+DGSEP,https://www.dotaceeu.cz/getmedia/36db6e93-3a73-48a4-8d6f-adc32d034152/2026_09_Seznam-operaci_List-of-Operations_21.xlsx.aspx?ext=.xlsx,2026-12-30,cfedd1d8563ac941a6e7698dfa29d07ee377a985d6e6fcceeb5532425bd428f7

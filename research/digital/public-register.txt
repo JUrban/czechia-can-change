@@ -1,0 +1,8 @@
+DGCOPEN https://data.gov.cz/datov%C3%A9-sady?kl%C3%AD%C4%8Dov%C3%A1-slova=slu%C5%BEba%20ve%C5%99ejn%C3%A9%20spr%C3%A1vy
+DGCAPI https://portal.gov.cz/katalogy/api
+DGXLS https://rpp-ais.egon.gov.cz/gen/agendy-detail/
+DGRPP https://ofn.gov.cz/registr-pr%C3%A1v-a-povinnost%C3%AD/
+DG1 https://www.sagit.cz/info/sb24001
+DG261 https://www.sagit.cz/info/sb21261
+DG36 https://www.sagit.cz/info/sb21036
+DG264 https://www.sagit.cz/info/sb25264

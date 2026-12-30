@@ -1,0 +1,15 @@
+DG23 https://www.sagit.cz/info/sb25023
+DG32 https://www.sagit.cz/info/sb25032
+DGPD https://www.sagit.cz/info/sb26060
+DGCZREG https://www.sagit.cz/info/sb24279
+DG23P https://www.psp.cz/sqw/sbirka.sqw?cz=23&r=2025
+DGCATD https://archi.gov.cz/nap:katalog_sluzeb
+DGER https://www.e-sbirka.cz/sb/2021/269
+DGKJ https://www.kurzy.cz/zakony/269-2021-zakon-o-obcanskych-prukazech/
+DGBUS https://businesscenter.podnikatel.cz/pravo/zakony/zakon-o-obcanskych-prukazech/
+DGPOR https://portal.gov.cz/rozcestniky/zmena-trvaleho-pobytu-RZC-12
+DGRC https://www.rpp.gov.cz/
+DGMET https://www.dia.gov.cz/sitemap.xml
+DGSN https://www.smartnation.gov.sg/about-smart-nation/our-smart-nation-vision/
+DGES https://www.denhaag.nl/en/moving-and-immigration/
+DGPV https://vportal.ctu.gov.cz/intro

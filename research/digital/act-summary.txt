@@ -1,0 +1,5 @@
+DGOES https://oeil.secure.europarl.europa.eu/oeil/en/document-summary?id=1809538
+DGOES2 https://oeil.secure.europarl.europa.eu/oeil/en/document-summary?id=1800125
+DGEUT https://eur-lex.europa.eu/legal-content/CS/TXT/?uri=CELEX%3A32025R1208
+DGEL https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202501208
+DGCONS https://data.consilium.europa.eu/doc/document/ST-7533-2025-INIT/en/pdf

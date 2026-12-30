@@ -14,4 +14,3 @@ DGNLA https://www.acm.nl/sitemap.xml
 DGMPO https://mpo.gov.cz/cz/e-komunikace-a-posta/elektronicke-komunikace/
 DGCTM https://ctu.gov.cz/zpravy-o-vyvoji-trhu
 DGCENA https://ctu.gov.cz/srovnavaci-nastroj
-DG100 https://www.digitalinioffice.cz/

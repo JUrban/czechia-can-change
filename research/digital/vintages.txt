@@ -1,0 +1,5 @@
+DGJUL https://www.dotaceeu.cz/getmedia/0c275bd7-8a07-4700-ab94-318868e2f281/2026_07_Seznam-operaci_List-of-Operations_21.xlsx.aspx?ext=.xlsx
+DGAUG https://www.dotaceeu.cz/getmedia/e06f478c-d716-4dac-bfd7-48a8b6cc0d6b/2026_08_Seznam-operaci_List-of-Operations_21.xlsx.aspx?ext=.xlsx
+DGSEP https://www.dotaceeu.cz/getmedia/36db6e93-3a73-48a4-8d6f-adc32d034152/2026_09_Seznam-operaci_List-of-Operations_21.xlsx.aspx?ext=.xlsx
+DGOCT https://www.dotaceeu.cz/getmedia/58e06ffc-d1a7-46ff-b926-54ae0683890a/2026_10_Seznam-operaci_List-of-Operations_21.xlsx.aspx?ext=.xlsx
+DGNOV https://www.dotaceeu.cz/getmedia/56000692-e5fa-4105-80b9-9c716911ee88/2026_11_Seznam-operaci_List-of-Operations_21.xlsx.aspx?ext=.xlsx
