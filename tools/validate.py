@@ -35,6 +35,8 @@ from check_school import validate as validate_school
 validate_school(read,"--raw" in sys.argv)
 from check_supply import validate as validate_supply
 validate_supply(read,"--raw" in sys.argv)
+from check_media import validate as validate_media
+validate_media(read,"--raw" in sys.argv)
 from check_care import validate as validate_care
 validate_care(read,'--raw' in sys.argv)
 wdi=defaultdict(dict)

@@ -1,0 +1,10 @@
+MEEXCTV https://poplatky.ceskatelevize.cz/osvobozeni-od-platby
+MEEXCR https://poplatek.rozhlas.cz/osvobozeni-8752432
+MERHH https://poplatek.rozhlas.cz/domacnosti-8115248
+MERFEE https://poplatek.rozhlas.cz/zakon-o-rozhlasovych-a-televiznich-poplatcich-8101944
+MERFEE2 https://www.e-sbirka.cz/sb/2005/348#par_6
+MERFEE3 https://www.e-sbirka.cz/sb/2005/348#par_3
+MERFEE4 https://www.e-sbirka.cz/sb/2005/348#par_2
+MERFEE5 https://www.e-sbirka.cz/sb/2005/348#par_2-odst_1
+MERFEE6 https://www.e-sbirka.cz/sb/2005/348#par_8-odst_2
+MERFEE7 https://www.e-sbirka.cz/sb/2005/348#par_1

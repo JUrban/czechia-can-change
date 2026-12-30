@@ -1,0 +1,4 @@
+MEDLPNG https://zoek.officielebekendmakingen.nl/stb-2026-355-001.png
+MENLCBS https://www.cbs.nl/nl-nl/onze-diensten/methoden/classificaties/overig/gemeentelijke-indelingen-per-jaar/gemeentelijke-indeling-op-1-januari-2026
+MENLCB https://www.cbs.nl/-/media/cbs/dossiers/nederland-regionaal/gemeente-2026-alfabetisch.xlsx
+MENLGEM https://opendata.cbs.nl/ODataApi/OData/86247NED/RegioS

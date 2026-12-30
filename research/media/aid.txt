@@ -1,0 +1,11 @@
+MEECNOT https://competition-policy.ec.europa.eu/state-aid/overview/state-aid-procedures_en
+MEECST https://competition-policy.ec.europa.eu/state-aid/overview_en
+MEECMD https://competition-policy.ec.europa.eu/sectors/media/state-aid_en
+MEECBR https://competition-policy.ec.europa.eu/sectors/media/legislation_en
+MEECTFE https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A12016E108
+MEECBR2 https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A52009XC1027%2801%29
+MEECBR3 https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:52009XC1027(01)
+MEECBR4 https://competition-policy.ec.europa.eu/sectors/media_en
+MEECUO https://uohs.gov.cz/cs/verejna-podpora.html
+MEECUOP https://uohs.gov.cz/cs/verejna-podpora/notifikace.html
+MEDLJL https://www.cvdm.nl/sector/lokale-omroep/

@@ -1,0 +1,5 @@
+MECZ24 https://www.psp.cz/sqw/text/tiskt.sqw?o=10&ct=324&ct1=0
+MENLV27 https://www.eerstekamer.nl/wetsvoorstel/37000_viii_begrotingsstaten
+MENLNEW https://www.rijksfinancien.nl/memorie-van-toelichting/2027/OWB/VIII/onderdeel/9688199
+MENLTK https://www.tweedekamer.nl/kamerstukken/stemmingsuitslagen
+MENLK https://www.eerstekamer.nl/begrotingen_2027

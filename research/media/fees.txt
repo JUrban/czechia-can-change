@@ -1,0 +1,10 @@
+MEACT https://www.praceamzda.cz/predpisy/348-2005-sb
+MEACT2 https://www.e-sbirka.cz/sb/2005/348
+MEACT3 https://www.zakonyprolidi.cz/cs/2005-348
+MEACT4 https://www.kurzy.cz/zakony/348-2005-zakon-o-rozhlasovych-a-televiznich-poplatcich/
+MEACT5 https://www.sagit.cz/info/sb25152
+MEACT6 https://www.praceamzda.cz/predpisy/152-2025-sb
+MECTPAY https://poplatky.ceskatelevize.cz/
+MECTREL https://poplatky.ceskatelevize.cz/osvobozeni
+MERPAY https://poplatek.rozhlas.cz/
+MERLOW https://poplatek.rozhlas.cz/osvobozeni-od-placeni-rozhlasoveho-poplatku-7624020

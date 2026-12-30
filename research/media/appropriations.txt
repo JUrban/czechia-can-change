@@ -1,0 +1,13 @@
+MECZEXP https://www.psp.cz/sqw/text/orig2.sqw?idd=280808
+MECZEXP2 https://www.psp.cz/sqw/text/orig2.sqw?idd=280810
+MECZEXP3 https://www.psp.cz/sqw/text/orig2.sqw?idd=280812
+MECZEXP4 https://www.psp.cz/sqw/text/orig2.sqw?idd=280816
+MECZEXP5 https://www.psp.cz/sqw/text/orig2.sqw?idd=280818
+MECZEXP6 https://www.psp.cz/sqw/text/orig2.sqw?idd=280821
+MECZEXP7 https://www.psp.cz/sqw/text/orig2.sqw?idd=280825
+MENLVIII https://www.eerstekamer.nl/wetsvoorstel/37020_viii_begrotingsstaten
+MENLVB https://www.eerstekamer.nl/wetsvoorstel/37020_viii_begroting_onderwijs
+MENLVC https://www.tweedekamer.nl/kamerstukken/wetsvoorstellen/detail?cfg=wetsvoorsteldetails&qry=wetsvoorstel%3A37020-VIII
+MENLVD https://zoek.officielebekendmakingen.nl/kst-37020-VIII-2.html
+MENLVE https://zoek.officielebekendmakingen.nl/kst-37020-VIII-A.html
+MENLVF https://www.rijksfinancien.nl/begroting/2027/OWB/VIII

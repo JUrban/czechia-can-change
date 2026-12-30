@@ -1,0 +1,7 @@
+MENLDO https://www.tweedekamer.nl/downloads/document?id=2026D58641
+MENLDE https://www.tweedekamer.nl/vergaderingen/plenaire_vergaderingen/details/activiteit?id=2026A09198
+MENLVL https://zoek.officielebekendmakingen.nl/kst-37020-VIII-135.html
+MENLVLP https://zoek.officielebekendmakingen.nl/kst-37020-VIII-135.pdf
+MENLVKS https://zoek.officielebekendmakingen.nl/kst-37020-VIII-A.pdf
+MENLVKL https://www.eerstekamer.nl/wetsvoorstel/37020_viii_onderwijs_cultuur_en
+MENLVKZ https://www.eerstekamer.nl/wetsvoorstel/37020_viii_begroting_onderwijs_cultuur

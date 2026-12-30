@@ -1,0 +1,12 @@
+MERNAT https://rrtv.gov.cz/cz/static/cim-se-ridime/stavajici-pravni-predpisy/tuzemske-pravni-predpisy.htm
+MEREU https://rrtv.gov.cz/cz/static/cim-se-ridime/stavajici-pravni-predpisy/pravo-evropske-unie.htm
+MERNPO https://npo.nl/overnpo/organisatie-npo/bestuur-en-directie
+MERNPS https://npo.nl/overnpo/organisatie-npo/organogram-en-statuten
+MERNPG https://npo.nl/overnpo/organisatie-npo/goed-bestuur-en-integriteit
+MENDOC https://media.prod.cc.bijnpo.nl/2025_Statuut_ombudsman_voor_de_publieke_omroepen_13_03_2025_d44f768802.pdf
+MEEUX https://publications.europa.eu/resource/cellar/d9f4ded9-fc54-11ee-a251-01aa75ed71a1/rdf/object/full
+MEEUXO https://op.europa.eu/en/publication-detail/-/publication/d9f4ded9-fc54-11ee-a251-01aa75ed71a1/language-en
+MEEUXB https://publications.europa.eu/resource/cellar/d9f4ded9-fc54-11ee-a251-01aa75ed71a1.0006.03/DOC_1
+MEURN https://www.rrtv.cz/cz/static/cim-se-ridime/stavajici-pravni-predpisy/pravo-evropske-unie.htm
+
+MECZNK https://www.nku.cz/cz/o-nas/postaveni-a-pusobnost/

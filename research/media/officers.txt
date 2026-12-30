@@ -1,0 +1,14 @@
+MECTPOL https://www.ceskatelevize.cz/vse-o-ct/rada-ct/stiznosti-a-podnety/
+MESGDIR https://www.mediacorp.sg/corporate/leadership
+MECRAC https://e-sbirka.gov.cz/sb/1991/484
+MENLNPST https://media.prod.cc.bijnpo.nl/doorlopende_tekst_statuten_stichting_nederlandse_publieke_omroep_25_02_2021_550535e73a.pdf
+MESGTEM https://www.temasek.com.sg/en/our-investments/our-portfolio/telecommunications-media-and-technology
+MESGTG https://www.temasek.com.sg/en/about-us/corporate-governance
+MESGCE https://www.mediacorp.sg/corporate/media-releases
+MESGORG https://www.mediacorp.sg/corporate/about
+MECRS https://www.sagit.cz/info/sb91484
+MECRO https://www.zakonyprolidi.cz/cs/1991-484?text=
+MECROL https://www.e-sbirka.cz/sb/1991/484
+MECRO2 https://portal.gov.cz/kam-dal/zakony/484-1991-Sb
+MEFUND https://www.sagit.cz/info/sb26295
+MERMR https://www.mfcr.cz/cs/rozpoctova-politika/statni-rozpocet/2027
