@@ -152,3 +152,10 @@ FZCA5,https://mmr.gov.cz/getmedia/92aee50a-60ce-4a52-b646-8484725319ff/ZIVEL-1_V
 FZCA6,https://mmr.gov.cz/getmedia/0551097e-80cb-4f25-9fc0-a3955e19dd9b/ZIVEL-1_Vyzva-c-1-2025_117D7601_aktualizace_17-10-2025.pdf.aspx?ext=.pdf,2026-12-30,a9b1a439293fea6f78db5209407ede9155f27829407929a5595b4757daeb4568
 FZCA7,https://mmr.gov.cz/getmedia/24f61276-b3d9-4a5e-9d81-185c82c662b6/ZIVEL-1_Vyzva-c-1-2025_117D7601_aktualizace_18-11-2025.pdf.aspx?ext=.pdf,2026-12-30,36880279b9009ac6228a31622e7ffe2d3d1ec59d9ce843f802c47cc4d71b11a0
 FZCA8,https://mmr.gov.cz/getmedia/0daca9e4-c366-4430-92db-38bc6e86c004/ZIVEL-1_Vyzva-c-1-2025_117D7601_aktualizace_19-06-2026.pdf.aspx?ext=.pdf,2026-12-30,c6c960a8b2c3071c74989657fda83fc8d3c459a75a9735ec8191d02df692110b
+MADNA,https://datasets.cbs.nl/odata/v1/CBS/83452NED/AfvalsoortCodes,2026-12-30,848fb98392ff8ff7a7a687002bcd72bb60ae677712911f55e9ad9957901c54c6
+MADNC,https://datasets.cbs.nl/odata/v1/CBS/83452NED/RegioSCodes,2026-12-30,9fa9eae1e0fd66a2547167adece4941f2080d39a7c7d379f8951d7f1eb49bf79
+MADRA,https://datasets.cbs.nl/odata/v1/CBS/86053NED/AfvalsoortCodes,2026-12-30,a865259834c371699a3ebd4ca449be7a8d2e884cefe660818925a5b08e35ff81
+MADRM,https://datasets.cbs.nl/odata/v1/CBS/86053NED/MeasureCodes,2026-12-30,8d5b1c6e0e9a932ae1600deefea0bb8a79fb93580217ebecc5c4924bff5f6864
+MADN23,https://datasets.cbs.nl/odata/v1/CBS/83452NED/Observations?$filter=Perioden%20eq%20%272023JJ00%27,2026-12-30,7953cc470eb6c98f5acc6a28fc9d2fca79929ec01a1753a83daa3faf417acaf6
+MADN24,https://datasets.cbs.nl/odata/v1/CBS/83452NED/Observations?$filter=Perioden%20eq%20%272024JJ00%27,2026-12-30,4c6c84e00ca19d6c674d4bae169998543fd86c955ab3cf3c9c57a9c3fb14ac0e
+MADR23,https://datasets.cbs.nl/odata/v1/CBS/86053NED/Observations?$filter=Perioden%20eq%20%272023JJ00%27,2026-12-30,33ade314588d15472e8ea04951c3dbfb00694d4f0a8dc9959af268c6fd63f85a

@@ -52,3 +52,28 @@ if __name__=='__main__':
     save('waste-sensitivity','year matched filter municipalities input_t recovered_t burn_t difference_t unknown_t recovered_pct excluding_unknown_pct',sensitivity(read))
     save('waste-rates','source year lower upper material rate share_pct czk_per_t',rates())
     stage()
+def food():
+    import json,itertools
+    data=json.loads((raw/'MAEF').read_bytes(),parse_float=D)
+    assert data['id']==['freq','wst_oper','waste','nace_r2','unit','geo','time']
+    axes=[d[x]['category']['index'] for d in [data['dimension']] for x in data['id']]
+    values=[]
+    for i,(_,_,_,sector,unit,geo,year) in enumerate(itertools.product(*(sorted(d,key=d.get) for d in axes))):
+        values.append([geo,year,sector,unit,data['value'][str(i)],data['status'].get(str(i),''),i])
+    save('waste-food','country year sector unit value flag offset',values)
+
+def deposits():
+    # MAMML p. 20. Manually transcribed because the slide uses an embedded image.
+    rows=[
+        ['Praha',55327078,1309000,42],['Brno',14867583,379000,39],['Ostrava',11304338,289000,39],
+        ['Olomouc',4281819,100408,43],['Most',2520217,66401,38],['Karviná',1888991,53209,36],
+        ['Svitavy',700324,16800,42],['Bučovice',235747,6464,36],['Semily',316092,8470,37],
+        ['Valašské Klobouky',178477,4946,36],['Pacov',177749,4717,38],['Velké Pavlovice',122118,3140,39],
+        ['Velký Osek',110424,2491,44],['Kunčice pod Ondřejníkem',91755,2373,39],['Otice',43099,1441,30],
+        ['Kašava',32781,937,35],['Pašovice',23113,710,33],['Vysočina',21430,700,31],['Kvilda',9918,139,71]]
+    save('waste-deposits','town scenario_czk people printed_czk_person recomputed',[
+        [*r,round(D(r[1])/r[2],4)] for r in rows])
+
+if __name__=='__main__':
+    food()
+    deposits()

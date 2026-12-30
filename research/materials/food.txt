@@ -1,0 +1,13 @@
+MAGS https://www.amsterdam.nl/breng-gescheiden-afval-weg
+MASPG https://www.nea.gov.sg/service-and-information/waste-management/waste-minimisation-recycling/food-waste-management#requirements
+MASPG2 https://www.nea.gov.sg/service-and-information/waste-management/mandatory-requirements-for-food-waste-management-under-the-rsa
+MAEF https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/env_wasfw?lang=en&geo=CZ&geo=NL&geo=EU27_2020
+MAEFM https://ec.europa.eu/eurostat/cache/metadata/en/env_wasfw_esms.htm
+MANFW https://www.samentegenvoedselverspilling.nl/
+MANW https://www.voedingscentrum.nl/nl/duurzaam-eten/voedselverspilling.aspx
+MAEUFO https://food.ec.europa.eu/food-safety/food-waste/food-waste-measurement_en
+MAFOOD https://www.mze.gov.cz/public/portal/mze/potraviny/bezpecnost-potravin/plytvani-potravinami
+MAEAM https://www.eea.europa.eu/en/analysis/indicators/food-waste-in-europe
+MAFSG https://www.nea.gov.sg/our-services/waste-management/3r-programmes-and-resources/mandatory-segregation-treatment-and-reporting-of-food-waste
+MAFCS https://www.zachranjidlo.cz/
+MAFCS2 https://zachranobed.cz/

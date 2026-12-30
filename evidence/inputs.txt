@@ -151,3 +151,10 @@ FZCA5 https://mmr.gov.cz/getmedia/92aee50a-60ce-4a52-b646-8484725319ff/ZIVEL-1_V
 FZCA6 https://mmr.gov.cz/getmedia/0551097e-80cb-4f25-9fc0-a3955e19dd9b/ZIVEL-1_Vyzva-c-1-2025_117D7601_aktualizace_17-10-2025.pdf.aspx?ext=.pdf
 FZCA7 https://mmr.gov.cz/getmedia/24f61276-b3d9-4a5e-9d81-185c82c662b6/ZIVEL-1_Vyzva-c-1-2025_117D7601_aktualizace_18-11-2025.pdf.aspx?ext=.pdf
 FZCA8 https://mmr.gov.cz/getmedia/0daca9e4-c366-4430-92db-38bc6e86c004/ZIVEL-1_Vyzva-c-1-2025_117D7601_aktualizace_19-06-2026.pdf.aspx?ext=.pdf
+MADNA https://datasets.cbs.nl/odata/v1/CBS/83452NED/AfvalsoortCodes
+MADNC https://datasets.cbs.nl/odata/v1/CBS/83452NED/RegioSCodes
+MADRA https://datasets.cbs.nl/odata/v1/CBS/86053NED/AfvalsoortCodes
+MADRM https://datasets.cbs.nl/odata/v1/CBS/86053NED/MeasureCodes
+MADN23 https://datasets.cbs.nl/odata/v1/CBS/83452NED/Observations?$filter=Perioden%20eq%20%272023JJ00%27
+MADN24 https://datasets.cbs.nl/odata/v1/CBS/83452NED/Observations?$filter=Perioden%20eq%20%272024JJ00%27
+MADR23 https://datasets.cbs.nl/odata/v1/CBS/86053NED/Observations?$filter=Perioden%20eq%20%272023JJ00%27

@@ -534,3 +534,65 @@ WAPUBI|PUB · Potable water tariff image|Household rows, from April 2025, before
 WAPUBP|PUB · Water price announcement, September 2023|Annex and FAQ 7. Excess volume only in the second block, monthly threshold.
 USSG|Inland Revenue Authority of Singapore · Current GST rates|9% standard rate. Verify the taxable base and rounding on the actual invoice.
 USGST|GovBenefits · GST Voucher|FY2026 U-Save table, eligibility, timing, crediting and use. Separate from S&CC rebates.
+MAEU|Eurostat · Municipal waste by management operations|ENV_WASMUN. 2024 GEN, TRT, RCY and disposal routes. Keep the 2017 Czech break.
+MAEUC|Eurostat · Recycling rate of municipal waste|CEI_WM011, 2024, RCY, percentages. Use this rate instead of dividing rounded kilograms.
+MAEUN|Eurostat · Municipal waste metadata|Definitions, comparability and recycling operations. Excludes conversion to fuels.
+MAEZ|EEA · Czechia waste country profile, March 2025|pp. 3, 7–8. Data series, incentives, Czech aluminium postponement and deposit expectation.
+MAEN|EEA · Netherlands waste country profile, March 2025|pp. 4, 7. Definitions, household bio-waste service and variable charging coverage.
+MAMEN|MŽP · Produkce a nakládání s odpady 2024|January 2026 release. Komunální odpady, national and municipal-origin kg per person.
+MAS2|SingStat · Solid Waste Management, annual|M891371, 21 July 2026. Totals, C&D and food series 1–4. Retain string identifiers.
+MANEA|NEA · Waste statistics and overall recycling|2025 domestic definition, C&D, per capita intensity and definitions of recycling.
+MANED|NEA · Waste and recycling statistics annex|2025 and 2024 tables and footnotes on wood and horticultural waste used as fuel.
+MACZK|MŽP · Komunální odpady|National targets by weight for preparation for reuse and recycling.
+MAINFO|MŽP · Odpady, data pro veřejnost|Municipal targets for separately collected recyclable components and annual assessment.
+MAMT|MŽP · Metodika pro obce, February 2026|pp. 4 and 10–11. Indicator I, reporting year 2025, codes and calculation.
+MAOZL|Ministerstvo vnitra · Právní výklad k obecnímu systému|p. 2, historical explanation of §60(4), annual public information.
+MAMQS|MŽP · Zpráva o plnění cíle třídění v roce 2023|National and regional results. Check the vintage before comparing with the statutory year.
+MAEC|EKO-KOM · Ekonomika odpadového hospodářství v roce 2025|Scope, selected costs per tonne, receipts per resident and coverage of expenditure.
+MAOO1|Statutární město Ostrava · Městský systém|2022–25. Each year’s production, costs and receipts, removal and detailed schedules.
+MAFT22|Ostrava · Závěrečný účet za rok 2022|Text, item 1345, actual receipts in thousands of CZK. DOCX.
+MAFT23|Ostrava · Závěrečný účet za rok 2023|Text, item 1345, actual receipts in thousands of CZK. DOCX.
+MAFR24|Ostrava · Závěrečný účet 2024, příloha 2|Revenue, item 1345 actual in thousands of CZK.
+MAFR25|Ostrava · Závěrečný účet 2025, příloha 2|Revenue, item 1345 actual in thousands of CZK.
+MAFE24|Ostrava · Závěrečný účet 2024, příloha 3|Current expenditure. Paragraphs 003722 and 003725, line ending 0190, actual.
+MAFE25|Ostrava · Závěrečný účet 2025, příloha 3|Current expenditure. Paragraphs 003722 and 003725, line ending 0190, actual.
+MADNP|CBS · Huishoudelijk afval per gemeente|83452NED, table description, regional coverage and provisional status.
+MADN25|CBS · Municipal collection in 2025|83452NED, 2025JJ00, total and GFT in kg per resident. Provisional.
+MADRP|CBS · Nascheiding huishoudelijk restafval|86053NED, table description and changes of 20 November 2026. Provisional.
+MADR24|CBS · Mechanical sorting in 2024|86053NED, 2024JJ00, measure A025448_2 in tonnes. Unknown composition A053334.
+MADR25|CBS · Mechanical sorting in 2025|86053NED, 2025JJ00, same measure. Keep impossible values separate from zeros.
+MABR2|Brno · Odpady|City waste fee schedule, 2027, due date, age exemptions and property liability.
+MABRZ|Brno · Potřebuji zaplatit za odpad|Who pays and what happens in the year a resident turns four or seventy.
+MAOLP|Olomouc · Poplatek za komunální odpad|2026 amounts and reduced fee.
+MAOLR|Olomouc · Obecně závazná vyhláška 8/2025|Local fee and relief provisions. Check the age attained in the year.
+MAAPL|Amsterdam · Belastingtarieven 2027|Afvalstoffenheffing, one-person and multi-person households.
+MAAM2|Amsterdam · Afvalstoffenheffing|General service page at retrieval. Check against the dated rate schedule.
+MANS|NEA · Waste collection systems|Public collection and July 2024 rates. See the later fee revision.
+MANSR13|NEA · Revision of household refuse collection fees|12 June 2026, from 1 July 2026. Monthly GST-inclusive amounts and household assistance.
+MAEF|Eurostat · Food waste by sector|ENV_WASFW, 2024, sector codes, kg per resident and tonnes. Dutch definition flags.
+MAEFM|Eurostat · Food waste metadata|Coverage of edible and inedible parts, measurement options and sector boundaries.
+MAMF|MŽP · Potravinový odpad 2021–2024|2024 tonnages by stage of the food chain and total.
+MAFCS2|Zachraň oběd · Programme information|Donation of unserved meals, participating kitchens and recipient organisations.
+MAWSG|NEA · Food waste management|Waste hierarchy, reduction, redistribution and recycling measures.
+MASPG2|NEA · Mandatory requirements for food waste management|Resource Sustainability Act. Prescribed premises, floor area rules, phasing and treatment.
+MAEUP|Eurostat · Packaging waste by management operations|ENV_WASPAC, 2024. Placed on market, generation and recycling. Czech provisional values.
+MAEUPR|Eurostat · Packaging waste recycling rates|ENV_WASPACR, RT_TGT2025 for reporting year 2024. W1501, W150102 and W15010401.
+MAEUPM|Eurostat · Packaging waste metadata|Rates, calculation points and treatment definitions.
+MANLFAQ|Statiegeld Nederland · Veelgestelde vragen|Deposit values for plastic bottles and cans. Check the mark and packaging type.
+MANL24|Verpact · Publieksverslag 2024|Plastic drinks bottles, statutory denominator and alternative deposit system denominator.
+MANB|NEA · Beverage container return scheme|Scope, 10-cent deposit, deposit mark and transition from April to September 2026.
+MASPQ0|Singapore MSE · Oral reply on BCRS|5 August 2026. Initial return network and walking access among HDB residents.
+MASPQ20|Singapore MSE · Impact of BCRS on waste disposed|8 September 2026. First five months and proposed monitoring.
+MASPQ10|Singapore MSE · BCRS rejection rate|6 October 2026. September transactions refunded on the spot.
+MASPQ2|Singapore MSE · Failed reverse vending machines|4 November 2026. October on-the-spot refunds and process issues.
+MAMLR|MŽP · Zálohování|Policy proposal page and ministry presentation. Check the current legislative record separately.
+MAMML|MŽP · Novela zákona o obalech|Proposal slides 2 and 17–20. Unclaimed deposits, local effects, 19 illustrative towns.
+MAKOA|EKO-KOM · Smluvní odměny obcí|Contract payments, categories and applicable annexes.
+MAX26|EKO-KOM · Příloha 4, first quarter 2026|pp. 1–2 and 7. Public and individual collection network, rates and packaging shares.
+MAX27|EKO-KOM · Příloha 4, first quarter 2027|pp. 1–2 and 7. Matching network, rates and packaging shares.
+MAXI|EKO-KOM · Podpora intenzifikace tříděného sběru 2027|Invitation, submission period and links to the operative documents.
+MAXIC|EKO-KOM · Podmínky výzvy 2027|Sections D–M, especially E.3, G, H and J–L. Eligibility, price, attachments and receipt order.
+MAXIA|EKO-KOM · Vzor smlouvy o spolupráci a zpracování studie|Annex 1, articles III–IV. Acceptance, invoicing, due date, late delivery and withdrawal.
+MAXIB|EKO-KOM · Závěrečné vyúčtování studie|Annex 2, rows 10–25, amounts, attachments and declaration. XLS.
+MAXID|EKO-KOM · Nabídka na spolupráci|Annex 3, rows 19–39 and 49–55, schedule, figures and documentation. XLS.
+MAXIX|EKO-KOM · Výpočet podpory 2027|First sheet A7, C8:C11, rows 20–67 and seznam_obci A:D from row 6. XLSX.
