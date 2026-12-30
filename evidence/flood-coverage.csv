@@ -1,0 +1,14 @@
+region,lines,stage2,stage3,including_extreme,unspecified_water,local,district,regionwide,repeated,timed,missing_time,year_issue,month_issue,order_issue
+Jihočeský kraj,1,1,0,0,1,0,0,1,0,1,0,0,0,0
+Jihomoravský kraj,89,51,38,0,2,65,24,0,0,89,0,0,0,0
+Královehradecký kraj,67,36,31,0,0,55,12,0,0,64,0,3,0,0
+Liberecký kraj,91,49,42,0,0,83,8,0,0,90,0,1,0,0
+Moravskoslezský kraj,165,75,90,3,46,119,30,1,15,164,0,1,0,0
+Olomoucký kraj,49,22,27,2,1,35,14,0,0,33,14,2,0,0
+Pardubický kraj,38,22,16,0,0,31,7,0,0,36,2,0,0,0
+Plzeňský kraj,1,1,0,0,1,0,0,1,0,1,0,0,0,0
+Středočeský kraj,39,25,14,0,0,34,5,0,0,38,0,0,1,0
+Ústecký kraj,8,5,3,0,0,0,8,0,0,8,0,0,0,0
+Vysočina,30,17,13,0,0,27,3,0,0,30,0,0,0,0
+Zlínský kraj,48,21,27,0,0,19,11,3,15,48,0,0,0,0
+all,626,325,301,5,51,468,122,6,30,602,16,7,1,0

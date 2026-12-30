@@ -1,0 +1,627 @@
+page,line,region,orp,location,water,scope,printed_spa,stage,water_unspecified,declared,withdrawn,timing,minutes
+578,2,Jihočeský kraj,celý kraj,celý kraj,**,region,II.,2,1,13.09.2024 11:00,26.09.2024 13:00,complete,18840
+578,3,Jihomoravský kraj,Blansko,Adamov,Svitava,local,II.,2,0,14.09.2024 11:30,16.09.2024 10:00,complete,2790
+578,4,Jihomoravský kraj,Blansko,Adamov,Křtinský potok,local,II.,2,0,14.09.2024 13:50,16.09.2024 10:00,complete,2650
+578,5,Jihomoravský kraj,Blansko,celé ORP,Svitava,district,II.,2,0,15.09.2024 7:45,16.09.2024 10:00,complete,1575
+578,6,Jihomoravský kraj,Blansko,celé ORP,Svitava,district,III.,3,0,15.09.2024 12:06,15.09.2024 21:00,complete,534
+578,7,Jihomoravský kraj,Boskovice,celé ORP,**,district,II.,2,1,14.09.2024 13:20,17.09.2024 10:30,complete,4150
+578,8,Jihomoravský kraj,Boskovice,celé ORP,**,district,III.,3,1,15.09.2024 10:30,17.09.2024 10:30,complete,2880
+578,9,Jihomoravský kraj,Boskovice,Boskovice,Bělá,local,III.,3,0,15.09.2024 10:00,17.09.2024 10:30,complete,2910
+578,10,Jihomoravský kraj,Boskovice,Lhota Rapotina,"Svitava, Bělá",local,III.,3,0,15.09.2024 9:45,17.09.2024 10:00,complete,2895
+578,11,Jihomoravský kraj,Boskovice,Knínice,Semíč,local,III.,3,0,15.09.2024 13:50,16.09.2024 18:15,complete,1705
+578,12,Jihomoravský kraj,Boskovice,Vážany,Semíč,local,III.,3,0,15.09.2024 15:00,17.09.2024 8:00,complete,2460
+578,13,Jihomoravský kraj,Boskovice,Šebetov,"přítok Osaky, Pohora, Semíč",local,III.,3,0,15.09.2024 13:10,16.09.2024 18:15,complete,1745
+578,14,Jihomoravský kraj,Boskovice,Úsobrno,PP Úsobrnského p.,local,II.,2,0,13.09.2024 20:30,17.09.2024 8:00,complete,5010
+578,15,Jihomoravský kraj,Boskovice,Úsobrno,Úsobrnský potok,local,II.,2,0,14.09.2024 9:45,17.09.2024 8:00,complete,4215
+578,16,Jihomoravský kraj,Brno,celé ORP,Svratka,district,II.,2,0,13.09.2024 23:00,17.09.2024 17:40,complete,5440
+578,17,Jihomoravský kraj,Brno,celé ORP,Svitava,district,II.,2,0,14.09.2024 7:20,17.09.2024 13:40,complete,4700
+578,18,Jihomoravský kraj,Brno,celé ORP,Svitava,district,III.,3,0,14.09.2024 20:30,16.09.2024 13:50,complete,2480
+578,19,Jihomoravský kraj,Břeclav,celé ORP,Morava,district,II.,2,0,15.09.2024 8:00,20.09.2024 9:00,complete,7260
+578,20,Jihomoravský kraj,Břeclav,celé ORP,Morava,district,III.,3,0,15.09.2024 14:00,19.09.2024 9:00,complete,5460
+578,21,Jihomoravský kraj,Břeclav,celé ORP,Dyje,district,II.,2,0,13.09.2024 9:00,20.09.2024 12:00,complete,10260
+578,22,Jihomoravský kraj,Břeclav,celé ORP,Dyje,district,III.,3,0,13.09.2024 14:00,18.09.2024 15:00,complete,7260
+578,23,Jihomoravský kraj,Bučovice,celé ORP,celé ORP,district,II.,2,0,14.09.2024 21:00,15.09.2024 22:00,complete,1500
+578,24,Jihomoravský kraj,Bučovice,Nemotice,Kyjovka,local,II.,2,0,14.09.2024 17:00,15.09.2024 17:00,complete,1440
+578,25,Jihomoravský kraj,Bučovice,Nemotice,Kyjovka,local,III.,3,0,14.09.2024 19:00,15.09.2024 14:30,complete,1170
+578,26,Jihomoravský kraj,Bučovice,Milonice,Hvězdlička,local,II.,2,0,14.09.2024 12:00,16.09.2024 1:00,complete,2220
+578,27,Jihomoravský kraj,Bučovice,Milonice,Hvězdlička,local,III.,3,0,14.09.2024 23:00,16.09.2024 1:00,complete,1560
+578,28,Jihomoravský kraj,Bučovice,Nesovice,Hvězdlička,local,II.,2,0,14.09.2024 12:00,16.09.2024 1:00,complete,2220
+578,29,Jihomoravský kraj,Bučovice,Nesovice,Hvězdlička,local,III.,3,0,14.09.2024 23:00,16.09.2024 1:00,complete,1560
+578,30,Jihomoravský kraj,Bučovice,Brankovice,Litenčický potok,local,II.,2,0,14.09.2024 7:10,16.09.2024 1:00,complete,2510
+578,31,Jihomoravský kraj,Bučovice,Brankovice,Litenčický potok,local,III.,3,0,14.09.2024 22:50,16.09.2024 1:00,complete,1570
+578,32,Jihomoravský kraj,Bučovice,Křižanovice,Litava,local,II.,2,0,14.09.2024 21:00,15.09.2024 22:00,complete,1500
+578,33,Jihomoravský kraj,Bučovice,Bučovice,Litava,local,II.,2,0,14.09.2024 8:00,16.09.2024 1:00,complete,2460
+578,34,Jihomoravský kraj,Bučovice,Bučovice,Litava,local,III.,3,0,14.09.2024 23:00,16.09.2024 1:00,complete,1560
+578,35,Jihomoravský kraj,Hodonín,"Sudoměřice, Petrov, Rohatec, Hodonín, Lužice a Mikulčice",Morava,local,III.,3,0,15.09.2024 3:15,19.09.2024 9:30,complete,6135
+578,36,Jihomoravský kraj,Hustopeče,Velké Němčice,Svartka,local,II.,2,0,13.09.2024 12:30,18.09.2024 12:10,complete,7180
+578,37,Jihomoravský kraj,Hustopeče,Velké Němčice,Svartka,local,III.,3,0,13.09.2024 20:20,18.09.2024 4:50,complete,6270
+578,38,Jihomoravský kraj,Hustopeče,Uherčice,Svartka,local,II.,2,0,13.09.2024 12:30,18.09.2024 12:10,complete,7180
+578,39,Jihomoravský kraj,Hustopeče,Uherčice,Svartka,local,III.,3,0,13.09.2024 20:20,18.09.2024 4:50,complete,6270
+578,40,Jihomoravský kraj,Kuřim,Veverská Bítýška,Svratka,local,II.,2,0,14.09.2024 1:30,17.09.2024 17:40,complete,5290
+578,41,Jihomoravský kraj,Kyjov,Bzenec a Vracov,Kyjovka,local,II.,2,0,15.09.2024 10:00,19.09.2024 9:10,complete,5710
+578,42,Jihomoravský kraj,Kyjov,Bzenec a Vracov,Kyjovka,local,III.,3,0,17.09.2024 8:30,19.09.2024 9:10,complete,2920
+578,43,Jihomoravský kraj,Kyjov,Bzenec a Vracov,Hruškovice,local,II.,2,0,15.09.2024 10:00,19.09.2024 9:10,complete,5710
+578,44,Jihomoravský kraj,Kyjov,Bzenec a Vracov,Hruškovice,local,III.,3,0,17.09.2024 8:30,19.09.2024 9:10,complete,2920
+578,45,Jihomoravský kraj,Kyjov,Bzenec a Vracov,Morava,local,II.,2,0,15.09.2024 10:00,19.09.2024 9:10,complete,5710
+578,46,Jihomoravský kraj,Kyjov,Bzenec a Vracov,Morava,local,III.,3,0,17.09.2024 8:30,19.09.2024 9:10,complete,2920
+578,47,Jihomoravský kraj,Mikulov,celé ORP,Dyje,district,II.,2,0,14.09.2024 7:00,23.09.2024 9:30,complete,13110
+578,48,Jihomoravský kraj,Mikulov,celé ORP,Dyje,district,III.,3,0,16.09.2024 8:00,20.09.2024 14:00,complete,6120
+578,49,Jihomoravský kraj,Mikulov,Drnohlec,Dyje,local,II.,2,0,14.09.2024 7:00,23.09.2024 9:30,complete,13110
+578,50,Jihomoravský kraj,Mikulov,Drnohlec,Dyje,local,III.,3,0,16.09.2024 7:30,19.09.2024 19:50,complete,5060
+578,51,Jihomoravský kraj,Mikulov,Jevišovka,Dyje,local,II.,2,0,14.09.2024 7:00,23.09.2024 9:15,complete,13095
+578,52,Jihomoravský kraj,Mikulov,Jevišovka,Dyje,local,III.,3,0,16.09.2024 7:15,23.09.2024 9:30,complete,10215
+578,53,Jihomoravský kraj,Mikulov,Novosedly,Dyje,local,II.,2,0,14.09.2024 7:00,20.09.2024 14:00,complete,9060
+578,54,Jihomoravský kraj,Mikulov,Novosedly,Dyje,local,III.,3,0,16.09.2024 3:00,23.09.2024 9:30,complete,10470
+578,55,Jihomoravský kraj,Moravský Krumlov,Moravský Krumlov,Rokytná,local,II.,2,0,15.09.2024 4:00,18.09.2024 8:15,complete,4575
+578,56,Jihomoravský kraj,Moravský Krumlov,Moravský Krumlov,Rokytná,local,III.,3,0,15.09.2024 14:00,17.09.2024 10:30,complete,2670
+579,1,Jihomoravský kraj,Pohořelice,Pohořelice,Jihlava,local,II.,2,0,14.09.2024 10:00,16.09.2024 10:00,complete,2880
+579,2,Jihomoravský kraj,Slavkov u Brna,Velešovice,Rakovec,local,II.,2,0,14.09.2024 14:20,16.09.2024 8:15,complete,2515
+579,3,Jihomoravský kraj,Slavkov u Brna,Hrušky,Litava,local,II.,2,0,15.09.2024 7:00,17.09.2024 12:01,complete,3181
+579,4,Jihomoravský kraj,Slavkov u Brna,Hrušky,Rakovec,local,II.,2,0,15.09.2024 12:32,17.09.2024 12:01,complete,2849
+579,5,Jihomoravský kraj,Slavkov u Brna,Hodějice,Litava,local,II.,2,0,15.09.2024 8:12,16.09.2024 11:22,complete,1630
+579,6,Jihomoravský kraj,Slavkov u Brna,Vážany nad Litavou,Vážanský potok,local,II.,2,0,15.09.2024 11:00,15.09.2024 16:50,complete,350
+579,7,Jihomoravský kraj,Slavkov u Brna,Šaratice,Litava,local,II.,2,0,15.09.2024 11:00,17.09.2024 13:34,complete,3034
+579,8,Jihomoravský kraj,Šlapanice,celé ORP,"Svitava, Svratka",district,II.,2,0,14.09.2024 9:00,18.09.2024 10:00,complete,5820
+579,9,Jihomoravský kraj,Šlapanice,celé ORP,"Svitava, Svratka",district,III.,3,0,14.09.2024 20:40,17.09.2024 9:00,complete,3620
+579,10,Jihomoravský kraj,Šlapanice,Bílovice nad Svitavou,Svitava,local,II.,2,0,14.09.2024 6:55,17.09.2024 17:40,complete,4965
+579,11,Jihomoravský kraj,Šlapanice,Bílovice nad Svitavou,Svitava,local,III.,3,0,14.09.2024 20:44,16.09.2024 13:10,complete,2426
+579,12,Jihomoravský kraj,Šlapanice,Modřice,Svratka,local,II.,2,0,14.09.2024 8:00,18.09.2024 9:20,complete,5840
+579,13,Jihomoravský kraj,Šlapanice,Modřice,Svratka,local,III.,3,0,15.09.2024 7:00,17.09.2024 9:00,complete,3000
+579,14,Jihomoravský kraj,Veselí nad Moravou,celé ORP,Morava,district,III.,3,0,15.09.2024 2:50,18.09.2024 16:00,complete,5110
+579,15,Jihomoravský kraj,Veselí nad Moravou,celé ORP,Velička,district,III.,3,0,15.09.2024 6:30,17.09.2024 11:00,complete,3150
+579,16,Jihomoravský kraj,Vyškov,celé ORP,Haná,district,II.,2,0,13.09.2024 15:00,17.09.2024 9:00,complete,5400
+579,17,Jihomoravský kraj,Vyškov,celé ORP,Drnůvka,district,II.,2,0,13.09.2024 15:00,17.09.2024 9:00,complete,5400
+579,18,Jihomoravský kraj,Vyškov,celé ORP,Vážanský potok,district,II.,2,0,14.09.2024 12:20,16.09.2024 15:15,complete,3055
+579,19,Jihomoravský kraj,Vyškov,Rousínov,Vážanský potok,local,II.,2,0,14.09.2024 12:20,16.09.2024 15:00,complete,3040
+579,20,Jihomoravský kraj,Znojmo,Vranov nad Dyjí,Dyje,local,II.,2,0,13.09.2024 13:05,19.09.2024 6:20,complete,8235
+579,21,Jihomoravský kraj,Znojmo,Vysočany,Želetavka,local,II.,2,0,14.09.2024 10:57,17.09.2024 12:40,complete,4423
+579,22,Jihomoravský kraj,Znojmo,Vysočany,Želetavka,local,III.,3,0,14.09.2024 16:55,17.09.2024 12:40,complete,4065
+579,23,Jihomoravský kraj,Znojmo,Zblovice,Želetavka,local,II.,2,0,14.09.2024 11:02,17.09.2024 12:40,complete,4418
+579,24,Jihomoravský kraj,Znojmo,Zblovice,Želetavka,local,III.,3,0,14.09.2024 16:55,17.09.2024 12:40,complete,4065
+579,25,Jihomoravský kraj,Znojmo,Podhradí,Dyje,local,II.,2,0,14.09.2024 14:20,18.09.2024 16:30,complete,5890
+579,26,Jihomoravský kraj,Znojmo,Podhradí,Dyje,local,III.,3,0,14.09.2024 16:10,18.09.2024 8:10,complete,5280
+579,27,Jihomoravský kraj,Znojmo,"Hrabětice, Hevlín",Dyje,local,II.,2,0,14.09.2024 16:16,20.09.2024 11:00,complete,8324
+579,28,Jihomoravský kraj,Znojmo,"Jevišovice, Černín, Vevčice, Rudlice a Plaveč",Jevišovka,local,II.,2,0,14.09.2024 19:15,17.09.2024 17:00,complete,4185
+579,29,Jihomoravský kraj,Znojmo,"Nový Šaldorf, Dobšice, Dyje, Hodonice, Krhovice, Valtrovice a Křídlůvky",Dyje,local,III.,3,0,15.09.2024 8:52,19.09.2024 6:25,complete,5613
+579,30,Jihomoravský kraj,Znojmo,"Tasovice, Strachotice, Slup, Jaroslavice, Hrádek a Dyjákovice",Dyje,local,III.,3,0,15.09.2024 8:52,19.09.2024 6:25,complete,5613
+579,31,Jihomoravský kraj,Znojmo,Znojmo,Dyje,local,III.,3,0,15.09.2024 8:10,19.09.2024 6:25,complete,5655
+579,32,Jihomoravský kraj,Židlochovice,celé ORP,Svratka,district,II.,2,0,13.09.2024 12:00,18.09.2024 5:00,complete,6780
+579,33,Jihomoravský kraj,Židlochovice,celé ORP,Svratka,district,III.,3,0,13.09.2024 19:40,18.09.2024 5:00,complete,6320
+579,34,Jihomoravský kraj,Židlochovice,celé ORP,Jihlava,district,II.,2,0,14.09.2024 7:00,16.09.2024 6:00,complete,2820
+579,35,Jihomoravský kraj,Židlochovice,Medlov,Jihlava,local,II.,2,0,14.09.2024 7:00,16.09.2024 6:00,complete,2820
+579,36,Královehradecký kraj,Broumov,celé ORP,Metuje,district,II.,2,0,14.09.2024 10:01,17.09.2024 9:41,complete,4300
+579,37,Královehradecký kraj,Broumov,celé ORP,Metuje,district,III.,3,0,14.09.2024 11:51,16.09.2024 23:07,complete,3556
+579,38,Královehradecký kraj,Broumov,Meziměstí,Stěnava,local,II.,2,0,14.09.2024 9:40,17.09.2024 7:45,complete,4205
+579,39,Královehradecký kraj,Broumov,Meziměstí,Starostínský potok,local,II.,2,0,14.09.2024 10:19,16.09.2024 15:22,complete,3183
+579,40,Královehradecký kraj,Broumov,Meziměstí,Stěnava,local,III.,3,0,14.09.2024 11:10,16.09.2024 23:00,complete,3590
+579,41,Královehradecký kraj,Broumov,Meziměstí,Starostínský potok,local,III.,3,0,14.09.2024 11:20,15.09.2024 23:51,complete,2191
+579,42,Královehradecký kraj,Broumov,Meziměstí,Ruprechtický potok,local,II.,2,0,14.09.2024 19:15,16.09.2024 15:22,complete,2647
+579,43,Královehradecký kraj,Broumov,Meziměstí,Ruprechtický potok,local,III.,3,0,15.09.2024 7:50,15.09.2024 15:12,complete,442
+579,44,Královehradecký kraj,Broumov,Meziměstí,Dobrohošť,local,II.,2,0,14.09.2024 10:19,16.09.2024 15:22,complete,3183
+579,45,Královehradecký kraj,Broumov,Meziměstí,Dobrohošť,local,III.,3,0,14.09.2024 19:00,15.09.2024 15:49,complete,1249
+579,46,Královehradecký kraj,Broumov,celý úsek toku na uzemí ČR,Stěnava,local,III.,3,0,14.09.2024 14:56,17.09.2024 9:09,complete,3973
+579,47,Královehradecký kraj,Broumov,Adršpach,Adršpašský potok,local,II.,2,0,14.09.2024 10:41,17.09.2024 10:32,complete,4311
+579,48,Královehradecký kraj,Broumov,Adršpach,Adršpašský potok,local,III.,3,0,14.09.2024 10:41,16.09.2024 8:32,complete,2751
+579,49,Královehradecký kraj,Broumov,Teplice nad Metují,Zdoňovský potok,local,II.,2,0,14.09.2024 11:52,17.09.2024 8:30,complete,4118
+579,50,Královehradecký kraj,Broumov,Teplice nad Metují,Zdoňovský potok,local,III.,3,0,14.09.2024 11:52,16.09.2024 23:07,complete,3555
+579,51,Královehradecký kraj,Broumov,Broumov,Stěnava,local,II.,2,0,14.09.2024 13:51,17.09.2024 7:45,complete,3954
+579,52,Královehradecký kraj,Broumov,Broumov,Stěnava,local,III.,3,0,14.09.2024 14:56,16.09.2024 14:59,complete,2883
+579,53,Královehradecký kraj,Broumov,Hynčice,Stěnava,local,II.,2,0,14.09.2024 10:40,17.09.2024 7:45,complete,4145
+579,54,Královehradecký kraj,Broumov,Hynčice,Stěnava,local,III.,3,0,14.09.2024 11:35,16.09.2024 14:59,complete,3084
+579,55,Královehradecký kraj,Broumov,Jetřichov,Stěnava,local,II.,2,0,14.09.2024 14:56,17.09.2024 7:45,complete,3889
+579,56,Královehradecký kraj,Broumov,Jetřichov,Stěnava,local,III.,3,0,14.09.2024 14:56,16.09.2024 23:10,complete,3374
+579,57,Královehradecký kraj,Broumov,Křinice,Křinický potok,local,II.,2,0,14.09.2024 20:25,16.09.2024 6:30,complete,2045
+579,58,Královehradecký kraj,Broumov,Martínkovice,Martínkovický potok,local,II.,2,0,15.09.2024 10:11,15.09.2024 16:43,complete,392
+579,59,Královehradecký kraj,Broumov,Otovice,Stěnava,local,II.,2,0,14.09.2024 12:50,17.09.2024 9:00,complete,4090
+579,60,Královehradecký kraj,Broumov,Otovice,Stěnava,local,III.,3,0,14.09.2024 14:56,17.09.2024 3:29,complete,3633
+579,61,Královehradecký kraj,Broumov,Šonov,Šonovský potok,local,II.,2,0,14.09.2024 14:31,15.09.2024 14:00,complete,1409
+579,62,Královehradecký kraj,Broumov,Šonov,Šonovský potok,local,III.,3,0,14.09.2024 18:15,15.09.2024 12:30,complete,1095
+580,1,Královehradecký kraj,Dvůr Králové,Chroustníkovo Hradiště,Kocbeřský potok,local,III.,3,0,13.09.2024 15:30,16.09.2024 14:30,complete,4260
+580,2,Královehradecký kraj,Dvůr Králové,Dvůr Králové nad Labem,Labe,local,II.,2,0,13.09.2024 22:30,16.09.2024 14:00,complete,3810
+580,3,Královehradecký kraj,Dvůr Králové,Dvůr Králové nad Labem,Labe,local,III.,3,0,14.09.2024 12:00,16.09.2024 8:30,complete,2670
+580,4,Královehradecký kraj,Dvůr Králové,Stanovice,Labe,local,II.,2,0,14.09.2024 12:00,16.09.2024 15:00,complete,3060
+580,5,Královehradecký kraj,Dvůr Králové,Stanovice,Labe,local,III.,3,0,14.09.2024 13:30,16.09.2024 11:30,complete,2760
+580,6,Královehradecký kraj,Dvůr Králové,Kuks,Labe,local,II.,2,0,14.09.2024 12:30,16.09.2024 17:30,complete,3180
+580,7,Královehradecký kraj,Dvůr Králové,Kuks,Labe,local,III.,3,0,14.09.2024 13:50,16.09.2024 13:00,complete,2830
+580,8,Královehradecký kraj,Hradec Králové,Librantice,Librantický potok,local,II.,2,0,13.09.2024 18:00,14.09.2024 8:00,complete,840
+580,9,Královehradecký kraj,Hradec Králové,"Nechranice - Komárov,",Bystřice,local,II.,2,0,14.09.2024 13:00,15.09.2024 17:00,complete,1680
+580,10,Královehradecký kraj,Hradec Králové,"Sobětuš, Lubno",Bystřice,local,III.,3,0,14.09.2024 15:00,15.09.2024 17:00,complete,1560
+580,11,Královehradecký kraj,Hradec Králové,Hradec Králové,Labe,local,II.,2,0,14.09.2024 14:00,18.09.2024 7:00,complete,5340
+580,12,Královehradecký kraj,Hradec Králové,Hradec Králové,Labe,local,III.,3,0,16.09.2024 5:00,16.09.2024 19:00,complete,840
+580,13,Královehradecký kraj,Hradec Králové,Hradec Králové,Orlice,local,II.,2,0,14.09.2024 13:00,19.09.2024 7:00,complete,6840
+580,14,Královehradecký kraj,Hradec Králové,Hradec Králové,Orlice,local,III.,3,0,15.09.2024 5:00,18.09.2024 7:00,complete,4440
+580,15,Královehradecký kraj,Hradec Králové,Hradec Králové,soutok Labe a Orlice,local,II.,2,0,15.09.2024 14:00,18.09.2024 7:00,complete,3900
+580,16,Královehradecký kraj,Hradec Králové,Blešno,Orlice,local,II.,2,0,15.09.2024 11:40,18.09.2024 10:00,complete,4220
+580,17,Královehradecký kraj,Hradec Králové,Blešno,Orlice,local,III.,3,0,16.09.2025 9:25,17.09.2024 8:40,year,
+580,18,Královehradecký kraj,Hradec Králové,Ledce,Dědina,local,II.,2,0,16.09.2024 7:30,16.09.2024 15:30,complete,480
+580,19,Královehradecký kraj,Jaroměř,"Dolany, Velký Třebešov, Rychnove a Jaroměř",Úpa,local,II.,2,0,14.09.2024 13:50,16.09.2024 10:45,complete,2695
+580,20,Královehradecký kraj,Jaroměř,"Dolany, Velký Třebešov, Rychnove a Jaroměř",Úpa,local,III.,3,0,14.09.2024 16:25,16.09.2024 10:45,complete,2540
+580,21,Královehradecký kraj,Jaroměř,"Hořenice, Heřmanice a Jaroměř",Labe,local,II.,2,0,14.09.2024 20:50,16.09.2024 14:00,complete,2470
+580,22,Královehradecký kraj,Jaroměř,"Hořenice, Heřmanice a Jaroměř",Labe,local,III.,3,0,14.09.2024 20:50,16.09.2024 10:55,complete,2285
+580,23,Královehradecký kraj,Jaroměř,Šestajovice a Jaroměř,Metuje,local,II.,2,0,15.09.2025 8:05,17.09.2024 7:40,year,
+580,24,Královehradecký kraj,Jaroměř,Šestajovice a Jaroměř,Metuje,local,III.,3,0,15.09.2024 15:05,16.09.2024 9:55,complete,1130
+580,25,Královehradecký kraj,Náchod,celé ORP,Metuje,district,II.,2,0,15.09.2024 11:03,17.09.2024 8:15,complete,2712
+580,26,Královehradecký kraj,Náchod,celé ORP,Metuje,district,III.,3,0,15.09.2024 15:25,17.09.2024 8:15,complete,2450
+580,27,Královehradecký kraj,Náchod,celé ORP,Úpa,district,II.,2,0,14.09.2024 13:36,17.09.2024 8:30,complete,4014
+580,28,Královehradecký kraj,Náchod,celé ORP,Úpa,district,III.,3,0,14.09.2024 16:07,17.09.2024 8:30,complete,3863
+580,29,Královehradecký kraj,Nové Město nad Metují,celé ORP,Metuje,district,II.,2,0,14.09.2024 2:36,14.09.2024 9:40,complete,424
+580,30,Královehradecký kraj,Nové Město nad Metují,celé ORP,Metuje,district,II.,2,0,15.09.2024 9:30,16.09.2024 22:11,complete,2201
+580,31,Královehradecký kraj,Nové Město nad Metují,celé ORP,Metuje,district,III.,3,0,15.09.2024 14:47,16.09.2024 9:41,complete,1134
+580,32,Královehradecký kraj,Rychnov nad Kněžnou,Záměl,Divoká Orlice,local,II.,2,0,15.09.2024 11:15,17.09.2024 8:00,complete,2685
+580,33,Královehradecký kraj,Rychnov nad Kněžnou,Potštejn,Divoká Orlice,local,II.,2,0,15.09.2024 11:22,17.09.2024 8:00,complete,2678
+580,34,Královehradecký kraj,Trutnov,celé ORP,Labe,district,III.,3,0,14.09.2024 10:50,17.09.2024 10:00,complete,4270
+580,35,Královehradecký kraj,Trutnov,Trutnov,Úpa,local,II.,2,0,13.09.2024 19:30,17.09.2024 10:00,complete,5190
+580,36,Královehradecký kraj,Trutnov,"Dolní Olešnice, Chotěvice",Labe,local,III.,3,0,13.9.204 20:30,17.09.2024 10:00,year,
+580,37,Královehradecký kraj,Vrchlabí,celé ORP,Labe pod VD Labská,district,II.,2,0,13.09.2024 16:15,16.09.2024 10:00,complete,3945
+580,38,Královehradecký kraj,Vrchlabí,celé ORP,Labe pod VD Labská,district,III.,3,0,13.09.2024 17:15,15.09.2024 22:00,complete,3165
+580,39,Královehradecký kraj,Vrchlabí,Špindlerův Mlýn,Labe,local,II.,2,0,13.09.2024 18:04,16.09.2024 10:00,complete,3836
+580,40,Královehradecký kraj,Vrchlabí,Špindlerův Mlýn,Labe,local,III.,3,0,13.09.2024 22:09,15.09.2024 22:00,complete,2871
+580,41,Liberecký kraj,Frýdlant,Krásný Les,Řasnice,local,II.,2,0,13.09.2024 21:30,14.09.2024 15:10,complete,1060
+580,42,Liberecký kraj,Frýdlant,Krásný Les,Řasnice,local,III.,3,0,13.09.2024 23:30,14.09.2024 12:10,complete,760
+580,43,Liberecký kraj,Frýdlant,Krásný Les,Řasnice,local,II.,2,0,15.09.2024 10:30,16.09.2024 16:40,complete,1810
+580,44,Liberecký kraj,Frýdlant,Krásný Les,Řasnice,local,III.,3,0,15.09.2024 13:00,16.09.2024 9:40,complete,1240
+580,45,Liberecký kraj,Frýdlant,Víska,Smědá,local,II.,2,0,13.09.2024 20:40,15.09.2024 0:40,complete,1680
+580,46,Liberecký kraj,Frýdlant,Víska,Smědá,local,III.,3,0,13.09.2024 21:30,15.09.2024 0:40,complete,1630
+580,47,Liberecký kraj,Frýdlant,Víska,Smědá,local,II.,2,0,15.09.2024 11:40,16.09.2024 12:20,complete,1480
+580,48,Liberecký kraj,Frýdlant,Víska,Smědá,local,III.,3,0,15.09.2024 11:50,16.09.2024 9:00,complete,1270
+580,49,Liberecký kraj,Frýdlant,Raspenava,Smědá,local,II.,2,0,13.09.2024 22:20,14.09.2024 13:50,complete,930
+580,50,Liberecký kraj,Frýdlant,Raspenava,Smědá,local,III.,3,0,13.09.2024 23:10,14.09.2024 12:50,complete,820
+580,51,Liberecký kraj,Frýdlant,Raspenava,Smědá,local,II.,2,0,14.09.2024 18:40,14.09.2024 21:00,complete,140
+580,52,Liberecký kraj,Frýdlant,Višňová Předlánce,Smědá,local,II.,2,0,13.09.2024 23:50,15.09.2024 1:00,complete,1510
+580,53,Liberecký kraj,Frýdlant,Višňová Předlánce,Smědá,local,III.,3,0,14.09.2024 0:40,14.09.2024 23:40,complete,1380
+580,54,Liberecký kraj,Frýdlant,Hejnice,Smědá,local,II.,2,0,13.09.2024 18:40,14.09.2024 13:40,complete,1140
+580,55,Liberecký kraj,Frýdlant,Hejnice,Smědá,local,III.,3,0,13.09.2024 20:40,14.09.2024 11:50,complete,910
+580,56,Liberecký kraj,Frýdlant,Hejnice,Smědá,local,II.,2,0,14.09.2024 17:30,14.09.2024 23:10,complete,340
+580,57,Liberecký kraj,Frýdlant,Hejnice,Smědá,local,III.,3,0,14.09.2024 18:40,14.09.2024 20:30,complete,110
+580,58,Liberecký kraj,Frýdlant,Hejnice - Ferdinandov,Štolpich,local,II.,2,0,13.09.2024 21:50,14.09.2024 12:20,complete,870
+580,59,Liberecký kraj,Frýdlant,Hejnice - Ferdinandov,Štolpich,local,III.,3,0,14.09.2024 6:50,14.09.2024 10:40,complete,230
+580,60,Liberecký kraj,Frýdlant,Hejnice - Ferdinandov,Štolpich,local,II.,2,0,15.09.2024 9:40,15.09.2024 21:30,complete,710
+580,61,Liberecký kraj,Frýdlant,Hejnice - Ferdinandov,Štolpich,local,III.,3,0,15.09.2024 9:50,15.09.2024 17:30,complete,460
+581,1,Liberecký kraj,Frýdlant,Habartice,Kočičí potok,local,II.,2,0,15.09.2024 16:40,16.09.2024 0:30,complete,470
+581,2,Liberecký kraj,Frýdlant,Habartice,Kočičí potok,local,III.,3,0,15.09.2024 19:40,15.09.2024 20:50,complete,70
+581,3,Liberecký kraj,Frýdlant,Dětřichov,Oleška,local,II.,2,0,13.09.2024 18:50,16.09.2024 23:30,complete,4600
+581,4,Liberecký kraj,Frýdlant,Dětřichov,Oleška,local,III.,3,0,13.09.2024 20:30,14.09.2024 17:30,complete,1260
+581,5,Liberecký kraj,Frýdlant,Dětřichov,Oleška,local,III.,3,0,15.09.2024 11:20,16.09.2024 14:50,complete,1650
+581,6,Liberecký kraj,Frýdlant,Frýdlant,Smědá,local,II.,2,0,13.09.2024 22:00,14.09.2024 14:10,complete,970
+581,7,Liberecký kraj,Frýdlant,Frýdlant,Smědá,local,III.,3,0,13.09.2024 22:40,14.09.2024 13:10,complete,870
+581,8,Liberecký kraj,Frýdlant,Frýdlant,Smědá,local,II.,2,0,14.09.2024 18:50,14.09.2024 22:00,complete,190
+581,9,Liberecký kraj,Frýdlant,Frýdlant,Smědá,local,III.,3,0,14.09.2024 19:20,14.09.2024 20:50,complete,90
+581,10,Liberecký kraj,Frýdlant,Frýdlant,Smědá,local,II.,2,0,15.09.2024 10:40,16.09.2024 1:00,complete,860
+581,11,Liberecký kraj,Frýdlant,Frýdlant,Smědá,local,III.,3,0,15.09.2024 10:50,15.09.2024 23:20,complete,750
+581,12,Liberecký kraj,Frýdlant,Frýdlant,Řasnice,local,II.,2,0,14.09.2024 0:20,14.09.2024 14:50,complete,870
+581,13,Liberecký kraj,Frýdlant,Frýdlant,Řasnice,local,III.,3,0,14.09.2024 3:30,14.09.2024 12:50,complete,560
+581,14,Liberecký kraj,Frýdlant,Frýdlant,Řasnice,local,II.,2,0,15.09.2024 12:50,16.09.2024 14:10,complete,1520
+581,15,Liberecký kraj,Frýdlant,Frýdlant,Řasnice,local,III.,3,0,15.09.2024 14:00,16.09.2024 5:10,complete,910
+581,16,Liberecký kraj,Frýdlant,Arnoltice,Bulovský potok,local,II.,2,0,14.09.2024 3:30,14.09.2024 18:50,complete,920
+581,17,Liberecký kraj,Frýdlant,Arnoltice,Bulovský potok,local,II.,2,0,15.09.2024 13:30,15.09.2024 23:50,complete,620
+581,18,Liberecký kraj,Frýdlant,Arnoltice,Bulovský potok,local,III.,3,0,15.09.2024 14:20,15.09.2024 20:30,complete,370
+581,19,Liberecký kraj,Frýdlant,Bílý potok,Smědá,local,II.,2,0,13.9.20024 22:00,14.09.2024 1:30,year,
+581,20,Liberecký kraj,Frýdlant,Bílý potok,Smědá,local,II.,2,0,14.09.2024 6:00,14.09.2024 11:30,complete,330
+581,21,Liberecký kraj,Frýdlant,Bílý potok,Smědá,local,III.,3,0,14.09.2024 7:10,14.09.2024 10:10,complete,180
+581,22,Liberecký kraj,Frýdlant,Bílý potok,Smědá,local,II.,2,0,14.09.2024 17:50,14.09.2024 20:00,complete,130
+581,23,Liberecký kraj,Frýdlant,Bílý potok,Smědá,local,II.,2,0,15.09.2024 9:30,15.09.2024 18:00,complete,510
+581,24,Liberecký kraj,Frýdlant,Bílý potok,Smědá,local,III.,3,0,15.09.2024 10:00,15.09.2024 15:30,complete,330
+581,25,Liberecký kraj,Frýdlant,Jindřichovice pod Smrkem,Jindřichovický potok,local,II.,2,0,15.09.2024 11:40,16.09.2024 6:15,complete,1115
+581,26,Liberecký kraj,Frýdlant,Jindřichovice pod Smrkem,Jindřichovický potok,local,III.,3,0,15.09.2024 13:30,16.09.2024 6:15,complete,1005
+581,27,Liberecký kraj,Jilemnice,Jablonec nad Jizerou,Jizera,local,II.,2,0,13.09.2024 21:55,16.09.2024 11:10,complete,3675
+581,28,Liberecký kraj,Jilemnice,Jablonec nad Jizerou,Jizera,local,III.,3,0,14.09.2024 1:33,15.09.2024 21:30,complete,2637
+581,29,Liberecký kraj,Jilemnice,Poniklá,Jizera,local,III.,3,0,14.09.2024 6:50,14.09.2024 17:47,complete,657
+581,30,Liberecký kraj,Jilemnice,Poniklá,Jizera,local,III.,3,0,14.09.2024 18:53,15.09.2024 20:52,complete,1559
+581,31,Liberecký kraj,Jilemnice,Víchová,Jizera,local,III.,3,0,14.09.2024 6:50,15.09.2024 20:52,complete,2282
+581,32,Liberecký kraj,Jilemnice,celé ORP,Jizera,district,III.,3,0,14.09.2024 8:48,15.09.2024 20:52,complete,2164
+581,33,Liberecký kraj,Jilemnice,celé ORP,Jizerka,district,III.,3,0,15.09.2024 12:15,15.09.2024 20:52,complete,517
+581,34,Liberecký kraj,Jilemnice,celé ORP,Huťský potok,district,III.,3,0,15.09.2024 12:15,15.09.2024 20:52,complete,517
+581,35,Liberecký kraj,Liberec,Oldřichov v Hájích,Jeřice,local,II.,2,0,14.09.2024 0:03,14.09.2024 14:10,complete,847
+581,36,Liberecký kraj,Liberec,Oldřichov v Hájích,Jeřice,local,III.,3,0,14.09.2024 2:33,14.09.2024 12:45,complete,612
+581,37,Liberecký kraj,Liberec,Oldřichov v Hájích,Jeřice,local,II.,2,0,15.09.2024 10:44,16.09.2024 7:00,complete,1216
+581,38,Liberecký kraj,Liberec,Oldřichov v Hájích,Jeřice,local,III.,3,0,15.09.2024 10:55,16.09.2024 0:35,complete,820
+581,39,Liberecký kraj,Liberec,Mníšek,Jeřice,local,II.,2,0,14.09.2024 1:10,14.09.2024 18:00,complete,1010
+581,40,Liberecký kraj,Liberec,Mníšek,Jeřice,local,III.,3,0,14.09.2024 5:00,14.09.2024 16:00,complete,660
+581,41,Liberecký kraj,Liberec,Mníšek,Jeřice,local,II.,2,0,15.09.2024 11:30,16.09.2024 12:00,complete,1470
+581,42,Liberecký kraj,Liberec,Mníšek,Jeřice,local,III.,3,0,15.09.2024 12:00,15.09.2024 21:00,complete,540
+581,43,Liberecký kraj,Liberec,Chrastava,Jeřice,local,II.,2,0,14.09.2024 6:30,14.09.2024 16:00,complete,570
+581,44,Liberecký kraj,Liberec,Chrastava,Jeřice,local,II.,2,0,15.09.2024 12:50,16.09.2024 21:00,complete,1930
+581,45,Liberecký kraj,Liberec,Chrastava,Jeřice,local,III.,3,0,15.09.2024 14:20,15.09.2024 21:00,complete,400
+581,46,Liberecký kraj,Liberec,Chotyně,Jeřice,local,II.,2,0,15.09.2024 15:00,15.09.2024 20:30,complete,330
+581,47,Liberecký kraj,Liberec,Bílý Kostel,Jeřice,local,II.,2,0,15.09.2024 14:30,15.09.2024 19:00,complete,270
+581,48,Liberecký kraj,Liberec,Bílý Kostel,Jeřice,local,III.,3,0,15.09.2024 15:15,15.09.2024 18:00,complete,165
+581,49,Liberecký kraj,Liberec,Nová Ves,Jeřice,local,II.,2,0,14.09.2024 7:30,14.09.2024 14:30,complete,420
+581,50,Liberecký kraj,Liberec,Nová Ves,Jeřice,local,II.,2,0,15.09.2024 12:30,15.09.2024 22:40,complete,610
+581,51,Liberecký kraj,Liberec,Nová Ves,Jeřice,local,III.,3,0,15.09.2024 13:41,15.09.2024 22:20,complete,519
+581,52,Liberecký kraj,Semily,Semily,Jizera,local,II.,2,0,13.09.2024 14:35,15.09.2024 23:47,complete,3432
+581,53,Liberecký kraj,Semily,Semily,Jizera,local,III.,3,0,14.09.2024 5:45,15.09.2024 21:52,complete,2407
+581,54,Liberecký kraj,Tanvald,Plavy,Kamenice,local,II.,2,0,14.09.2024 9:05,14.09.2024 14:50,complete,345
+581,55,Liberecký kraj,Tanvald,Plavy,Kamenice,local,II.,2,0,14.09.2024 17:26,14.09.2024 23:59,complete,393
+581,56,Liberecký kraj,Tanvald,Plavy,Kamenice,local,II.,2,0,15.09.2024 9:12,15.09.2024 20:42,complete,690
+581,57,Liberecký kraj,Tanvald,Plavy,Kamenice,local,III.,3,0,15.09.2024 11:07,15.09.2024 17:28,complete,381
+581,58,Liberecký kraj,Tanvald,Harrachov,Mumlava,local,II.,2,0,14.09.2024 5:32,14.09.2024 11:20,complete,348
+581,59,Liberecký kraj,Tanvald,Harrachov,Mumlava,local,II.,2,0,14.09.2024 15:13,14.09.2024 20:55,complete,342
+581,60,Liberecký kraj,Tanvald,Harrachov,Mumlava,local,II.,2,0,15.09.2024 9:02,15.09.2024 15:25,complete,383
+581,61,Liberecký kraj,Turnov,celé ORP,Jizera,district,II.,2,0,14.09.2024 10:20,15.09.2024 22:00,complete,2140
+581,62,Liberecký kraj,Turnov,celé ORP,Jizera,district,III.,3,0,15.09.2024 14:42,15.09.2024 22:00,complete,438
+581,63,Liberecký kraj,Železný Brod,celé ORP,Jizera,district,II.,2,0,14.09.2024 10:23,14.09.2024 16:40,complete,377
+581,64,Liberecký kraj,Železný Brod,celé ORP,Jizera,district,II.,2,0,14.09.2024 19:10,15.09.2024 22:00,complete,1610
+581,65,Liberecký kraj,Železný Brod,celé ORP,Jizera,district,III.,3,0,15.09.2024 14:30,15.09.2024 19:00,complete,270
+581,66,Liberecký kraj,Železný Brod,Železný Brod,Jizera,local,II.,2,0,15.09.2024 12:32,15.09.2024 21:30,complete,538
+581,67,Liberecký kraj,Železný Brod,Železný Brod,Jizera,local,III.,3,0,15.09.2024 14:30,15.09.2024 19:00,complete,270
+581,68,Liberecký kraj,Železný Brod,Líšný,Jizera,local,II.,2,0,14.09.2024 10:00,15.09.2024 2:00,complete,960
+581,69,Liberecký kraj,Železný Brod,Líšný,Jizera,local,II.,2,0,15.09.2024 12:00,15.09.2024 22:00,complete,600
+581,70,Liberecký kraj,Železný Brod,Líšný,Jizera,local,III.,3,0,15.09.2024 14:00,15.09.2024 19:00,complete,300
+582,1,Moravskoslezský kraj,celý kraj,celý kraj,všechny toky,region,III.,3,0,14.09.2024 13:00,16.09.2024 9:30,complete,2670
+582,2,Moravskoslezský kraj,Bílovec,celé ORP,PK Kraje - celý kraj **,repeated,III.,3,1,14.09.2024 13:00,16.09.2024 9:30,complete,2670
+582,3,Moravskoslezský kraj,Bílovec,celé ORP,**,district,II.,2,1,16.09.2024 9:30,18.09.2024 7:00,complete,2730
+582,4,Moravskoslezský kraj,Bílovec,Albrechtičky,"Odra, Sedlnice",local,II.,2,0,14.09.2024 10:12,18.09.2024 7:00,complete,5568
+582,5,Moravskoslezský kraj,Bílovec,Albrechtičky,"Odra, Sedlnice",local,III.,3,0,14.09.2024 23:52,16.09.2024 17:46,complete,2514
+582,6,Moravskoslezský kraj,Bílovec,Bílovec,"Bílovka, Sezina, Jamník",local,II.,2,0,14.09.2024 6:40,18.09.2024 7:00,complete,5780
+582,7,Moravskoslezský kraj,Bílovec,Bílovec,"Bílovka, Sezina, Jamník",local,III.,3,0,14.09.2024 12:40,16.09.2024 15:50,complete,3070
+582,8,Moravskoslezský kraj,Bílovec,Bravantice,Sezina,local,II.,2,0,14.09.2024 4:27,18.09.2024 12:00,complete,6213
+582,9,Moravskoslezský kraj,Bílovec,Bravantice,Sezina,local,III.,3,0,14.09.2024 5:31,18.09.2024 12:00,complete,6149
+582,10,Moravskoslezský kraj,Bílovec,Jistebník,Lužní potok,local,II.,2,0,14.09.2024 5:00,18.09.2024 7:00,complete,5880
+582,11,Moravskoslezský kraj,Bílovec,Jistebník,Lužní potok,local,III.,3,0,14.09.2024 9:00,15.09.2024 19:00,complete,2040
+582,12,Moravskoslezský kraj,Bílovec,Kujavy,Děrenský potok,local,II.,2,0,14.09.2024 8:30,18.09.2024 7:00,complete,5670
+582,13,Moravskoslezský kraj,Bílovec,Kujavy,Děrenský potok,local,III.,3,0,14.09.2024 8:32,16.09.2024 18:05,complete,3453
+582,14,Moravskoslezský kraj,Bílovec,Studénka,"Butovický potok, Studenecký potok, Odra",local,III.,3,0,14.09.2024 14:00,16.09.2024 17:00,complete,3060
+582,15,Moravskoslezský kraj,Bílovec,Velké Albrechtice,Bílovka,local,II.,2,0,14.09.2024 5:30,18.09.2024 7:00,complete,5850
+582,16,Moravskoslezský kraj,Bílovec,Velké Albrechtice,Bílovka,local,III.,3,0,14.09.2024 12:23,16.09.2024 17:00,complete,3157
+582,17,Moravskoslezský kraj,Bohumín,celé ORP,**,district,III.,3,1,14.09.2024 13:00,18.09.2024 7:00,complete,5400
+582,18,Moravskoslezský kraj,Bruntál,celé ORP,**,district,III.,3,1,14.09.2024 13:00,17.09.2024 9:30,complete,4110
+582,19,Moravskoslezský kraj,Bruntál,celé ORP,**,district,II.,2,1,17.09.2024 9:30,18.09.2024 7:00,complete,1290
+582,20,Moravskoslezský kraj,Bruntál,celé ORP,Černý p. (Nová Véska),district,III.,3,0,15.09.2024 0:15,16.09.2024 0:30,complete,1455
+582,21,Moravskoslezský kraj,Bruntál,celé ORP,Černý p.(Nová Véska),district,II.,2,0,16.09.2024 0:30,17.09.2024 5:00,complete,1710
+582,22,Moravskoslezský kraj,Bruntál,celé ORP,Černý p. (Mezina),district,II.,2,0,15.09.2024 4:40,16.09.2024 2:00,complete,1280
+582,23,Moravskoslezský kraj,Bruntál,celé ORP,Černý p.k (Mezina),district,III.,3,0,15.09.2024 9:00,15.09.2024 17:30,complete,510
+582,24,Moravskoslezský kraj,Bruntál,Dvorce,"Lobník, Křišťanovický p.",local,II.,2,0,14.09.2024 17:00,16.09.2024 9:00,complete,2400
+582,25,Moravskoslezský kraj,Bruntál,Dvorce,"Lobník, Křišťanovický p.",local,III.,3,0,15.09.2024 7:14,15.09.2024 14:00,complete,406
+582,26,Moravskoslezský kraj,Český Těšín,celé ORP,PK Kraje - celý kraj **,repeated,III.,3,1,14.09.2024 13:00,16.09.2024 9:30,complete,2670
+582,27,Moravskoslezský kraj,Český Těšín,celé ORP,**,district,II.,2,1,16.09.2024 9:30,17.09.2024 9:30,complete,1440
+582,28,Moravskoslezský kraj,Frenštát pod Radhoštěm,celé ORP,PK Kraje - celý kraj **,repeated,III.,3,1,14.09.2024 13:00,16.09.2024 9:30,complete,2670
+582,29,Moravskoslezský kraj,Frenštát pod Radhoštěm,celé ORP,**,district,II.,2,1,16.09.2024 9:30,17.09.2024 9:30,complete,1440
+582,30,Moravskoslezský kraj,Frýdek - Místek,celé ORP,PK Kraje - celý kraj **,repeated,III.,3,1,14.09.2024 13:00,16.09.2024 9:30,complete,2670
+582,31,Moravskoslezský kraj,Frýdek - Místek,celé ORP,**,district,II.,2,1,16.09.2024 9:30,17.09.2024 9:30,complete,1440
+582,32,Moravskoslezský kraj,Frýdek - Místek,Frýdek - Místek,Ostravice,local,II.,2,0,15.09.2024 2:00,15.09.2024 12:54,complete,654
+582,33,Moravskoslezský kraj,Frýdek - Místek,Frýdek - Místek,Ostravice,local,III.,3,0,15.09.2024 3:49,15.09.2024 11:04,complete,435
+582,34,Moravskoslezský kraj,Frýdek - Místek,Frýdek - Místek,Ostravice,local,III. Extrém,3,0,15.09.2024 8:10,15.09.2024 10:30,complete,140
+582,35,Moravskoslezský kraj,Frýdek - Místek,Frýdek - Místek,Morávka,local,II.,2,0,15.09.2024 1:21,15.09.2024 12:54,complete,693
+582,36,Moravskoslezský kraj,Frýdek - Místek,Frýdek - Místek,Morávka,local,III.,3,0,15.09.2024 2:20,15.09.2024 12:54,complete,634
+582,37,Moravskoslezský kraj,Frýdek - Místek,Baška,Bystrý,local,III.,3,0,15.09.2024 4:00,15.09.2024 13:00,complete,540
+582,38,Moravskoslezský kraj,Frýdek - Místek,Fryčovice,Ondřejnice,local,II.,2,0,14.09.2024 14:30,15.09.2024 14:00,complete,1410
+582,39,Moravskoslezský kraj,Frýdek - Místek,Fryčovice,Ondřejnice,local,III.,3,0,14.09.2024 16:00,15.09.2024 14:00,complete,1320
+582,40,Moravskoslezský kraj,Frýdek - Místek,Nižní Lhoty,Morávka,local,II.,2,0,15.09.2024 1:20,16.09.2024 20:00,complete,2560
+582,41,Moravskoslezský kraj,Frýdek - Místek,Nižní Lhoty,Morávka,local,III.,3,0,15.09.2024 4:40,15.09.2024 7:20,complete,160
+582,42,Moravskoslezský kraj,Frýdek - Místek,Palkovice,**,local,II.,2,1,14.09.2024 12:30,14.09.2024 12:50,complete,20
+582,43,Moravskoslezský kraj,Frýdek - Místek,Palkovice,**,local,II.,2,1,14.09.2024 14:20,14.09.2024 15:20,complete,60
+582,44,Moravskoslezský kraj,Frýdek - Místek,Palkovice,**,local,II.,2,1,14.09.2024 17:40,14.09.2024 22:00,complete,260
+582,45,Moravskoslezský kraj,Frýdek - Místek,Palkovice,**,local,II.,2,1,14.09.2024 22:20,15.09.2024 5:20,complete,420
+582,46,Moravskoslezský kraj,Frýdek - Místek,Palkovice,**,local,II.,2,1,15.09.2024 8:10,15.09.2024 9:40,complete,90
+582,47,Moravskoslezský kraj,Frýdek - Místek,Palkovice,**,local,III.,3,1,14.09.2024 15:30,14.09.2024 17:30,complete,120
+582,48,Moravskoslezský kraj,Frýdek - Místek,Palkovice,**,local,III.,3,1,15.09.2024 5:30,15.09.2024 8:00,complete,150
+582,49,Moravskoslezský kraj,Frýdek - Místek,Raškovice,Mohelnice,local,III.,3,0,15.09.2024 4:00,16.09.2024 9:00,complete,1740
+582,50,Moravskoslezský kraj,Frýdek - Místek,Vyšní Lhoty,Morávka,local,II.,2,0,15.09.2024 1:20,16.09.2024 20:00,complete,2560
+582,51,Moravskoslezský kraj,Frýdek - Místek,Vyšní Lhoty,Morávka,local,III.,3,0,15.09.2024 4:10,16.09.2024 20:00,complete,2390
+583,1,Moravskoslezský kraj,Frýdlant nad Ostravicí,celé ORP,PK Kraje - celý kraj **,repeated,III.,3,1,14.09.2024 13:00,16.09.2024 9:30,complete,2670
+583,2,Moravskoslezský kraj,Frýdlant nad Ostravicí,celé ORP,**,district,II.,2,1,16.09.2024 9:30,17.09.2024 9:30,complete,1440
+583,3,Moravskoslezský kraj,Frýdlant nad Ostravicí,Ostravice,Ostravice,local,II.,2,0,14.09.2024 18:00,17.09.2024 12:44,complete,4004
+583,4,Moravskoslezský kraj,Frýdlant nad Ostravicí,Ostravice,Ostravice,local,III.,3,0,15.09.2024 4:30,16.09.2024 9:30,complete,1740
+583,5,Moravskoslezský kraj,Frýdlant nad Ostravicí,Kunčice pod Ondřejníkem,Tichávka,local,II.,2,0,15.09.2024 2:50,15.09.2024 9:30,complete,400
+583,6,Moravskoslezský kraj,Frýdlant nad Ostravicí,Kunčice pod Ondřejníkem,Tichávka,local,III.,3,0,15.09.2024 3:30,15.09.2024 9:30,complete,360
+583,7,Moravskoslezský kraj,Frýdlant nad Ostravicí,Čeladná,Čeladenka,local,II.,2,0,14.09.2024 23:00,15.09.2024 18:00,complete,1140
+583,8,Moravskoslezský kraj,Frýdlant nad Ostravicí,Čeladná,Čeladenka,local,III.,3,0,15.09.2024 1:30,15.09.2024 18:00,complete,990
+583,9,Moravskoslezský kraj,Havířov,celé ORP,PK Kraje - celý kraj **,repeated,III.,3,1,14.09.2024 22:00,16.09.2024 9:30,complete,2130
+583,10,Moravskoslezský kraj,Havířov,celé ORP,**,district,II.,2,1,16.09.2024 9:30,17.09.2024 9:30,complete,1440
+583,11,Moravskoslezský kraj,Havířov,"Havířov, Bludovice",Lučina,local,II.,2,0,14.09.2024 15:00,17.09.2024 9:30,complete,3990
+583,12,Moravskoslezský kraj,Havířov,"Havířov, Bludovice",Lučina,local,III.,3,0,14.09.2024 17:01,16.09.2024 9:30,complete,2429
+583,13,Moravskoslezský kraj,Havířov,"Těrlicko, Hradiště",Stonávka,local,II.,2,0,14.09.2024 13:00,17.09.2024 9:30,complete,4110
+583,14,Moravskoslezský kraj,Havířov,"Těrlicko, Hradiště",Stonávka,local,III.,3,0,15.09.2024 1:00,16.09.2024 9:30,complete,1950
+583,15,Moravskoslezský kraj,Hlučín,celé ORP,**,district,III.,3,1,14.09.2024 13:00,19.09.2024 10:00,complete,7020
+583,16,Moravskoslezský kraj,Hlučín,Děhylov,Opava,local,II.,2,0,14.09.2024 11:20,18.09.2024 9:00,complete,5620
+583,17,Moravskoslezský kraj,Hlučín,Děhylov,Opava,local,III.,3,0,15.09.2024 1:40,17.09.2024 10:35,complete,3415
+583,18,Moravskoslezský kraj,Hlučín,Děhylov,Děhylovský potok,local,III.,3,0,15.09.2024 6:24,22.09.2024 8:51,complete,10227
+583,19,Moravskoslezský kraj,Hlučín,Velká Polom,Opusta,local,II.,2,0,14.09.2024 19:00,15.09.2024 22:20,complete,1640
+583,20,Moravskoslezský kraj,Hlučín,Velká Polom,Opusta,local,III.,3,0,15.09.2024 5:00,15.09.2024 18:20,complete,800
+583,21,Moravskoslezský kraj,Hlučín,Horní Lhota,Porubka,local,III.,3,0,14.09.2024 6:53,15.09.2024 10:00,complete,1627
+583,22,Moravskoslezský kraj,Hlučín,Horní Lhota,Porubka,local,II.,2,0,15.09.2024 10:00,15.09.2024 16:00,complete,360
+583,23,Moravskoslezský kraj,Hlučín,Píšť,Píšťský potok,local,III.,3,0,15.09.2024 6:00,15.09.2024 13:00,complete,420
+583,24,Moravskoslezský kraj,Jablunkov,celé ORP,PK Kraje - celý kraj **,repeated,III.,3,1,14.09.2024 22:00,16.09.2024 9:30,complete,2130
+583,25,Moravskoslezský kraj,Jablunkov,celé ORP,**,district,II.,2,1,16.09.2024 9:30,17.09.2024 9:30,complete,1440
+583,26,Moravskoslezský kraj,Karvinná,celé ORP,PK Kraje - celý kraj **,repeated,III.,3,1,14.09.2024 22:00,16.09.2024 9:30,complete,2130
+583,27,Moravskoslezský kraj,Karvinná,celé ORP,**,district,II.,2,1,16.09.2024 9:30,17.09.2024 9:30,complete,1440
+583,28,Moravskoslezský kraj,Karvinná,celé ORP,Olše,district,II.,2,0,15.09.2024 1:20,15.09.2024 17:05,complete,945
+583,29,Moravskoslezský kraj,Karvinná,celé ORP,Olše,district,III.,3,0,15.09.2024 1:50,15.09.2024 12:42,complete,652
+583,30,Moravskoslezský kraj,Karvinná,Karvinná,Olše,local,II.,2,0,15.09.2024 2:50,15.09.2024 16:45,complete,835
+583,31,Moravskoslezský kraj,Karvinná,Karvinná,Olše,local,III.,3,0,15.09.2024 3:30,15.09.2024 14:10,complete,640
+583,32,Moravskoslezský kraj,Karvinná,Petrovice u Karvinné,Petrůvka,local,II.,2,0,14.09.2024 6:00,15.09.2024 22:10,complete,2410
+583,33,Moravskoslezský kraj,Karvinná,Petrovice u Karvinné,Petrůvka,local,III.,3,0,14.09.2024 7:30,15.09.2024 20:10,complete,2200
+583,34,Moravskoslezský kraj,Karvinná,Dětmarovice,Olše,local,II.,2,0,15.09.2024 4:00,15.09.2024 21:00,complete,1020
+583,35,Moravskoslezský kraj,Karvinná,Dětmarovice,Olše,local,III.,3,0,15.09.2024 5:00,15.09.2024 18:00,complete,780
+583,36,Moravskoslezský kraj,Kopřivnice,celé ORP,PK Kraje - celý kraj **,repeated,III.,3,1,14.09.2024 22:00,16.09.2024 9:30,complete,2130
+583,37,Moravskoslezský kraj,Kopřivnice,celé ORP,**,district,II.,2,1,16.09.2024 9:30,17.09.2024 9:30,complete,1440
+583,38,Moravskoslezský kraj,Kopřivnice,Kopřivnice,Lubina,local,II.,2,0,14.09.2024 12:30,17.09.2024 9:30,complete,4140
+583,39,Moravskoslezský kraj,Kopřivnice,Kopřivnice,Lubina,local,III.,3,0,14.09.2024 13:00,16.09.2024 9:30,complete,2670
+583,40,Moravskoslezský kraj,Kopřivnice,Příbor,Lubina,local,II.,2,0,14.09.2024 14:30,17.09.2024 9:30,complete,4020
+583,41,Moravskoslezský kraj,Kopřivnice,Příbor,Lubina,local,III.,3,0,14.09.2024 15:26,16.09.2024 9:30,complete,2524
+583,42,Moravskoslezský kraj,Kopřivnice,Mošnov,Lubina,local,II.,2,0,14.09.2024 13:39,17.09.2024 9:30,complete,4071
+583,43,Moravskoslezský kraj,Kopřivnice,Mošnov,Lubina,local,III.,3,0,14.09.2024 14:15,16.09.2024 9:30,complete,2595
+583,44,Moravskoslezský kraj,Kopřivnice,Petřvald,"Odra, Lubina",local,II.,2,0,14.09.2024 12:00,17.09.2024 9:30,complete,4170
+583,45,Moravskoslezský kraj,Kopřivnice,Petřvald,"Odra, Lubina",local,III.,3,0,14.09.2024 14:00,16.09.2024 9:30,complete,2610
+583,46,Moravskoslezský kraj,Kopřivnice,Petřvald,Lubina,local,III. Extrém,3,0,14.09.2024 17:00,16.09.2024 9:30,complete,2430
+583,47,Moravskoslezský kraj,Kopřivnice,Kateřnice,Trnávka,local,II.,2,0,14.09.2024 8:57,17.09.2024 9:30,complete,4353
+583,48,Moravskoslezský kraj,Kopřivnice,Kateřnice,Trnávka,local,III.,3,0,14.09.2024 9:18,16.09.2024 9:30,complete,2892
+583,49,Moravskoslezský kraj,Kopřivnice,Trnávka,Trnávka,local,II.,2,0,14.09.2024 8:20,15.09.2024 8:30,complete,1450
+583,50,Moravskoslezský kraj,Kopřivnice,Trnávka,Trnávka,local,III.,3,0,14.09.2024 9:15,14.09.2024 19:00,complete,585
+583,51,Moravskoslezský kraj,Kopřivnice,Ženklava,Sedlnice,local,II.,2,0,14.09.2024 12:20,17.09.2024 9:30,complete,4150
+583,52,Moravskoslezský kraj,Kopřivnice,Ženklava,Sedlnice,local,III.,3,0,14.09.2024 12:47,16.09.2024 9:30,complete,2683
+583,53,Moravskoslezský kraj,Kopřivnice,Štramberk,Sedlnice,local,II.,2,0,14.09.2024 13:00,17.09.2024 9:30,complete,4110
+583,54,Moravskoslezský kraj,Kopřivnice,Štramberk,Sedlnice,local,III.,3,0,14.09.2024 13:30,17.09.2024 8:53,complete,4043
+583,55,Moravskoslezský kraj,Kopřivnice,Závišice,Sedlnice,local,II.,2,0,14.09.2024 9:10,17.09.2024 8:53,complete,4303
+583,56,Moravskoslezský kraj,Kopřivnice,Závišice,Sedlnice,local,III.,3,0,14.09.2024 12:15,17.09.2024 8:53,complete,4118
+584,1,Moravskoslezský kraj,Kravaře,celé ORP,**,district,III.,3,1,14.09.2024 13:00,18.09.2024 7:00,complete,5400
+584,2,Moravskoslezský kraj,Kravaře,Kravaře,Opava,local,II.,2,0,14.09.2024 14:00,16.09.2024 19:00,complete,3180
+584,3,Moravskoslezský kraj,Kravaře,Kravaře,Opava,local,III.,3,0,14.09.2024 20:00,16.09.2024 13:00,complete,2460
+584,4,Moravskoslezský kraj,Kravaře,Koběřice,Oldřišovský p. (Bílá voda,local,II.,2,0,14.09.2024 19:30,15.09.2024 17:55,complete,1345
+584,5,Moravskoslezský kraj,Kravaře,Koběřice,Oldřišovský p. (Bílá voda,local,III.,3,0,15.09.2024 4:30,15.09.2025 15:20,year,
+584,6,Moravskoslezský kraj,Kravaře,Sudice,Oldřišovský potok,local,II.,2,0,14.09.2024 17:00,15.09.2024 20:40,complete,1660
+584,7,Moravskoslezský kraj,Kravaře,Sudice,Oldřišovský potok,local,III.,3,0,15.09.2024 3:00,15.09.2024 19:00,complete,960
+584,8,Moravskoslezský kraj,Krnov,celé ORP,**,district,III.,3,1,14.09.2024 13:00,17.09.2024 9:30,complete,4110
+584,9,Moravskoslezský kraj,Krnov,celé ORP,**,district,II.,2,1,17.09.2024 9:30,18.09.2024 7:00,complete,1290
+584,10,Moravskoslezský kraj,Krnov,Dívčí Hrad,Ososblaha,local,II.,2,0,14.09.2024 5:25,17.09.2024 8:00,complete,4475
+584,11,Moravskoslezský kraj,Krnov,Dívčí Hrad,Ososblaha,local,III.,3,0,14.09.2024 10:00,16.09.2024 8:00,complete,2760
+584,12,Moravskoslezský kraj,Krnov,Krasov,Krasovka,local,II.,2,0,14.09.2024 7:40,17.09.2024 9:30,complete,4430
+584,13,Moravskoslezský kraj,Krnov,Krasov,Krasovka,local,III.,3,0,14.09.2024 10:40,18.09.2024 7:00,complete,5540
+584,14,Moravskoslezský kraj,Krnov,Lichnov,Čížina,local,II.,2,0,14.09.2024 14:31,15.09.2024 17:50,complete,1639
+584,15,Moravskoslezský kraj,Krnov,Lichnov,Čížina,local,III.,3,0,15.09.2024 7:10,15.09.2024 14:15,complete,425
+584,16,Moravskoslezský kraj,Krnov,Zátor,Opava,local,II.,2,0,14.09.2024 11:50,17.09.2024 9:30,complete,4180
+584,17,Moravskoslezský kraj,Krnov,Zátor,Opava,local,III.,3,0,14.09.2024 14:40,18.09.2024 7:00,complete,5300
+584,18,Moravskoslezský kraj,Krnov,Brantice,Opava,local,II.,2,0,14.09.2024 14:00,16.09.2024 7:00,complete,2460
+584,19,Moravskoslezský kraj,Krnov,Brantice,Opava,local,III.,3,0,14.09.2024 15:40,15.09.2024 17:00,complete,1520
+584,20,Moravskoslezský kraj,Nový Jičín,celé ORP,PK Kraje - celý kraj **,repeated,III.,3,1,14.09.2024 22:00,16.09.2024 9:30,complete,2130
+584,21,Moravskoslezský kraj,Nový Jičín,celé ORP,**,district,II.,2,1,16.09.2024 9:30,17.09.2024 9:30,complete,1440
+584,22,Moravskoslezský kraj,Nový Jičín,Nový Jičín,Rakovec,local,III.,3,0,14.09.2024 10:05,14.09.2024 22:40,complete,755
+584,23,Moravskoslezský kraj,Nový Jičín,Nový Jičín,Rakovec,local,III.,3,0,14.09.2024 10:05,14.09.2024 18:45,complete,520
+584,24,Moravskoslezský kraj,Nový Jičín,Nový Jičín,Zrzávka,local,II.,2,0,14.09.2024 10:45,15.09.2024 11:55,complete,1510
+584,25,Moravskoslezský kraj,Nový Jičín,Nový Jičín,Zrzávka,local,III.,3,0,14.09.2024 12:05,15.09.2024 6:35,complete,1110
+584,26,Moravskoslezský kraj,Nový Jičín,Nový Jičín,Jičínka,local,II.,2,0,14.09.2024 11:55,15.09.2024 14:15,complete,1580
+584,27,Moravskoslezský kraj,Nový Jičín,Nový Jičín,Jičínka,local,III.,3,0,14.09.2024 12:50,15.09.2024 11:30,complete,1360
+584,28,Moravskoslezský kraj,Nový Jičín,Nový Jičín,Grasmanka,local,II.,2,0,14.09.2024 12:00,15.09.2024 2:30,complete,870
+584,29,Moravskoslezský kraj,Nový Jičín,Nový Jičín,Grasmanka,local,III.,3,0,14.09.2024 13:30,14.09.2024 21:50,complete,500
+584,30,Moravskoslezský kraj,Odry,celé ORP,PK Kraje - celý kraj **,repeated,III.,3,1,14.09.2024 22:00,16.09.2024 9:30,complete,2130
+584,31,Moravskoslezský kraj,Odry,celé ORP,**,district,II.,2,1,14.09.2024 14:15,17.09.2024 9:30,complete,4035
+584,32,Moravskoslezský kraj,Odry,Odry,Odra,local,II.,2,0,14.09.2024 14:30,16.09.2024 10:00,complete,2610
+584,33,Moravskoslezský kraj,Odry,Odry,Odra,local,III.,3,0,14.09.2024 18:10,16.09.2024 7:30,complete,2240
+584,34,Moravskoslezský kraj,Opava,celé ORP,**,district,III.,3,1,14.09.2024 13:00,19.09.2024 10:00,complete,7020
+584,35,Moravskoslezský kraj,Opava,Opava,Opava,local,II.,2,0,14.09.2024 13:00,19.09.2024 10:00,complete,7020
+584,36,Moravskoslezský kraj,Orlová,celé ORP,PK Kraje - celý kraj **,repeated,III.,3,1,14.09.2024 13:00,16.09.2024 8:30,complete,2610
+584,37,Moravskoslezský kraj,Orlová,celé ORP,**,district,II.,2,1,16.09.2024 8:30,17.09.2024 8:30,complete,1440
+584,38,Moravskoslezský kraj,Ostrava,celé ORP,**,district,III.,3,1,14.09.2024 11:30,18.09.2024 7:00,complete,5490
+584,39,Moravskoslezský kraj,Ostrava,Ostrava,Odra,local,II.,2,0,14.09.2024 11:30,18.09.2024 7:00,complete,5490
+584,40,Moravskoslezský kraj,Ostrava,Ostrava,Odra,local,III.,3,0,15.09.2024 11:00,17.09.2024 22:00,complete,3540
+584,41,Moravskoslezský kraj,Ostrava,Ostrava - Nová Ves,Odra,local,II.,2,0,14.09.2024 18:00,17.09.2024 12:00,complete,3960
+584,42,Moravskoslezský kraj,Ostrava,Ostrava - Nová Ves,Odra,local,III.,3,0,14.09.2024 21:30,17.09.2024 2:00,complete,3150
+584,43,Moravskoslezský kraj,Ostrava,Ostrava - Nová Ves,Odra,local,III.extrém,3,0,15.09.2024 7:20,16.09.2024 10:50,complete,1650
+584,44,Moravskoslezský kraj,Ostrava,Moravská Ostrava a Přívoz,"Ostravice, Kamenec",local,II.,2,0,14.09.2024 16:40,17.09.2024 8:00,complete,3800
+584,45,Moravskoslezský kraj,Ostrava,Moravská Ostrava a Přívoz,"Ostravice, Kamenec",local,III.,3,0,15.09.2024 15:00,16.09.2024 22:00,complete,1860
+584,46,Moravskoslezský kraj,Ostrava,"Výškovice u Ostravy, Zábřeh nad Odrou",Odra,local,III.,3,0,15.09.2024 11:00,17.09.2024 22:00,complete,3540
+584,47,Moravskoslezský kraj,Ostrava,Stará Ves nad Ondřejnicí,Ondřejnice,local,III.,3,0,14.09.2024 13:18,15.09.2024 6:50,complete,1052
+584,48,Moravskoslezský kraj,Ostrava,Stará Ves nad Ondřejnicí,Lubina,local,III.,3,0,14.09.2024 14:44,15.09.2024 17:25,complete,1601
+584,49,Moravskoslezský kraj,Ostrava,Košatka,Lubina,local,III.,3,0,14.09.2024 14:44,16.09.2024 8:00,complete,2476
+584,50,Moravskoslezský kraj,Rýmařov,celé ORP,PK Kraje - celý kraj **,repeated,III.,3,1,14.09.2024 13:00,16.09.2024 8:30,complete,2610
+584,51,Moravskoslezský kraj,Rýmařov,celé ORP,**,district,II.,2,1,16.09.2024 9:30,17.09.2024 9:30,complete,1440
+584,52,Moravskoslezský kraj,Třinec,celé ORP,PK Kraje - celý kraj **,repeated,III.,3,1,14.09.2024 13:00,16.09.2024 8:30,complete,2610
+584,53,Moravskoslezský kraj,Třinec,celé ORP,**,district,II.,2,1,16.09.2024 9:30,17.09.2024 9:30,complete,1440
+584,54,Moravskoslezský kraj,Třinec,Třinec,Olše,local,II.,2,0,15.09.2024 0:56,15.09.2024 19:00,complete,1084
+584,55,Moravskoslezský kraj,Třinec,Třinec,Olše,local,III.,3,0,15.09.2024 1:22,15.09.2024 15:00,complete,818
+584,56,Moravskoslezský kraj,Vítkov,celé ORP,PK Kraje - celý kraj **,repeated,III.,3,1,14.09.2024 13:00,16.09.2024 8:30,complete,2610
+584,57,Moravskoslezský kraj,Vítkov,celé ORP,**,district,II.,2,1,16.09.2024 9:30,17.09.2024 9:30,complete,1440
+584,58,Moravskoslezský kraj,Vítkov,Větřkovice,VD N2 Větřkovice,local,II.,2,0,15.09.2024 9:00,17.09.2024 9:30,complete,2910
+585,1,Olomoucký kraj,Hranice,Hranice,Bečva,local,II.,2,0,14.09.2024 13:10,16.09.2024 1:40,complete,2190
+585,2,Olomoucký kraj,Hranice,Hranice,Bečva,local,III.,3,0,14.09.2024 21:00,15.09.2024 23:20,complete,1580
+585,3,Olomoucký kraj,Hranice,Hustopeče nad Bečvou,Loučský potok,local,II.,2,0,14.09.2024 13:10,14.09.2024 16:51,complete,221
+585,4,Olomoucký kraj,Hranice,Polom,Luha,local,III.,3,0,14.09.2024 12:30,17.09.2024 9:40,complete,4150
+585,5,Olomoucký kraj,Hranice,Býškovice,Býškovický potok,local,III.,3,0,14.09.2024 12:30,16.09.2024 1:00,complete,2190
+585,6,Olomoucký kraj,Jeseník,celé ORP,Bělá,district,II.,2,0,13.09.2024 22:50,16.09.2024 9:45,complete,3535
+585,7,Olomoucký kraj,Jeseník,celé ORP,Bělá,district,III.,3,0,14.09.2024 10:30,15.09.2024 20:30,complete,2040
+585,8,Olomoucký kraj,Jeseník,celé ORP,Vidnávka,district,II.,2,0,13.09.2024 22:50,16.09.2024 9:45,complete,3535
+585,9,Olomoucký kraj,Jeseník,celé ORP,Vidnávka,district,III.,3,0,14.09.2024 10:30,15.09.2024 20:30,complete,2040
+585,10,Olomoucký kraj,Jeseník,celé ORP,Zlatý potok,district,II.,2,0,13.09.2024 22:50,16.09.2024 9:45,complete,3535
+585,11,Olomoucký kraj,Jeseník,Jeseník,Bělá,local,II.,2,0,13.09.2024 22:30,16.09.2024 9:45,complete,3555
+585,12,Olomoucký kraj,Jeseník,Jeseník,Bělá,local,III.,3,0,14.09.2024 9:50,15.09.2024 20:30,complete,2080
+585,13,Olomoucký kraj,Jeseník,Mikulovice,Bělá,local,II.,2,0,13.9.0024 23:00,16.09.2024 9:45,year,
+585,14,Olomoucký kraj,Jeseník,Mikulovice,Bělá,local,III.,3,0,14.09.2024 3:10,15.09.2024 20:30,complete,2480
+585,15,Olomoucký kraj,Konice,celé ORP,Romže,district,II.,2,0,14.09.2024 16:00,15.09.2024 10:00,complete,1080
+585,16,Olomoucký kraj,Lipník nad Bečvou,Lipník nad Bečvou,Bečva,local,II.,2,0,14.09.2024 18:54,16.09.2024 10:00,complete,2346
+585,17,Olomoucký kraj,Lipník nad Bečvou,Lipník nad Bečvou,Bečva,local,III.,3,0,14.09.2024 22:00,16.09.2024 0:30,complete,1590
+585,18,Olomoucký kraj,Litovel,Moravičany,Morava,local,II.,2,0,14.09.2024 13:40,17.09.2024 18:00,complete,4580
+585,19,Olomoucký kraj,Litovel,Moravičany,Morava,local,III.,3,0,14.09.2024 20:40,17.09.2024 11:50,complete,3790
+585,20,Olomoucký kraj,Litovel,Loštice,Třebůvka,local,III.,3,0,15.09.2024 12:30,16.09.2024 14:00,complete,1530
+585,21,Olomoucký kraj,Litovel,Litovel,Morava,local,II.,2,0,15.09.2024 1:15,17.09.2024 16:00,complete,3765
+585,22,Olomoucký kraj,Litovel,Litovel,Morava,local,III.,3,0,15.09.2024 16:00,16.09.2024 8:00,complete,960
+585,23,Olomoucký kraj,Mohelnice,celé ORP,Třebůvka,district,III.,3,0,13.09.2024 10:20,18.09.2024 10:32,complete,7212
+585,24,Olomoucký kraj,Olomouc,celé ORP,Morava,district,II.,2,0,14.09.2024 10:00,19.09.2024 8:00,complete,7080
+585,25,Olomoucký kraj,Olomouc,celé ORP,Morava,district,III.,3,0,16.09.2024 16:00,18.09.2024 8:30,complete,2430
+585,26,Olomoucký kraj,Olomouc,VÚ Libavá,**,local,II.,2,1,14.9.204 16:00,17.09.2024 8:00,year,
+585,27,Olomoucký kraj,Přerov,celé ORP,Bečva,district,II.,2,0,14.09.2024 22:00,16.09.2024 10:40,complete,2200
+585,28,Olomoucký kraj,Přerov,celé ORP,Bečva,district,III.,3,0,15.09.2024 7:38,16.09.2024 9:00,complete,1522
+585,29,Olomoucký kraj,Šumperk,Staré Město,"Kunčický potok, Krupá",local,II.,2,0,14.09.2024 15:25,19.09.2024,missing time,
+585,30,Olomoucký kraj,Šumperk,Staré Město,všechny toky,local,III.,3,0,14.09.2024 16:40,16.09.2024,missing time,
+585,31,Olomoucký kraj,Šumperk,Malá Morava,Morava,local,II.,2,0,14.09.2024 13:22,19.09.2024,missing time,
+585,32,Olomoucký kraj,Šumperk,Malá Morava,Morava,local,III.,3,0,14.09.2024 22:44,16.09.2024,missing time,
+585,33,Olomoucký kraj,Šumperk,Šumperk,Desná,local,II.,2,0,14.09.2024 15:00,19.09.2024,missing time,
+585,34,Olomoucký kraj,Šumperk,Šumperk,Desná,local,III.,3,0,14.09.2024 18:00,16.09.2024,missing time,
+585,35,Olomoucký kraj,Šumperk,Loučná nad Desnou,Desná,local,II.,2,0,14.09.2024 2:00,19.09.2024,missing time,
+585,36,Olomoucký kraj,Šumperk,Loučná nad Desnou,Desná,local,III.,3,0,14.09.2024 13:00,16.09.2024,missing time,
+585,37,Olomoucký kraj,Šumperk,Loučná nad Desnou,Hučivá Desná,local,III.,3,0,15.09.2024 8:20,16.09.2024,missing time,
+585,38,Olomoucký kraj,Šumperk,Jindřichov,Branná,local,II.,2,0,14.09.2024 11:15,19.09.2024,missing time,
+585,39,Olomoucký kraj,Šumperk,Jindřichov,Branná,local,III.,3,0,14.09.2024 14:15,16.09.2024,missing time,
+585,40,Olomoucký kraj,Šumperk,Bohdíkov,Morava,local,II.,2,0,14.09.2024 14:10,19.09.2024,missing time,
+585,41,Olomoucký kraj,Šumperk,Bohdíkov,Morava,local,III.,3,0,14.09.2024 15:15,17.09.2024 0:00,complete,3405
+585,42,Olomoucký kraj,Šumperk,Bohdíkov,Morava,local,III. Extrém,3,0,14.09.2024 18:00,16.09.2024 12:00,complete,2520
+585,43,Olomoucký kraj,Šumperk,Rapotín,Desná,local,II.,2,0,14.09.2024 14:20,16.09.2024 7:00,complete,2440
+585,44,Olomoucký kraj,Šumperk,Rapotín,Desná,local,III.,3,0,14.09.2024 17:00,16.09.2024 5:00,complete,2160
+585,45,Olomoucký kraj,Šumperk,celé ORP + Šumperk,Desná,district,II.,2,0,14.09.2024 15:00,15.09.2024 18:00,complete,1620
+585,46,Olomoucký kraj,Šumperk,celé ORP + Šumperk,Desná,district,III.,3,0,14.09.2024 19:00,15.09.2024 15:30,complete,1230
+585,47,Olomoucký kraj,Šumperk,celé ORP + Šumperk,Desná,district,III. Extrém,3,0,15.09.2024 12:00,15.09.2024 15:30,complete,210
+585,48,Olomoucký kraj,Šumperk,Olšany,Morava,local,III.,3,0,14.09.2024 22:10,16.09.2024,missing time,
+585,49,Olomoucký kraj,Šumperk,Petrov nad Desnou,Merta,local,III.,3,0,15.09.2024 7:17,16.09.2024,missing time,
+586,1,Pardubický kraj,Hlinsko,celé ORP,Chrudimka,district,II.,2,0,14.09.2024 7:30,16.09.2024 21:00,complete,3690
+586,2,Pardubický kraj,Hlinsko,celé ORP,Chrudimka,district,III.,3,0,15.09.2024 7:00,16.09.2024 5:00,complete,1320
+586,3,Pardubický kraj,Chrudim,Lozice,Novohradka,local,III.,3,0,14.09.2024 23:10,16.09.2024 6:00,complete,1850
+586,4,Pardubický kraj,Chrudim,Jenišovice,Novohradka,local,II.,2,0,14.09.2024 22:35,17.09.2024 7:00,complete,3385
+586,5,Pardubický kraj,Chrudim,Jenišovice,Novohradka,local,III.,3,0,15.09.2024 0:05,16.09.2024 12:00,complete,2155
+586,6,Pardubický kraj,Chrudim,Bítovany,Ležák,local,III.,3,0,15.09.2024 3:30,16.09.2024 12:00,complete,1950
+586,7,Pardubický kraj,Chrudim,Předhradí,Krounka,local,III.,3,0,14.09.2024 23:00,16.09.2024 13:00,complete,2280
+586,8,Pardubický kraj,Králíky,Dolní Morava,Morava,local,II.,2,0,14.09.2024 13:00,18.09.2024 10:00,complete,5580
+586,9,Pardubický kraj,Králíky,Dolní Morava,Morava,local,III.,3,0,14.09.2024 15:20,15.09.2024 3:00,complete,700
+586,10,Pardubický kraj,Králíky,"Dolní Lipka, Horní Lipka, Prost",Lipkovský potok,local,II.,2,0,14.09.2024 20:50,16.09.2024 15:10,complete,2540
+586,11,Pardubický kraj,Králíky,Lichkov,Tichá Orlice,local,II.,2,0,15.09.2024 7:00,16.09.2024 16:40,complete,2020
+586,12,Pardubický kraj,Králíky,Králíky,Tichá Orlice,local,II.,2,0,15.09.2024 8:00,16.09.2024 15:10,complete,1870
+586,13,Pardubický kraj,Králíky,Červená Voda,Červenovodský potok,local,II.,2,0,15.09.2024 9:30,17.09.2024 8:00,complete,2790
+586,14,Pardubický kraj,Králíky,Šanov u Červené Vody,Šanovský potok,local,II.,2,0,15.09.2024 10:30,17.09.2024 8:00,complete,2730
+586,15,Pardubický kraj,Lanškroun,Dolní Čermná,Čermná,local,II.,2,0,14.09.2024 7:00,16.09.2024 9:30,complete,3030
+586,16,Pardubický kraj,Lanškroun,Krasíkov,Moravská Sázava,local,II.,2,0,13.09.2024 21:41,17.09.2024,missing time,
+586,17,Pardubický kraj,Lanškroun,Krasíkov,Moravská Sázava,local,III.,3,0,14.09.2024 2:46,16.09.2024,missing time,
+586,18,Pardubický kraj,Lanškroun,Luková,Lukovský potok,local,II.,2,0,14.09.2024 8:00,15.09.2024 14:20,complete,1820
+586,19,Pardubický kraj,Litomyšl,Cerekvice nad Loučnou,Loučná,local,II.,2,0,14.09.2024 5:50,17.09.2024 10:20,complete,4590
+586,20,Pardubický kraj,Litomyšl,Cerekvice nad Loučnou,Loučná,local,III.,3,0,15.09.2024 11:50,16.09.2024 14:17,complete,1587
+586,21,Pardubický kraj,Moravská Třebová,Moravská Třebová - Borušov,Stříbrný potok,local,II.,2,0,13.09.2024 10:00,16.09.2024 7:00,complete,4140
+586,22,Pardubický kraj,Pardubice,Nemošice,Chrudimka,local,II.,2,0,14.09.2024 10:00,18.09.2024 8:35,complete,5675
+586,23,Pardubický kraj,Pardubice,Nemošice,Chrudimka,local,III.,3,0,14.09.2024 18:00,18.09.2024 8:35,complete,5195
+586,24,Pardubický kraj,Pardubice,Dašice,Loučná,local,II.,2,0,14.09.2024 10:00,19.09.2024 18:00,complete,7680
+586,25,Pardubický kraj,Pardubice,Dašice,Loučná,local,III.,3,0,16.09.2024 7:05,18.09.2024 8:35,complete,2970
+586,26,Pardubický kraj,Pardubice,Němčice,Labe,local,II.,2,0,15.09.2024 9:15,18.09.2024 8:35,complete,4280
+586,27,Pardubický kraj,Pardubice,Němčice,Labe,local,III.,3,0,15.09.2024 21:00,18.09.2024 8:35,complete,3575
+586,28,Pardubický kraj,Pardubice,Barchov,Podolský potok,local,II.,2,0,14.09.2024 6:10,17.09.2024 9:05,complete,4495
+586,29,Pardubický kraj,Pardubice,Barchov,Podolský potok,local,III.,3,0,14.09.2024 6:10,16.09.2024 7:05,complete,2935
+586,30,Pardubický kraj,Pardubice,Spojil,Spojilský odpad,local,II.,2,0,14.09.2024 2:51,17.09.2024 7:15,complete,4584
+586,31,Pardubický kraj,Pardubice,Spojil,Spojilský odpad,local,III.,3,0,14.09.2024 6:11,16.09.2024 1:30,complete,2599
+586,32,Pardubický kraj,Přelouč,Přelouč,Labe,local,II.,2,0,15.09.2024 5:00,18.09.2024 13:00,complete,4800
+586,33,Pardubický kraj,Přelouč,Přelouč,Labe,local,III.,3,0,17.09.2024 5:00,17.09.2024 17:00,complete,720
+586,34,Pardubický kraj,Svitavy,celé ORP,Svitava,district,II.,2,0,14.09.2024 9:00,18.09.2024 8:00,complete,5700
+586,35,Pardubický kraj,Vysoké Mýto,celé ORP,Loučná,district,II.,2,0,14.09.2024 4:00,17.09.2024 9:00,complete,4620
+586,36,Pardubický kraj,Vysoké Mýto,celé ORP,Loučná,district,III.,3,0,14.09.2024 16:15,16.09.2024 12:00,complete,2625
+586,37,Pardubický kraj,Vysoké Mýto,celé ORP,Tichá Orlice,district,II.,2,0,14.09.2024 9:00,17.09.2024 12:00,complete,4500
+586,38,Pardubický kraj,Vysoké Mýto,celé ORP,Tichá Orlice,district,III.,3,0,15.09.2024 11:00,16.09.2024 13:00,complete,1560
+586,39,Plzeňský kraj,celý kraj,celý kraj,**,region,II.,2,1,13.09.2024 13:00,17.09.2024 12:00,complete,5700
+586,40,Středočeský kraj,Černošice,"Jesenice, Průhonice",Botič,local,II.,2,0,15.09.2024 15:15,17.09.2024 12:00,complete,2685
+586,41,Středočeský kraj,Černošice,"Jesenice, Průhonice",Botič,local,III.,3,0,15.09.2024 15:40,17.09.2024 11:00,complete,2600
+586,42,Středočeský kraj,Černošice,"Kamenný Přívoz, Jílové u Prahy, Petrov, Hradištko,",Sázava,local,II.,2,0,13.09.2024 11:00,18.09.2024 2:30,complete,6690
+586,43,Středočeský kraj,Černošice,"Kamenný Přívoz, Jílové u Prahy, Petrov, Hradištko,",Sázava,local,III.,3,0,13.09.2024 11:00,17.09.2024 12:00,complete,5820
+586,44,Středočeský kraj,Kolín,Kolín,Labe,local,II.,2,0,15.09.2024 8:30,19.09.2024 8:00,complete,5730
+586,45,Středočeský kraj,Kolín,Kolín,Labe,local,III.,3,0,17.09.2024 10:00,17.09.2024 16:30,complete,390
+586,46,Středočeský kraj,Kutná Hora,Horka II,Sázava,local,II.,2,0,14.09.2024 16:00,17.09.2024 10:00,complete,3960
+586,47,Středočeský kraj,Kutná Hora,Zruč nad Sázavou,Sázava,local,II.,2,0,14.09.2024 16:30,18.09.2024 7:30,complete,5220
+586,48,Středočeský kraj,Kutná Hora,Ledečko,Sázava,local,II.,2,0,15.09.2024 16:00,17.09.2024 14:00,complete,2760
+586,49,Středočeský kraj,Kutná Hora,Samopše,Sázava,local,II.,2,0,15.09.2024 19:00,17.09.2024 15:00,complete,2640
+586,50,Středočeský kraj,Kutná Hora,Soběšín,Sázava,local,II.,2,0,14.09.2024 14:30,18.09.2024 1:40,complete,4990
+586,51,Středočeský kraj,Kutná Hora,Soběšín,Sázava,local,III.,3,0,16.06.2024 16:00,16.09.2024 19:00,month,
+586,52,Středočeský kraj,Kutná Hora,"Soběšín, Městys Kácov",Sázava,local,II.,2,0,14.09.2024 14:40,18.09.2024 1:40,complete,4980
+586,53,Středočeský kraj,Kutná Hora,"Soběšín, Městys Kácov",Sázava,local,III.,3,0,16.09.2024 0:10,16.09.2024 19:00,complete,1130
+586,54,Středočeský kraj,Kutná Hora,Vlastějovice,Sázava,local,II.,2,0,15.09.2024 6:47,17.09.2024 16:20,complete,3453
+586,55,Středočeský kraj,Kutná Hora,Vlastějovice,Sázava,local,III.,3,0,16.09.2024 5:44,16.09.2024 14:02,complete,498
+586,56,Středočeský kraj,Kutná Hora,Církvice,Klejnárka,local,II.,2,0,14.09.2024 10:20,17.09.2024 8:00,complete,4180
+586,57,Středočeský kraj,Kutná Hora,Církvice,Klejnárka,local,III.,3,0,14.09.2024 13:30,16.09.2024 10:00,complete,2670
+586,58,Středočeský kraj,Kutná Hora,Vavřinec,Výrovka,local,II.,2,0,14.09.2024 9:30,15.09.2024 9:00,complete,1410
+586,59,Středočeský kraj,Kutná Hora,Vavřinec,Výrovka,local,III.,3,0,14.09.2024 10:46,15.09.2024 9:00,complete,1334
+586,60,Středočeský kraj,Kutná Hora,Vavřinec,Výrovka,local,II.,2,0,15.09.2024 11:00,16.09.2024 10:30,complete,1410
+586,61,Středočeský kraj,Kutná Hora,Vavřinec,Výrovka,local,III.,3,0,15.09.2024 12:15,16.09.2024 10:30,complete,1335
+586,62,Středočeský kraj,Kutná Hora,Vavřinec,Ostašovský potok,local,II.,2,0,14.09.2024 10:15,16.09.2024 11:10,complete,2935
+587,1,Středočeský kraj,Mělník,Mělník,Labe,local,II.,2,0,14.09.2024 18:21,20.09.2024 8:00,complete,8019
+587,2,Středočeský kraj,Mělník,Mělník,Labe,local,III.,3,0,14.09.2024 23:40,20.09.2024 7:00,complete,7640
+587,3,Středočeský kraj,Mladá Boleslav,celé ORP,Jizera,district,II.,2,0,14.09.2024 19:10,16.09.2024 19:10,complete,2880
+587,4,Středočeský kraj,Mnichovo Hradiště,celé ORP,Jizera,district,II.,2,0,14.09.2024 10:00,16.09.2024 7:50,complete,2750
+587,5,Středočeský kraj,Mnichovo Hradiště,celé ORP,Jizera,district,III.,3,0,14.09.2024 16:29,16.09.2024 6:30,complete,2281
+587,6,Středočeský kraj,Neratovice,celé ORP,Labe,district,II.,2,0,15.09.2024 4:00,19.09.2024 11:15,complete,6195
+587,7,Středočeský kraj,Neratovice,celé ORP,Labe,district,III.,3,0,16.09.2024 10:20,17.09.2024 8:30,complete,1330
+587,8,Středočeský kraj,Nymburk,Nymburk,Labe,local,II.,2,0,16.09.2024 15:20,20.09.2024 9:42,complete,5422
+587,9,Středočeský kraj,Poděbrady,Poděbrady,Labe,local,II.,2,0,16.09.2024 9:10,18.09.2024 16:27,complete,3317
+587,10,Středočeský kraj,Poděbrady,Poděbrady,Labe,local,III.,3,0,17.09.2024 5:10,18.09.2024 12:17,complete,1867
+587,11,Středočeský kraj,Říčany,Senohraby,Mnichovka,local,II.,2,0,14.09.2024 18:14,18.09.2024 11:00,complete,5326
+587,12,Středočeský kraj,Říčany,Senohraby,Sázava,local,III.,3,0,15.09.2024 11:00,17.09.2024 10:00,complete,2820
+587,13,Středočeský kraj,Říčany,Senohraby,Sázava,local,II.,2,0,17.09.2024 10:00,18.09.2024 11:00,complete,1500
+587,14,Středočeský kraj,Říčany,Mirošovice,Kunický potok,local,II.,2,0,14.09.2024 18:24,16.09.2024 9:45,complete,2361
+587,15,Středočeský kraj,Říčany,Stříbrná Skalice,Jevanský potok,local,II.,2,0,14.09.2024 18:28,16.09.2024 9:45,complete,2357
+587,16,Středočeský kraj,Říčany,Modletice,Chomutovický potok,local,II.,2,0,14.09.2024 18:31,16.09.2024 11:00,complete,2429
+587,17,Ústecký kraj,Děčín,celé ORP,Labe,district,II.,2,0,15.09.2024 3:00,20.09.2024 22:00,complete,8340
+587,18,Ústecký kraj,Děčín,celé ORP,Labe,district,III.,3,0,15.09.2024 12:00,19.09.2024 23:59,complete,6479
+587,19,Ústecký kraj,Litoměřice,celé ORP,Labe,district,II.,2,0,14.09.2024 18:20,20.09.2024 22:40,complete,8900
+587,20,Ústecký kraj,Lovosice,celé ORP,Labe,district,II.,2,0,15.09.2024 6:30,20.09.2024 23:00,complete,8190
+587,21,Ústecký kraj,Roudnice nad Labem,celé ORP,Labe,district,II.,2,0,14.09.2024 18:30,20.09.2024 12:00,complete,8250
+587,22,Ústecký kraj,Roudnice nad Labem,celé ORP,Labe,district,III.,3,0,15.09.2024 6:00,19.09.2024 12:30,complete,6150
+587,23,Ústecký kraj,Ústí nad Labem,celé ORP,Labe,district,II.,2,0,15.09.2024 3:22,20.09.2024 0:30,complete,7028
+587,24,Ústecký kraj,Ústí nad Labem,celé ORP,Labe,district,III.,3,0,15.09.2024 12:28,20.09.2024 0:30,complete,6482
+587,25,Vysočina,Bystřice nad Pernštejnem,"Unčín, Strachujov a Dalečín",Svratka,local,III.,3,0,14.09.2024 8:30,17.09.2024 18:15,complete,4905
+587,26,Vysočina,Bystřice nad Pernštejnem,"Vír, Koroužné, Švařeč, Štěpánov nad Svratkou a Ujčov",Svratka,local,II.,2,0,15.09.2024 8:00,17.09.2024 18:15,complete,3495
+587,27,Vysočina,Havlíčkův Brod,Havlíčkův Brod - Pohledští Dvořáci,Sázava,local,II.,2,0,14.09.2024 20:40,17.09.2024 6:05,complete,3445
+587,28,Vysočina,Havlíčkův Brod,Havlíčkův Brod - Pohledští Dvořáci,Sázava,local,III.,3,0,15.09.2024 3:30,16.09.2024 16:40,complete,2230
+587,29,Vysočina,Humpolec,Želiv - Vřesník,Želivka,local,II.,2,0,14.09.2024 13:19,18.09.2024 6:20,complete,5341
+587,30,Vysočina,Humpolec,Želiv - Vřesník,Želivka,local,III.,3,0,14.09.2024 13:54,16.09.2024 11:22,complete,2728
+587,31,Vysočina,Chotěboř,Bílek,Doubrava,local,II.,2,0,14.09.2024 10:40,17.09.2024 7:30,complete,4130
+587,32,Vysočina,Chotěboř,Bílek,Doubrava,local,III.,3,0,15.09.2024 0:30,16.09.2024 7:07,complete,1837
+587,33,Vysočina,Moravské Budějovice,Jemnice,Želetavka,local,III.,3,0,14.09.2024 9:00,18.09.2024 9:00,complete,5760
+587,34,Vysočina,Nové Město na Moravě,Kuklík,Fryšávka,local,II.,2,0,13.09.2024 14:40,17.09.2024 7:00,complete,5300
+587,35,Vysočina,Nové Město na Moravě,Kuklík,Fryšávka,local,III.,3,0,13.09.2024 21:30,16.09.2024 18:45,complete,4155
+587,36,Vysočina,Nové Město na Moravě,Borovnice,Svratka,local,II.,2,0,13.09.2024 19:30,17.09.2024 6:15,complete,4965
+587,37,Vysočina,Nové Město na Moravě,Borovnice,Svratka,local,III.,3,0,14.09.2024 8:00,16.09.2024 18:10,complete,3490
+587,38,Vysočina,Nové Město na Moravě,Jimramov,Fryšávka,local,II.,2,0,14.09.2024 7:00,16.09.2024 17:00,complete,3480
+587,39,Vysočina,Nové Město na Moravě,Jimramov,Fryšávka,local,III.,3,0,15.09.2024 7:00,15.09.2024 23:00,complete,960
+587,40,Vysočina,Nové Město na Moravě,Jimramov,Svratka,local,II.,2,0,14.09.2024 7:00,16.09.2024 17:00,complete,3480
+587,41,Vysočina,Nové Město na Moravě,Jimramov,Svratka,local,III.,3,0,15.09.2024 7:00,15.09.2024 23:00,complete,960
+587,42,Vysočina,Pelhřimov,Hořepník,Trnava,local,II.,2,0,14.09.2024 16:00,17.09.2024 18:00,complete,4440
+587,43,Vysočina,Pelhřimov,Hořepník,Trnava,local,III.,3,0,14.09.2024 19:30,17.09.2024 7:00,complete,3570
+587,44,Vysočina,Světlá nad Sázavou,celé ORP,Sázava,district,II.,2,0,14.09.2024 22:00,17.09.2024 9:30,complete,3570
+587,45,Vysočina,Třebíč,celé ORP,Jihlava,district,II.,2,0,14.09.2024 9:20,17.09.2024 10:40,complete,4400
+587,46,Vysočina,Třebíč,celé ORP,Rokytná,district,II.,2,0,14.09.2024 19:30,16.09.2024 10:20,complete,2330
+587,47,Vysočina,Třebíč,Bransouze,Jihlava,local,II.,2,0,14.09.2024 9:20,17.09.2024 10:40,complete,4400
+587,48,Vysočina,Třebíč,Bransouze,Jihlava,local,III.,3,0,15.09.2024 14:40,15.09.2024 19:00,complete,260
+587,49,Vysočina,Žďár nad Sázavou,Svratka,Svratka,local,II.,2,0,13.09.2024 14:48,17.09.2024 1:00,complete,4932
+587,50,Vysočina,Žďár nad Sázavou,Svratka,Svratka,local,III.,3,0,13.09.2024 21:22,15.09.2024 23:50,complete,3028
+587,51,Vysočina,Žďár nad Sázavou,Herálec,Svratka,local,II.,2,0,13.09.2024 19:19,17.09.2024 8:00,complete,5081
+587,52,Vysočina,Žďár nad Sázavou,Herálec,Svratka,local,III.,3,0,14.09.2024 16:30,17.09.2024 8:00,complete,3810
+587,53,Vysočina,Žďár nad Sázavou,Sázava,Sázava,local,II.,2,0,14.09.2024 10:04,17.09.2024 7:30,complete,4166
+587,54,Vysočina,Žďár nad Sázavou,Polnička,Sázava,local,II.,2,0,15.09.2024 10:15,17.09.2024 12:00,complete,2985
+588,1,Zlínský kraj,celý kraj,celý kraj,Morava,region,II.,2,0,15.09.2024 2:45,18.09.2024 16:20,complete,5135
+588,2,Zlínský kraj,celý kraj,celý kraj,Morava,region,III.,3,0,15.09.2024 2:45,17.09.2024 13:50,complete,3545
+588,3,Zlínský kraj,celý kraj,celý kraj,Olšava,region,III.,3,0,15.09.2024 8:35,15.09.2024 14:00,complete,325
+588,4,Zlínský kraj,Bystřice pod Hostýnem,Bystřice pod Hostýnem,Bystřička,local,II.,2,0,14.09.2024 12:25,15.09.2024 17:03,complete,1718
+588,5,Zlínský kraj,Bystřice pod Hostýnem,Bystřice pod Hostýnem,Bystřička,local,III.,3,0,14.09.2024 13:30,15.09.2024 10:30,complete,1260
+588,6,Zlínský kraj,Holešov,celé ORP,Rusava,district,II.,2,0,15.09.2024 6:35,15.09.2024 16:24,complete,589
+588,7,Zlínský kraj,Holešov,celé ORP,Rusava,district,III.,3,0,15.09.2024 7:04,15.09.2024 9:45,complete,161
+588,8,Zlínský kraj,Holešov,Holešov - Količín,Rusava,local,II.,2,0,15.09.2024 6:35,15.09.2024 13:55,complete,440
+588,9,Zlínský kraj,Kroměříž,Kroměříž,Morava,local,II.,2,0,15.09.2024 2:30,19.09.2024 8:00,complete,6090
+588,10,Zlínský kraj,Kroměříž,Kroměříž,Morava,local,III.,3,0,15.09.2024 12:40,17.09.2024 14:00,complete,2960
+588,11,Zlínský kraj,Kroměříž,Hulín,Rusava,local,III.,3,0,15.09.2024 6:47,15.09.2024 17:15,complete,628
+588,12,Zlínský kraj,Luhačovice,Luhačovice,Luhačovický potok,local,II.,2,0,15.09.2024 8:00,15.09.2024 17:00,complete,540
+588,13,Zlínský kraj,Luhačovice,Luhačovice,Luhačovický potok,local,III.,3,0,15.09.2024 8:00,15.09.2024 15:00,complete,420
+588,14,Zlínský kraj,Otrokovice,PK Kraje - celý kraj,Morava,repeated,II.,2,0,15.09.2024 2:45,18.09.2024 16:20,complete,5135
+588,15,Zlínský kraj,Otrokovice,PK Kraje - celý kraj,Morava,repeated,III.,3,0,15.09.2024 2:45,17.09.2024 13:50,complete,3545
+588,16,Zlínský kraj,Otrokovice,PK Kraje - celý kraj,Olšava,repeated,III.,3,0,15.09.2024 8:35,15.09.2024 14:00,complete,325
+588,17,Zlínský kraj,Rožnov pod Radhoštěm,Rožnov pod Radhoštěm,Rožnovská Bečva,local,II.,2,0,15.09.2024 0:20,15.09.2024 16:02,complete,942
+588,18,Zlínský kraj,Rožnov pod Radhoštěm,Rožnov pod Radhoštěm,Rožnovská Bečva,local,III.,3,0,15.09.2024 1:50,15.09.2024 15:00,complete,790
+588,19,Zlínský kraj,Uherské Hradiště,celé ORP,Morava,district,II.,2,0,14.09.2024 21:26,18.09.2024 16:27,complete,5461
+588,20,Zlínský kraj,Uherské Hradiště,celé ORP,Morava,district,III.,3,0,15.09.2024 7:33,17.09.2024 14:07,complete,3274
+588,21,Zlínský kraj,Uherské Hradiště,celé ORP,Olšava,district,II.,2,0,15.09.2024 7:05,16.09.2024 20:53,complete,2268
+588,22,Zlínský kraj,Uherské Hradiště,celé ORP,Olšava,district,III.,3,0,15.09.2024 8:20,16.09.2024 20:53,complete,2193
+588,23,Zlínský kraj,Uherský Brod,PK Kraje - celý kraj,Morava,repeated,II.,2,0,15.09.2024 2:45,18.09.2024 16:20,complete,5135
+588,24,Zlínský kraj,Uherský Brod,PK Kraje - celý kraj,Morava,repeated,III.,3,0,15.09.2024 2:45,17.09.2024 13:50,complete,3545
+588,25,Zlínský kraj,Uherský Brod,PK Kraje - celý kraj,Olšava,repeated,III.,3,0,15.09.2024 8:35,15.09.2024 14:00,complete,325
+588,26,Zlínský kraj,Valašské Klobouky,PK Kraje - celý kraj,Morava,repeated,II.,2,0,15.09.2024 2:45,18.09.2024 16:20,complete,5135
+588,27,Zlínský kraj,Valašské Klobouky,PK Kraje - celý kraj,Morava,repeated,III.,3,0,15.09.2024 2:45,17.09.2024 13:50,complete,3545
+588,28,Zlínský kraj,Valašské Klobouky,PK Kraje - celý kraj,Olšava,repeated,III.,3,0,15.09.2024 8:35,15.09.2024 14:00,complete,325
+588,29,Zlínský kraj,Valašské Meziříčí,celé ORP,Rožnovská Bečva,district,II.,2,0,14.09.2024 15:43,16.09.2024 10:30,complete,2567
+588,30,Zlínský kraj,Valašské Meziříčí,celé ORP,Rožnovská Bečva,district,III.,3,0,14.09.2024 18:00,15.09.2024 15:00,complete,1260
+588,31,Zlínský kraj,Valašské Meziříčí,celé ORP,Vsetínská Bečva,district,II.,2,0,15.09.2024 5:40,15.09.2024 15:30,complete,590
+588,32,Zlínský kraj,Valašské Meziříčí,celé ORP,Vsetínská Bečva,district,III.,3,0,15.09.2024 7:30,15.09.2024 15:00,complete,450
+588,33,Zlínský kraj,Valašské Meziříčí,Bynina,Černý potok,local,III.,3,0,14.09.2024 13:02,15.09.2024 15:00,complete,1558
+588,34,Zlínský kraj,Valašské Meziříčí,Hrachovec,Hrachovecký potok,local,III.,3,0,14.09.2024 14:36,15.09.2024 15:00,complete,1464
+588,35,Zlínský kraj,Valašské Meziříčí,Kladeruby,Hrčál,local,II.,2,0,14.09.2024 13:10,16.09.2024 8:00,complete,2570
+588,36,Zlínský kraj,Valašské Meziříčí,Kladeruby,Hrčál,local,III.,3,0,14.09.2024 13:30,15.09.2024 9:00,complete,1170
+588,37,Zlínský kraj,Valašské Meziříčí,Zašová,Zašovský potok,local,II.,2,0,14.09.2024 12:20,16.09.2024 9:00,complete,2680
+588,38,Zlínský kraj,Valašské Meziříčí,Zašová,Zašovský potok,local,III.,3,0,14.09.2024 12:50,16.09.2024 9:00,complete,2650
+588,39,Zlínský kraj,Valašské Meziříčí,Poličná,Loučka,local,II.,2,0,13.09.2024 20:00,13.09.2024 21:30,complete,90
+588,40,Zlínský kraj,Valašské Meziříčí,Poličná,Loučka,local,II.,2,0,14.09.2024 11:30,15.09.2024 17:30,complete,1800
+588,41,Zlínský kraj,Valašské Meziříčí,Poličná,Loučka,local,III.,3,0,14.09.2024 12:15,15.09.2024 14:03,complete,1548
+588,42,Zlínský kraj,Vizovice,PK Kraje - celý kraj,Morava,repeated,II.,2,0,15.09.2024 2:45,18.09.2024 16:20,complete,5135
+588,43,Zlínský kraj,Vizovice,PK Kraje - celý kraj,Morava,repeated,III.,3,0,15.09.2024 2:45,17.09.2024 13:50,complete,3545
+588,44,Zlínský kraj,Vizovice,PK Kraje - celý kraj,Olšava,repeated,III.,3,0,15.09.2024 8:35,15.09.2024 14:00,complete,325
+588,45,Zlínský kraj,Vsetín,celé ORP,Vsetínská Bečva,district,II.,2,0,15.09.2024 6:10,15.09.2024 12:20,complete,370
+588,46,Zlínský kraj,Zlín,PK Kraje - celý kraj,Morava,repeated,II.,2,0,15.09.2024 2:45,18.09.2024 16:20,complete,5135
+588,47,Zlínský kraj,Zlín,PK Kraje - celý kraj,Morava,repeated,III.,3,0,15.09.2024 2:45,17.09.2024 13:50,complete,3545
+588,48,Zlínský kraj,Zlín,PK Kraje - celý kraj,Olšava,repeated,III.,3,0,15.09.2024 8:35,15.09.2024 14:00,complete,325

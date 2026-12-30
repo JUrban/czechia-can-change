@@ -8,6 +8,7 @@ cache = Path(".cache")
 cache.mkdir(exist_ok=True)
 def extract(key, url):
     body = (cache/key).read_bytes()
+    if not body.strip():return 'Empty response, exclude from evidence'
     if url.endswith(('.csv','.csv.gz','.xlsx','.xls','.zip')) or body.startswith((b'PK',b'\xd0\xcf\x11\xe0')):
         return 'data'
     if body.startswith(b'%PDF'):
