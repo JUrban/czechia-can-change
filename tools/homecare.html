@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="cs">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kdo přijde v sobotu večer? · Co může Česko změnit</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#122f43;--sea:#006b62;--line:#c5d5d3;--clay:#9c381d;color:var(--ink);background:#f7f8f5;font:16px/1.53 "Open Sans",Arial,sans-serif}
+body,h1,h2,p{margin:0}header{background:var(--ink);color:white}
+main,nav{max-width:1050px;margin:auto;padding:28px 4vw}nav{display:flex;gap:12px 24px;flex-wrap:wrap;justify-content:space-between;padding-block:17px}
+a{color:var(--sea);text-underline-offset:.2em}header a{color:white}
+h1,h2{font:500 clamp(2rem,4vw,3rem)/1.13 Georgia,"Liberation Serif",serif;margin:.26em 0}
+p{max-width:78ch;margin:.7em 0}
+.over{font-size:.77rem;letter-spacing:.13em;text-transform:uppercase;color:var(--sea);font-weight:bold}
+section{padding:10px 0 34px}section+section{padding-top:32px;border-top:2px solid var(--ink)}
+.grid,.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;align-items:end;margin:18px 0}
+.cards{align-items:stretch}
+label{font-weight:600;display:block;font-size:.95rem}
+input,select,button{font:inherit;background:white;border:1px solid #6f8883;color:var(--ink);border-radius:3px;padding:.55em .75em;max-width:100%;width:100%;min-height:44px;margin-top:.25em}
+button{color:var(--sea);border-color:var(--sea);cursor:pointer;font-weight:600;margin-right:8px;width:auto}
+button:hover{background:var(--ink);color:white}
+:focus-visible{outline:3px solid #de6d37;outline-offset:3px}
+input[type=checkbox]{width:20px;min-height:20px;height:20px;vertical-align:middle}
+article{border-top:4px solid var(--sea);padding:17px;background:white;font-variant-numeric:tabular-nums}
+article strong{display:block;color:var(--sea);font-size:clamp(1.34rem,2.1vw,1.8rem);margin:.23em 0;line-height:1.28}
+article .bar{height:10px;display:flex;gap:1px;margin-block:12px}
+.bar i{flex:1;background:var(--sea)}.bar i.out{background:#d77751}.bar i:nth-child(14){margin-right:5px}
+.note{font-size:.92em;color:#405865}small{display:block}
+.warn{color:var(--clay);font-weight:600}
+aside{padding:8px 18px;background:#e6f2ee;border-left:4px solid var(--sea)}
+@media(max-width:740px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.cards{grid-template-columns:1fr;gap:9px}article{padding:12px 16px}.bar{max-width:340px}}
+@media(max-width:405px){.grid{grid-template-columns:1fr;gap:8px}main{padding-top:14px}}
+@media print{body{background:white}header,button{display:none}section{break-inside:avoid}article{border:1px solid var(--ink)}}
+</style>
+<header><nav><a href="index.html#s00c06l1">← Návrat z nemocnice</a><a href="#ucet">Úhrada rodiny</a><a href="#kraj">Náklad kraje</a><a href="index.html#s13z1y">Otázky pro oddělení</a></nav></header>
+<main>
+<noscript>Pro výpočet zapněte JavaScript nebo si otevřete <a href="index.html#s00c06l1">příklady v příručce</a>.</noscript>
+<section>
+<div class="over">01 &nbsp; / &nbsp; Dvě návštěvy denně &nbsp; · &nbsp; <span style="white-space:nowrap">9.–22. dubna 2027</span></div>
+<h1>Kdo přijde v sobotu večer?</h1>
+<p>Porovnejte stejnou potřebu na třech různých adresách. Počítáme s domluvenou nezbytnou osobní pomocí, třeba s hygienou. Ukazujeme, kolik celých návštěv se vejde do uvedené provozní doby. <b>Volné místo musí potvrdit služba.</b></p>
+<div class="grid">
+<label>První návštěva<input id="first" type="time" value="07:45" required></label>
+<label>Druhá návštěva<input id="last" type="time" value="19:35" required></label>
+<label>Minuty na návštěvu<select id="mins"><option>15</option><option>20</option><option>22</option><option selected>25</option><option>30</option><option>45</option><option>60</option></select></label>
+</div>
+<button id="evening">V 19.35</button><button id="early">V 15.10</button><button id="wash">Po 22 minutách</button><button id="back">Výchozí časy</button>
+<p id="error" class="warn" role="alert"></p>
+<div class="cards" id="results" aria-live="polite"></div>
+<p class="note">Každá polovina pruhu ukazuje deset pracovních dnů a čtyři víkendové dny pro jednu návštěvu. Zeleně jsou časy uvnitř obvyklé doby, oranžově mimo ni. V Trutnově počítáme s dohodnutou nezbytnou pomocí a oběma částmi víkendové směny. U Touškova ověřte konkrétní středisko.</p>
+<aside><p>Změnu času musí člověk přijmout a zvládnout. Chybějící návštěva znamená potřebu jiné pomoci. Do úspory ji nezapočítáváme.</p></aside>
+<p class="note"><a href="index.html#s13z1d">Podklady a omezení</a> · <a href="evidence/lt-visits.csv">336 časových příkladů (CSV)</a></p>
+</section>
+<section id="ucet">
+<div class="over">02 &nbsp; / &nbsp; Základní úkon v jednom měsíci</div>
+<h2>Kolik zaplatí domácnost?</h2>
+<p>Výchozí příklad zahrnuje všech 28 návštěv v délce zvolené výše. Předpokládáme zajištění všech úkonů za stejných podmínek. Zde můžete samostatně změnit počet skutečně odebraných návštěv. Doplňte již využité hodiny stejné služby za daný měsíc.</p>
+<div class="grid">
+<label>Dřívější celé hodiny<input id="prior" inputmode="numeric" value="0" maxlength="3"></label>
+<label>Nové návštěvy<input id="visits" inputmode="numeric" value="28" maxlength="2"></label>
+<label>Minuty na úkon<select id="billmin"><option>15</option><option>20</option><option>22</option><option selected>25</option><option>30</option><option>45</option><option>60</option></select></label>
+</div>
+<label><input type="checkbox" id="free"> Ověřené osvobození u těchto úkonů podle § 75 odst. 2</label>
+<button id="edge">80 hodin a půl</button><button id="sync">28 návštěv podle plánu</button>
+<p class="warn" role="alert" id="bad"></p>
+<div id="invoice" aria-live="polite">
+<div class="cards">
+<article>Skutečný čas celkem<strong id="spent"></strong><small id="rate"></small></article>
+<article>Za celý měsíc<strong id="price"></strong><small id="change"></small></article>
+<article>Po zaokrouhlení<strong id="ceil"></strong><small>Pro srovnání při zaokrouhlení jednotlivých nových úkonů</small></article>
+</div>
+<p id="advice"></p></div>
+<p class="note">Model používá strop 165 Kč/h do 80 hodin včetně a při překročení 145 Kč/h na celý měsíc. Započtený čas považuje za konečný včetně nezbytné přípravy. Nezahrnuje stravu ani zvláštní položky. Požádejte o písemný příklad a podmínky souběhu služeb. Výpočet nenahrazuje vyúčtování ani rozhodnutí o nároku.</p>
+<p class="note"><a href="index.html#s00c06l1c">Dvě sazby</a> · <a href="evidence/lt-fees.csv">686 příkladů (CSV)</a></p>
+</section>
+<section id="kraj">
+<div class="over">03 &nbsp; / &nbsp; Samostatný model kraje</div>
+<h2>Co stojí rezervace směn?</h2>
+<p>Čtvrtletí, deset možných návratů, vždy 28 návštěv po 25 minutách. Kraj platí čas všech 280 rezervací, i když zůstanou prázdné. Tento příklad je nezávislý na plánu rodiny výše.</p>
+<div class="grid">
+<label>Dokončené návraty<select id="starts"><option>0</option><option>5</option><option selected>8</option><option>10</option></select></label>
+<label>Přesun v minutách<select id="road"><option>5</option><option selected>15</option><option>30</option></select></label>
+<label>Hodina práce v Kč<select id="salary"><option>300</option><option selected>400</option><option>550</option></select></label>
+</div>
+<label><input type="checkbox" id="team"> Dva pracovníci na návštěvu, společné auto</label>
+<label><input type="checkbox" id="waive"> Všechny domácnosti osvobozeny od úhrady</label>
+<div aria-live="polite">
+<div class="cards">
+<article>Pouze předávání<strong id="admin"></strong><small>32 hodin a dvě hodiny na návrat, vždy po 600 Kč</small></article>
+<article>Včetně rezervace<strong id="gross"></strong><small id="labour"></small></article>
+<article>Po úhradách domácností<strong id="net"></strong><small id="income"></small></article>
+</div>
+<p id="use"></p></div>
+<aside><p>Před rozhodnutím chtějte rozpis směn, cenu souběhu a doložení již přiznané podpory. Náklad zahrnuje 40 Kč na využitou jízdu. Chybí pevné náklady na auto, zaškolení a případné další výdaje na souběh návštěv.</p></aside>
+<p class="note"><a href="index.html#s00c06l1f">Předpoklady</a> · <a href="index.html#s13z1x">Návrh usnesení</a> · <a href="evidence/lt-reserve.csv">72 scénářů (CSV)</a></p>
+</section>
+<p class="note">Pracovní model podle podkladů k 30. prosinci 2026. Údaje zůstávají v prohlížeči. Nezadávejte žádná jména ani zdravotní údaje.</p>
+</main>
+<script>
+"use strict";
+const by=id=>document.getElementById(id), num=id=>Number(by(id).value), put=(id,t)=>by(id).textContent=t;
+const fmt=x=>new Intl.NumberFormat('cs-CZ',{maximumFractionDigits:2}).format(x).replaceAll('\xa0',' ')+' Kč';
+const places={
+  praha7:['Praha 7','Po–pá 7.30–21.00, víkend do 19.30',[[450,1260]],[[450,1170]]],
+  trutnov:['Trutnov','7–20 h, o víkendu přestávka 15–16 h',[[420,1200]],[[420,900],[960,1200]]],
+  touskov:['Město Touškov','Obvykle denně 7–19 h',[[420,1140]],[[420,1140]]]
+};
+function times(site,a,d) {
+  const match=spans=>spans.some(([lo,hi])=>lo<=a&&a+d<=hi);
+  const w=match(places[site][2])?10:0, e=match(places[site][3])?4:0;
+  return [w,e,14-w-e];
+}
+function when(id){
+  const v=by(id).value;
+  if(!/^\d\d:\d\d$/.test(v))return NaN;
+  const [h,m]=v.split(':').map(Number);
+  return h*60+m;
+}
+function showPlan(){
+  const a=when('first'),b=when('last'),d=num('mins');
+  const ok=Number.isFinite(a+b)&&a+d<=b&&b+d<=1440;
+  put('error',ok?'':'Zvolte dva časy v pořadí za sebou, bez překryvu a přechodu přes půlnoc.');
+  by('results').replaceChildren();
+  if(!ok)return;
+  for(const [code,[city,desc]] of Object.entries(places)){
+    const [w,e]=times(code,a,d),[u,v]=times(code,b,d);
+    const dots=(n,k)=>('<i'+(k?'':' class="out"')+'></i>').repeat(n);
+    const el=document.createElement('article');
+    el.innerHTML='<b>'+city+'</b><strong>'+(w+e+u+v)+' z 28</strong><small>Víkend '+(e+v)+' z 8 · všední dny '+(w+u)+' z 20</small><div class="bar" aria-hidden="true">'+dots(10,w)+dots(4,e)+dots(10,u)+dots(4,v)+'</div><small>'+desc+'</small>';
+    by('results').append(el);
+  }
+}
+function fees(h,n,d,ex){
+  const total=h*60+n*d,rounded=h*60+n*Math.ceil(d/5)*5;
+  const rate=t=>ex?0:t<=4800?165:145;
+  const price=t=>Math.round(t*rate(t)*100/60)/100;
+  const before=price(60*h),due=price(total);
+  return [total,rate(total),due,before,Math.round((due-before)*100)/100,total<=4800&&rounded>4800?null:price(rounded)];
+}
+function showFees(){
+  const valid=(id,max)=>/^\d+$/.test(by(id).value)&&num(id)<=max;
+  const ok=valid('prior',720)&&valid('visits',28)&&num('prior')*60+num('visits')*num('billmin')<=30*24*60;
+  by('invoice').hidden=!ok;
+  put('bad',ok?'':'Zadejte celé nezáporné hodiny, 0 až 28 návštěv a nejvýše 720 hodin za duben celkem.');
+  if(!ok)return;
+  const [total,rate,due,before,change,round]=fees(num('prior'),num('visits'),num('billmin'),by('free').checked);
+  put('spent',Math.floor(total/60)+' h '+total%60+' min');
+  put('rate',rate?fmt(rate)+' za hodinu':'Osvobození pro zvolený úkon');
+  put('price',fmt(due));
+  put('ceil',round===null?'Ověřte sazbu':fmt(round));
+  put('change','Změna proti původní částce '+(change>0?'+':'')+fmt(change));
+  put('advice',round===null?'Po zaokrouhlení by součet překročil 80 hodin. Nejdříve ověřte rozhodný čas a sazbu.':
+    rate&&total>4800&&total<4860?'Při použití 165 Kč/h za celý měsíc by účet vyšel o '+fmt(total*20/60)+' vyšší. Ověřte zacházení s minutami mezi 80 a 81 hodinami.':
+    change<0?'Pokles je důsledkem použití nižší sazby na celý měsíc v tomto modelu. Vyžádejte si výpočet služby.':
+    'Od služby si vyžádejte rozpis skutečného času a postup při práci dvou pracovníků.');
+}
+function reserve(s,t,r,k,ex=false){
+  const count=s*28, pay=280*(25+t)*k*r/60,car=count*40,admin=600*(32+2*s);
+  const gross=pay+car+admin,income=ex?0:count*25/60*165;
+  return [count,pay,car,admin,gross,income,gross-income];
+}
+function showReserve(){
+  const [n,h,c,a,g,f,net]=reserve(num('starts'),num('road'),num('salary'),by('team').checked?2:1,by('waive').checked);
+  put('admin',fmt(a));put('gross',fmt(g));put('net',fmt(net));
+  put('labour','Práce '+fmt(h)+' a jízdy '+fmt(c)+' plus předávání');
+  put('income','Úhrady domácností '+fmt(f));
+  put('use','Využito '+n+' z 280 návštěv. Proti samotnému předávání zbývá krýt navíc '+fmt(net-a)+' před započtením dosavadní veřejné podpory.');
+}
+function sync(){
+  by('billmin').value=by('mins').value;by('visits').value='28';by('prior').value='0';by('free').checked=false;showFees();
+}
+by('early').onclick=()=>{by('last').value='15:10';showPlan()};
+by('evening').onclick=()=>{by('last').value='19:35';showPlan()};
+by('wash').onclick=()=>{by('mins').value='22';showPlan();sync()};
+by('back').onclick=()=>{by('first').value='07:45';by('last').value='19:35';by('mins').value='25';showPlan();sync()};
+by('edge').onclick=()=>{by('prior').value='80';by('visits').value='1';by('billmin').value='30';by('free').checked=false;showFees()};
+by('sync').onclick=sync;
+document.addEventListener('input',event=>{
+  if(event.target.id==='mins')by('billmin').value=by('mins').value;
+  showPlan();showFees();showReserve();
+});
+showPlan();showFees();showReserve();
+</script>
+</html>

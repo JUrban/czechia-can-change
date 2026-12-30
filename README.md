@@ -11,9 +11,11 @@ A working handbook for Czech public decision makers. The national policy review 
 
 OpenAI Codex (AI) prepared the research, calculations and text. This publication is hosted at josefurban.eu from JUrban/czechia-can-change. The research section includes a case about Josef Urban. An external reader commented on a previous draft. Independent expert review is outstanding.
 
-## Working edition 0.18.0
+## Working edition 0.19.0
 
-The 548-page edition opens with a 126-page bilingual review. The evidence annex has 314 short chapters and decision notes including 34 Czech briefings. There are 881 reviewed references plus World Bank series.
+The 588-page edition opens with a 142-page bilingual review. The evidence annex has 330 short chapters and decision notes including 36 Czech briefings. There are 953 reviewed references plus World Bank series.
+
+[Kdo přijde v sobotu večer?](manuscript/00c06l1.md) asks who will help after discharge. Read the paper [in Czech](https://josefurban.eu/czechia-can-change/#s00c06l1) or [in English](https://josefurban.eu/czechia-can-change/#s00e06l1). Try the same times in three local service schedules, compare a monthly bill at 80 hours and 30 minutes or [price a quarterly reserve](https://josefurban.eu/czechia-can-change/homecare.html#kraj) in the [Czech worksheet](https://josefurban.eu/czechia-can-change/homecare.html). See the [five family questions](manuscript/13z1y.md), [draft regional motion](manuscript/13z1x.md) and [research notes](research/longcare/README.md) on the Prague correction, Dutch waiting list and Singapore caregiver assessment. Published operating hours cannot establish actual availability.
 
 [Dvě otázky pro ministra obrany](manuscript/00c10s1.md) asks what the state gained by paying early and how much was due for settlement. Read the paper [in Czech](https://josefurban.eu/czechia-can-change/#s00c10s1) or [in English](https://josefurban.eu/czechia-can-change/#s00e10s1). Compare offers at 18 and 24 months in the [Czech worksheet](https://josefurban.eu/czechia-can-change/defence.html), then try [a missing refund](https://josefurban.eu/czechia-can-change/defence.html#ucty). The [draft committee motion](manuscript/18zzzn1x.md) and [file checklist](manuscript/18zzzn1y.md) distinguish an outstanding balance from a missed deadline. The [research notes](research/defence/README.md) trace the 2027 budget, Dutch balances by year and Singapore’s quotation audit.
 

@@ -6,7 +6,7 @@ from decimal import Decimal as D, ROUND_HALF_UP
 from collections import defaultdict
 escape=html.escape
 date='30 December 2026'
-version='0.18.0'
+version='0.19.0'
 def rows(name):
     with open('evidence/'+name+'.csv') as f:return list(csv.DictReader(f))
 def f(value,places=2):
@@ -147,11 +147,12 @@ shutil.copy('research/care/README.md',out/'research/care-notes.md')
 shutil.copy('research/schools/README.md',out/'research/school-notes.md')
 shutil.copy('research/homes/README.md',out/'research/supply-notes.md')
 shutil.copy('research/media/README.md',out/'research/media-notes.md')
+shutil.copytree('research/longcare',out/'research/longcare',dirs_exist_ok=True)
 shutil.copytree('research/defence',out/'research/defence',dirs_exist_ok=True)
 pages=[]
 def page(key,category,label,title,contents,cls=''):
     num=len(pages)+1
-    lang='cs' if key.startswith('00c') or key in ['02','05c','09m','09nx','09ny','09ra','09wa','09yg','09yn','09zj','09zr','09zza','09zzq','09zzr','13x','14x','14y','16x','16y','17x','18x','18y','18z','18zx','18zy','18zz','18zzx','18zzy','18zzz','18zzza','18zzzm1x','18zzzm1y','18zzzn1x','18zzzn1y'] else 'en'
+    lang='cs' if key.startswith('00c') or key in ['02','05c','09m','09nx','09ny','09ra','09wa','09yg','09yn','09zj','09zr','09zza','09zzq','09zzr','13x','13z1x','13z1y','14x','14y','16x','16y','17x','18x','18y','18z','18zx','18zy','18zz','18zzx','18zzy','18zzz','18zzza','18zzzm1x','18zzzm1y','18zzzn1x','18zzzn1y'] else 'en'
     back=index_by_key.get(key,index_by_key['data'])
     alternate=''
     if key.startswith('00'):
@@ -159,6 +160,12 @@ def page(key,category,label,title,contents,cls=''):
         name='English' if lang=='cs' else 'Česky'
         alternate=f'<a href="#s{pair}">{name} · {locations[pair]} →</a>'
     tool=''
+    if key.startswith(('00c06l1','00e06l1','13z1')) and key.endswith(('1','c','d','f','x','y')):
+        reserve=key.endswith(('1x','1f')) and key!='13z1f'
+        charge=key.endswith('1c') and not key.startswith('13')
+        anchor='#kraj' if reserve else '#ucet' if charge else ''
+        action=('Ocenit směny' if reserve else 'Přepočítat úhradu' if charge else 'Porovnat časy návštěv') if lang=='cs' else 'Test the care plan in Czech'
+        tool=f'<a class="tool" href="homecare.html{anchor}">{action} →</a>'
     if key in ('00c10s1','00e10s1','00c10s1d','00e10s1d','18zzzn1i','18zzzn1x','00c10s1c','00e10s1c','18zzzn1y'):
         ledger=key.endswith(('c','y'))
         anchor='#ucty' if ledger else ''
@@ -337,6 +344,8 @@ care_page=Path('tools/care.html').read_text()
 (out/'care.html').write_text(care_page)
 media_page=Path('tools/media.html').read_text()
 (out/'media.html').write_text(media_page)
+homecare_page=Path('tools/homecare.html').read_text()
+(out/'homecare.html').write_text(homecare_page)
 defence_page=Path('tools/defence.html').read_text()
 (out/'defence.html').write_text(defence_page)
 housing_page=Path('tools/housing.html').read_text()
@@ -501,6 +510,8 @@ with sync_playwright() as pw:
     test_care(browser.new_page(),care_page,rows)
     from media_browser import verify as test_media
     test_media(browser.new_page(),media_page,rows)
+    from homecare_browser import verify as test_homecare
+    test_homecare(browser.new_page(),homecare_page,rows)
     from defence_browser import verify as test_defence
     test_defence(browser.new_page(),defence_page,rows)
     from housing_browser import verify as test_housing
@@ -509,7 +520,7 @@ with sync_playwright() as pw:
     test_schools(browser.new_page(),schools_page,rows)
     browser.close()
 from zipfile import ZipFile, ZIP_DEFLATED
-for name,files in [('site/data.zip',list(out.glob('evidence/*'))+list(out.glob('research/*.md'))+list(out.glob('research/defence/*'))),('output/github-pages.zip',list(out.rglob('*')))]:
+for name,files in [('site/data.zip',list(out.glob('evidence/*'))+list(out.glob('research/*.md'))+list(out.glob('research/defence/*'))+list(out.glob('research/longcare/*'))),('output/github-pages.zip',list(out.rglob('*')))]:
     with ZipFile(name,'w',compression=ZIP_DEFLATED) as z:
         for file in files:
             if file.is_file():z.write(file,file.relative_to(out))

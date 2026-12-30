@@ -1,8 +1,8 @@
-# Editorial status after the defence finance paper, edition 0.18.0
+# Editorial status after the hospital discharge paper, edition 0.19.0
 
 This is a work record. It distinguishes evidence already in the handbook from work still owed. No workstream has passed final legal, cost and editorial review.
 
-The paired review files 00c and 00e cover decisions 01, the government programme 02, strengths and counterevidence 03, shared expertise 04, pension age 05, continuity of screening 06, packaging deposits 07, taxation and housing 08, housing supply 08h1, childcare 09, school selection 09s1, scientific funding 10, public media 10m1, defence finance 10s1 and a dated bulletin 11. The register below tracks the underlying work. The queue includes unpriced proposals.
+The paired review files 00c and 00e cover decisions 01, the government programme 02, strengths and counterevidence 03, shared expertise 04, pension age 05, continuity of screening 06, care after discharge 06l1, packaging deposits 07, taxation and housing 08, housing supply 08h1, childcare 09, school selection 09s1, scientific funding 10, public media 10m1, defence finance 10s1 and a dated bulletin 11. The register below tracks the underlying work. The queue includes unpriced proposals.
 
 |Register|Draft to inspect|Next substantive investigation|
 |---|---|---|
@@ -13,8 +13,8 @@ The paired review files 00c and 00e cover decisions 01, the government programme
 |05|05a–05c, 06c–06k, 09b, 09q–09ra, 09zu–09zv, 17–17x, 19a|Verify April follow-through, the source of electricity support and the ultimate beneficiaries. Price recurring offsets from self-employment rules, analyse state ownership, tax expenditures and the municipal allocation formula.|
 |06|08–09b, 09w–09x, 09ye–09yh, 09z–09zj|Verify school coefficient by host town, regional registers, Prague, rural reach and delegated functions.|
 |07|07, 09z–09zj, 09zs, 12|Verify the live ID and address procedures, statutory consolidation, catalogue decisions, failed alerts and post-login accessibility. Seek evidence of completion and repeat visits.|
-|08|10-13|Confirm 2024 maturity, 2026 policy and insurer practices. Add mental health, dentistry, medicine access and workforce.|
-|09|13–13x, 18|Investigate home care, residential alternatives, disability benefits, child protection and informal care.|
+|08|10–13, 13z1–13z1y|Test care continuity during the first fortnight. Confirm 2024 maturity, 2026 policy and insurer practices. Add mental health, dentistry, medicine access and workforce.|
+|09|13–13z1y, 18|Verify regional routing, prices, spare shifts and family burden. Add residential alternatives, disability benefits, child protection and care workforce.|
 |10|09a, 13a–13x, 14–14y|Count actual §13b requests, hours, fees, staffing and refusals. Check expiry of allowance and the cost of 150 hours. Verify recent longitudinal evidence on selection including CLoSE, actual places taken, teachers by subject, travel, family costs, segregation and disability access. Audit pupil pathways after transfer.|
 |11|09zzo–09zzp, 09zzr, 15|Verify the regional confirmation, binding aid limits, training starts and retained jobs. Trace transition cohorts to original sources. Add adult learning results and employer contributions.|
 |12|16–16y|Obtain itemised review files, reasons for five changes, the ministry judgment, final EXPRO settlement and any ERC amendments. Test reviewer fit, staff continuity and compute access. Study public university autonomy, governance, doctoral training, research outputs and applied routes.|

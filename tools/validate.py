@@ -111,7 +111,7 @@ assert len(ids)==len(set(ids))
 for link in tree.xpath('//a/@href'):
     if link.startswith('#'):assert link[1:] in ids, link
     elif not link.startswith('https://'): assert (site/link.split('#')[0]).is_file()
-for extra_file in ['cash-model.html','clinic.html','grants.html','power.html','selection.html','flood.html','water.html','waste.html','pay.html','care.html','schools.html','housing.html','media.html','defence.html','find.html']:
+for extra_file in ['cash-model.html','clinic.html','grants.html','power.html','selection.html','flood.html','water.html','waste.html','pay.html','care.html','schools.html','housing.html','media.html','defence.html','homecare.html','find.html']:
     calculator=html.parse(str(site/extra_file))
     for link in calculator.xpath('//a/@href'):
         if link.startswith('https://'):continue
@@ -126,11 +126,11 @@ for extra_file in ['cash-model.html','clinic.html','grants.html','power.html','s
 articles=tree.xpath('//article')
 # Every opening section must be reachable in both languages and numbered correctly.
 guide=tree.getroot().get_element_by_id('guide')
-assert len(guide.xpath('.//div[@class="outline"]//a'))==30
+assert len(guide.xpath('.//div[@class="outline"]//a'))==32
 for link in guide.xpath('.//div[@class="outline"]//a'):
     assert articles[int(link.xpath('./b')[0].text)-1].get('id')==link.get('href')[1:]
 front=[a for a in articles if a.get('id').startswith('s00')]
-assert len(front)==126
+assert len(front)==142
 for n,a in enumerate(front):
     k=a.get('id')
     expected=front[(n+len(front)//2)%len(front)]
@@ -159,7 +159,7 @@ assert sha(site/'handbook.pdf')==sha('output/pdf/handbook.pdf')
 for zfile in ['output/github-pages.zip','site/data.zip']:
     with zipfile.ZipFile(zfile) as z:
         assert z.testzip()==None
-        for path in Path('research/defence').iterdir():
+        for path in [*Path('research/defence').iterdir(),*Path('research/longcare').iterdir()]:
             if path.is_file():assert z.read(str(path))==path.read_bytes()
         for file in z.namelist():
             assert z.read(file)==(site/file).read_bytes()

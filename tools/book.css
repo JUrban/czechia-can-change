@@ -166,7 +166,7 @@ nav{display:none}
 .paper .copy h1{font-size:2.22em}
 .paper .copy table{font-size:.865em}
 .guide .copy{font-size:1.02em}
-.guide .outline>div{padding:.42em 0}
+.guide .outline>div{padding:.33em 0}
 }
 @media screen and (max-width:365px){
 :is(#s00c02,#s00e02) table{font-size:.71em}
