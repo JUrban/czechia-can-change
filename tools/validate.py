@@ -78,13 +78,14 @@ ids=tree.xpath('//@id')
 assert len(ids)==len(set(ids))
 for link in tree.xpath('//a/@href'):
     if link.startswith('#'):assert link[1:] in ids, link
-    elif not link.startswith('https://'): assert (site/link).is_file()
-calculator=html.parse(str(site/'cash-model.html'))
-for link in calculator.xpath('//a/@href'):
-    if link.startswith('https://'):continue
-    dest,_,anchor=link.partition('#')
-    if dest:assert (site/dest).is_file()
-    if anchor:assert anchor in (ids if dest else calculator.xpath('//@id'))
+    elif not link.startswith('https://'): assert (site/link.split('#')[0]).is_file()
+for extra_file in ['cash-model.html','clinic.html']:
+    calculator=html.parse(str(site/extra_file))
+    for link in calculator.xpath('//a/@href'):
+        if link.startswith('https://'):continue
+        dest,_,anchor=link.partition('#')
+        if dest:assert (site/dest).is_file()
+        if anchor:assert anchor in (ids if dest else calculator.xpath('//@id'))
 articles=tree.xpath('//article')
 for a in tree.xpath('//div[@class="toc"]/a'):
     assert articles[int(a.xpath('./b')[0].text)-1].get('id')==a.get('href')[1:]

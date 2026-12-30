@@ -182,6 +182,19 @@ CZF25Q https://www.sydos.cz/cs/prehledy/cz_03_dop299_25.xlsx
 CZF26Q https://www.sydos.cz/cs/prehledy/cz_03_dop299_26.xlsx
 NLGOODS https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/goederenvervoer/goederenvervoer-over-het-spoor
 SGPORTD https://www.mot.gov.sg/news-resources/newsroom/written-reply-to-parliamentary-question-on-adequacy-of-singapore-s-seaports-to-anticipate-and-manage-severe-cargo-congestion/
+CZB25Q https://www.sydos.cz/cs/prehledy/cz_02_dop304_25.xlsx
+CZB26Q https://www.sydos.cz/cs/prehledy/cz_02_dop304_26.xlsx
+NLSUB https://www.duo.nl/particulier/student-travel-product/
+NLVALID https://www.duo.nl/particulier/student-travel-product/validity.jsp
+NLEXTRA https://www.duo.nl/particulier/student-travel-product/reimbursement-additional-travel-expenses.jsp
+SGFEE https://www.ptc.gov.sg/media-centre/newsroom/fare-review-exercise-2026/
+SGVCHR https://www.mot.gov.sg/news-resources/newsroom/joint-press-release-by-mot-and-pa---increase-in-value-of-public-transport-vouchers-from--60-to--80/
+CZPOD https://pid.cz/o-systemu/opendata/
+CZGTFS https://data.pid.cz/PID_GTFS.zip
+CZTIM https://jrportal.dpp.cz/jrportal3/Down.aspx?f=/DataFTP%5CJRPortalData/650/20270104/650_linka.pdf&m=0
+GTFREF https://gtfs.org/documentation/schedule/reference/
+CZPHL https://halopid.cz
+SGCONN https://www.mot.gov.sg/news-resources/newsroom/acting-minister-for-transport-mr-jeffrey-siow-and-minister-of-state-for-transport-mr-baey-yam-keng-s-remarks-on-updates-to-the-bus-connectivity-enhancement-programme-at-tampines-north-bus-interchange/
 CZCOVERD https://datanzis.uzis.gov.cz/data/PPS-02-KRK/PPS-02-08/Otevrena-data-PPS-02-08-kolorektum-screening-pokryti-populace-trilete.csv
 CZFOLLOWD https://datanzis.uzis.gov.cz/data/PPS-02-KRK/PPS-02-05/Otevrena-data-PPS-02-05-kolorektum-toks-kolonoskopie.csv.gz
 CZWAITD https://datanzis.uzis.gov.cz/data/PPS-02-KRK/PPS-02-07/Otevrena-data-PPS-02-07-kolorektum-cekaci-doba.csv
@@ -201,6 +214,3 @@ WSP_DYN_LE00_IN https://api.worldbank.org/v2/country/CZE;NLD;SGP/indicator/SP.DY
 WSP_DYN_TFRT_IN https://api.worldbank.org/v2/country/CZE;NLD;SGP/indicator/SP.DYN.TFRT.IN?format=json&per_page=300
 WSP_POP_65UP_TO_ZS https://api.worldbank.org/v2/country/CZE;NLD;SGP/indicator/SP.POP.65UP.TO.ZS?format=json&per_page=300
 WSP_POP_TOTL https://api.worldbank.org/v2/country/CZE;NLD;SGP/indicator/SP.POP.TOTL?format=json&per_page=300
-CZB25Q https://www.sydos.cz/cs/prehledy/cz_02_dop304_25.xlsx
-CZB26Q https://www.sydos.cz/cs/prehledy/cz_02_dop304_26.xlsx
-CZGTFS https://data.pid.cz/PID_GTFS.zip

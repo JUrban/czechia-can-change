@@ -182,3 +182,16 @@ CZF25Q|Transport Ministry · Road freight, 2025 quarters|Dop 2-99, rows 2, 5 and
 CZF26Q|Transport Ministry · Road freight, 2026 quarters|Dop 2-99, same scope. First three quarters only.
 NLGOODS|Dutch government · Vervoer van goederen over het spoor|Main freight routes, Betuweroute and effects on passenger services elsewhere.
 SGPORTD|Singapore MOT · Cargo congestion, 2 July 2024|Parliamentary reply, paras 2–8. Late arrivals, recovered capacity and just-in-time system.
+CZB25Q|Transport Ministry · Bus, 2025 quarters|Dop 3-04, rows 12 and 23. Domestic scheduled services in the public interest, passengers and passenger-km.
+CZB26Q|Transport Ministry · Bus, 2026 quarters|Dop 3-04, same scope. First three quarters. The zero fourth quarter is outside this comparison.
+NLSUB|DUO · What is the student travel product?|Second-class scope. Gift or repayment section, rules for MBO, HBO and university students.
+NLVALID|DUO · Student travel product validity|Choice of weekday or weekend subscription. Check time windows and exceptions.
+NLEXTRA|DUO · Reimbursement of additional travel expenses|Inability to reach education or placement, missed return journey, form and school confirmation.
+SGFEE|Public Transport Council · 2026 Fare Review Exercise|29 September 2026. Paras 1–5, increase, deferral, additional subsidy and effective date.
+SGVCHR|Singapore MOT and PA · Transport vouchers, 29 September 2026|Paras 1–4. S$80, eligibility and two stages. Assisted and electronic redemption.
+CZPOD|ROPID · Otevřená data PID|GTFS schedule notes, stop identifiers and exceptions. Attribution for the modified timetable analysis.
+CZGTFS|ROPID · PID GTFS static schedule, 30 December 2026|Rolling file. Service dates 30 Dec–12 Jan. Filtered and recalculated for this edition. See pid-direct.csv.
+CZTIM|PID · Bus 650 timetable from 4 January 2027|Line timetable in both directions. Zlonice and Kladno,u nemocnice, weekday columns.
+GTFREF|MobilityData · GTFS Schedule Reference|stops, trips, stop_times, calendar and calendar_dates. Boarding, accessibility and stop method codes.
+CZPHL|PID Haló · Poptávková doprava|How to order, virtual stops and PID fares. See coverage and operating times before recommending.
+SGCONN|Singapore MOT · Bus Connectivity Enhancement Programme|Tampines North remarks, paras 3–7. Plans for services, vehicles, depots and staffing.

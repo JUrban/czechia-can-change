@@ -97,8 +97,12 @@ shutil.copy('research/networks/README.md',out/'research/transport-notes.md')
 pages=[]
 def page(key,category,label,title,contents,cls=''):
     num=len(pages)+1
-    lang='cs' if key in ['02','05c','09m','09ra'] else 'en'
+    lang='cs' if key in ['02','05c','09m','09ra','09wa'] else 'en'
     tool=''
+    if key in ['09w','09wa']:
+        action='Vyzkoušet cestu do Kladna a zpět' if key=='09wa' else 'Test the journey to Kladno and back'
+        link='clinic.html#cs' if key=='09wa' else 'clinic.html'
+        tool=f'<a class="tool" href="{link}">{action} →</a>'
     if key in ['09m','09n']:
         action='Otevřít model nájemného v angličtině' if key=='09m' else 'Run the rental project calculator'
         tool=f'<a class="tool" href="cash-model.html">{action} →</a>'
@@ -153,6 +157,16 @@ model=Path('tools/cash-model.html').read_text().replace('@@CALL@@',links['CZOP1'
 model=model.replace('@@CASES@@',json.dumps(rows('project-inputs')).replace('<',r'\u003c'))
 assert '@@' not in model
 (out/'cash-model.html').write_text(model)
+def minutes(clock):
+    h,m,s=map(int,clock.split(':'))
+    assert s==0
+    return h*60+m
+def embed(data):return json.dumps(data,ensure_ascii=False,separators=(',',':')).replace('<',r'\u003c')
+schedules=[[r['origin'],int(r['direction']=='home'),r['weekdays'],r['line'],minutes(r['depart']),minutes(r['arrive'])] for r in rows('pid-direct')]
+clinic=Path('tools/clinic.html').read_text().replace('@@PID@@',links['CZPOD']).replace('@@TIM@@',links['CZTIM'])
+clinic=clinic.replace('@@DATA@@',embed(schedules)).replace('@@ORIGINS@@',embed([r['origin'] for r in rows('pid-origins')]))
+assert '@@' not in clinic
+(out/'clinic.html').write_text(clinic)
 print('Prepared',len(pages),'pages. Total example:',sum(totals))
 if '--html-only' in sys.argv: sys.exit()
 from playwright.sync_api import sync_playwright
@@ -192,6 +206,28 @@ with sync_playwright() as pw:
     p.click('#reset')
     assert p.is_visible('#live') and p.inner_text('#warnings')==''
     print('All rental scenarios, limits, input handling and mobile widths checked.')
+    p=browser.new_page()
+    p.route('https://**/*',lambda route:route.abort())
+    p.set_content(clinic)
+    tests=[[int(r['day'][-2:])-3,minutes(r['appointment']),60,int(r['max_wait']),
+            int(r['arrivals']),int(r['returns']),int(r['pairs'])] for r in rows('pid-sensitivity')]
+    assert p.evaluate('cases=>cases.every(([d,t,l,w,a,b,c])=>String(stats(d,t,l,w))===String([a,b,c]))',tests)
+    assert '6 / 48'==p.inner_text('#count')
+    assert all(t in p.inner_text('#legs') for t in ('09:01','09:44','12:17','13:00'))
+    p.click('#bands button:nth-child(3)')
+    assert '39 / 48'==p.inner_text('#count') and '239 min' in p.inner_text('#legs')
+    p.select_option('#duration','120')
+    p.select_option('#origin','Slaný,Kvíc')
+    assert 'No direct arrival' in p.inner_text('#legs')
+    p.click('#reset')
+    for w in [1180,768,380]:
+        p.set_viewport_size(dict(width=w,height=880))
+        if w==768:p.click('#lang')
+        assert p.evaluate("document.documentElement.scrollWidth <= innerWidth")
+        p.screenshot(path=f'output/clinic-{w}.png',full_page=True)
+    assert p.evaluate('document.documentElement.lang')=='cs'
+    assert '6 / 48'==p.inner_text('#count')
+    print('Kladno schedule browser checks including',len(tests),'comparisons passed.')
     browser.close()
 from zipfile import ZipFile, ZIP_DEFLATED
 for name,files in [('site/data.zip',list(out.glob('evidence/*'))+list(out.glob('research/*.md'))),('output/github-pages.zip',list(out.rglob('*')))]:
