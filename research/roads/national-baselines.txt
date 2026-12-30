@@ -1,0 +1,8 @@
+CZBETP https://www.silnicnispolecnost.cz/wp-content/uploads/2026/05/so2604-Kadula-1.pdf
+CZEU26 https://road-safety.transport.ec.europa.eu/document/download/c429f2a3-9bb1-43d8-b8f8-8e21eecb0796_en?filename=erso-country-overview-2026-CZ.pdf
+NLEU26 https://road-safety.transport.ec.europa.eu/document/download/d529f82e-3900-4db6-aecf-dc67599c6986_en?filename=erso-country-overview-2026-NL.pdf
+NLAMS12 https://www.amsterdam.nl/sterke-afname-van-ongelukken-op-30-wegen-na-1-jaar-30-kmuur
+NLAMS6M https://www.amsterdam.nl/een-half-jaar-30kmu-amsterdam-snelheid-10-gedaald
+EUKIL https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/road_tf_roa?lang=en&geo=CZ&geo=NL
+EUPLAT https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/road_tf_road?lang=en&geo=CZ&geo=NL
+CZCITY https://www.sydos.cz/cs/rocenka-2025/rocenka/htm_cz/cz25_621000.html

@@ -1,0 +1,15 @@
+ECROADS https://road-safety.transport.ec.europa.eu/european-road-safety-observatory/data-and-analysis/annual-statistical-report_en
+ECNEWS https://road-safety.transport.ec.europa.eu/news-events/news_en
+EUPL https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/tran_sf_roadus?lang=en&geo=CZ&geo=NL
+EUPT https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/tran_sf_roadse?lang=en&geo=CZ&geo=NL
+NLSWDEATH https://swov.nl/en/fact-sheet/road-deaths-netherlands
+NLRSTAT https://www.cbs.nl/en-gb/society/traffic-and-transport
+NLSWOV https://swov.nl/en/fact-sheets
+CZBSP https://besip.gov.cz/
+CZSTRAT https://besip.gov.cz/Strategie-BESIP
+CZPOLD https://policie.gov.cz/clanek/statistika-nehodovosti-900835.aspx
+SGANN https://www.police.gov.sg/media-hub/statistics
+SGTRA https://www.police.gov.sg/Media-Hub/Statistics/Traffic
+SGSILVER https://www.lta.gov.sg/content/ltagov/en/getting_around/driving_in_singapore/road_safety_and_vehicle_rules/road_safety/silver_zones.html
+SGSAFE https://www.lta.gov.sg/content/ltagov/en/getting_around/driving_in_singapore/road_safety_and_vehicle_rules/road_safety.html
+CZSAF https://www.sfdi.cz/

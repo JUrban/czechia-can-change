@@ -1,0 +1,25 @@
+# Road safety evidence · 30 December 2026
+
+## A decision that can already be made
+
+Before asking for a new national survey, request the Transport Ministry's existing section ratings, five-year plan and the latest annual account of completed remedies under sections 18m and 18n of the Roads Act. Ask owners to identify the decision date, source of funds, safety audit, completion evidence and any deferred work for each selected section. This is a check on delivery. The public plan itself was not obtained in this pass. Its absence from the reviewed material cannot establish non-compliance.
+
+An important reference error emerged. The consolidated copy at Práce a mzda under the transitional provisions labels the provision for first assessment in 2024 as Article II of 178/2021. That number is an unrelated investment regulation. The Chamber register and the as-promulgated text reproduced by Sagit confirm Act **178/2022**, Article II point 3. Use those for the transition. Verify the operative consolidation in e-Sbírka before a legal decision. The consolidated copy lists a partial amendment by Act 221/2026. Its text puts Article II into force on 30 November 2026 and the remainder on 1 January 2027. Do not treat every change as current today.
+
+The sequence from the statutory first round in 2024 implies a 2025 follow-up and a plan within three months after the end of 2025. Verify the report date and applicability for each section. Section 18n(1) specifies a detailed inspection for low-rated sections for which the safety improvement is not carried out in the following year. Physical inspection requires a qualified group of three or more including a road safety auditor. Neither a volunteer walk nor a desktop map replaces it.
+
+## What to compare
+
+- Compare 2025 national totals using a common WDI population vintage. Use the same Dutch denominator for the CARE and CBS alternatives. The October Commission table reports 612 and 34 per million in the Netherlands, with 759 in the footnote. Its rough 85–90% coverage description does not hold for 2025. Calculate 612/759 directly. The Dutch linkage uses more sources. Some people killed there are visitors. The rate measures burden in a territory relative to population, with no adjustment for transport mode or distance.
+- Use the published Czech 30-day count of 477 from tables 6.2.2 and 6.5.3 and the Commission. CDV's November 2026 cost release gives 421 under 24 hours and 475 within 30 days. The two deaths remaining after matching windows are unexplained. The first is also the 24-hour BESIP series. The police reporting rule for non-injury property damage changed in July 2025 under Act 130/2025, Article VIII point 35. Avoid inferences from the aggregate police crash denominator.
+- SingStat TableBuilder M651281 distinguishes fatalities within 30 days from injuries and contains nested categories. Use parent categories only. Compare the total independently with M651421 using WDI population. No matching 2025 all-vehicle territorial distance was found for Singapore. Counts of registrations are not a substitute.
+- Examine 2024 all-vehicle traffic within the national territory using Eurostat road_tf_veh and the separate breakdown road_tf_road. The numbers agree in 2024 but vary by vintage for some older years. Keep the two columns. Choose the most recent common year, compare alternatives and retain flags. Use Eurostat totals from the same road mortality table as the location and police data.
+- The yearbook also makes it possible to count injury crashes, injured people and deaths by region. Check sums and report discrepancies in the locations without adjusting residuals. Do not propose area risk rankings from counts alone.
+
+## Practice and limitations
+
+Amsterdam's municipal report compares the same roads in 2023 and 2024. The city changed speed limits in December 2023. A one-year uncontrolled comparison is insufficient for a transferable effect. Examine the independent injury evidence, public transport and emergency access, and use matched controls and a record of prior trends. Singapore's replies describe adaptations for emergency access and pedestrians. The increase in older pedestrian deaths is citywide, without a treated-zone comparison. It cannot measure the success or failure of Silver Zones.
+
+## Acquisition log
+
+The text files here preserve public research paths, including unsuccessful leads. The reviewed register identifies the records relied upon. Some Czech ministry and BESIP routes returned challenges. The electronic statute viewer, RSD and police pages could not be used. The article giving the 2024 starting date was checked against a separate publication. Neither the Dutch SWOV challenge pages nor headline search snippets are evidence. The Dutch CBS table is embedded in the article. Its chart includes duplicate views. Keep one. The Singapore ministry XML sitemap resolved parliamentary replies. A SingStat resource search required the title option to return the relevant tables. A later API response can differ in generation date or in the underlying values.

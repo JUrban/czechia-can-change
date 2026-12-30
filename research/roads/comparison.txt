@@ -1,0 +1,16 @@
+ECRR26 https://road-safety.transport.ec.europa.eu/document/download/ed29ad84-b2f1-429e-97ca-2b713e7dc1b1_en?filename=ERSOnext_AnnualReport_20260610.pdf
+ECRRX https://road-safety.transport.ec.europa.eu/document/download/4416c49d-00eb-489e-8f5a-43a45c2d2602_en?filename=Excel_Data_AnnualReport-2026.xlsx
+ECFIN https://transport.ec.europa.eu/news-events/news/road-safety-statistics-2025-confirm-drop-eu-road-deaths-2026-10-27_en
+NLR25 https://www.cbs.nl/en-gb/news/2026/15/more-road-traffic-deaths-in-2025
+NLVEH https://www.cbs.nl/en-gb/figures/detail/80302eng
+SGACCS https://tablebuilder.singstat.gov.sg/api/table/resourceid?keyword=accidents
+SGTRAFD https://tablebuilder.singstat.gov.sg/api/table/resourceid?keyword=traffic
+SGSGMAP https://www.police.gov.sg/sitemap.xml
+SGLMAP https://www.lta.gov.sg/sitemap.xml
+CZBESIP https://www.cdv.cz/
+CZBES2 https://www.besip.cz/
+CZSG https://sfdi.gov.cz/
+CZSPD https://www.zakonyprolidi.cz/cs/2000-361
+CZROADS https://www.zakonyprolidi.cz/cs/1997-13
+NLSWDEATH https://swov.nl/en/fact-sheet/road-deaths-netherlands
+NLROADSAFE https://www.government.nl/topics/road-safety

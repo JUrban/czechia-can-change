@@ -1,0 +1,15 @@
+CZSAFETY https://www.sydos.cz/cs/rocenka-2025/rocenka/htm_cz/obsah6.html
+CZCOR https://www.sydos.cz/cs/rocenka-2025/rocenka/htm_cz/cz25_622000.html
+CZCORR https://www.sydos.cz/cs/rocenka-2025/rocenka/htm_cz/cz25_653000.html
+CZ178 https://www.sagit.cz/info/sb21178
+CZ178PSP https://www.psp.cz/sqw/sbirka.sqw?cz=178&r=2021
+CZ130 https://www.sagit.cz/info/sb25130
+ZCPR2 https://www.sagit.cz/info/sb25078
+EUMAN https://eur-lex.europa.eu/eli/dir/2019/1936/oj/eng
+CZ131 https://www.psp.cz/sqw/sbirka.sqw?cz=13&r=1997
+CZPS2025 https://www.psp.cz/sqw/sbirka.sqw?cz=130&r=2025
+CZSTATUS https://www.pozemni-komunikace.cz/
+CZPRG https://www.bezpecnecesty.cz/
+CZRRD https://www.rsd.cz/
+SGLTDS https://tablebuilder.singstat.gov.sg/api/table/resourceid?keyword=vehicle&searchOption=title
+CZGMD https://data.gov.cz/datové-sady?dotaz=bezpečnosti%20pozemních%20komunikací

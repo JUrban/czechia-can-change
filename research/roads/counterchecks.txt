@@ -1,0 +1,13 @@
+CZROAD178 https://www.sagit.cz/info/sb22178
+CZOP178 https://www.psp.cz/sqw/sbirka.sqw?cz=178&r=2022
+CZ221 https://www.sagit.cz/info/sb26221
+CZR197 https://www.sagit.cz/info/sb26197
+CZREGCR https://www.sydos.cz/cs/rocenka-2025/rocenka/htm_cz/cz25_651000.html
+CZREGIN https://www.sydos.cz/cs/rocenka-2025/rocenka/htm_cz/cz25_652000.html
+CZEYB https://www.sydos.cz/cs/rocenka-2025/rocenka/htm_cz/cz25_663000.html
+CZUNT https://www.sydos.cz/cs/rocenka-2024/rocenka/htm_cz/cz24_653000.html
+CZREH https://www.sydos.cz/cs/rocenka-2024/rocenka/htm_cz/cz24_622000.html
+CZ19R https://www.sydos.cz/cs/rocenka-2020/rocenka/htm_cz/cz20_622000.html
+SGLTUP https://www.lta.gov.sg/content/ltagov/en/who_we_are/statistics_and_publications/statistics.html
+NLSTATX https://opendata.cbs.nl/ODataApi/OData/71936ned/TypedDataSet
+NLCBSC https://opendata.cbs.nl/ODataApi/OData/71936ned/TableInfos
