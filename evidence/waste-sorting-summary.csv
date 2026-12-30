@@ -1,0 +1,4 @@
+year,with_collection,with_rows,numeric,numeric_positive,input_t,recovered_t,burn_t,difference_t,above_one_t
+2023,328,342,0,0,,,,,
+2024,340,342,207,206,1195565.0,359034.4,836983.2,-452.6,1
+2025,339,341,194,193,1251933.4,443078.3,798409.8,10445.3,9

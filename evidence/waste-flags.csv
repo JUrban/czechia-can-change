@@ -1,0 +1,9 @@
+flag,meaning
+b,break in time series
+bd,"break in time series, definition differs (see metadata)"
+be,"break in time series, estimated"
+d,definition differs (see metadata)
+e,estimated
+i,value imputed by Eurostat or other receiving agencies
+m,missing value; data cannot exist
+p,provisional
