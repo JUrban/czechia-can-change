@@ -732,6 +732,7 @@ EDSGEXP https://www.moe.gov.sg/psle-fsbb/full-subject-based-banding/secondary-sc
 EDSGPUB https://www.moe.gov.sg/media/files/about-us/a43c4537-f4b9-47c2-bfe5-d43125a94973.pdf
 EDSGDEY https://www.schoolbag.edu.sg/story/full-subject-based-banding-a-day-in-the-life-of-an-fsbb-student-at-deyi-secondary-school
 EDSG3Y https://www.schoolbag.edu.sg/story/three-years-on-how-secondary-school-life-has-changed-with-full-subject-based-banding
+ELCZGRE https://capv.cz/wp-content/uploads/2020/05/Greger.pdf
 CZCOVERD https://datanzis.uzis.gov.cz/data/PPS-02-KRK/PPS-02-08/Otevrena-data-PPS-02-08-kolorektum-screening-pokryti-populace-trilete.csv
 CZFOLLOWD https://datanzis.uzis.gov.cz/data/PPS-02-KRK/PPS-02-05/Otevrena-data-PPS-02-05-kolorektum-toks-kolonoskopie.csv.gz
 CZWAITD https://datanzis.uzis.gov.cz/data/PPS-02-KRK/PPS-02-07/Otevrena-data-PPS-02-07-kolorektum-cekaci-doba.csv

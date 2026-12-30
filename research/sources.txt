@@ -732,3 +732,4 @@ EDSGEXP|Singapore MOE · Secondary school experience under Full SBB|Posting tabl
 EDSGPUB|Singapore MOE · Education Statistics Digest 2026|Table 23, p. 34. Secondary 1 totals, break in course labels and note 4. See also system description.
 EDSGDEY|Schoolbag · A day at Deyi Secondary School|13 February 2023. Form class, movement to subject classes and time with friends. Illustration from early implementation.
 EDSG3Y|Schoolbag · Three years on, Full Subject-Based Banding|8 February 2023. Preparation at Deyi, mixed classes and staff experience. School account, before national rollout.
+ELCZGRE|Greger · Víceletá gymnázia jako problém vzdělávací politiky ČR|Tables 1–2. PIRLS 2001, fourth-grade parent intentions, parental education, reasons and most important reason. Historical attitudes.

@@ -1,0 +1,13 @@
+ELCZGRE https://capv.cz/wp-content/uploads/2020/05/Greger.pdf
+ELCZCLO https://czechlongitudinal.blogspot.com/
+ELCZSGS https://doi.org/10.1080/09620214.2017.1290541
+ELCZTF https://www.tandfonline.com/doi/abs/10.1080/09620214.2017.1290541
+ELCZCUNI https://uvrv.pedf.cuni.cz/
+ELCZUK https://pages.pedf.cuni.cz/uvrv/
+ELCZURL https://www.czechlongitudinal.cz/
+ELCLP https://czechlongitudinal.blogspot.com/p/publications.html
+ELCLAB https://czechlongitudinal.blogspot.com/p/about.html
+ELUEND https://uvrv.pedf.cuni.cz/veda-a-vyzkum/ukoncene-projekty/
+ELUST https://uvrv.pedf.cuni.cz/publikace/studie-uvrv/
+ELUPU https://uvrv.pedf.cuni.cz/publikace/
+ELUARC https://uvrv.pedf.cuni.cz/novinky/aktuality
