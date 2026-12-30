@@ -36,6 +36,18 @@ for code,label,places in selectors:
     v=series[code]
     baseline.append([label,v['year']]+[f(v[c],places) for c in ('CZE','NLD','SGP')])
 extras={'baseline':table(['Indicator','Year','Czechia','Netherlands','Singapore'],baseline)}
+def gap_figure(cs):
+    peers={'NLD':('Nizozemsko','Netherlands'),'SGP':('Singapur','Singapore')}
+    cap='Výkon Česka v roce 2023 jako podíl výkonu srovnávané země' if cs else 'Czech output in 2023 as a share of each peer’s output'
+    bars=''
+    ratios=rows('gap-ratios')
+    for code,names in peers.items():
+        row=next(r for r in ratios if r['peer']==code and r['year']=='2023' and r['measure']=='cgdpo')
+        for metric,labels in [('head_pct',('na osobu','per person')),('hour_pct',('za hodinu','per hour'))]:
+            x=round(D(row[metric]))
+            bars+=f'<div class="{metric}"><span>{names[not cs]} · {labels[not cs]}</span><i aria-hidden="true"><em style="width:{x}%"></em></i><b>{x}%</b></div>'
+    return '<figure class="outputgap"><figcaption>'+cap+'</figcaption>'+bars+'</figure>'
+extras.update({'gapcs':gap_figure(True),'gapen':gap_figure(False)})
 def screen(file,year='2024'):
     return {i['code']:i for i in rows('screening-'+file) if i['year']==year and i.get('quarter','Q4')=='Q4' and i['code']!='CZ999'}
 reach=screen('coverage')
@@ -147,6 +159,7 @@ shutil.copy('research/care/README.md',out/'research/care-notes.md')
 shutil.copy('research/schools/README.md',out/'research/school-notes.md')
 shutil.copy('research/homes/README.md',out/'research/supply-notes.md')
 shutil.copy('research/media/README.md',out/'research/media-notes.md')
+shutil.copytree('research/causes',out/'research/causes',dirs_exist_ok=True)
 shutil.copytree('research/officials',out/'research/officials',dirs_exist_ok=True)
 shutil.copytree('research/sequence',out/'research/sequence',dirs_exist_ok=True)
 shutil.copytree('research/longcare',out/'research/longcare',dirs_exist_ok=True)
@@ -244,9 +257,9 @@ pages.append(f'''<article id="start" lang="cs" class="sheet cover"><div class="r
 <div class="copy"><p class="issue">Česko &nbsp; / &nbsp; Nizozemsko &nbsp; / &nbsp; Singapur</p>
 <h1>Co může Česko<br>změnit</h1>
 <p class="subtitle" lang="en">What Czechia can change</p>
-<p class="choices"><a href="#s00c01">Doporučení pro vládu →</a><a href="#s00e01" lang="en">English review →</a></p>
+<p class="choices"><a href="#s00c01">Čtyři rozhodnutí →</a><a href="#s00e01" lang="en">Four decisions →</a></p>
 {graphic()}
-<p class="covernote"><a href="#guide">Obsah a autorství</a> &nbsp; / &nbsp; <a href="#guide" lang="en">Guide and authorship</a></p>
+<p class="covernote"><a href="proc-cesko.pdf">10 stran PDF ↓</a> &nbsp; / &nbsp; <a href="why-czechia.pdf" lang="en">10-page PDF ↓</a> &nbsp; / &nbsp; <a href="#guide">Obsah · Guide</a></p>
 <p class="credit">Text a výpočty vytvořil OpenAI Codex (AI). Nezávislé odborné posouzení dosud chybí.<br><span lang="en">Written by OpenAI Codex (AI). Independent expert review is outstanding.</span><br>josefurban.eu &nbsp; · &nbsp; JUrban/czechia-can-change</p></div>
 <div class="foot"><a href="#contents">Příloha &nbsp; / &nbsp; Evidence annex →</a><span>30. 12. 2026</span></div></article>''')
 from math import ceil
@@ -262,7 +275,7 @@ for k,cat,label,title,body in review:
     outline+=f'<div><a lang="cs" href="#s{k}">{label.split(" · ")[0]} <b>{locations[k]}</b></a><a lang="en" href="#s{partner}">{english.split(" · ")[0]} <b>{locations[partner]}</b></a></div>'
 pages.append(f'''<article id="guide" class="sheet guide" lang="cs"><div class="running"><a href="#start">Co může Česko změnit</a><span>{version} &nbsp; · &nbsp; 30. 12. 2026</span></div>
 <div class="copy"><h1>Obsah &nbsp; / &nbsp; Reader’s guide</h1>
-<p><a href="#s00c01a">14 rozhodnutí v kostce</a> · Čísla v závorkách vedou k pramenům.<br><span lang="en"><a href="#s00e01a">14 decisions at a glance</a> · Numbered links lead to the evidence.</span></p>
+<p><a href="proc-cesko.pdf">Proč Česko ztrácí · PDF na 10 stran</a> &nbsp; / &nbsp; <a href="#s00c01a">14 rozhodnutí v kostce</a><br><span lang="en"><a href="why-czechia.pdf">Explaining the gap · 10-page PDF</a> &nbsp; / &nbsp; <a href="#s00e01a">14 decisions at a glance</a></span></p>
 <div class="outline"><div><strong>Česky</strong><strong lang="en">English</strong></div>{outline}</div>
 <h2>Příloha &nbsp; / &nbsp; Evidence annex</h2>
 <p><a href="#contents">{len(annex)} krátkých kapitol / short chapters · {3+len(review)}</a> &nbsp; · &nbsp; <a href="#sdata">Data</a> &nbsp; · &nbsp; <a href="#snotes0">Prameny / References</a></p>
@@ -395,6 +408,8 @@ with sync_playwright() as pw:
     dest.parent.mkdir(parents=True,exist_ok=True)
     p.pdf(path=dest,prefer_css_page_size=True,print_background=True,tagged=True,outline=True)
     shutil.copy(dest,out/dest.name)
+    from briefs import render as render_briefs
+    render_briefs(browser,doc,style,out,version)
     p.emulate_media(media='screen')
     for w in [320,380,768,1280]:
         p.set_viewport_size(dict(width=w,height=880))
@@ -529,7 +544,7 @@ with sync_playwright() as pw:
     test_schools(browser.new_page(),schools_page,rows)
     browser.close()
 from zipfile import ZipFile, ZIP_DEFLATED
-for name,files in [('site/data.zip',list(out.glob('evidence/*'))+list(out.glob('research/*.md'))+list(out.glob('research/defence/*'))+list(out.glob('research/longcare/*'))+list(out.glob('research/sequence/*'))+list(out.glob('research/officials/*'))),('output/github-pages.zip',list(out.rglob('*')))]:
+for name,files in [('site/data.zip',list(out.glob('evidence/*'))+list(out.glob('research/*.md'))+list(out.glob('research/defence/*'))+list(out.glob('research/longcare/*'))+list(out.glob('research/sequence/*'))+list(out.glob('research/officials/*'))+list(out.glob('research/causes/*'))),('output/github-pages.zip',list(out.rglob('*')))]:
     with ZipFile(name,'w',compression=ZIP_DEFLATED) as z:
         for file in files:
             if file.is_file():z.write(file,file.relative_to(out))

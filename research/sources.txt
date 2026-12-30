@@ -1023,3 +1023,21 @@ OFVYSP|Vysočina cadastral authority · Organisation rules, amendment 1|PDF pp. 
 OFVYSZ|ČÚZK · Žďár nad Sázavou office|Velké Meziříčí contact point and notice of closures in December 2026.
 OFCLAW|Cadastral Act 256/2013 Sb. via Práce a mzda|§§16 and 18, protection period after dispatch, decisions, inadmissible remedies and judicial action after refusal.
 OFYR|ČÚZK · Departmental report 2025|Printed pp. 4–6, 12. Applications, decisions, entries, other work and inspectorates.
+CA1|Feenstra, Inklaar and Timmer · Penn World Table 11.0|Groningen, 2025, doi:10.34894/FABVLR. CC BY 4.0. Subset, transformations and interpretation by this publication.
+CAPWT|Penn World Table 11.0 · Excel workbook|Legend and Data sheets. Seven economies from 1995 to 2023. Output and expenditure PPPs, national volume, employment and annual hours.
+CAGUIDE|Penn World Table 11.0 · User Guide|GDP variables, national accounts and labour inputs. Distinct level and volume comparisons.
+CALAB|Penn World Table 11.0 · Labour detail|Stata file, i_emp for the seven economies in 2023. TCB and ILO official employment series. Different source families.
+CAIMF|IMF · Czech Republic, Selected Issues 25/36|First essay, printed pp. 4–8, especially paragraphs 5–10 and Figures 3–6. Structural change read approximately from chart.
+CA4|OECD · Economic Surveys, Czechia 2025, Chapter 2|Figure 2.1 and sections on productivity convergence and spillovers. See the underlying 2024 study for reference years.
+CAFDI6|OECD · Strengthening FDI and SME Linkages in Czechia, 2024|Printed pp. 60–61, 84–89 and 175. Figures 2.17, 3.2 and 3.3. Per worker in 2021 versus sourcing in 2016.
+CACZ2|CzechInvest · Sourcing|Sectoral database, matching foreign buyers and Supplier Days. Service description.
+CANLV|Cornet, Vroomen and van der Steeg · CPB Discussion Paper 58, 2006|Summary, sections 1, 4 and 5. Dutch lottery of September 2004. Additional assignments and limits of inference.
+CASGQ|Enterprise Singapore · SME supplier programme|7 October 2025. City Developments Limited, Queen Bee cohort, supported activity and carbon reporting.
+CA5|Oliveira and colleagues · Merit principles and government performance|Leiden repository, 2023, abstract of systematic review. Associations, tenure and impartiality.
+CA6|Rasul and Rogger · Management of Bureaucrats and Public Service Delivery|CEPR DP11078, abstract. Nigerian engineering assessments and management survey. Correlations only.
+CALOC|Allers and Geertsema · Municipal consolidation in the Netherlands|Published abstract via Crossref, DOI 10.1111/jors.12268. Administrative and aggregate spending, taxation and services.
+CA10|CPB · Keuzes in Kaart 2025–2028|8 November 2023, eight participating parties and voluntary comparison.
+CAAUD|Dutch Court of Audit · Evidence behind policy|21 April 2021. All 26 government bills in the examined 2020 period and evaluation practice.
+CA8|Singapore Ministry of Finance · Protection of Past Reserves|Presidential powers in the annual budget process and on proposed transactions.
+CANLT|Dutch House of Representatives · Ongekend onrecht, 35 510 no. 2|Parliamentary inquiry into childcare benefits. Conclusions under Grondbeginselen van de rechtsstaat geschonden.
+CA3|OECD · Public Governance Reviews, Czech Republic 2023|Centre-of-government chapter. Competing strategies, oversight, co-ordination and use of evaluations.

@@ -1,13 +1,13 @@
-# Editorial status after the first funding calendar, edition 0.20.0
+# Editorial status after the national brief, edition 0.21.0
 
 This is a work record. It distinguishes evidence already in the handbook from work still owed. No workstream has passed final legal, cost and editorial review.
 
-The paired review files 00c and 00e cover decisions 01, financing through 2030 in 01p1, the government programme 02, strengths and counterevidence 03, shared expertise 04, pension age 05, continuity of screening 06, care after discharge 06l1, packaging deposits 07, taxation and housing 08, housing supply 08h1, childcare 09, school selection 09s1, scientific funding 10, public media 10m1, defence finance 10s1 and a dated bulletin 11. The register below tracks the underlying work. The queue includes unpriced proposals.
+The paired review files 00c and 00e start with the question of why Czechia trails (01 and 010a–010i), fourteen applications and scale (01a–01e), financing through 2030 in 01p1, the government programme 02, strengths and counterevidence 03, shared expertise 04, officials 04f1, pension age 05, continuity of screening 06, care after discharge 06l1, packaging deposits 07, taxation and housing 08, housing supply 08h1, childcare 09, school selection 09s1, scientific funding 10, public media 10m1, defence finance 10s1 and a dated bulletin 11. The register below tracks the underlying work. The queue includes unpriced proposals.
 
 |Register|Draft to inspect|Next substantive investigation|
 |---|---|---|
 |01|04–05c, 18zzt–18zzv, 18zzza, 18zzzn1l–18zzzn1x|Recheck packaging bills, voting conditions and EU exemptions. Elections, financing, conflict rules and EU mandate scrutiny. Check statutory schedules and defeated amendments against the adopted crosswalk.|
-|02|05, 06–06b|Map central analytical units, career and pay rules, turnover, recruitment and oversight of appointments.|
+|02|05, 06–06bx, 00c04f1–00c04f1g|Track the petition concerning Act 197/2026, costs of failed recruitment, exceptions to competition, staff hours, cohort boundaries and quality after manager changes.|
 |03|07|Compare legal aid, prosecutors, case ageing, prison outcomes and probation with local evidence.|
 |04|06, 09, 18zzzn1g–18zzzn1l|Audit follow-through, whistleblowing, access to information, remedies and ombuds institutions.|
 |05|05a–05c, 06c–06k, 09b, 09q–09ra, 09zu–09zv, 17–17x, 19a|Verify April follow-through, the source of electricity support and the ultimate beneficiaries. Price recurring offsets from self-employment rules, analyse state ownership, tax expenditures and the municipal allocation formula.|
@@ -19,7 +19,7 @@ The paired review files 00c and 00e cover decisions 01, financing through 2030 i
 |11|09zzo–09zzp, 09zzr, 15|Verify the regional confirmation, binding aid limits, training starts and retained jobs. Trace transition cohorts to original sources. Add adult learning results and employer contributions.|
 |12|16–16y|Obtain itemised review files, reasons for five changes, the ministry judgment, final EXPRO settlement and any ERC amendments. Test reviewer fit, staff continuity and compute access. Study public university autonomy, governance, doctoral training, research outputs and applied routes.|
 |13|13a–13x, 09zx–09zza, 09zzo–09zzp, 17–17x, 18|Refresh the Q4 examples for 2027. Verify §32 and §40 interpretations and counts including lost claims. Model short hours, multiple employers, self-employment, care, effective marginal rates and joint household income. Add migration and inclusion.|
-|14|03, 09zzg–09zzr|Verify signed deadlines, supported replacement investments, engineering comparisons and employment. Investigate entry barriers, scale-up, market competition and productivity, trade and investment.|
+|14|00c01–00c010i, 03, 09zzg–09zzr|Reconcile Singapore worker coverage and PPP sensitivity. Compare firms in matched industries and measure additional repeat orders. Verify signed deadlines, supported replacement investments, engineering comparisons and employment. Investigate entry barriers, scale-up, market competition and productivity, trade and investment.|
 |15|09c–09ny, 09zw–09zza, 17c–17f, 19b|Recheck transfers and applicable rules on live cases. Obtain cohort data on site activity, waiting lists, tenant return, rents by location, original condition, final bills and effective support. Verify status before any application.|
 |16|09q–09yo, 09zk–09zs, 09zzd–09zzg|Reconcile grid refusals with local connection offers and interruption terms. Bridge risk and broadband grant implementation. Verify the December export definitions, grant terms, launches, wholesale offers, connection tests and RCR53 returns. Obtain the safety plan, annual owner returns and accepted inspection reports. Explain national and road-type discrepancies. Check the operative price ruling, signed amendments, settlement statements and railway residuals. Test a second region and actual accessibility.|
 |17|03, 09o–09p, 09zt–09zzy|Check actual household incidence and January plant bills. Reconcile available firm capacity, emissions and local transition schedules. Investigate heat networks, buildings, carbon commitments, air quality and adaptation.|
@@ -30,5 +30,7 @@ The paired review files 00c and 00e cover decisions 01, financing through 2030 i
 |22|01, 02, 09zzy, 16v, 18w, 18zzzn1j, 19–20 including 19c and 19d1–19d1y|Obtain institution-level shift, commitment and settlement evidence for the 2027–30 calendar. Confirm eligibility, price missing startup and exit costs, publish the provider-payment bridge and estimate national costs separately.|
 
 ## Sequence for subsequent iterations
+
+Challenge the four explanations first. Compare similar workplaces across countries, check the timing of changes and measure work displaced by each reporting requirement. Find where the practices fail, and where outcomes are strong without them. Keep industry mix, ownership and inherited differences separate from the programme's effects.
 
 Test care constraints against household records. Reconcile calendar scenarios against actual budgets and commitments. Refresh late-provider figures and the parliamentary comparisons. Keep the housing appraisal and optional reviews of media funding and supplier advances separate from the existing central preparation allowance. Continue the recorded work on farm policy and protection of soil, forests and species. Revisit municipal waste after the announced 2027 decisions. Revisit open civic institutions, police and defence, education, courts, public health, media and culture. Earlier material needs more three-country tests and an integrated fiscal and legislative review.

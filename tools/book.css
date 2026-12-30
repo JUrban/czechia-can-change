@@ -195,3 +195,16 @@ nav{display:none}
 :is(#s00c01a,#s00c01b,#s00e01a,#s00e01b) table{min-width:0;font-size:.81em}
 :is(#s00c01a,#s00c01b,#s00e01a,#s00e01b) :is(td,th){overflow-wrap:anywhere;padding:.6em .2em}
 }
+.outputgap{font-size:.92em;line-height:1.35;padding:1em 1.15em}
+.outputgap figcaption{font-size:.98em;font-weight:700;margin-bottom:.75em}
+.outputgap>div{display:grid;align-items:center;grid-template-columns:13em 1fr 3em;font-variant-numeric:tabular-nums;gap:8px;margin:.2em 0}
+.outputgap>div:nth-child(4){margin-top:.65em}
+.outputgap b{text-align:right}
+.outputgap i{background:#dce4e8}
+.outputgap em{display:block;height:.77em;background:var(--ink)}
+.outputgap .hour_pct em{background:var(--teal)}
+@media screen and (max-width:530px){
+.outputgap>div{grid-template-columns:1fr 3em;gap:0 6px}
+.outputgap span{grid-column:span 2}
+.outputgap{font-size:.88em}
+}

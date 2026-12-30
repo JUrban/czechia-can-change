@@ -43,6 +43,8 @@ from check_defence import validate as validate_defence
 validate_defence(read,"--raw" in sys.argv)
 from check_longcare import validate as validate_longcare
 validate_longcare(read,"--raw" in sys.argv)
+from check_output_gap import validate as validate_gap
+validate_gap(read,"--raw" in sys.argv)
 from check_offices import validate as validate_offices
 validate_offices(read,"--raw" in sys.argv)
 from check_reach import validate as validate_reach
@@ -116,8 +118,11 @@ site=Path('site')
 tree=html.parse(str(site/'index.html'))
 ids=tree.xpath('//@id')
 assert len(ids)==len(set(ids))
+elements={n.get('id'):n for n in tree.xpath('//*[@id]')}
+destinations=set(elements)
+assert destinations==set(ids)
 for link in tree.xpath('//a/@href'):
-    if link.startswith('#'):assert link[1:] in ids, link
+    if link.startswith('#'):assert link[1:] in destinations, link
     elif not link.startswith('https://'): assert (site/link.split('#')[0]).is_file()
 for extra_file in ['cash-model.html','clinic.html','grants.html','power.html','selection.html','flood.html','water.html','waste.html','pay.html','care.html','schools.html','housing.html','media.html','defence.html','homecare.html','plan.html','find.html']:
     calculator=html.parse(str(site/extra_file))
@@ -125,22 +130,22 @@ for extra_file in ['cash-model.html','clinic.html','grants.html','power.html','s
         if link.startswith('https://'):continue
         dest,_,anchor=link.partition('#')
         if dest:assert (site/dest).is_file()
-        if anchor:assert anchor in (ids if dest else calculator.xpath('//@id'))
+        if anchor:assert anchor in (destinations if dest else calculator.xpath('//@id'))
     if extra_file=='find.html':
         import json
         items=json.loads(calculator.getroot().get_element_by_id('items').text)
         assert len(items)==len(list(Path('manuscript').glob('*.md')))+len(read('sources'))+1
-        assert all(item[0] in ids for item in items)
+        assert all(item[0] in destinations for item in items)
 articles=tree.xpath('//article')
 # Every opening section must be reachable in both languages and numbered correctly.
-guide=tree.getroot().get_element_by_id('guide')
+guide=elements['guide']
 assert len(guide.xpath('.//div[@class="outline"]//a'))==36
 for link in guide.xpath('.//div[@class="outline"]//a'):
     assert articles[int(link.xpath('./b')[0].text)-1].get('id')==link.get('href')[1:]
 front=[a for a in articles if a.get('id').startswith('s00')]
-assert len(front)==190
+assert len(front)==210
 for lang in 'ce':
-    spread=[tree.getroot().get_element_by_id('s00'+lang+'01'+suffix) for suffix in 'ab']
+    spread=[elements['s00'+lang+'01'+suffix] for suffix in 'ab']
     assert [len(a.xpath('.//tbody/tr')) for a in spread]==[7,7]
     assert all(len(tr.xpath('./td'))==4 and tr.xpath('./td[1]/a') for a in spread for tr in a.xpath('.//tbody/tr'))
 for n,a in enumerate(front):
@@ -151,13 +156,13 @@ for n,a in enumerate(front):
     assert a.xpath('./div[@class="foot"]/a/@href')==['#guide','#'+expected.get('id')]
     assert a.xpath('./div[@class="running"]/a/@href')==['#guide']
 for k in ('start','guide','s16b','s16i','s16j','s16k'):
-    note=tree.getroot().get_element_by_id(k).text_content()
+    note=elements[k].text_content()
     assert all(word in note for word in ('josefurban.eu','JUrban/czechia-can-change','OpenAI Codex (AI)','expert review'))
 assert 'second AI assistant' in guide.text_content() and not guide.xpath('.//a[@href="#s16i"]')
 assert all('Josef Urban' not in a.text_content() and 'Josefa Urbana' not in a.text_content() for a in front)
 print('Bilingual outline, language pairs and disclosure locations verified.')
 for a in tree.xpath('//div[@class="toc"]/a'):
-    target=tree.getroot().get_element_by_id(a.get('href')[1:])
+    target=elements[a.get('href')[1:]]
     toc=a.getparent().getparent().getparent().get('id')
     assert target.xpath('./div[@class="running"]/a/@href')==['#'+toc]
     assert articles[int(a.xpath('./b')[0].text)-1].get('id')==a.get('href')[1:]
@@ -169,11 +174,26 @@ for p,article in zip(pdf.pages,articles):
     assert norm(article.xpath('.//h1')[0].text_content()) in t
     assert norm(article.xpath('./div[@class="copy"]')[0].text_content())[-32:] in t
     assert not any(c in t for c in ['�','{{','}}'])
+from briefs import root
+for lang,name in [('c','proc-cesko.pdf'),('e','why-czechia.pdf')]:
+    assert sha(site/name)==sha(Path('output/pdf')/name)
+    short=PdfReader(site/name)
+    assert len(short.pages)==10
+    for page,suf in zip(short.pages,['']+['0'+x for x in 'abcdefghi']):
+        a=elements['s00'+lang+'01'+suf]
+        t=norm(page.extract_text())
+        assert norm(a.xpath('.//h1')[0].text_content()) in t
+        assert norm(a.xpath('./div[@class="copy"]')[0].text_content())[-32:] in t
+        assert '�' not in t and 'OpenAICodex(AI)' in t
+        targets={str(ref.get_object()['/A']['/URI']) for ref in page['/Annots']}
+        assert all(dest==root or (dest.startswith(root+'#') and dest.split('#')[1] in destinations) for dest in targets),targets
+        assert all(root+href in targets for href in a.xpath('./div[@class="copy"]//a/@href')),targets
+    print(name,'text and all public destinations verified')
 assert sha(site/'handbook.pdf')==sha('output/pdf/handbook.pdf')
 for zfile in ['output/github-pages.zip','site/data.zip']:
     with zipfile.ZipFile(zfile) as z:
         assert z.testzip()==None
-        for path in [*Path('research/defence').iterdir(),*Path('research/longcare').iterdir(),*Path('research/sequence').iterdir(),*Path('research/officials').iterdir()]:
+        for path in [*Path('research/defence').iterdir(),*Path('research/longcare').iterdir(),*Path('research/sequence').iterdir(),*Path('research/officials').iterdir(),*Path('research/causes').iterdir()]:
             if path.is_file():assert z.read(str(path))==path.read_bytes()
         for file in z.namelist():
             assert z.read(file)==(site/file).read_bytes()
