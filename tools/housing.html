@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="cs">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Opravit, nebo stavět? · Co může Česko změnit</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#122f43;--sea:#006b62;--line:#c5d5d3;--clay:#9c381d;color:var(--ink);background:#f7f8f5;font:16px/1.53 "Open Sans",Arial,sans-serif}
+body,h1,h2,h3,p{margin:0}header{background:var(--ink);color:white}
+main,header div{max-width:980px;margin:auto;padding:28px 4vw}header div{display:flex;gap:12px 24px;flex-wrap:wrap;justify-content:space-between;padding-block:17px}
+a{color:var(--sea);text-underline-offset:.2em}header a{color:white}
+h1,h2,h3{font-family:Georgia,"Liberation Serif",serif;font-weight:500;line-height:1.13}
+h1,h2{font-size:clamp(2rem,4vw,3rem);margin:.23em 0}h3{font-size:1.62rem;margin:.5em 0}p{max-width:77ch;margin:.7em 0}
+.over{font-size:.77rem;letter-spacing:.13em;text-transform:uppercase;color:var(--sea);font-weight:bold}
+section{padding:10px 0 34px}section+section{padding-top:32px;border-top:2px solid var(--ink)}
+.row,.two,.results{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr) minmax(0,1fr);gap:8px 18px;align-items:center}
+.two,.results{grid-template-columns:repeat(2,minmax(0,1fr))}.two{align-items:flex-end}
+.row{border-bottom:1px solid var(--line);padding:.38rem 0}.row:first-child{font-weight:bold}
+.head{font-weight:bold;text-align:right}.row span{font-size:.92rem}
+select,input,button{display:block;width:100%;min-height:44px;background:white;color:var(--ink);border:1px solid #6f8887;border-radius:4px;padding:.43em;font:inherit}
+input{font-variant-numeric:tabular-nums;text-align:right}input:disabled{background:#e8edeb;border:1px solid var(--line)}
+input[aria-invalid=true]{border:2px solid var(--clay)}
+.btns{display:flex;gap:8px;flex-wrap:wrap;margin:.9em 0}
+button{color:white;cursor:pointer;background:var(--sea);border:0;width:auto;padding-inline:1em}
+button+button{background:white;color:var(--sea);border:1px solid var(--sea)}button:hover{background:var(--ink);color:white}
+:focus-visible{outline:3px solid #da6433;outline-offset:3px}
+.results{align-items:stretch;margin-top:1.25em}.results>div,#areaOut{padding:18px;background:white;border-top:4px solid var(--sea)}
+.results>div+div{border-color:var(--clay)}.results strong{display:block;font:normal clamp(1.5rem,3vw,2.1rem)/1.35 Georgia,serif}
+.track{background:#eef1ef;height:10px;margin:12px 0}.track span{display:block;height:100%;background:var(--sea)}
+#build .track span{background:var(--clay)}#verdict,#areaOut{font-weight:bold}#areaOut{margin:18px 0}
+details{margin:.75rem 0;padding:.6em 0}summary{cursor:pointer;color:var(--sea);font-weight:bold}
+[hidden]{display:none!important}.note,small{font-size:.9em}noscript{color:var(--clay)}
+@media(max-width:620px){main{padding-top:16px}.row{grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 12px}.row span{grid-column:1/-1}
+.row:first-child span{display:none}.results,.two{grid-template-columns:1fr}.row input{font-size:16px}button{padding-inline:.6em}}
+@media print{header,.btns,summary{display:none}section+section{break-before:page}main{padding:0}input,select{min-height:24px;padding:0;border:none}body{font-size:12px}}
+</style>
+<header><div><a href="index.html#s00c08h1">← Jak přidat byty</a><a href="#plocha">Přejít na výpočet plochy ↓</a></div></header>
+<main>
+<noscript>Pro výpočty zapněte JavaScript. Příklady jsou i v příručce.</noscript>
+<section id="naklady">
+<div class="over">Podklad pro obec · 01 / 02</div>
+<h1>Opravit, nebo stavět?</h1>
+<p>Kolik stojí jeden rok bydlení navíc pro jednu domácnost? Porovnejte dvě možnosti ve stejné lokalitě, s obdobnou velikostí, kvalitou, přístupností a nájmem. Počítáme na 30 let ve stálých cenách. Částky jsou ilustrační.</p>
+<div class="btns">
+<button id="base">Prázdný dům</button><button id="four">Čtyři byty zůstanou obsazené i bez oprav</button><button id="stress">Zdražení opravy o pětinu</button>
+</div>
+<div id="fields"><div class="row"><span>Předpoklady</span><div class="head">Oprava</div><div class="head">Novostavba</div></div></div>
+<div class="row"><label for="rate">Společná reálná sazba v % ročně</label><input id="rate" inputmode="decimal" value="3"></div>
+<div class="results" id="bands"><div id="repair"></div><div id="build"></div></div>
+<p role="status" id="verdict"></p>
+<details><summary>Jak číst výsledek a co ještě chybí</summary>
+<p>Na začátku započítáme cenu prací včetně přípravy a případného zdražení a hodnotu majetku, který by šlo použít jinak. V každém roce po otevření započteme náklady na všechny byty včetně prázdných. Odečteme hodnotu, která zbude na konci 30. roku. Použijte odhad se všemi závazky, které na domě váznou.</p>
+<p>Počet bytů po otevření násobíme obsazeností. Odečteme byty, ve kterých by lidé bydleli bez projektu po celou dobu včetně výstavby. Výdaje, zůstatkovou hodnotu i roky bydlení přepočítáváme ke dnešku stejnou sazbou. Když roky bydlení nepřibydou, náklad na rok navíc nelze určit.</p>
+<p>Před hlasováním doplňte dočasné bydlení, stěhování, obnovu a ušetřené výdaje na původní dům. Model předpokládá, že bez projektu nevzniknou další náklady. Nájem, dotace a splátky patří do samostatného rozpočtu obce. Výsledek neudává výši nájemného.</p></details>
+<p class="note"><a href="index.html#s09nx">Návrh usnesení</a> · <a href="evidence/housing-life.csv">240 příkladů (CSV)</a> · <a href="cash-model.html">Splácení úvěru (anglicky)</a></p>
+</section>
+<section id="plocha">
+<div class="over">Stavební úřad · 02 / 02</div>
+<h2>Splňuje dům obě podmínky?</h2>
+<p>Zadejte plochu celého souboru včetně souvisejících etap podle metodiky MMR z prosince 2026. Zahrňte i vnitřní garáž. Každou část započtěte jen jednou. Uvádějte nejvýše dvě desetinná místa. U nejisté výměry ověřte podklady.</p>
+<div class="btns"><button id="garage">Doložené využití</button><button id="proportion">Podle poměru ploch</button><button id="equal">Přesně polovina</button></div>
+<div class="two">
+<label>Výlučně pro bydlení v m²<input id="home" inputmode="decimal" value="4000"></label>
+<label>Výlučně k jinému účelu v m²<input id="other" inputmode="decimal" value="5000"></label>
+<label>Společná plocha v m²<input id="shared" inputmode="decimal" value="2000"></label>
+<label>Ze společné pro bydlení v m²<input id="assigned" inputmode="decimal" value="1600"></label>
+</div>
+<p><label for="mode">Rozdělení společné plochy</label></p>
+<select id="mode"><option value="actual">Doložené skutečné užití</option><option value="ratio">Poměr výlučných ploch, chybí-li lepší klíč</option><option value="unknown">Podklady se ještě ověřují</option></select>
+<div id="areaOut" role="status"></div>
+<p>Od 1. ledna 2027 je pro posouzení hromadného bydlení rozhodná celková plocha alespoň 10 000 m² a podle metodiky podíl bydlení přes 50 %. Výpočet neurčuje příslušnost závazně. Prověřte i jiné důvody a související stavby. V pochybnostech o zařazení rozhoduje Úřad rozvoje území České republiky.</p>
+<p class="note"><a href="index.html#s09ny">Předání spisu</a> · <a href="index.html#ref-HMMRH">Metodika MMR</a> · <a href="evidence/housing-floor.csv">Příklady (CSV)</a></p>
+<p class="note">Pracovní výpočet k 30. 12. 2026. Stránka počítá přímo v prohlížeči a žádné údaje neodesílá. <a href="#naklady">Zpět nahoru ↑</a></p>
+</section>
+</main>
+<script>
+'use strict';
+const by=id=>document.getElementById(id);
+const fmt=(n,d=0)=>n.toLocaleString('cs-CZ',{maximumFractionDigits:d});
+const labels=[
+ ['n','Počet bytů po dokončení',20,20,1,100000,true],
+ ['w','Počáteční výdaje v mil. Kč',54,70,0,1000000],
+ ['l','Hodnota vloženého majetku v mil. Kč',6,10,0,1000000],
+ ['x','Zdražení počátečních výdajů v %',0,0,0,500],
+ ['d','Roky bez bydlení před otevřením',1,3,0,29,true],
+ ['o','Obsazenost po otevření v %',95,95,0,100],
+ ['b','Obsazené byty bez projektu po všech 30 let',0,0,0,100000,true],
+ ['a','Provoz a obnova v Kč na byt za rok',45000,33000,0,10000000],
+ ['v','Zůstatková hodnota po 30 letech v mil. Kč',6,24,0,1000000]
+];
+for(const [key,label,r,b] of labels){
+ const row=document.createElement('div');row.className='row';
+ row.innerHTML='<span>'+label+'</span>';
+ for(const i of [0,1]){
+  const el=document.createElement('input');el.id=key+i;el.inputMode='decimal';el.value=i?b:r;
+  el.setAttribute('aria-label',(i?'Novostavba, ':'Oprava, ')+label.toLowerCase());
+  row.appendChild(el);
+ }
+ by('fields').appendChild(row);
+}
+function get(id,min=0,max=100000000,whole=false){
+ const el=by(id);
+ const raw=el.value.trim().replace(',','.');
+ const x=Number(raw);
+ const valid=/^\d+(\.\d{1,2})?$/.test(raw)&&x>=min&&x<=max&&(!whole||Number.isInteger(x));
+ el.setAttribute('aria-invalid',String(!valid));
+ el.title=(whole?'Celé číslo':'Nejvýše dvě desetinná místa')+', od '+fmt(min)+' do '+fmt(max);
+ return valid?x:NaN;
+}
+function estimate(i,rate){
+ const a={};
+ for(const [key,,,,min,max,whole] of labels)a[key]=get(key+i,min,max,whole);
+ if(![...Object.values(a),rate].every(Number.isFinite))return null;
+ const sum=d=>Array.from({length:30-d},(_,j)=>(1+rate/100)**-(d+1+j)).reduce((x,y)=>x+y,0);
+ const value=1e6*(a.w*(1+a.x/100)+a.l-a.v/(1+rate/100)**30)+a.a*a.n*sum(a.d);
+ const service=a.n*a.o/100*sum(a.d)-a.b*sum(0);
+ return {value,service,unit:service>1e-8?value/service:null};
+}
+function cost(){
+ const rate=get('rate',0,30);
+ const items=[estimate(0,rate),estimate(1,rate)];
+ by('bands').hidden=items.some(x=>x===null);
+ if(by('bands').hidden){
+  by('verdict').textContent='Opravte označené pole. Počet bytů a roky musí být celá čísla, uzavření 0 až 29 let, obsazenost 0 až 100 %, sazba 0 až 30 %. Záporné hodnoty nejsou povoleny.';
+  return;
+ }
+ const scale=Math.max(...items.map(x=>Math.max(0,x.unit||0)),1);
+ for(const [i,t] of items.entries()){
+  const out=by(i?'build':'repair');
+  out.innerHTML='<b>'+(i?'Novostavba':'Oprava')+'</b><strong>'+(t.unit===null?'Bez přírůstku':fmt(t.unit)+' Kč / rok')+'</strong>'+
+   '<div class="track" aria-hidden="true"><span style="width:'+100*Math.max(0,t.unit||0)/scale+'%"></span></div>'+
+   '<small>Náklady '+fmt(t.value/1e6,3)+' mil. Kč<br>Roky bydlení navíc '+fmt(t.service,2)+'</small>';
+ }
+ const [a,b]=items.map(x=>x.unit);
+ by('verdict').textContent=a===null||b===null?'Porovnání vyžaduje, aby obě možnosti přidaly roky bydlení.':
+  a<0||b<0?'Ověřte hodnotu po 30 letech. Převyšuje výdaje po přepočtu.':
+  Math.round(a)===Math.round(b)?'Po zaokrouhlení vycházejí obě možnosti stejně.':
+  'V tomto příkladu má nižší náklady na rok bydlení navíc '+(a<b?'oprava':'novostavba')+'.';
+}
+function preset(occupied,extra){
+ for(const [key,,r,b] of labels){by(key+0).value=r;by(key+1).value=b}
+ by('rate').value=3;by('b0').value=occupied;by('x0').value=extra;cost();
+}
+by('base').onclick=()=>preset(0,0);
+by('four').onclick=()=>preset(4,0);
+by('stress').onclick=()=>preset(0,20);
+function measure(){
+ const out=by('areaOut');
+ const mode=by('mode').value;
+ by('assigned').disabled=mode!=='actual';
+ // Integer hundredths, no percentage rounding in the legal tests.
+ const [h,o,s]=['home','other','shared'].map(id=>Math.round(get(id)*100));
+ const a=mode==='actual'?Math.round(get('assigned')*100):0;
+ const total=h+o+s;
+ let state='invalid';
+ let text='';
+ if(mode!=='actual')by('assigned').setAttribute('aria-invalid','false');
+ if(!isFinite(total+a)||total===0||a>s){
+  text='Zadejte kladnou celkovou plochu a nezáporné výměry. Část pro bydlení nesmí překročit společnou plochu.';
+  if(a>s)by('assigned').setAttribute('aria-invalid','true');
+ }else if(mode==='unknown'||(mode==='ratio'&&h+o===0)){
+  state='verify';text='Ověřte podklady k rozdělení společné plochy. Bez nich nelze uzavřít výpočet.';
+ }else{
+  const area=total>=1000000, usage=mode==='ratio'?h>o:2*(h+a)>total;
+  const pct=100*(mode==='ratio'?h/(h+o):(h+a)/total);
+  state=area&&usage?'yes':'no';
+  text='Celkem '+fmt(total/100,2)+' m². Bydlení '+fmt(pct,8)+' %. '+
+    (area&&usage?'Obě podmínky jsou splněny.':(!area?'Celková plocha je pod hranicí. ':'')+(!usage?'Podíl bydlení nepřesahuje polovinu.':''));
+ }
+ out.dataset.check=state;
+ out.textContent=text;
+ return state;
+}
+function areaPreset(h,o,s,a,m){
+ for(const [i,k] of ['home','other','shared','assigned','mode'].entries())by(k).value=[h,o,s,a,m][i];
+ return measure();
+}
+by('garage').onclick=()=>areaPreset(4000,5000,2000,1600,'actual');
+by('proportion').onclick=()=>areaPreset(4000,5000,2000,'','ratio');
+by('equal').onclick=()=>areaPreset(4500,4500,1000,500,'actual');
+by('naklady').addEventListener('input',cost);
+by('plocha').addEventListener('input',measure);
+cost();measure();
+</script></html>

@@ -18,7 +18,7 @@ def tables(rows, f, table):
         [r['quarter']]+[f(r[k]) for k in ('volume_czk_bn','count_thousands','size_czk_m')]+[f(r['dsti_pct'])+'%']
         for r in rows('mortgages') if r['quarter'] in ('2025 Q3','2026 Q3')])
     ytd={(r['region'],r['year']):r for r in rows('construction-ytd') if r['through_month']=='10'}
-    data['supply']=table(['Jan–Oct','Starts 25','Starts 26','Finished 25','Finished 26'],[
+    data['supply']=table(['Jan–Oct','Authorised 25','Authorised 26','Finished 25','Finished 26'],[
         [region]+[f(ytd[region,year][k],0) for k in ('started','completed_office') for year in ('2025','2026')]
         for region in ('Praha','Středočeský','Jihomoravský','Karlovarský','Ústecký','Moravskoslezský','Česko')])
     data['project']=table(['Assumption','Loan / month','Net / year','Break-even / m²','Bill / income'],[

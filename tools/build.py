@@ -6,7 +6,7 @@ from decimal import Decimal as D, ROUND_HALF_UP
 from collections import defaultdict
 escape=html.escape
 date='30 December 2026'
-version='0.15.0'
+version='0.16.0'
 def rows(name):
     with open('evidence/'+name+'.csv') as f:return list(csv.DictReader(f))
 def f(value,places=2):
@@ -145,10 +145,11 @@ shutil.copy('research/review/README.md',out/'research/review-notes.md')
 shutil.copy('research/taxes/README.md',out/'research/pay-notes.md')
 shutil.copy('research/care/README.md',out/'research/care-notes.md')
 shutil.copy('research/schools/README.md',out/'research/school-notes.md')
+shutil.copy('research/homes/README.md',out/'research/supply-notes.md')
 pages=[]
 def page(key,category,label,title,contents,cls=''):
     num=len(pages)+1
-    lang='cs' if key.startswith('00c') or key in ['02','05c','09m','09ra','09wa','09yg','09yn','09zj','09zr','09zza','09zzq','09zzr','13x','14x','14y','16x','16y','17x','18x','18y','18z','18zx','18zy','18zz','18zzx','18zzy','18zzz','18zzza'] else 'en'
+    lang='cs' if key.startswith('00c') or key in ['02','05c','09m','09nx','09ny','09ra','09wa','09yg','09yn','09zj','09zr','09zza','09zzq','09zzr','13x','14x','14y','16x','16y','17x','18x','18y','18z','18zx','18zy','18zz','18zzx','18zzy','18zzz','18zzza'] else 'en'
     back=index_by_key.get(key,index_by_key['data'])
     alternate=''
     if key.startswith('00'):
@@ -156,6 +157,11 @@ def page(key,category,label,title,contents,cls=''):
         name='English' if lang=='cs' else 'Česky'
         alternate=f'<a href="#s{pair}">{name} · {locations[pair]} →</a>'
     tool=''
+    if key in ('00c08h1','00e08h1','00c08h1a','00e08h1a','00c08h1e','00e08h1e','09nb','09nj','09nx','09ny'):
+        area=key in ('00c08h1a','00e08h1a','09nb','09ny')
+        action=('Ověřit plochu domu' if area else 'Porovnat opravu a stavbu') if lang=='cs' else ('Check area in Czech' if area else 'Compare costs in Czech')
+        link='housing.html'+('#plocha' if area else '')
+        tool=f'<a class="tool" href="{link}">{action} →</a>'
     if key in ('00c09s1','00e09s1','00c09s1f','00e09s1f','14c','14d','14e','14f','14x'):
         action='Najít školu a porovnat místa' if lang=='cs' else 'Check admissions by school in Czech'
         tool=f'<a class="tool" href="schools.html">{action} →</a>'
@@ -316,6 +322,8 @@ pay_page=render_pay(rows,embed)
 (out/'pay.html').write_text(pay_page)
 care_page=Path('tools/care.html').read_text()
 (out/'care.html').write_text(care_page)
+housing_page=Path('tools/housing.html').read_text()
+(out/'housing.html').write_text(housing_page)
 from school_browser import render as render_schools
 schools_page=render_schools(schools,embed)
 (out/'schools.html').write_text(schools_page)
@@ -474,6 +482,8 @@ with sync_playwright() as pw:
     test_pay(browser.new_page(),pay_page,rows)
     from care_browser import verify as test_care
     test_care(browser.new_page(),care_page,rows)
+    from housing_browser import verify as test_housing
+    test_housing(browser.new_page(),housing_page,rows)
     from school_browser import verify as test_schools
     test_schools(browser.new_page(),schools_page,rows)
     browser.close()
