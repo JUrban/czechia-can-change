@@ -1,0 +1,13 @@
+# Moving house and getting a connection
+
+## 30 December 2026 · first inspection
+
+Scope the service test to an adult Czech citizen changing domestic registered permanent residence, with a valid ID and a straightforward tenancy. Do not equate that event with every physical move. Foreign resident procedures, first registrations, children, guardians and overseas moves need separate treatment. The terms of comparison are how someone proves occupancy, confirms the change and keeps public services after moving. Compare design risks, not total transactions per move.
+
+In Brno, a registered owner need not produce proof of title already in the cadastre. The municipality says electronic completion is unavailable, although appointments are available online. Retain the walk-in route. Its linked leaflet dates its legal content to 1 January 2023. In Olomouc two pages appear to use different dates for the same ordinary adult. DGOL3 item 15, updated 8 December 2026, says 15 working days from the change. DGOLID, updated 11 November, uses 60 days (15+45) in its list of infringements. The 2021 enactment of 269/2021, §§11(b) and 34(2)(a), uses expiry followed by an application window. Check subsequent amendments, rule for counting days and exceptions. No evidence yet of a wrong fine, lost service, or prevalence elsewhere. Do not suggest people wait until the stated limit.
+
+The Hague's online reporting rules vary with household and authority to act. Dutch national guidance warns that a BRP record does not settle local social services. Singapore's assisted route and verification after application must be assessed separately from whether the website opens. The August 2025 ICA change notice is a reason to require independent confirmation and a route back to staff.
+
+## Evidence acquisition
+
+The text files here preserve discovery lists, including redirects to generic pages, empty applications and unsuccessful searches. Use the reviewed manifest for replication. The Czech Interior Ministry and consolidated legal text were not accessible in this pass. The local service pages, Parliament's cross-references and amending acts are substitutes for research, not a basis for a binding notice. The two Commission 2026 country reports are separate PDF downloads from the joint library. The Czech page 8 table is an image. Transcribe the six measures, preserving blanks for Prague, and check against the national prose. The Dutch table is machine-readable. Singapore IMDA's downloadable workbook covers different ages and household populations. Keep it separate from Eurostat. Never infer numbers of connections by applying coverage percentages to population.
