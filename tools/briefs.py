@@ -8,6 +8,8 @@ def render(browser,doc,style,out,version):
     book=html.fromstring(doc)
     for code,lang,heading,site,review,name,keys in [
         ('c','cs','Proč Česko ztrácí a co s tím','Co může Česko změnit','Text vytvořil OpenAI Codex (AI). Nezávislé odborné posouzení chybí.','proc-cesko.pdf',['01']+['010'+s for s in 'abcdefghi']),
+        ('c','cs','Kdo převezme tým','Co může Česko změnit','Text vytvořil OpenAI Codex (AI). Nezávislé odborné posouzení chybí.','tym.pdf',['10l1']+['10l1'+s for s in 'abcdefghijklmnopq']),
+        ('e','en','Who takes over the lab?','What Czechia can change','Written by OpenAI Codex (AI). Independent expert review is outstanding.','lab.pdf',['10l1']+['10l1'+s for s in 'abcdefghijklmnopq']),
         ('c','cs','Když žádost nedojde','Co může Česko změnit','Text vytvořil OpenAI Codex (AI). Nezávislé odborné posouzení chybí.','rizeni.pdf',['08p1']+['08p1'+s for s in 'abcdefghijk']),
         ('e','en','Missing applications','What Czechia can change','Written by OpenAI Codex (AI). Independent expert review is outstanding.','permits.pdf',['08p1']+['08p1'+s for s in 'abcdefghijk']),
         ('c','cs','Kdo naučí ředitele rozhodovat?','Co může Česko změnit','Text vytvořil OpenAI Codex (AI). Nezávislé odborné posouzení chybí.','lide.pdf',['04a1']+['04a1'+s for s in 'abcdefghijklmno']),

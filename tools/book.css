@@ -167,7 +167,7 @@ nav{display:none}
 .paper .copy h1{font-size:2.22em}
 .paper .copy table{font-size:.865em}
 .guide .copy{font-size:1.02em}
-.guide .outline>div{padding:.12em 0}
+.guide .outline>div{padding:.08em 0}
 }
 @media screen and (max-width:365px){
 :is(#s00c02,#s00e02) table{font-size:.71em}
@@ -213,3 +213,18 @@ nav{display:none}
 :is(#s00c08p1i,#s00e08p1i) :is(td,th){text-align:left}
 :is(#s00c08p1i,#s00e08p1i) :is(td,th):first-child{width:13%;font-weight:600}
 :is(#s00c08p1i,#s00e08p1i) :is(td,th):last-child{width:87%}
+:is(#s00c10l1o,#s00e10l1o) :is(td,th){text-align:left}
+:is(#s00c10l1o,#s00e10l1o) :is(td,th):first-child{width:20%;font-weight:600}
+:is(#s00c10l1o,#s00e10l1o) :is(td,th):last-child{width:80%}
+@media screen and (max-width:480px){
+:is(#s00c10l1o,#s00e10l1o) :is(td,th){padding:.55em .24em;overflow-wrap:anywhere}
+:is(#s00c10l1o,#s00e10l1o) table{width:100%;table-layout:fixed}
+}
+:is(#s00c10l1k,#s00e10l1k) td:not(:first-child){white-space:nowrap}
+@media screen and (max-width:480px){
+:is(#s00c10l1k,#s00e10l1k) :is(td,th){padding:.55em .18em}
+:is(#s00c10l1o,#s00e10l1o) col:first-child{width:31%!important}
+:is(#s00c10l1o,#s00e10l1o) col:last-child{width:69%!important}
+:is(#s00c10l1o,#s00e10l1o) :is(td,th):first-child{width:31%}
+:is(#s00c10l1o,#s00e10l1o) :is(td,th):last-child{width:69%}
+}
