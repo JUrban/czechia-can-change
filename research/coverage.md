@@ -1,8 +1,8 @@
-# Editorial status after the childcare paper, edition 0.14.0
+# Editorial status after the school selection paper, edition 0.15.0
 
 This is a work record. It distinguishes evidence already in the handbook from work still owed. No workstream has passed final legal, cost and editorial review.
 
-The paired review files 00c and 00e cover decisions 01, the government programme 02, strengths and counterevidence 03, shared expertise 04, pension age 05, continuity of screening 06, packaging deposits 07, taxation and housing 08, families and schools 09, scientific funding 10 and a dated bulletin 11. The register below tracks the underlying work. The queue includes unpriced proposals.
+The paired review files 00c and 00e cover decisions 01, the government programme 02, strengths and counterevidence 03, shared expertise 04, pension age 05, continuity of screening 06, packaging deposits 07, taxation and housing 08, childcare 09, school selection 09s1, scientific funding 10 and a dated bulletin 11. The register below tracks the underlying work. The queue includes unpriced proposals.
 
 |Register|Draft to inspect|Next substantive investigation|
 |---|---|---|
@@ -15,7 +15,7 @@ The paired review files 00c and 00e cover decisions 01, the government programme
 |07|07, 09z–09zj, 09zs, 12|Verify the live ID and address procedures, statutory consolidation, catalogue decisions, failed alerts and post-login accessibility. Seek evidence of completion and repeat visits.|
 |08|10-13|Confirm 2024 maturity, 2026 policy and insurer practices. Add mental health, dentistry, medicine access and workforce.|
 |09|13–13x, 18|Investigate home care, residential alternatives, disability benefits, child protection and informal care.|
-|10|09a, 13a–13x, 14|Count actual §13b requests, hours, fees, staffing and refusals. Check expiry of allowance and the cost of 150 hours. Quantify school selection, staff workload, geography, inequality and segregation.|
+|10|09a, 13a–13x, 14–14y|Count actual §13b requests, hours, fees, staffing and refusals. Check expiry of allowance and the cost of 150 hours. Verify recent longitudinal evidence on selection including CLoSE, actual places taken, teachers by subject, travel, family costs, segregation and disability access. Audit pupil pathways after transfer.|
 |11|09zzo–09zzp, 09zzr, 15|Verify the regional confirmation, binding aid limits, training starts and retained jobs. Trace transition cohorts to original sources. Add adult learning results and employer contributions.|
 |12|16–16y|Obtain itemised review files, reasons for five changes, the ministry judgment, final EXPRO settlement and any ERC amendments. Test reviewer fit, staff continuity and compute access. Study public university autonomy, governance, doctoral training, research outputs and applied routes.|
 |13|13a–13x, 09zx–09zza, 09zzo–09zzp, 17–17x, 18|Refresh the Q4 examples for 2027. Verify §32 and §40 interpretations and counts including lost claims. Model short hours, multiple employers, self-employment, care, effective marginal rates and joint household income. Add migration and inclusion.|
@@ -31,4 +31,4 @@ The paired review files 00c and 00e cover decisions 01, the government programme
 
 ## Sequence for subsequent iterations
 
-Test care constraints against household records. Develop school selection, housing supply and a funded plan through 2030. Continue the recorded work on farm policy and protection of soil, forests and species. Revisit municipal waste after the announced 2027 decisions. Revisit open civic institutions, police and defence, education, courts, public health, media and culture. Earlier material needs more three-country tests and an integrated fiscal and legislative review.
+Test care constraints against household records. Develop housing supply and a funded plan through 2030. Continue the recorded work on farm policy and protection of soil, forests and species. Revisit municipal waste after the announced 2027 decisions. Revisit open civic institutions, police and defence, education, courts, public health, media and culture. Earlier material needs more three-country tests and an integrated fiscal and legislative review.
