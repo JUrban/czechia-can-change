@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="cs">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jak zaplatit veřejnou službu? · Co může Česko změnit</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#122f43;--sea:#006b62;--line:#c5d5d3;--clay:#9c381d;color:var(--ink);background:#f7f8f5;font:16px/1.53 "Open Sans",Arial,sans-serif}
+body,h1,h2,h3,p{margin:0}header{background:var(--ink);color:white}
+main,header div{max-width:980px;margin:auto;padding:28px 4vw}header div{display:flex;gap:12px 24px;flex-wrap:wrap;justify-content:space-between;padding-block:17px}
+a{color:var(--sea);text-underline-offset:.2em}header a{color:white}
+h1,h2,h3{font-family:Georgia,"Liberation Serif",serif;font-weight:500;line-height:1.13}
+h1,h2{font-size:clamp(2rem,4vw,3rem);margin:.23em 0}h3{font-size:1.62rem;margin:.5em 0}p{max-width:77ch;margin:.7em 0}
+.over{font-size:.77rem;letter-spacing:.13em;text-transform:uppercase;color:var(--sea);font-weight:bold}
+section{padding:10px 0 34px}section+section{padding-top:32px;border-top:2px solid var(--ink)}
+.row,.two,.results{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr) minmax(0,1fr);gap:8px 18px;align-items:center}
+.two,.results{grid-template-columns:repeat(2,minmax(0,1fr))}.two{align-items:flex-end}
+.row{border-bottom:1px solid var(--line);padding:.38rem 0}.row:first-child{font-weight:bold}
+.head{font-weight:bold;text-align:right}.row span{font-size:.92rem}
+select,input,button{display:block;width:100%;min-height:44px;background:white;color:var(--ink);border:1px solid #6f8887;border-radius:4px;padding:.43em;font:inherit}
+input{font-variant-numeric:tabular-nums;text-align:right}input:disabled{background:#e8edeb;border:1px solid var(--line)}
+input[aria-invalid=true]{border:2px solid var(--clay)}
+.btns{display:flex;gap:8px;flex-wrap:wrap;margin:.9em 0}
+button{color:white;cursor:pointer;background:var(--sea);border:0;width:auto;padding-inline:1em}
+button+button{background:white;color:var(--sea);border:1px solid var(--sea)}button:hover{background:var(--ink);color:white}
+:focus-visible{outline:3px solid #da6433;outline-offset:3px}
+.results{align-items:stretch;margin-top:1.25em}.results>div,#areaOut{padding:18px;background:white;border-top:4px solid var(--sea)}
+.results>div+div{border-color:var(--clay)}.results strong{display:block;font:normal clamp(1.5rem,3vw,2.1rem)/1.35 Georgia,serif}
+.track{background:#eef1ef;height:10px;margin:12px 0}.track span{display:block;height:100%;background:var(--sea)}
+#build .track span{background:var(--clay)}#verdict,#areaOut{font-weight:bold}#areaOut{margin:18px 0}
+details{margin:.75rem 0;padding:.6em 0}summary{cursor:pointer;color:var(--sea);font-weight:bold}
+[hidden]{display:none!important}.note,small{font-size:.9em}noscript{color:var(--clay)}
+@media(max-width:620px){main{padding-top:16px}.row{grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 12px}.row span{grid-column:1/-1}
+.row:first-child span{display:none}.results,.two{grid-template-columns:1fr}.row input{font-size:16px}button{padding-inline:.6em}}
+@media print{header,.btns,summary{display:none}section+section{break-before:page}main{padding:0}input,select{min-height:24px;padding:0;border:none}body{font-size:12px}}
+.rates{display:grid;grid-template-columns:repeat(auto-fit,minmax(114px,1fr));gap:10px}
+h1,h2,h3{overflow-wrap:anywhere}label{font-weight:bold;font-size:.95rem}label input,label select{margin-top:5px;font-weight:400}
+label input{text-align:left}.results strong{font-variant-numeric:tabular-nums;font-size:clamp(1.28rem,4vw,2rem)}
+table{font-variant-numeric:tabular-nums;border-collapse:collapse;width:100%;margin:.8rem 0}td,th{padding:.49rem .24rem;border-bottom:1px solid var(--line);text-align:right}th{font-size:.92em}th:first-child,td:first-child{text-align:left}td{white-space:nowrap}caption{text-align:left;font-weight:bold}
+.scroller{overflow-x:auto}.hit{color:var(--sea);font-weight:bold;border-bottom:2px solid currentColor}.bars{margin:.8em 0;display:grid;gap:8px}.bars>div{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:3px 8px;align-items:end}.bars span{grid-column:1/-1;background:var(--sea);height:.55rem;border-radius:2px}.bars>div:nth-child(even) span{background:var(--ink)}.bars b{font-variant-numeric:tabular-nums}.bars em{font-size:.94rem;font-style:normal}
+[role=alert]{color:var(--clay);font-weight:bold}.fine{border-left:3px solid #a34a24;padding-left:1rem}
+@media(max-width:500px){.bars>div{grid-template-columns:1fr}td,th{font-size:.85em}p{overflow-wrap:anywhere}}
+@media print{.rates{grid-template-columns:repeat(5,1fr)}.bars span{print-color-adjust:exact}th,td{font-size:10px}}
+</style>
+<header><div><a href="index.html#s00c10m1">← Veřejná média</a><a href="#uleva">Osvobození</a><a href="#ceny">Valorizace</a></div></header>
+<main>
+<noscript>Pro výpočty zapněte JavaScript. Příklady jsou i v příručce.</noscript>
+<section id="zmena">
+<div class="over">Tisk 231 · Pracovní model · 01 / 03</div>
+<h1>Kdy by stát začal platit?</h1>
+<p>Vyberte první měsíc bez běžných poplatků. Model krátí příspěvky podle počtu zbývajících měsíců. Takové pravidlo by bylo nutné do zákona doplnit. <b>K 30. prosinci 2026 jde o návrh.</b> Podle této kalkulačky nerušte platbu.</p>
+<div class="two">
+<label>První státní platba v roce 2027<select id="month"></select></label>
+<label>Kolik z čistých nákladů na výběr u ČT odpadne<select id="offset"><option value="0">0 % · žádná úspora</option><option value="50">50 % · polovina</option><option value="100">100 % · celý čistý náklad</option></select></label>
+</div>
+<div class="btns"><button id="full">Celý modelový rok</button><button id="half">Od července</button><button id="none">Ponechat poplatky</button></div>
+<div class="results" aria-live="polite">
+<div>Stát by vyplatil<strong id="total"></strong><small id="count"></small></div>
+<div>Domácnost s oběma poplatky by ušetřila<strong id="saving"></strong><small>Při 150 a 55 Kč měsíčně, před dopadem daní.</small></div>
+</div>
+<h3>Co by přišlo médiím</h3>
+<div id="payments" class="bars"></div>
+<p id="dec" class="note"></p>
+<div class="results"><div>ČT · Rozdíl proti příjmu z poplatků po úspoře<strong id="tvGap"></strong><small id="cost"></small></div>
+<div>ČRo · Rozdíl proti výnosu z poplatků<strong id="radioGap"></strong><small>Náklady na výběr u rozhlasu zde neodečítáme.</small></div></div>
+<p class="fine">Rozdíly nesčítejte. Televize sleduje příjem peněz, rozhlas zaúčtovaný výnos. Nejde o předpověď schodku. Sazby i příjmy během roku považujeme za stálé. Staré dluhy, vratky a náklady na změnu zůstávají mimo výpočet.</p>
+<details><summary>Výpočet a prameny</summary><p>Roční příspěvky z tisku 231 činí 5 741 826 000 a 2 065 766 000 Kč. Každou část roku počítáme zvlášť za každou instituci a zaokrouhlujeme na celé koruny nahoru. Měsíční platba je zaokrouhlená dvanáctina, v prosinci se doplatí zbytek. Poplatky v plánech na rok 2027 jsou 7 050 a 2 523 milionů Kč. Čistý náklad ČT je 109 073 000 Kč ročně. Poměrnou úsporu zaokrouhlujeme nahoru na koruny.</p>
+<a href="index.html#s00c10m1b">Rozpočty</a> · <a href="evidence/media-switch.csv" download>39 variant v CSV</a></details>
+</section>
+<section id="uleva">
+<div class="over">Tisk 201 · Jiná změna · 02 / 03</div>
+<h2>Kolik domácností by skutečně přestalo platit?</h2>
+<p>Předkladatelé uvádějí asi 450 tisíc starších lidí žijících samostatně a 150 až 170 tisíc starších dvojic. Zkuste, co udělá podíl domácností, které dosud hradí oba poplatky a přestanou je platit bez náhrady jiným členem domácnosti.</p>
+<div class="two">
+<label>Podíl ze všech těchto domácností<select id="share"></select></label>
+<label>Počet měsíců s úlevou<select id="duration"></select></label></div>
+<div class="results" aria-live="polite"><div>Dotčené domácnosti<strong id="homes"></strong></div><div>Celková přímá úleva<strong id="relief"></strong><small id="unit"></small></div></div>
+<p>Odhady počtů jsme nepřevzali jako ověřený počet plátců. Účty s jediným poplatkem ani další navržené výjimky zde nejsou. Při postupném přijetí obou návrhů započtěte jen měsíce před plošným zrušením poplatků.</p>
+<a href="index.html#s00c10m1a">Příklady domácností</a> · <a href="evidence/media-relief.csv" download>60 variant v CSV</a>
+</section>
+<section id="ceny">
+<div class="over">Tisk 231 · Celoroční základ · 03 / 03</div>
+<h2>Kdy se překročí deset bodů?</h2>
+<p>Začněte celoroční částkou 7 807 592 000 Kč bez ohledu na volbu měsíce výše. Změňte zkušební meziroční míry inflace v procentech. Nejde o předpověď ani o skutečné údaje ČSÚ.</p>
+<div class="btns"><button id="flat">Každý rok 2,5 %</button><button id="high">Jeden skok o 15 %</button><button id="edge">Přesně 10 %, pak 0 %</button></div>
+<div id="inputs" class="rates"></div>
+<p class="note">Povoleno −10 až 50 %, nejvýše dvě desetinná místa. Lze použít čárku i tečku.</p>
+<p role="alert" id="warning"></p>
+<label>Rok pro srovnání celkové částky<select id="year"></select></label>
+<div id="summary" class="bars" aria-live="polite"></div>
+<p class="note">Délka pruhu vychází z nuly. Ve zvýrazněném roce se částka zvýší. Tabulka uvádí miliony Kč, zaokrouhlené na tři desetinná místa.</p>
+<div id="timeline" class="scroller" role="region" aria-label="Čtyři výpočty valorizace, tabulku lze posouvat" tabindex="0"></div>
+<p>První tři varianty zvyšují částku o 10 % až po překročení hranice. Započtené roky už podruhé nepoužijí, přebytek se nepřenáší. Součet sčítá roční procenta. Složený růst násobí cenové poměry. Oba výpočty končí předchozím rokem. Při odkladu bereme údaje jen do roku o dva roky dřívějšího než platba.</p>
+<p>Poslední varianta zkouší každoroční růst podle předchozího roku v rozmezí 0 až 10 %. Jde o kontrolu formulací v hodnocení dopadů. Znění návrhu pracuje se skokovým zvýšením. Všechny varianty zaokrouhlují příspěvek každé instituce na celé koruny nahoru.</p>
+<a href="index.html#s00c10m1d">Proč na výpočtu záleží</a> · <a href="evidence/media-index.csv" download>324 zkoušek v CSV</a> · <a href="research/media-notes.md">Metodika</a>
+</section>
+</main>
+<script>
+'use strict';
+const by=id=>document.getElementById(id);
+const fmt=(n,d=0)=>n.toLocaleString('cs-CZ',{minimumFractionDigits:d,maximumFractionDigits:d}).replaceAll('\u00a0',' ');
+const money=n=>fmt(n)+' Kč';
+function options(id,values,selected){
+  for(const [k,v] of values) by(id).add(new Option(v,k));
+  by(id).value=selected;
+}
+const months=['leden','únor','březen','duben','květen','červen','červenec','srpen','září','říjen','listopad','prosinec','v tomto roce bez změny'];
+options('month',months.map((s,i)=>[i+1,s]),7);
+options('share',[0,10,25,50,75,100].map(n=>[n,n+' %']),50);
+options('duration',[1,3,6,9,12].map(n=>[n,n]),6);
+options('year',Array.from({length:9},(_,i)=>[2028+i,2028+i]),2030);
+function bars(id,rows){
+ const max=Math.max(1,...rows.map(x=>x[1]));
+ by(id).innerHTML=rows.map(([t,v])=>'<div><em>'+t+'</em><b>'+money(v)+'</b><span aria-hidden="true" style="width:'+100*v/max+'%"></span></div>').join('');
+}
+const annual=[5741826000,2065766000];
+function transition(month,p){
+ const n=13-month;
+ const [tv,r]=annual.map(val=>Math.ceil(n*val/12));
+ const [dt,dr]=[tv,r].map((val,i)=>val-Math.max(n-1,0)*Math.ceil(annual[i]/12));
+ const benefit=Math.ceil(109073000*n*p/1200);
+ return [month,n,tv,r,tv+r,dt,dr,benefit,p,7050000000*n/12-tv-benefit,2523000000*n/12-r,n*205];
+}
+function showTransition(){
+ const [m,n,tv,r,t,dt,dr,a,p,g,h,c]=transition(+by('month').value,+by('offset').value);
+ by('total').textContent=money(t);by('count').textContent='Počet měsíčních plateb každému příjemci • '+n;
+ by('saving').textContent=money(c);
+ bars('payments',[['Česká televize',tv],['Český rozhlas',r]]);
+ by('dec').textContent=n?'Prosincové vyrovnání v poslední platbě. ČT dostane '+money(dt)+', ČRo '+money(dr)+'.':'Při zachování poplatků model nepočítá se státním příspěvkem.';
+ by('cost').textContent='Předpokládaná úspora ČT za toto období činí '+money(a)+'.';
+ by('tvGap').textContent=money(g);by('radioGap').textContent=money(h);
+}
+function relief(pair,p,n){
+ const h=(450000+pair)*p/100;
+ return [450000,pair,p,n,h,h*n*150,h*n*55,h*n*205];
+}
+function showRelief(){
+ const p=+by('share').value,n=+by('duration').value;
+ const lo=relief(150000,p,n),hi=relief(170000,p,n);
+ by('homes').textContent=fmt(lo[4])+(p?' až '+fmt(hi[4]):'');
+ by('relief').textContent=p?fmt(lo[7]/1e6,3)+' až '+fmt(hi[7]/1e6,3)+' mil. Kč':'0 Kč';
+ by('unit').textContent='Za jednu takovou domácnost při pevných sazbách '+money(205*n)+'.';
+}
+const methods=['sum_lag1','chain_lag1','chain_lag2','annual_cap'];
+const labels=['Součet','Složený růst','Složený růst s odkladem','Každoročně se stropem'];
+const inputs=[];
+for(let y=2026;y<=2035;y++){
+ const label=document.createElement('label');
+ label.textContent=y+' (%)';
+ const field=document.createElement('input');
+ field.id='i'+y;field.type='text';field.inputMode='decimal';field.maxLength=7;
+ field.setAttribute('aria-describedby','warning');
+ label.append(field);by('inputs').append(label);inputs.push(field);
+}
+function schedule(annualRates,kind){
+ let tv=annual[0],radio=annual[1],start=2026;
+ const out=[];
+ for(let year=2028;year<=2036;year++){
+   const end=year-(kind===2?2:1);
+   if(kind===3)start=end;
+   const rates=annualRates.slice(start-2026,end-2025);
+   let increase;
+   if(kind===3)increase=Math.max(0,Math.min(1000,rates[0]));
+   else if(kind===0)increase=rates.reduce((x,y)=>x+y,0)>1000?1000:0;
+   else {
+     const factor=rates.reduce((x,r)=>x*BigInt(10000+r),1n);
+     increase=10n*factor>11n*10000n**BigInt(rates.length)?1000:0;
+   }
+   [tv,radio]=[tv,radio].map(x=>Math.ceil(x*(10000+increase)/10000));
+   out.push([year,start,end,increase,tv,radio,tv+radio]);
+   if(increase)start=end+1;
+ }
+ return out;
+}
+function asPoints(value){
+ const s=value.trim().replace(',','.').replace('−','-');
+ if(!/^-?\d{1,2}(\.\d{1,2})?$/.test(s)||Number(s)<-10||Number(s)>50)return null;
+ return Math.round(Number(s)*100);
+}
+function showPrices(){
+ const rates=inputs.map(field=>{
+    const v=asPoints(field.value);
+    field.setAttribute('aria-invalid',v===null?'true':'false');return v;
+ });
+ const error=rates.indexOf(null);
+ by('warning').textContent=error<0?'':'Rok '+(2026+error)+' vyžaduje číslo od −10 do 50 s nejvýše dvěma desetinnými místy.';
+ if(error>=0){by('summary').replaceChildren();by('timeline').replaceChildren();return}
+ const results=methods.map((_,i)=>schedule(rates,i));
+ const selected=+by('year').value-2028;
+ bars('summary',results.map((r,i)=>[labels[i],r[selected][6]]));
+ const header='<table><caption>Celkový roční příspěvek v milionech Kč</caption><thead><tr><th scope="col">Rok</th>'+['Součet','Složeně','S odkladem','Se stropem'].map(s=>'<th scope="col">'+s+'</th>').join('')+'</tr></thead><tbody>';
+ by('timeline').innerHTML=header+results[0].map((r,i)=>'<tr><th scope="row">'+r[0]+'</th>'+results.map(group=>{
+   const row=group[i];
+   return (row[3]?'<td class="hit" aria-label="Navýšení na '+fmt(row[6]/1e6,3)+'">':'<td>')+fmt(row[6]/1e6,3)+'</td>';
+ }).join('')+'</tr>').join('')+'</tbody></table>';
+}
+function preset(arr){
+ inputs.forEach((f,i)=>f.value=String(arr[i]??0).replace('.',','));
+ showPrices();
+}
+for(const [id,m] of [['full',1],['half',7],['none',13]])by(id).onclick=()=>{by('month').value=m;showTransition()};
+for(const id of ['month','offset'])by(id).onchange=showTransition;
+for(const id of ['share','duration'])by(id).onchange=showRelief;
+for(const f of inputs)f.oninput=showPrices;
+by('year').onchange=showPrices;
+by('flat').onclick=()=>preset(Array(10).fill(2.5));
+by('edge').onclick=()=>preset([10]);
+by('high').onclick=()=>preset([15]);
+showTransition();showRelief();by('flat').click();
+</script>
+</html>
