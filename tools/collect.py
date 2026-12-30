@@ -52,7 +52,7 @@ def fetch(pair):
     if metadata.exists() and json.loads(metadata.read_text())['url'] != url:
         raise ValueError(f'ID {key} has a different URL in this cache. Assign a new ID.')
     if not metadata.exists() or not dest.exists():
-        p = subprocess.run(['curl','-sSL','--max-time','130','--retry-max-time','150','--max-filesize','75000000','--proto','=https','--retry','1','-o',dest.with_suffix('.part'),'-w','%{http_code} %{url_effective}',url],capture_output=True,text=True)
+        p = subprocess.run(['curl','-sSL','--max-time','130','--retry-max-time','150','--max-filesize','275000000' if key=='F24' else '75000000','--proto','=https','--retry','1','-o',dest.with_suffix('.part'),'-w','%{http_code} %{url_effective}',url],capture_output=True,text=True)
         if p.returncode or not p.stdout.startswith('200 '):
             print(key,p.stdout,p.stderr.strip(),flush=True)
             return
