@@ -1,0 +1,12 @@
+CZNSE https://www.kolorektum.cz/cs/o-programu/pro-koho-je-program-urcen/
+CZNSD https://www.kolorektum.cz/cs/o-programu/data-vysledky/
+CZNSP https://www.kolorektum.cz/cs/lekari/screeningovy-proces/
+CZNST https://www.kolorektum.cz/cs/o-programu/screening-kolorektalniho-karcinomu-1/
+FIT https://pubmed.ncbi.nlm.nih.gov/30326005/
+FIT2 https://pubmed.ncbi.nlm.nih.gov/30167636/
+NLRL https://commission.europa.eu/document/download/491770ba-4104-4367-8099-878ce1e3b034_en?filename=Country%20chapter%20-%20Netherlands%20-%20EN.pdf
+SGJR https://www.judiciary.gov.sg/news-and-resources/annual-reports
+SGJC https://www.judiciary.gov.sg/services/cjts
+CZSC https://statis.msmt.cz/statistikyvs/
+CZRI https://ria.vlada.cz/
+CZSO https://www.spolecenstviobci.gov.cz/prehled-spolecenstvi

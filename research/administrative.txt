@@ -1,0 +1,6 @@
+CZWAIT https://www.nzip.cz/data/2328-kolorektum-cekaci-doba-otevrena-data
+CZCOVER https://www.nzip.cz/data/2601-kolorektum-screening-pokryti-populace-trilete-otevrena-data
+CZFOLLOW https://www.nzip.cz/data/2093-kolorektum-toks-kolonoskopie-otevrena-data
+CZUNI https://statis.msmt.gov.cz/statistikyvs/prvnizapabs.aspx
+CZUNI2 https://statis.msmt.gov.cz/statistikyvs/brzkekonce.aspx
+CZREV https://ria.vlada.cz/ex-post-ria/prehled-predlozenych-zprav-z-prezkumu-ucinnosti-regulace/

@@ -8,18 +8,20 @@ cache = Path(".cache")
 cache.mkdir(exist_ok=True)
 def extract(key, url):
     body = (cache/key).read_bytes()
+    if url.endswith(('.csv','.csv.gz')):
+        return 'data'
     if body.startswith(b'%PDF'):
-        subprocess.run(["pdftotext","-layout",cache/key,cache/(key+".txt")],check=True)
+        subprocess.run(["pdftotext","-layout",cache/key,cache/(key+".txt")],check=True,capture_output=True)
         return 'PDF'
     if body.lstrip()[:1] in (b'{',b'['):
         return "JSON"
     try:
         tree=html.fromstring(body.decode('utf8'))
-    except UnicodeDecodeError:
+    except (UnicodeDecodeError,ValueError):
         tree=html.fromstring(body)
     def clean(e):
         return " ".join(e.text_content().split())
-    for item in tree.xpath('//script|//style|//svg|//nav|//footer|//noscript'):
+    for item in tree.xpath('//script|//style|//svg|//footer|//noscript'):
         item.drop_tree()
     (cache/(key+".links")).write_text('\n'.join(clean(a)[:110]+" "+urljoin(url,a.get('href')) for a in tree.xpath('//a[@href]')))
     for e in tree.xpath('//p|//div|//h1|//h2|//h3|//h4|//li|//tr|//br|//section|//article'):

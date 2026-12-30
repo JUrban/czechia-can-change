@@ -1,0 +1,6 @@
+CZCOVERD https://datanzis.uzis.gov.cz/data/PPS-02-KRK/PPS-02-08/Otevrena-data-PPS-02-08-kolorektum-screening-pokryti-populace-trilete.csv
+CZWAITD https://datanzis.uzis.gov.cz/data/PPS-02-KRK/PPS-02-07/Otevrena-data-PPS-02-07-kolorektum-cekaci-doba.csv
+CZFOLLOWD https://datanzis.uzis.gov.cz/data/PPS-02-KRK/PPS-02-05/Otevrena-data-PPS-02-05-kolorektum-toks-kolonoskopie.csv.gz
+CZPART https://ria.vlada.cz/wp-content/uploads/expostRIA_Zprava_draft_12122025_final_.pdf
+CZPARTC https://ria.vlada.cz/wp-content/uploads/Stanovisko_PK-RIA_ex-post-RIA_MPSV_castecne-uvazky_final.pdf
+CZPARC https://ria.vlada.cz/wp-content/uploads/2026_MPSV_Ex_post_RIA_Rodicovska_v01_FINAL.pdf

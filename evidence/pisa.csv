@@ -1,0 +1,4 @@
+country,year,math,reading,science,below_level2_all_pct,math_quartile_gap,math_variance_escs_pct,coverage_index3,sampling_caution
+CZE,2022,487,489,498,12.2,116,22.0,0.91,no
+NLD,2022,493,459,488,20.2,106,15.1,0.79,yes
+SGP,2022,575,543,561,4.2,112,17.0,0.95,no
