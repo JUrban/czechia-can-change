@@ -11,6 +11,7 @@ def extract(key, url):
     if not body.strip():return 'Empty response, exclude from evidence'
     if url.endswith(('.csv','.csv.gz','.xlsx','.xls','.zip')) or body.startswith((b'PK',b'\xd0\xcf\x11\xe0')):
         return 'data'
+    if body.startswith(b'\x89PNG'):return 'PNG'
     if body.startswith(b'%PDF'):
         subprocess.run(["pdftotext","-layout",cache/key,cache/(key+".txt")],check=True,capture_output=True)
         return 'PDF'

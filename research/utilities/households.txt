@@ -1,0 +1,14 @@
+UDWMT https://www.waternet.nl/service-en-contact/drinkwater/kosten/met-watermeter/
+UDWNM https://www.waternet.nl/service-en-contact/drinkwater/kosten/zonder-watermeter/
+UDWR https://www.waternet.nl/veelgestelde-vragen/drinkwater/hoe-wordt-mijn-jaarafrekening-drinkwater-berekend/
+USPQ https://www.pub.gov.sg/-/media/PUB/PDF/SG-Drinking-Water-Quality.pdf
+USGST9 https://www.iras.gov.sg/taxes/goods-services-tax-(gst)/basics-of-gst/charging-gst-(output-tax)/current-gst-rates
+UDMT https://www.amsterdam.nl/belastingen/belastingtarieven/
+UDVM https://www.drinkwaterplatform.nl/drinkwaterprijs/
+UMS https://opzp.cz/
+UMS2 https://www.sfzp.cz/
+UWR https://www.smvak.cz/cena-vody/
+UMZZ https://mze.gov.cz/public/portal/mze/voda/vodovody-a-kanalizace/metodicke-pokyny
+UMF1 https://mf.gov.cz/cs/kontrola-a-regulace/cenova-politika
+UMF2 https://mf.gov.cz/cs/kontrola-a-regulace
+UMF3 https://mf.gov.cz/cs/rozpoctova-politika/cenova-politika

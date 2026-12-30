@@ -23,6 +23,8 @@ from check_science import validate as validate_science
 validate_science(read,'--raw' in sys.argv)
 from check_flood import validate as validate_flood
 validate_flood(read,'--raw' in sys.argv)
+from check_water import validate as validate_water
+validate_water(read,'--raw' in sys.argv)
 wdi=defaultdict(dict)
 for r in read('wdi'):
     k=r['country'],r['year']

@@ -1,0 +1,12 @@
+UMFP https://mf.gov.cz/cs/kontrola-a-regulace/cenova-regulace-a-kontrola/cenova-regulace-v-oboru-vak
+UMFR https://mf.gov.cz/cs/kontrola-a-regulace/cenova-regulace-a-kontrola
+UMSRES https://sfzp.gov.cz/dotace-a-pujcky/financni-nastroje-a-pujcky/vyzva-2-2026-fn-cov/
+UMSRES2 https://opzp.cz/nove-cenove-indexy-pro-tvorbu-cen-vodneho-a-stocneho-k-30-9-2026/
+USIR https://www.iras.gov.sg/taxes/goods-services-tax-(gst)/consumers/basics-of-gst
+USSG https://www.iras.gov.sg/taxes/goods-services-tax-(gst)/basics-of-gst/current-gst-rates
+USGS https://www.iras.gov.sg/taxes/goods-services-tax-(gst)/basics-of-gst
+USGM https://www.mof.gov.sg/policies/taxes/goods-and-services-tax/
+USMIN https://www.mse.gov.sg/policies/water/
+UNL https://www.rijksoverheid.nl/onderwerpen/drinkwater/kosten-drinkwater
+ULP https://www.ilt.nl/onderwerpen/drinkwater/toezicht-drinkwater
+UVD https://www.vewin.nl/publicaties/
