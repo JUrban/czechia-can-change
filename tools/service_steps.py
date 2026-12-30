@@ -30,6 +30,8 @@ def actions(k):
             yield from output()
             if m:values['service']=m[1]
             mode=None
+        if not a and 'phase' in values and len(r)>8 and r[8] in ('koncová','prostřední','začáteční'):
+            values['phase']+=' | '+r[8]
         if a in labels:
             values[labels[a]]=r[8].strip()
             if a=='Identifikátor úkonu:':values['row']=i

@@ -1,0 +1,6 @@
+DGAWB https://wetten.overheid.nl/BWBR0005537/
+DGWM1 https://zoek.officielebekendmakingen.nl/stcrt-2025-34567.html
+DGWM2 https://zoek.officielebekendmakingen.nl/stcrt-2025-43761.html
+DGWM3 https://zoek.officielebekendmakingen.nl/stb-2023-183.html
+DGWEB https://www.dia.gov.cz/media/2140/download/Report%20of%20the%20Czech%20Republic%20on%20the%20Outcome%20of%20the%20Monitoring%20of%20Accessibility%202022%E2%80%932024.pdf?v=1
+DGWEBC https://www.dia.gov.cz/media/2139/download/Zpr%C3%A1va%20%C4%8Cesk%C3%A9%20republiky%20o%20v%C3%BDsledku%20monitorov%C3%A1n%C3%AD%20p%C5%99%C3%ADstupnosti%202022%E2%80%932024.pdf?v=1

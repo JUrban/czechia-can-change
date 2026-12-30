@@ -15,6 +15,8 @@ from check_travel import validate as validate_travel
 validate_travel(read,'--raw' in sys.argv)
 from check_roads import validate as validate_roads
 validate_roads(read,'--raw' in sys.argv)
+from check_digital import validate as validate_digital
+validate_digital(read,'--raw' in sys.argv)
 wdi=defaultdict(dict)
 for r in read('wdi'):
     k=r['country'],r['year']
@@ -83,7 +85,7 @@ assert len(ids)==len(set(ids))
 for link in tree.xpath('//a/@href'):
     if link.startswith('#'):assert link[1:] in ids, link
     elif not link.startswith('https://'): assert (site/link.split('#')[0]).is_file()
-for extra_file in ['cash-model.html','clinic.html','find.html']:
+for extra_file in ['cash-model.html','clinic.html','grants.html','find.html']:
     calculator=html.parse(str(site/extra_file))
     for link in calculator.xpath('//a/@href'):
         if link.startswith('https://'):continue

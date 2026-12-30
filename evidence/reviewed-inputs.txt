@@ -311,6 +311,17 @@ DGSEP https://www.dotaceeu.cz/getmedia/36db6e93-3a73-48a4-8d6f-adc32d034152/2026
 DGOCT https://www.dotaceeu.cz/getmedia/58e06ffc-d1a7-46ff-b926-54ae0683890a/2026_10_Seznam-operaci_List-of-Operations_21.xlsx.aspx?ext=.xlsx
 DGNOV https://www.dotaceeu.cz/getmedia/56000692-e5fa-4105-80b9-9c716911ee88/2026_11_Seznam-operaci_List-of-Operations_21.xlsx.aspx?ext=.xlsx
 DGDEC https://www.dotaceeu.cz/getmedia/babc74ea-92ea-47e4-92e1-366681395497/2026_12_SO21.xlsx.aspx?ext=.xlsx
+DGCZB4 https://www.sagit.cz/info/sb08300
+DGDF https://datovka.gov.cz/info/cs/1028.html
+DGDS https://www.dia.gov.cz/media/3124/download/Shrnut%C3%AD%20ve%C5%99ejn%C3%A9%20konzultace%20ISDS_24112025.pdf?v=1
+DGWM3 https://zoek.officielebekendmakingen.nl/stb-2023-183.html
+DGWME https://www.digitaleoverheid.nl/overzicht-van-alle-onderwerpen/wetgeving/wet-modernisering-elektronisch-bestuurlijk-verkeer-wmebv/
+DGLME https://www.logius.nl/onze-dienstverlening/interactie/voorzieningen/mijnoverheid/wet-modernisering-elektronisch-bestuurlijk-verkeer
+DGMIG https://www.logius.nl/actueel/nieuwe-notificatie-teksten-mijnoverheid-berichtenbox-beschikbaar
+DGSMS https://www.mddi.gov.sg/newsroom/launch-of-gov-sg-single-sender-id-for-smses-from-the-government/
+DGSMS2 https://www.sms.gov.sg/
+DGWEB https://www.dia.gov.cz/media/2140/download/Report%20of%20the%20Czech%20Republic%20on%20the%20Outcome%20of%20the%20Monitoring%20of%20Accessibility%202022%E2%80%932024.pdf?v=1
+DGWEBC https://www.dia.gov.cz/media/2139/download/Zpr%C3%A1va%20%C4%8Cesk%C3%A9%20republiky%20o%20v%C3%BDsledku%20monitorov%C3%A1n%C3%AD%20p%C5%99%C3%ADstupnosti%202022%E2%80%932024.pdf?v=1
 CZCOVERD https://datanzis.uzis.gov.cz/data/PPS-02-KRK/PPS-02-08/Otevrena-data-PPS-02-08-kolorektum-screening-pokryti-populace-trilete.csv
 CZFOLLOWD https://datanzis.uzis.gov.cz/data/PPS-02-KRK/PPS-02-05/Otevrena-data-PPS-02-05-kolorektum-toks-kolonoskopie.csv.gz
 CZWAITD https://datanzis.uzis.gov.cz/data/PPS-02-KRK/PPS-02-07/Otevrena-data-PPS-02-07-kolorektum-cekaci-doba.csv

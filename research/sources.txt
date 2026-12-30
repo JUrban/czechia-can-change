@@ -311,3 +311,14 @@ DGSEP|DotaceEU · 1 September 2026|Sheet1, Call 01_23_034. Group using the compl
 DGOCT|DotaceEU · 1 October 2026|Sheet1, Call 01_23_034. Recheck legal act financing across months.
 DGNOV|DotaceEU · 1 November 2026|Sheet1, H and AA–AC. Wider register comparison uses consistent project records.
 DGDEC|DotaceEU · 1 December 2026|Sheet1, rows 5956–6406 and wider comparison. Status, dates, costs and EU shares.
+DGCZB4|Czech Act 300/2008 · Electronic acts|Sagit, enacted §17(3)–(5). Public authority delivery, exceptions and separate procedural remedies.
+DGDF|Czech data box service · Archiving FAQ|Jak se zprávy v datové schránce archivují? Storage for delivery by login and saving a copy.
+DGDS|DIA · Data box consultation, November 2025|PDF pp. 2–3. User concerns and features introduced 19 September 2025.
+DGWM3|Netherlands · Staatsblad 2023, 183|Inserted Awb arts 2:10, 2:11 and 2:22. Messages, alerts and consequences for late responses.
+DGWME|Dutch digital government · Wmebv|Operational timetable, support duty and two staged exceptions to the 2026 start.
+DGLME|Logius · Electronic administrative communication|Ingangsdatum and Nieuwe regels. Article 2:10(2) scheduled for 1 Jan 2027.
+DGMIG|Logius · MijnOverheid message templates|13 Feb 2024. Date field made available ahead of the legislative change.
+DGSMS|Singapore MDDI · Government SMS launch|13 June 2024, paras 1–5. Scope and exceptions for the common sender identity.
+DGSMS2|Singapore · Government SMS guidance|How to identify messages, agency identification, exceptions and reporting route.
+DGWEB|DIA · Accessibility monitoring 2022–24|English version, pp. 13, 15, 17–18, 30 and 32–33. Methods, scope and remedial action.
+DGWEBC|DIA · Monitoring přístupnosti 2022–2024|Czech version, pp. 13, 17–18 and 31. Login limitations and statement checks.

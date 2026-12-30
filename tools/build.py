@@ -111,9 +111,9 @@ def page(key,category,label,title,contents,cls=''):
     lang='cs' if key in ['02','05c','09m','09ra','09wa','09yg','09yn','09zj','09zr'] else 'en'
     back=index_by_key.get(key,index_by_key['data'])
     tool=''
-    if key in ['09zp','09zr']:
-        labelled='Stáhnout kontrolní list pro 58 projektů' if key=='09zr' else 'Download the Czech worksheet for 58 projects'
-        tool=f'<a class="tool" href="evidence/kontrola-pripojeni.csv" download>{labelled} ↓</a>'
+    if key in ['09zn','09zp','09zr']:
+        labelled='Vyhledat projekty podle kraje' if key=='09zr' else 'Find projects by region in Czech'
+        tool=f'<a class="tool" href="grants.html">{labelled} →</a>'
     if key in ['09yf','09yg']:
         title_link='Stáhnout kontrolní list pro 88 úseků' if key=='09yg' else 'Download the Czech review sheet for 88 sections'
         tool=f'<a class="tool" href="evidence/kontrola-useku.csv" download>{title_link} ↓</a>'
@@ -191,6 +191,14 @@ items+=[['ref-WDI','Source W','World Development Indicators',' '.join(r['indicat
 items+=[['ref-'+r['id'],'Source '+references[r['id']],r['title'],r['id']+' · '+r['locator']] for r in sources]
 finder=Path('tools/find.html').read_text().replace('@@ITEMS@@',embed(items))
 (out/'find.html').write_text(finder)
+grants=[]
+grant_rows=[r for r in rows('broadband-projects') if r['snapshot']=='2026-12-01']
+for r in sorted(grant_rows,key=lambda r:(r['planned_end'],r['project'])):
+    grants.append(dict(id=r['project'],name=r['title'],regions=r['nuts3'].split('; '),
+        end=r['planned_end'],act=r['legal_act'],eu=int(D(r['eu'])*100),eligible=int(D(r['eligible'])*100),
+        rows='–'.join(dict.fromkeys([r['first_row'],r['last_row']]))))
+grants_page=Path('tools/grants.html').read_text().replace('@@PROJECTS@@',embed(grants))
+(out/'grants.html').write_text(grants_page)
 schedules=[[r['origin'],int(r['direction']=='home'),r['weekdays'],r['line'],minutes(r['depart']),minutes(r['arrive'])] for r in rows('pid-direct')]
 clinic=Path('tools/clinic.html').read_text().replace('@@PID@@',links['CZPOD']).replace('@@TIM@@',links['CZTIM'])
 clinic=clinic.replace('@@DATA@@',embed(schedules)).replace('@@ORIGINS@@',embed([r['origin'] for r in rows('pid-origins')]))
@@ -279,6 +287,31 @@ with sync_playwright() as pw:
     assert p.evaluate('document.documentElement.lang')=='cs'
     assert '6 / 48'==p.inner_text('#count')
     print('Kladno schedule browser checks including',len(tests),'comparisons passed.')
+    p=browser.new_page()
+    p.set_content(grants_page)
+    options=p.locator('#region option').evaluate_all("aa=>aa.map(a=>a.value)")
+    assert len(set(options))==15
+    for code in options:
+        p.select_option('#region',code)
+        group=[r for r in grant_rows if not code or code in r['nuts3']]
+        assert p.locator('details').count()==len(group)
+        assert int(p.inner_text('#multi'))==sum(';' in r['nuts3'] for r in group)
+        assert int(p.get_attribute('#sum','data-cents'))==sum(int(D(r['eu'])*100) for r in group)
+    p.select_option('#region','')
+    p.fill('#query','Zelezna')
+    assert p.locator('details').count()==1 and '0006087' in p.inner_text('.key')
+    p.fill('#query','0006013')
+    assert '30. 9. 2028' in p.inner_text('time')
+    p.fill('#query','no match!')
+    assert p.inner_text('#number')=='0'
+    p.click('button[type=reset]')
+    p.wait_for_function("document.querySelectorAll('details').length===58")
+    p.click('summary')
+    for w in [380,768,1180]:
+        p.set_viewport_size(dict(width=w,height=1050))
+        assert p.evaluate("document.documentElement.scrollWidth <= innerWidth")
+        p.screenshot(path=f'output/grants-{w}.png')
+    print('Grant tool checked for all regions, multi-region shares, searches and narrow layouts.')
     p=browser.new_page()
     p.set_content(finder)
     p.fill('#q','Zlonice')

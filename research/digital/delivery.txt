@@ -1,0 +1,10 @@
+DGDF https://datovka.gov.cz/info/cs/1028.html
+DGDP https://www.dia.gov.cz/media/3125/download/Prezentace_ve%C5%99ejn%C3%A1_konzultace_ISDS_24112025.pdf?v=1
+DGDS https://www.dia.gov.cz/media/3124/download/Shrnut%C3%AD%20ve%C5%99ejn%C3%A9%20konzultace%20ISDS_24112025.pdf?v=1
+DGDACC https://www.dia.gov.cz/cs/nase-cinnosti/na-cem-pracujeme/pristupnost-internetovych-stranek-a-mobilnich-aplikaci/povinne-zverejnovane-informace/zprava-ceske-republiky-o-vysledku-monitorovani-pristupnosti-internetovych-stranek-a-mobilnich-aplikaci-2022-2024
+DGWME https://www.digitaleoverheid.nl/overzicht-van-alle-onderwerpen/wetgeving/wet-modernisering-elektronisch-bestuurlijk-verkeer-wmebv/
+DGLME https://www.logius.nl/onze-dienstverlening/interactie/voorzieningen/mijnoverheid/wet-modernisering-elektronisch-bestuurlijk-verkeer
+DGBOX https://www.logius.nl/onze-dienstverlening/interactie/voorzieningen/mijnoverheid/mijnoverheid-berichtenbox
+DGMIG https://www.logius.nl/actueel/nieuwe-notificatie-teksten-mijnoverheid-berichtenbox-beschikbaar
+DGSMS2 https://www.sms.gov.sg/
+DGSMS3 https://sms.gov.sg/

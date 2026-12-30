@@ -9,10 +9,10 @@ def tables(rows,f,table):
     for src,title in [('DG115','Population register'),('DG117','Identity cards')]:
         d=[r for r in rows('service-steps') if r['source']==src]
         clients={r['service'] for r in d if r['origin']=='iniciovaná klientem'}
-        first=sum(r['actor']=='klient' and r['phase']=='začáteční' and r['digital']=='ano' for r in d)
+        first=sum(r['actor']=='klient' and 'začáteční' in r['phase'] and r['digital']=='ano' for r in d)
         full=sum(all(r['digital']=='ano' for r in d if r['service']==j) for j in clients)
         srv.append([title,f'{first} of {len(clients)}',f'{full} of {len(clients)}',f"{sum(r['digital']=='ano' for r in d)} of {len(d)}"])
-    out['catalogue']=table(['Agenda','Digital opening','Every step digital','Digital actions'],srv)
+    out['catalogue']=table(['Agenda','Digital opening','Every step digital','Digital actions'],srv,'overview')
     eu={(r['indicator'],r['country'],r['group']):f(r['pct'])+'%' for r in rows('digital-eu') if r['year']=='2026'}
     acts=[('ANYS','Use of website or app'),('12IF2','Service information'),('APR','Appointment or booking'),('POST','Official communication'),('ODC','Document request'),('BE','Benefits or entitlements')]
     out['digitaluse']=table(['Activity','CZ 16–74','NL 16–74','CZ 65–74','NL 65–74'],[[a]+[eu['I_IGOV'+k,c,g] for g in ['IND_TOTAL','Y65_74'] for c in ['CZ','NL']] for k,a in acts])
@@ -42,4 +42,5 @@ def tables(rows,f,table):
         schedules.append([fmt(dte),p['project'][-7:] if count==1 else 'Other 55',p['nuts3'] if count==1 else 'Multiple areas',mil(cohort,'eu')])
     out['grantdates']=table(['Planned end','Project suffix','NUTS 3','EU, CZK m'],schedules)
     out['digitalstaff']=table(['Work','Hours','CZK/h','CZK'],[[r['work'],int(r['units'])*int(r['hours_each']),f(r['rate_czk'],0),f(r['estimated_czk'],0)] for r in rows('digital-staff')])
+    out['accessibility']=table(['Year','Web, in depth','Web, simplified','App checks','Statement matches'],[[r['year'],r['web_in_depth'],r['web_simplified'],r['app_checks'],r['statement_yes']+' / '+str(sum(int(r[k]) for k in ['statement_no','statement_yes','statement_unassessed']))] for r in rows('accessibility')])
     return out

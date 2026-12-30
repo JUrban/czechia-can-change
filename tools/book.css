@@ -120,3 +120,7 @@ nav{display:none}
 #periods th,#periods td{padding:.52em .25em}
 #period-picker{font-size:.92em}
 }
+#s09z table :is(td,th),#s09za table :is(td,th),#s09zb table :is(td,th),#s09zc table:not(.overview) :is(td,th),#s09zi table :is(td,th),#s09zq table :is(td,th){text-align:left}
+#s09za td:first-child,#s09z td:first-child,#s09zi td:first-child,#s09zq td:first-child{width:32%;font-weight:600}
+#s09zc table:not(.overview) td:first-child{width:24%}
+#s09zb td:first-child{width:40%}
