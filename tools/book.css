@@ -166,7 +166,7 @@ nav{display:none}
 .paper .copy h1{font-size:2.22em}
 .paper .copy table{font-size:.865em}
 .guide .copy{font-size:1.02em}
-.guide .outline>div{padding:.28em 0}
+.guide .outline>div{padding:.23em 0}
 }
 @media screen and (max-width:365px){
 :is(#s00c02,#s00e02) table{font-size:.71em}
@@ -185,3 +185,13 @@ nav{display:none}
 .caretime b{display:block}
 .caretime small{color:var(--grey)}
 @media screen and (max-width:570px){.caretime>div{grid-template-columns:repeat(6,minmax(0,1fr))}}
+/* Keep four columns in print. On narrow screens retain native table structure and labelled cells. */
+:is(#s00c01a,#s00c01b,#s00e01a,#s00e01b) :is(td,th){text-align:left;padding:.64em .42em;hyphens:auto}
+:is(#s00c01a,#s00c01b,#s00e01a,#s00e01b) td:first-child{width:37%}
+:is(#s00c01a,#s00c01b,#s00e01a,#s00e01b) td:nth-child(2){width:21%}
+:is(#s00c01a,#s00c01b,#s00e01a,#s00e01b) td:nth-child(3){width:26%}
+:is(#s00c01a,#s00c01b,#s00e01a,#s00e01b) td a{font-weight:bold}
+@media screen and (max-width:570px){
+:is(#s00c01a,#s00c01b,#s00e01a,#s00e01b) table{min-width:0;font-size:.81em}
+:is(#s00c01a,#s00c01b,#s00e01a,#s00e01b) :is(td,th){overflow-wrap:anywhere;padding:.6em .2em}
+}

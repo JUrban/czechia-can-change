@@ -136,7 +136,11 @@ assert len(guide.xpath('.//div[@class="outline"]//a'))==34
 for link in guide.xpath('.//div[@class="outline"]//a'):
     assert articles[int(link.xpath('./b')[0].text)-1].get('id')==link.get('href')[1:]
 front=[a for a in articles if a.get('id').startswith('s00')]
-assert len(front)==158
+assert len(front)==174
+for lang in 'ce':
+    spread=[tree.getroot().get_element_by_id('s00'+lang+'01'+suffix) for suffix in 'ab']
+    assert [len(a.xpath('.//tbody/tr')) for a in spread]==[7,7]
+    assert all(len(tr.xpath('./td'))==4 and tr.xpath('./td[1]/a') for a in spread for tr in a.xpath('.//tbody/tr'))
 for n,a in enumerate(front):
     k=a.get('id')
     expected=front[(n+len(front)//2)%len(front)]

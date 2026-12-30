@@ -962,7 +962,7 @@ SEVP|VZP · Zdravotně pojistné plány|Plan archive, 2026 entry and separately 
 SEVP2|VZP · Výhled na roky 2027 a 2028|November 2025, pp. 2–4, tables 1 and 2. Assumptions, overdue obligations and cash.
 SEVR|VZP · Výroční zpráva 2025|PDF pp. 78 and 81–82. Accounts payable and basic fund cash, plan versus actual.
 SEHPP|Chamber of Deputies · Print 235|Signature, submission for publication and Act 273/2026 Sb.
-SEHPA|Act 273/2026 Sb. via Sagit|§3c replacement and commencement on 1 January 2027.
+SEHPA|Act 273/2026 Sb. via Sagit|§3c replacement and commencement on 1 January 2027. Article II on first application for 2029.
 SEHP2|VZP · Vyměřovací základ a výpočet pojistného|State payment per person from January 2027 and base comparison.
 SEPLAN1|Finance Ministry · Czech fiscal-structural plan for 2027–2030|22 June 2026, printed p. 3, tables 1.1–1.2. Plan assumptions.
 SEEU10|Council of the EU · ECOFIN meeting on 9 October 2026|Economic governance, endorsement of Czech revised plan and linked recommendation.
@@ -981,3 +981,17 @@ SESG8|Singapore Finance Ministry · Tracking targeted grant outcomes|Parliamenta
 SESG9|Singapore Finance Ministry · Treatment of recurrent spending|Parliamentary answer, 6 February 2023. Fund allocations and subsequent reporting.
 SESO|Interior Ministry · Dotace a výzvy|2026 support for municipal communities, dates and eligibility.
 SESO2|Interior Ministry · Podpora činnosti společenství obcí na rok 2026|Workshop 2 March 2026, award amounts, co-financing, eligible costs and changes.
+OFC31|MŠMT · Basic school classes by grade and territory|Yearbook 2025/26, C1.3.1, grade 6. First national and regional block including special classes.
+OFC32|MŠMT · Basic school classes by grade and founder|Yearbook 2025/26, C1.3.2, grade 6. First national and founder block. Special classes and school type differ.
+OF9|ČTK · Projection for a pension ceiling|9 March 2026. Ministry figures reported to the social partners. Paragraphs on 2030 to 2060. Obtain the original cost basis.
+OF10|ČTK · Social partners disagree on pensions|11 May 2026. Positions at the tripartite meeting including categories III and IV.
+OF11|US Social Security Administration · Slovak pension reform|International Update, February 2023, Slovakia, eliminating the retirement age cap. Historical account.
+OFSKX|Slovak Republic · Social Insurance Act 461/2003|Slov-Lex, 1 January 2026 version. §§65 and 293fw, annexes 3a and 3c. General rule, child reductions and earlier cohorts.
+OFSKZ|Slovak Ministry of Labour · Decree 148/2025|Slov-Lex, effective 1 July 2025. General pension age for the 1967 cohort, unadjusted and in months.
+OFSLL|Slovak Republic · Deposit Act 302/2019|Slov-Lex, version from 1 January 2023, §5(1)–(2). Size, exceptions, voluntary collection and redemption.
+OFSLS|Slovak deposit administrator · Retailers|Mandatory and voluntary points, voucher and cash, FAQ on 300 m². Inconsistent description of voluntary shop size.
+OFNOV|Noviny.sk · Slovak deposit returns|12 February 2026. Director’s remarks on 2025 returns and number of points as of the press briefing.
+OFSLY|Slovak deposit administrator · 2025 activities|Paragraph on alternative collections in the second half of 2025. Quantities separate from return rates.
+OFSLM|Slovak deposit administrator · Site finder|Search filters including mandatory, voluntary, manual, automated and alternative collection.
+OF13|Advokátní deník · State health payments|5 November 2026. Original rate, Chamber amendment and expected changes in other receipts. Check subsequent enactment.
+OF14|Zdravé zprávy · VZP draft plan for 2027|30 November 2026. Report following board meeting, annual spending and projected surplus. Verify final approved plan.

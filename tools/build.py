@@ -6,7 +6,7 @@ from decimal import Decimal as D, ROUND_HALF_UP
 from collections import defaultdict
 escape=html.escape
 date='30 December 2026'
-version='0.20.0'
+version='0.21.0'
 def rows(name):
     with open('evidence/'+name+'.csv') as f:return list(csv.DictReader(f))
 def f(value,places=2):
@@ -261,7 +261,7 @@ for k,cat,label,title,body in review:
     outline+=f'<div><a lang="cs" href="#s{k}">{label.split(" · ")[0]} <b>{locations[k]}</b></a><a lang="en" href="#s{partner}">{english.split(" · ")[0]} <b>{locations[partner]}</b></a></div>'
 pages.append(f'''<article id="guide" class="sheet guide" lang="cs"><div class="running"><a href="#start">Co může Česko změnit</a><span>{version} &nbsp; · &nbsp; 30. 12. 2026</span></div>
 <div class="copy"><h1>Obsah &nbsp; / &nbsp; Reader’s guide</h1>
-<p>Začněte třemi rozhodnutími. Čísla v hranatých závorkách vedou k pramenům.<br><span lang="en">Start with the three decisions. Numbered links lead to the evidence.</span></p>
+<p><a href="#s00c01a">14 rozhodnutí v kostce</a> · Čísla v závorkách vedou k pramenům.<br><span lang="en"><a href="#s00e01a">14 decisions at a glance</a> · Numbered links lead to the evidence.</span></p>
 <div class="outline"><div><strong>Česky</strong><strong lang="en">English</strong></div>{outline}</div>
 <h2>Příloha &nbsp; / &nbsp; Evidence annex</h2>
 <p><a href="#contents">{len(annex)} krátkých kapitol / short chapters · {3+len(review)}</a> &nbsp; · &nbsp; <a href="#sdata">Data</a> &nbsp; · &nbsp; <a href="#snotes0">Prameny / References</a></p>
