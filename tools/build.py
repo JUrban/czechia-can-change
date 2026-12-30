@@ -6,7 +6,7 @@ from decimal import Decimal as D, ROUND_HALF_UP
 from collections import defaultdict
 escape=html.escape
 date='30 December 2026'
-version='0.1.1'
+version='0.2.0'
 def rows(name):
     with open('evidence/'+name+'.csv') as f:return list(csv.DictReader(f))
 def f(value,places=2):
@@ -57,6 +57,8 @@ extras['exit']=table(['Entry cohort','Entrants','Early exits','Share'],[[r['entr
 costs=rows('scenario')
 totals=[int(r['units'])*int(r['czk_per_unit']) for r in costs]
 extras['budget']=table(['Work item','Assumed units','CZK per unit','CZK'],[[r['purpose'],f(r['units'],0)+' '+r['unit']+'s',f(r['czk_per_unit'],0),f(t,0)] for r,t in zip(costs,totals)]+[['Total, limited scope','','',f(sum(totals),0)]],'budget')
+from finance_tables import tables
+extras.update(tables(rows,f,table))
 sources=rows('sources')
 references={r['id']:str(i) for i,r in enumerate(sources,1)}
 references['WDI']='W'
@@ -71,6 +73,7 @@ for path in sorted(Path('manuscript').glob('*.md')):
     category,label=metadata.split(' | ')
     title=title.removeprefix('# ')
     contents=markdown(body)
+    contents=contents.replace('<table','<div class="scroll"><table').replace('</table>','</table></div>')
     for k,item in extras.items():contents=contents.replace('<p>{{'+k+'}}</p>',item)
     assert '{{' not in contents
     contents=re.sub(r'\[([A-Z][A-Z0-9]+)\]',citation,contents)
@@ -84,10 +87,11 @@ for name in ['evidence','research']:
     for file in Path(name).glob('*.csv' if name=='evidence' else '*.md'):
         shutil.copy(file,out/name/file.name)
 shutil.copy('evidence/README.md',out/'evidence/README.md')
+shutil.copy('research/finance/README.md',out/'research/finance-notes.md')
 pages=[]
 def page(key,category,label,title,contents,cls=''):
     num=len(pages)+1
-    lang='cs' if key=='02' else 'en'
+    lang='cs' if key in ['02','05c'] else 'en'
     pages.append(f'''<article class="sheet {cls}" id="s{key}" lang="{lang}">
     <div class="running"><a href="#contents">{category}</a><span>{label}</span></div>
     <div class="copy"><h1>{title}</h1>{contents}</div>
@@ -97,21 +101,32 @@ pages.append(f'''<article id="start" class="sheet cover"><div class="running"><s
 <h1>What Czechia<br>can change</h1>
 <p class="subtitle">Decisions for government, Parliament<br>and public services</p>
 {graphic()}
-<p class="covernote">Volume I &nbsp; · &nbsp; Institutions and service delivery</p></div>
+<p class="covernote">Institutions &nbsp; · &nbsp; Public money &nbsp; · &nbsp; Services</p></div>
 <div class="foot"><a href="#contents">Contents &nbsp; →</a><span>{date}</span></div></article>''')
-toc=''
-for ix,(k,cat,label,title,body) in enumerate(parts):
-    toc+=f'<a href="#s{k}"><small>{cat}</small><span>{title}</span><b>{ix+3:02d}</b></a>'
-toc+=f'<a href="#sdata"><small>Evidence</small><span>Data, methods and source notes</span><b>{len(parts)+3:02d}</b></a>'
-pages.append(f'''<article id="contents" class="sheet"><div class="running"><a href="#start">Reader’s guide</a><span>Volume I</span></div><div class="copy"><h1>Contents</h1><p>Begin with the decisions, or go straight to a service. Numbered links lead to the source notes. Tables use published figures or calculations from the accompanying evidence files.</p><div class="toc">{toc}</div></div><div class="foot"><span>Working edition {version}</span><span>02</span></div></article>''')
+from math import ceil
+entries=[(k,cat,title) for k,cat,_,title,_ in parts]
+entries.append(('data','Evidence','Data, methods and source notes'))
+nindex=ceil(len(entries)/20)
+page_size=ceil(len(entries)/nindex)
+def contents_id(i):return 'contents'+(str(i+1) if i else '')
+for idx in range(nindex):
+    toc=''
+    for ix,(k,cat,title) in enumerate(entries[idx*page_size:(idx+1)*page_size],idx*page_size):
+        toc+=f'<a href="#s{k}"><small>{cat}</small><span>{title}</span><b>{ix+2+nindex:02d}</b></a>'
+    prev=f'<a href="#{contents_id(idx-1)}">← Earlier chapters</a>' if idx else '<a href="#start">Reader’s guide</a>'
+    more=f'<a href="#{contents_id(idx+1)}">More chapters →</a>' if idx+1<nindex else '<a href="#snotes0">Source notes →</a>'
+    intro=('Begin with the decisions, or go straight to a service. Numbered links lead to the source notes. Tables use published figures or calculations from the accompanying evidence files.' if not idx else 'Select a title to open a chapter. Use the data download to inspect the calculations. Select any numbered reference to find the original source.')
+    pages.append(f'''<article id="{contents_id(idx)}" class="sheet"><div class="running">{prev}<span>Contents &nbsp; {idx+1} / {nindex}</span></div><div class="copy"><h1>Contents</h1><p>{intro}</p><div class="toc">{toc}</div></div><div class="foot">{more}<span>{idx+2:02d}</span></div></article>''')
 for part in parts:page(*part)
 codes=[]
 for code,r in series.items():
     link='https://data.worldbank.org/indicator/'+code
     codes.append([f'<a href="{link}">{code}</a>',r['indicator'].replace('between exact ages','between ages'),r['year']])
 page('data','Evidence','Comparative data','How to check the numbers','<p id="ref-WDI"><b>[W] World Bank, World Development Indicators.</b> The table gives each series, its original unit and our last common year. The archive contains the full panel from 2000, where available. Country codes are CZE, NLD and SGP. Release field 16 December 2026.</p>'+table(['Series','Measure','Year'],codes,'codes')+'<p>For each series select the latest year in which all three countries have non-missing values. Calculate gaps before rounding. Never fill gaps using a neighbouring year. Click a series code for its data page. Original queries and snapshot identifiers are in the data files.</p>')
-for start in range(0,len(sources),10):
-    group=sources[start:start+10]
+groups=ceil(len(sources)/10)
+for n in range(groups):
+    start=n*len(sources)//groups
+    group=sources[start:(n+1)*len(sources)//groups]
     blocks=''
     for r in group:
         link=escape(r['url'],quote=True)
@@ -119,7 +134,7 @@ for start in range(0,len(sources),10):
         blocks+=f'''<div class="ref" id="ref-{r['id']}"><b>{references[r['id']]}</b><div><a href="{link}">{escape(r['title'])}</a><p>{escape(r['locator'])} <span>{host}</span></p></div></div>'''
     page('notes'+str(start),'Evidence',f'Sources {start+1:02d} to {start+len(group):02d}','Source notes',f'<p class="muted">Select a title to open its source. Accessed {date}.</p>'+blocks,'references')
 style=Path('tools/book.css').read_text()
-doc=f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>What Czechia can change · Volume I</title><style>{style}</style></head>
+doc=f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>What Czechia can change · Working handbook</title><style>{style}</style></head>
 <body><nav aria-label="Handbook"><a href="#contents">Contents</a><a href="#s02">Česky</a><a href="#sdata">Sources</a><a href="data.zip">Data</a><a href="handbook.pdf">PDF ↓</a></nav>
 <main>{''.join(pages)}</main></body></html>'''
 (out/'index.html').write_text(doc)
@@ -135,7 +150,7 @@ with sync_playwright() as pw:
     p.evaluate('document.fonts.ready')
     free=p.evaluate('''() => [...document.querySelectorAll("article")].map(s=>[s.id,Math.round(s.querySelector(".foot").getBoundingClientRect().top-s.querySelector(".copy").getBoundingClientRect().bottom)])''')
     print('Minimum footer clearance',min(free,key=lambda pair:pair[1]))
-    assert all(x>8 for key,x in free),free
+    assert all(x>8 for key,x in free),[(key,x) for key,x in free if x<=8]
     dest=Path('output/pdf/handbook.pdf')
     dest.parent.mkdir(parents=True,exist_ok=True)
     p.pdf(path=dest,prefer_css_page_size=True,print_background=True,tagged=True,outline=True)

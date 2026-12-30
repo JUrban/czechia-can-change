@@ -33,6 +33,13 @@ th:first-child,td:first-child,.codes td:nth-child(2),.codes th:nth-child(2),#s05
 tbody tr:nth-child(even){background:#f2f6f7}
 .budget tr:last-child,.regions tr:last-child{background:var(--pale);font-weight:700}
 .regions td,.codes td{padding:.49em .4em}
+.functions tr:last-child,.pensions tr:last-child{background:var(--pale);font-weight:700}
+.pensions tbody tr:nth-child(4){border-top:2px solid var(--teal)}
+.functions td,.changes td{padding:.37em .55em}
+.changes td:nth-child(2),.changes th:nth-child(2),#s06i td,#s06i th,#s06g td,#s06g th,#s06h td,#s06h th{text-align:left}
+#s06g td:first-child,#s06h td:first-child{width:32%;font-weight:600}
+#s06i td:first-child{width:21%;font-weight:600}
+#s06i td{width:26%}
 .codes{font-size:.825em}
 .codes td:first-child{white-space:nowrap}
 figure{margin:.95em 0 1em;color:var(--ink);padding:1em;background:#f3f6f7}
