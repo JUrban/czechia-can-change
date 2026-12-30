@@ -1,0 +1,15 @@
+MABH https://afvalcirculair.nl/monitoring-en-cijfers/benchmark/
+MABRAP https://afvalcirculair.nl/monitoring-en-cijfers/afvalcijfers/
+MABPACK https://afvalcirculair.nl/uitgebreide-producentenverantwoordelijkheid-upv/overzicht-upv/upv-verpakkingen/
+MAMOZ https://mzp.gov.cz/cz/agenda/odpadove-hospodarstvi-a-cirkularni-ekonomika/nova-legislativa-a-metodicke-pokyny/metodicke-1
+MAMSK https://mzp.gov.cz/cz/agenda/odpadove-hospodarstvi-a-cirkularni-ekonomika/nova-legislativa-a-metodicke-pokyny/metodicke-3
+MACT https://www.czso.cz/csu/czso/produkce-vyuziti-a-odstraneni-odpadu
+MAHK https://www.hradeckralove.org/odpady/
+MAHN https://www.denhaag.nl/nl/belastingen/afvalstoffenheffing/
+MART https://www.rotterdam.nl/afvalstoffenheffing
+MAUT https://bghu.nl/belastingen/afvalstoffenheffing
+MAMV https://mv.gov.cz/odk/clanek/metodicky-material-c-28.aspx
+MAKP https://www.ekokom.cz/cz/obce-a-mesta/uzitecne-informace-obce/
+MACSTAT https://www.ekokom.cz/cz/ostatni/vysledky-systemu/
+MAEEA https://www.eea.europa.eu/en/topics/in-depth/waste-and-recycling/municipal-and-packaging-waste-management-country-profiles-2025
+MASAL https://www.nea.gov.sg/our-services/waste-management/3r-programmes-and-resources/mandatory-packaging-reporting

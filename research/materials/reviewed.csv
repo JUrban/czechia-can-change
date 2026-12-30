@@ -1,0 +1,13 @@
+key,retrieved,url,sha256
+MAEU,2026-12-30,https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/env_wasmun?lang=en&geo=CZ&geo=NL&geo=EU27_2020&sinceTimePeriod=2000,36ce902f239f4ff72c2d948ef17ee4d43d90e7d3696d9e8dbcb8e212782d9825
+MAEUP,2026-12-30,https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/env_waspac?lang=en&geo=CZ&geo=NL&sinceTimePeriod=2014,d1ded522f36dedddab1308025c1a9bb3e41c373a79648553a2550a816ca43a37
+MAEUPR,2026-12-30,https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/env_waspacr?lang=en&geo=CZ&geo=NL&sinceTimePeriod=2014,681e1c0e698990b6be6e73de6420127cb299843a91fdec5c6656325fe019fd89
+MAEUC,2026-12-30,https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/cei_wm011?lang=en&geo=CZ&geo=NL&geo=EU27_2020,d9c60b08eeb030f7345e9c0faf93efaca270c585e934a4d06e5aa1ea523f4274
+MAS2,2026-12-30,https://tablebuilder.singstat.gov.sg/api/table/tabledata/M891371,83450676a5690c270a88fd3f22abba4b8b088c50527c901b0dadc1161989ea9f
+MANEA,2026-12-30,https://www.nea.gov.sg/our-services/waste-management/waste-statistics-and-overall-recycling,9bd37ae2331ec41351e000b67c951ffef922a52df78254c6e5c64b468056a068
+MANED,2026-12-30,https://assets.app.optical.gov.sg/nea/production/published/collections/pages/c4979fe2-b7d1-423f-af10-d797fa3c427c/dd8e6f8e-3f96-4d56-b98c-f3b8df5ef48b.pdf,a4aaff0ef2da9f907a9863f7df64cdc572bf9cf44667213c63306a7040a136ee
+MAEUN,2026-12-30,https://ec.europa.eu/eurostat/cache/metadata/en/env_wasmun_esms.htm,29cd5eeec2041b838140ab7eee4be4ebe710c014a66a16343388362c8cc13788
+MAEZ,2026-12-30,https://www.eea.europa.eu/en/topics/in-depth/waste-and-recycling/municipal-and-packaging-waste-management-country-profiles-2025/cz-municipal-waste-factsheet.pdf/@@download/file,8688c754fecb9a627b952b4fc6b419b8c8e959fc27ed1043f20271348d8be4cd
+MAEN,2026-12-30,https://www.eea.europa.eu/en/topics/in-depth/waste-and-recycling/municipal-and-packaging-waste-management-country-profiles-2025/nl-municipal-waste-factsheet.pdf/@@download/file,9427ad72d6378c436e3d31fbd2a002babf05f752340884381c6d7909451b3cc3
+MANB,2026-12-30,https://www.nea.gov.sg/our-services/waste-management/beverage-container-return-scheme,dab9a474b854d37c22ed1a326d8389924f5e02292d4266b3f4fb451d9e8d0a11
+MANS,2026-12-30,https://www.nea.gov.sg/our-services/waste-management/waste-collection-systems,d36f6ba8b765a7b6b407fd13bb2b331e6b744eab92d52819d8c4456b6d7ac55f

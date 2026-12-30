@@ -1,0 +1,15 @@
+MAOB https://visoh2.mzp.cz/Portal/Report/Index/6ceefc55a8654b93b187413ceaa9d99a
+MAPR https://visoh2.mzp.cz/Portal/Report/Index/0a2b206da0c34e36af25e3d350dd81a3
+MAOBL https://visoh2.mzp.cz/Obaly/CelkovaEvidence
+MABM https://afvalcirculair.nl/monitoring-en-cijfers/
+MAMO https://mzp.gov.cz/cz/agenda/odpadove-hospodarstvi-a-cirkularni-ekonomika/odpady
+MAMN https://mzp.gov.cz/cz/agenda/odpadove-hospodarstvi-a-cirkularni-ekonomika/nova-legislativa-a-metodicke-pokyny
+MAMZB https://mzp.gov.cz/cz/agenda/odpadove-hospodarstvi-a-cirkularni-ekonomika/zalohovani
+MAKOA https://www.ekokom.cz/cz/obce-a-mesta/smluvni-odmeny-obci/
+MALC https://www.e-sbirka.cz/sb/2020/541
+MAFC https://www.e-sbirka.cz/sb/1990/565
+MALZ https://www.mesec.cz/zakony/zakon-o-odpadech-2020/
+MAAM https://www.amsterdam.nl/belastingen-heffingen/afvalstoffenheffing/
+MABR https://www.brno.cz/w/poplatek-za-komunalni-odpad
+MAOST https://www.ostrava.cz/cs/urad/magistrat/odbory-magistratu/odbor-ochrany-zivotniho-prostredi/oddeleni-odpadoveho-hospodarstvi-a-ochrany-ovzdusi
+MAPRP https://praha.eu/odpady
