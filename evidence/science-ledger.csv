@@ -1,0 +1,14 @@
+source,project,measure,item,amount_czk
+RH313,0004582,reduction,equipment,279092.14
+RH313,0004582,reduction,laboratory,3278442.99
+RH313,0004582,reduction,UMEA,1338200
+RH313,0004582,reduction,administration,13054440
+RH313,0004582,reduction,flat rate,1256512.26
+RXAC,25-17929X,original_schedule,2025,6109000
+RXAC,25-17929X,original_schedule,2026,9368000
+RXAC,25-17929X,original_schedule,2027,12892000
+RXAC,25-17929X,original_schedule,2028,11390000
+RXAC,25-17929X,original_schedule,2029,9746000
+RLLP,LL2405,recognised,contract,20359430
+RLLP,LL2405,support,contract,12215658
+RLLP,LL2405,gap,contract,8143772

@@ -1,0 +1,7 @@
+activity,units,hours_each,assumed_czk_hour,estimated_czk
+Legal and access check,2,8,1100,17600
+Two readers on 24 files,48,2,1200,115200
+Prepare redacted files,24,1,750,18000
+Host budgets,4,5,900,18000
+Compute access review,2,8,1000,16000
+Report and corrections,2,8,900,14400

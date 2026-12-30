@@ -1,4 +1,4 @@
-# Editorial status after the electricity review, edition 0.7.0
+# Editorial status after the research and AI review, edition 0.8.0
 
 This is a work record. It distinguishes evidence already in the handbook from work still owed. No workstream has passed final legal, cost and editorial review.
 
@@ -15,7 +15,7 @@ This is a work record. It distinguishes evidence already in the handbook from wo
 |09|13, 18|Investigate home care, residential alternatives, disability benefits, child protection and informal care.|
 |10|09a, 14|Quantify enrolment, staff workload, geography, inequality, segregation and child care provision.|
 |11|09zzo–09zzp, 09zzr, 15|Verify the regional confirmation, binding aid limits, training starts and retained jobs. Trace transition cohorts to original sources. Add adult learning results and employer contributions.|
-|12|16|Study public university autonomy, governance, doctoral training, research outputs and applied routes.|
+|12|16–16y|Obtain itemised review files, reasons for five changes, the ministry judgment, final EXPRO settlement and any ERC amendments. Test reviewer fit, staff continuity and compute access. Study public university autonomy, governance, doctoral training, research outputs and applied routes.|
 |13|09zx–09zza, 09zzo–09zzp, 17, 18|Recalculate fictitious housing cases under current law, including changes in household circumstances. Quantify distribution, childcare interaction, benefits, migration, inclusion and marginal tax rates.|
 |14|03, 09zzg–09zzr|Verify signed deadlines, supported replacement investments, engineering comparisons and employment. Investigate entry barriers, scale-up, market competition and productivity, trade and investment.|
 |15|09c–09n, 09zw–09zza, 19b|Check operative transition clauses for individual building cases, waiting lists, rents by location, local cash flows and the implementation of new support rules. Verify status before any application.|
@@ -25,8 +25,8 @@ This is a work record. It distinguishes evidence already in the handbook from wo
 |19|Open|Police, rescue, emergency continuity, accountability and household readiness.|
 |20|Open|EU obligations, diplomacy, defence budgets, alliances, aid and economic resilience.|
 |21|Open|Media independence, civil society and public participation. Then culture, libraries, sport and religion.|
-|22|01, 02, 09zzy, 19–20 including 19c|Consolidate actions, remove overlaps, price the critical path and test scale-up against staff supply.|
+|22|01, 02, 09zzy, 16v, 19–20 including 19c|Consolidate actions, remove overlaps, price the critical path and test scale-up against staff supply.|
 
 ## Sequence for subsequent iterations
 
-Start with water, flood protection and adaptation. Follow a Czech warning and a capital allocation from basin to municipality and household. Ask who maintains the asset and what happens when the budget is short. Separate Dutch flood standards and Singapore drainage measures from the specific Czech decisions they could inform. Follow with the wider environment and public sphere, then deepen education, care, research and public safety. Keep a separate account of enacted reforms versus proposals. Before publication revisit every numbered source, legal date and headline calculation and run a Czech-language terminology and accessibility check. Keep a dated, versioned record of rejected recommendations.
+Start with water, flood protection and adaptation. Follow a Czech warning and a capital allocation from basin to municipality and household. Ask who maintains the asset and what happens when the budget is short. Separate Dutch flood standards and Singapore drainage measures from the specific Czech decisions they could inform. Follow with the wider environment and public sphere, then deepen education, care, research and public safety. Keep a separate account of enacted reforms versus proposals. Before a final edition revisit every numbered source, legal date and headline calculation and run a Czech-language terminology and accessibility check. Keep a dated, versioned record of rejected recommendations.
