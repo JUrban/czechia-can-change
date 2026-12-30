@@ -18,6 +18,8 @@ def combine(read):
     add('municipal-pilot','One housing catchment','hour',[(D(r['units'])*D(r['staff_hours_per_unit']),int(r['amount'])) for r in local])
     for n,purpose in [('1','Regional road review'),('2','School street preparation')]:
         add('road-staff',purpose,'hour',[(int(r['units'])*int(r['hours_each']),int(r['estimated_czk'])) for r in road if r['stage']==n])
+    for n,purpose in [('1','Four registration offices'),('2','Broadband grant review')]:
+        add('digital-staff',purpose,'hour',[(int(r['units'])*int(r['hours_each']),int(r['estimated_czk'])) for r in read('digital-staff') if r['stage']==n])
     return out
 
 if __name__=='__main__':

@@ -244,3 +244,70 @@ NLSCH|City of Amsterdam · A safe school environment|Schoolstraat, applications 
 RPILSP1|Plzeň · Design for a 30 km/h zone|Order 2026/007145, PDF pp. 1, 3. Construction documentation and schedule of works.
 RHODP1|Hodonín · Permanent signing for a 30 km/h zone|Order OD/2026/0674/150, PDF pp. 1–2. Net amount, VAT and stated total. Reconcile before using.
 RBENEP1|Benešov · Červené Vršky, contract 2611438|PDF pp. 2–3. Roads and pavements in an existing zone. Maximum scope and price in the base contract.
+DGOL3|Olomouc · Change of registered permanent residence|Items 4–16 and 20, updated 8 Dec 2026. See item 15 for the disputed timing.
+DGOLID|Olomouc · Issuing an identity card|Item 20, ordinary domestic move and separate return cases. Updated 11 Nov 2026.
+DGBR2|Brno · Change of registered permanent residence|Documents, procedure, fee, walk-in hours, representation and §10 of 133/2000.
+DGBRP|Brno · Přestěhoval jsem se|Leaflet linked to the service, legal position dated 1 January 2023 on p. 1.
+DGMB|Czech Act 269/2021 · Identity cards|Sagit enactment. §§11(b), 34(2)(a) and separate §11(a)(3) case. Check current text.
+DGM2|Chamber of Deputies · Act 269/2021|Legislation linked to the Identity Cards Act. Includes references beyond direct amendments.
+DGACT22471|Czech Act 471/2022 · Digital administration|Sagit, arts I and XXIII. Coordination, registers and amendments to the ID law.
+DGACT23430|Czech Act 430/2023 · Identity cards|Sagit, art I point 3 changes §34(2)(c). Check the letter of the relevant provision.
+DGACT24123|Czech Act 123/2024 · Civil law amendments|Sagit, art X, changes to §36 of 269/2021.
+DGACT25235|Czech Act 235/2025 · Electoral amendments|Sagit, art XV on identity cards including temporary cards.
+DGACT26197|Czech Act 197/2026 · Public service amendments|Sagit, arts LXXXVI–LXXXVII. Text check only. Verify effective dates.
+DG115|Interior Ministry · Population register agenda A115|9 Apr 2026 workbook, SLUŽBY VS, especially S605 rows 857–987. Administrative classification.
+DG117|Interior Ministry · Identity cards agenda A117|15 Aug 2026, SLUŽBY VS. S143 rows 16–88, U3850 rows 393–412, plans and actual channels.
+DG115B|Interior Ministry · Earlier A115 workbook|Agenda dated 1 Nov 2025, SLUŽBY VS version 17 Aug 2024. Older open end date.
+DG117B|Interior Ministry · Earlier A117 workbook|Agenda dated 22 Apr 2026. SLUŽBY VS version 23 Jan 2026, ended 14 Aug 2026.
+DGCATD|Czech eGovernment architecture · Catalogue|Data publication section and FAQ. The FAQ uses an earlier statutory timetable.
+DGCAT|DIA · Public service catalogue|Use by municipalities, responsibilities for updating and local additions.
+DGMC|Czech Act 12/2020 · Right to digital services|Sagit, original §§4, 5 and 14. Read with subsequent legislation.
+DG261|Czech Act 261/2021 · Electronic procedures|Sagit, art CLXXVIII including point 6 on services outside the catalogue.
+DG1|Czech Act 1/2024 · Digital documents|Sagit, art I points 7–9 on later subsections of §14.
+DG23|Czech Act 23/2025 · Amendments to digital rights|Sagit, arts XV, XVI and XIX. Seven years, disproportionate burden and transition.
+DG23P|Chamber of Deputies · Act 23/2025|Issue of 7 February 2025. Verify the special commencement provision.
+DGZOD|DIA · Disproportionate burden assessment|Version 4.2, 19 Mar 2025, pp. 1–3. Channel, alternatives and dates.
+DGDIA|DIA · Activity report 2025|PDF pp. 38, 45–46, 54. Identity, Czech POINT volumes and implementation timetable.
+DGJUD|EU Court of Justice · Case C-61/22|Court release 50/24, 21 Mar 2024, pp. 1–2. Legal basis and temporary effects.
+DGOEIL|European Parliament · 2024/0187(CNS)|Final act, Regulation 2025/1208, Official Journal 20 June 2025. Procedure record only.
+DGNL|Dutch government · Reporting an address change|Documents, window, late reports and caveats for local social services.
+DGNLHM|The Hague · Report your move|Eligibility by route, evidence, processing, confirmation and checking the record.
+DGSING|Singapore ICA · Residential address change|25 Nov 2026. Procedure, time, identity card sticker, fees and missing mail.
+DGNEWS|Singapore ICA · Group applications|4 Aug 2025, paras 2–7. Service suspension, changes on 15 August and assisted routes.
+DGOS|Singapore ICA · OSCARS reporting list|Three pages. Participating agencies, audiences and conditions for address updates.
+DGKB|Dutch library network · Adult services in 2025|Informatiedienstverlening, IDO table and note, 127 responding organisations.
+DGOP|Dutch library network · IDO dashboard method|Interim returns, 2024 registration change and separate annual survey.
+DGPRIV|Dutch library network · IDO privacy guidance|Richtlijn privacy voor het IDO. Coaching and referral boundaries around DigiD.
+DGSGA|Singapore PSD · ServiceSG staffing|Parliamentary answer, 7 May 2024, paras 1–4. Workshops and volunteer roles.
+DGSGO|Singapore PSD · ServiceSG performance|Parliamentary answer, Jan–Nov 2022 transaction count, satisfaction and service mix.
+DGEU|Eurostat · ICT household survey metadata|Statistical population and coverage. Household and person age rules.
+DGST0|Eurostat · Government websites and apps|isoc_ciegi_ac, PC_IND. Past year, activity codes and groups in digital-eu.csv.
+DGST1|Eurostat · Reasons for no online submission|isoc_ciegi_rtx, PC_IND. I_IRGOVNNX, I_IRGOVLS and I_IRGOVNN, all individuals.
+DGST2|Eurostat · Household internet access|isoc_ci_in_h, PC_HH, TOTAL. At least one person aged 16–74.
+DGST3|Eurostat · Individual internet use|isoc_ci_ifp_iu, I_IU3, PC_IND. Last three months.
+DGST5|Eurostat · Digital skills indicator|isoc_sk_dskl_i21, I_DSK2_BAB, PC_IND. At least basic overall skills.
+DGSCIP|ČSÚ · ICT in households and among individuals, 2026|Methods pp. 13–14, tables 1.1, 1.6 and 13.8. Income groups, regional weighting and ages.
+DGSCIX|ČSÚ · ICT tables 2026|Archive, workbooks 01 and 13, tables 1.1, 1.6 and 13.8. See the table 13.9 caveat.
+DGSGL|Singapore IMDA · Digital society|Household access, internet use and links to the annual survey data tables.
+DGIMDA|IMDA · Annual survey data tables|HH-IND Data Tables, rows 8–11, 21, 38–48, 55–58. Residents and household composition.
+DGECZ|European Commission · Czechia Digital Decade 2026|PDF pp. 7–9. 2025 coverage, regional table on p. 8, take-up, plans and demand.
+DGENL|European Commission · Netherlands Digital Decade 2026|PDF pp. 8–10. Regional table on p. 9, subscriptions, competition and difficult locations.
+DGCTB|ČTÚ · Broadband access definition|Retail contracts and technology count, minimum nominal download, 2025 revisions.
+DGACC|ČTÚ · Broadband access by technology|Retail fixed rows 2–9, 2016–25. Do not count DSL subgroups twice.
+DGSGT|Singapore IMDA · Telecom services July–Dec 2025|December broadband table and notes 9, 10, 12 and 14, residential wired ratio.
+DGSNET|Singapore IMDA · Nationwide Broadband Network|Licensees, passive and active functions, access offers and agreements.
+DGCENP|ČTÚ · Price developments 2021–25|PDF pp. 8 and 11. Social pricing and chart 6, fixed plans and restrictions.
+DGCENX|ČTÚ · Price report data|Graf 6, rows 4–7, 2025 monthly prices in CZK including VAT.
+DGSGD|IMDA · DigitalAccess@Home|Eligibility, income test, tiered payments before GST and application routes.
+DGVI|Enterprise and Innovation Agency · Broadband call I|Closed call, allocation notices 9 June and 1 Dec 2025, revised rules 16 Feb 2026.
+DGVID|MPO · High speed internet I, call text|01_23_034, pp. 1, 8, 11–12. Earlier allocation, rate caps and physical completion.
+DGVIR|MPO · Special rules for broadband I|Version 3.3, pp. 8–11, 15, 27 and 40–42. Indicators, activation and wholesale timing.
+DGWH|MPO · Annex 7b, wholesale offer for VHCN|Section II, reference offer contents and published terms. Check grant version.
+DGDOT|DotaceEU · Lists of Operations|Monthly series 2021–27. Projects with legal acts, archive, fields and scope.
+DGJUN|DotaceEU · 1 June 2026|Sheet1, Call 01_23_034. Registration number H, repeated project data AA–AI.
+DGJUL|DotaceEU · 1 July 2026|Sheet1, same 58 project numbers. Row locators in broadband-projects.csv.
+DGAUG|DotaceEU · 1 August 2026|Sheet1, Call 01_23_034. Repeated project amounts and missing claim fields.
+DGSEP|DotaceEU · 1 September 2026|Sheet1, Call 01_23_034. Group using the complete project identifier.
+DGOCT|DotaceEU · 1 October 2026|Sheet1, Call 01_23_034. Recheck legal act financing across months.
+DGNOV|DotaceEU · 1 November 2026|Sheet1, H and AA–AC. Wider register comparison uses consistent project records.
+DGDEC|DotaceEU · 1 December 2026|Sheet1, rows 5956–6406 and wider comparison. Status, dates, costs and EU shares.
