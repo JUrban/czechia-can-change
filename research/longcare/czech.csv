@@ -1,0 +1,177 @@
+year,measure,service,count
+2018,facilities_dec31,domovy pro seniory,525
+2019,facilities_dec31,domovy pro seniory,524
+2020,facilities_dec31,domovy pro seniory,524
+2021,facilities_dec31,domovy pro seniory,526
+2022,facilities_dec31,domovy pro seniory,525
+2023,facilities_dec31,domovy pro seniory,522
+2024,facilities_dec31,domovy pro seniory,521
+2025,facilities_dec31,domovy pro seniory,523
+2018,facilities_dec31,domovy se zvláštním režimem,341
+2019,facilities_dec31,domovy se zvláštním režimem,349
+2020,facilities_dec31,domovy se zvláštním režimem,367
+2021,facilities_dec31,domovy se zvláštním režimem,376
+2022,facilities_dec31,domovy se zvláštním režimem,396
+2023,facilities_dec31,domovy se zvláštním režimem,404
+2024,facilities_dec31,domovy se zvláštním režimem,416
+2025,facilities_dec31,domovy se zvláštním režimem,426
+2018,facilities_dec31,domovy pro osoby se zdravotním postižením,204
+2019,facilities_dec31,domovy pro osoby se zdravotním postižením,204
+2020,facilities_dec31,domovy pro osoby se zdravotním postižením,208
+2021,facilities_dec31,domovy pro osoby se zdravotním postižením,207
+2022,facilities_dec31,domovy pro osoby se zdravotním postižením,208
+2023,facilities_dec31,domovy pro osoby se zdravotním postižením,212
+2024,facilities_dec31,domovy pro osoby se zdravotním postižením,217
+2025,facilities_dec31,domovy pro osoby se zdravotním postižením,219
+2018,facilities_dec31,azylové domy,217
+2019,facilities_dec31,azylové domy,211
+2020,facilities_dec31,azylové domy,214
+2021,facilities_dec31,azylové domy,213
+2022,facilities_dec31,azylové domy,212
+2023,facilities_dec31,azylové domy,211
+2024,facilities_dec31,azylové domy,211
+2025,facilities_dec31,azylové domy,209
+2018,facilities_dec31,chráněné bydlení,210
+2019,facilities_dec31,chráněné bydlení,210
+2020,facilities_dec31,chráněné bydlení,220
+2021,facilities_dec31,chráněné bydlení,227
+2022,facilities_dec31,chráněné bydlení,222
+2023,facilities_dec31,chráněné bydlení,225
+2024,facilities_dec31,chráněné bydlení,226
+2025,facilities_dec31,chráněné bydlení,227
+2018,beds_dec31,domovy pro seniory,37048
+2019,beds_dec31,domovy pro seniory,36688
+2020,beds_dec31,domovy pro seniory,36465
+2021,beds_dec31,domovy pro seniory,35842
+2022,beds_dec31,domovy pro seniory,35839
+2023,beds_dec31,domovy pro seniory,35667
+2024,beds_dec31,domovy pro seniory,35374
+2025,beds_dec31,domovy pro seniory,34982
+2018,beds_dec31,domovy se zvláštním režimem,20075
+2019,beds_dec31,domovy se zvláštním režimem,20904
+2020,beds_dec31,domovy se zvláštním režimem,22192
+2021,beds_dec31,domovy se zvláštním režimem,23062
+2022,beds_dec31,domovy se zvláštním režimem,24822
+2023,beds_dec31,domovy se zvláštním režimem,25439
+2024,beds_dec31,domovy se zvláštním režimem,27111
+2025,beds_dec31,domovy se zvláštním režimem,27916
+2018,beds_dec31,domovy pro osoby se zdravotním postižením,11999
+2019,beds_dec31,domovy pro osoby se zdravotním postižením,11854
+2020,beds_dec31,domovy pro osoby se zdravotním postižením,11763
+2021,beds_dec31,domovy pro osoby se zdravotním postižením,11682
+2022,beds_dec31,domovy pro osoby se zdravotním postižením,11458
+2023,beds_dec31,domovy pro osoby se zdravotním postižením,11496
+2024,beds_dec31,domovy pro osoby se zdravotním postižením,11295
+2025,beds_dec31,domovy pro osoby se zdravotním postižením,11356
+2018,beds_dec31,azylové domy,7265
+2019,beds_dec31,azylové domy,7122
+2020,beds_dec31,azylové domy,7256
+2021,beds_dec31,azylové domy,7204
+2022,beds_dec31,azylové domy,7182
+2023,beds_dec31,azylové domy,7160
+2024,beds_dec31,azylové domy,7126
+2025,beds_dec31,azylové domy,7119
+2018,beds_dec31,chráněné bydlení,4104
+2019,beds_dec31,chráněné bydlení,4063
+2020,beds_dec31,chráněné bydlení,4252
+2021,beds_dec31,chráněné bydlení,4535
+2022,beds_dec31,chráněné bydlení,4459
+2023,beds_dec31,chráněné bydlení,4603
+2024,beds_dec31,chráněné bydlení,4618
+2025,beds_dec31,chráněné bydlení,4636
+2018,residents_dec31,domovy pro seniory,35489
+2019,residents_dec31,domovy pro seniory,35275
+2020,residents_dec31,domovy pro seniory,32032
+2021,residents_dec31,domovy pro seniory,33750
+2022,residents_dec31,domovy pro seniory,34172
+2023,residents_dec31,domovy pro seniory,34165
+2024,residents_dec31,domovy pro seniory,33708
+2025,residents_dec31,domovy pro seniory,33650
+2018,residents_dec31,domovy se zvláštním režimem,18954
+2019,residents_dec31,domovy se zvláštním režimem,19833
+2020,residents_dec31,domovy se zvláštním režimem,18877
+2021,residents_dec31,domovy se zvláštním režimem,21086
+2022,residents_dec31,domovy se zvláštním režimem,23158
+2023,residents_dec31,domovy se zvláštním režimem,23632
+2024,residents_dec31,domovy se zvláštním režimem,25517
+2025,residents_dec31,domovy se zvláštním režimem,26531
+2018,residents_dec31,domovy pro osoby se zdravotním postižením,11630
+2019,residents_dec31,domovy pro osoby se zdravotním postižením,11472
+2020,residents_dec31,domovy pro osoby se zdravotním postižením,11042
+2021,residents_dec31,domovy pro osoby se zdravotním postižením,11068
+2022,residents_dec31,domovy pro osoby se zdravotním postižením,11016
+2023,residents_dec31,domovy pro osoby se zdravotním postižením,11040
+2024,residents_dec31,domovy pro osoby se zdravotním postižením,10852
+2025,residents_dec31,domovy pro osoby se zdravotním postižením,10943
+2018,residents_dec31,azylové domy,5289
+2019,residents_dec31,azylové domy,5568
+2020,residents_dec31,azylové domy,5069
+2021,residents_dec31,azylové domy,5114
+2022,residents_dec31,azylové domy,5543
+2023,residents_dec31,azylové domy,5463
+2024,residents_dec31,azylové domy,5417
+2025,residents_dec31,azylové domy,5605
+2018,residents_dec31,chráněné bydlení,3888
+2019,residents_dec31,chráněné bydlení,3837
+2020,residents_dec31,chráněné bydlení,3925
+2021,residents_dec31,chráněné bydlení,4167
+2022,residents_dec31,chráněné bydlení,4181
+2023,residents_dec31,chráněné bydlení,4342
+2024,residents_dec31,chráněné bydlení,4287
+2025,residents_dec31,chráněné bydlení,4395
+2018,annual_service_clients,Pečovatelská služba,103312
+2019,annual_service_clients,Pečovatelská služba,104658
+2020,annual_service_clients,Pečovatelská služba,100480
+2021,annual_service_clients,Pečovatelská služba,97766
+2022,annual_service_clients,Pečovatelská služba,95011
+2023,annual_service_clients,Pečovatelská služba,92393
+2024,annual_service_clients,Pečovatelská služba,90043
+2025,annual_service_clients,Pečovatelská služba,89341
+2018,annual_service_clients,Odlehčovací služby,12807
+2019,annual_service_clients,Odlehčovací služby,13681
+2020,annual_service_clients,Odlehčovací služby,11464
+2021,annual_service_clients,Odlehčovací služby,12563
+2022,annual_service_clients,Odlehčovací služby,14427
+2023,annual_service_clients,Odlehčovací služby,15240
+2024,annual_service_clients,Odlehčovací služby,16380
+2025,annual_service_clients,Odlehčovací služby,16974
+2018,annual_service_clients,Osobní asistence,9716
+2019,annual_service_clients,Osobní asistence,10123
+2020,annual_service_clients,Osobní asistence,10191
+2021,annual_service_clients,Osobní asistence,10083
+2022,annual_service_clients,Osobní asistence,10454
+2023,annual_service_clients,Osobní asistence,11172
+2024,annual_service_clients,Osobní asistence,11760
+2025,annual_service_clients,Osobní asistence,12491
+2018,annual_service_clients,Terénní programy,76232
+2019,annual_service_clients,Terénní programy,77878
+2020,annual_service_clients,Terénní programy,71484
+2021,annual_service_clients,Terénní programy,58912
+2022,annual_service_clients,Terénní programy,61166
+2023,annual_service_clients,Terénní programy,65694
+2024,annual_service_clients,Terénní programy,65870
+2025,annual_service_clients,Terénní programy,69041
+2018,annual_service_clients,Sociálně aktivizační služby pro rodiny s dětmi,29900
+2019,annual_service_clients,Sociálně aktivizační služby pro rodiny s dětmi,33131
+2020,annual_service_clients,Sociálně aktivizační služby pro rodiny s dětmi,27583
+2021,annual_service_clients,Sociálně aktivizační služby pro rodiny s dětmi,29527
+2022,annual_service_clients,Sociálně aktivizační služby pro rodiny s dětmi,33184
+2023,annual_service_clients,Sociálně aktivizační služby pro rodiny s dětmi,35174
+2024,annual_service_clients,Sociálně aktivizační služby pro rodiny s dětmi,36171
+2025,annual_service_clients,Sociálně aktivizační služby pro rodiny s dětmi,36641
+2018,annual_service_clients,Podpora samostatného bydlení,1112
+2019,annual_service_clients,Podpora samostatného bydlení,985
+2020,annual_service_clients,Podpora samostatného bydlení,1010
+2021,annual_service_clients,Podpora samostatného bydlení,1041
+2022,annual_service_clients,Podpora samostatného bydlení,1076
+2023,annual_service_clients,Podpora samostatného bydlení,1113
+2024,annual_service_clients,Podpora samostatného bydlení,1188
+2025,annual_service_clients,Podpora samostatného bydlení,1267
+2018,annual_service_clients,Tlumočnické služby,6114
+2019,annual_service_clients,Tlumočnické služby,6195
+2020,annual_service_clients,Tlumočnické služby,6287
+2021,annual_service_clients,Tlumočnické služby,6167
+2022,annual_service_clients,Tlumočnické služby,7004
+2023,annual_service_clients,Tlumočnické služby,7598
+2024,annual_service_clients,Tlumočnické služby,7751
+2025,annual_service_clients,Tlumočnické služby,8052
