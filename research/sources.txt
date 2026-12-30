@@ -53,3 +53,49 @@ CZLOCAL|MŠMT · Model kvalitní místní školské správy (October 2026)|Propo
 CZMF|MŠMT · Školský koeficient v RUD pro obce|Municipality lookup for 2027, link to 2026. Verify coefficients before relying on estimates.
 CZLNEWS|Interior Ministry · Aktuální informace|Reminder to beneficiaries of the 2026 municipal community grant. Items 1-3 and individual grant decisions.
 CZMP|ÚZIS, National Screening Centre · Czech pilot analysis (7 April 2022)|Version 1.0, pp. 5, 28 and 44. VZP mailing arm, historical comparator and broader response.
+CZPS27|Chamber of Deputies · Print 324, 2027 budget|History, dates, promulgation and 157 filings. Descriptions are optional metadata in this analysis.
+CZPACKD|Chamber of Deputies · Print 324/4|Numerical proposals. PDF pp. 5, 22–23, 38, 52 and 56–57. Match chapters, IDs and amounts.
+CZ371D|Chamber of Deputies · Resolution 371|Third reading, 2 December 2026. Incorporates the attached changes to 2027 schedules.
+CZ371A|Chamber of Deputies · Adopted annex|Items 1–10. In particular pp. 1, 4–5 for lines on sport, fares and education.
+CZ371X|Chamber of Deputies · Annex workbook|Sheet z 3. cteni, rows 11–37. Positive and negative amounts including the revenue transfer.
+CZAM1|Chamber of Deputies · Proposal 2485|Print 324, original DOCX. Fares, chapters 327 and 313.
+CZAM2|Chamber of Deputies · Proposal 2486|Print 324, original DOCX. Data protection, funded by chapters 302, 303 and 312.
+CZAM3|Chamber of Deputies · Proposal 2487|Print 324, original DOCX. Sport and pension appropriations, chapters 362 and 313.
+CZRF8D|Czech Fiscal Council · Opinion 8/2026|3 December, pp. 2 and 4. Local balances, pension line and nuclear lending. Check IDs against 324/4.
+CZBC|Czech Finance Ministry · Budget 2027|2 December 2026. Approved revenue, expenditure and balance, including EU funds.
+CZEXEC|Czech Finance Ministry · December 2025 cash accounts|SR celkem, rows 5–13, approved, revised and actual. EU and financial mechanisms separated.
+CZ30|Czech Finance Ministry · Fiscal Outlook, November 2026|Summary, pp. 6–7 and tables 2.1, 2.4.1. Forecast vintage, escape clause and debt definitions.
+CZBQ3D|Czech Finance Ministry · Debt portfolio, Q1–Q3 2026|Tables 15–16. State debt, maturity, short-term share and time to next interest reset.
+CZLAUG|Czech Finance Ministry · Local budgets, August 2026|Introduction, regions and municipalities. Shared tax change, Prague and non-teaching staff.
+CZPENX|Czech Finance Ministry · Pension account, October 2026|Cumulative cash, rows 3–194 with administration notes. Latest year incomplete.
+CZRFLD|Czech Fiscal Council · Long-term sustainability 2026|Box 3.1, especially pp. 34–35, alternative assumptions on retirement age and indexation.
+EUFIN|Eurostat · Government deficit and debt|GOV_10DD_EDPT1. S13, % GDP, CZ and NL, B9, GD, P51G, D41PAY. Updated 21 October 2026.
+EUCOF|Eurostat · Expenditure by function|GOV_10A_EXP. TE by COFOG, S13, % GDP, CZ and NL. Last populated year 2024.
+IMFBAL|IMF DataMapper · General government balance|GGXCNL_NGDP. Net lending or borrowing as % GDP. Values may include estimates.
+IMFDEBT|IMF DataMapper · General government gross debt|GGXWDG_NGDP, % GDP. CZE, NLD, SGP. No deduction of financial assets.
+NLTRE|De Nederlandsche Bank · Trend-based fiscal policy|Spending decisions, automatic stabilisers and the risk of operating close to EU limits.
+NLBUD|Dutch Finance Ministry · Miljoenennota 2027|Sections 1.3 and 2.2. Revenue and expenditure frameworks and projected EMU balance.
+NLIBO|Dutch Finance Ministry · Interdepartmental policy studies|Mandate, independent chair, policy options and the non-veto principle in an IBO.
+NLCW|Dutch Finance Ministry · Comptabiliteitswet 3.1|Government proposals, objectives, instruments, financial effects and assessment.
+NLP|De Nederlandsche Bank · Pensions|Three pillars and supervision. Use for system structure only.
+NLPT|De Nederlandsche Bank · New pension system|Personal pension account, information duties, transfer calculations and risks.
+SGDEB|Singapore Finance Ministry · Assets and liabilities|Foreign reserves, exchange rate operations, SSGS, borrowing restrictions and net asset position.
+SGLOAND|Singapore Finance Ministry · Borrowing overview 2025|pp. 4–6. Eligibility, safeguards and instruments outstanding on 31 December 2024.
+SGNIRC|Singapore Finance Ministry · Net investment returns|NIR and NII calculations, liabilities, expected real returns and presidential concurrence.
+SGFIS|Singapore Finance Ministry · Fiscal policy overview|Ministry estimate of the contribution from investment returns to government revenue.
+SGPF|Singapore Ministry of Manpower · Central Provident Fund|Contributions, accounts, Workfare, payout eligibility and Basic Retirement Sum.
+SGML|MoneySense Singapore · Retirement income options|CPF LIFE alongside other income sources, including housing choices with conditions.
+CZACT|Office of the Czech Government · State Employees Act|Act 195/2026 Sb., effective date, scope, exclusions, Labour Code and implementation office.
+CZ770|Czech Government · Resolution 770|19 November 2026. Parts I and II approve the schedule and assign the 2028 submission.
+CZSTA|Office of the Czech Government · Posts at 1 January 2027|pp. 1–2. Approved establishment, physical positions, scope changes and comparable totals.
+CZSTA0|Czech Government · Posts at 1 January 2026|p. 1. Earlier scope and total physical positions under Act 234/2014 Sb.
+CZRULE|Office of the Czech Government · Staffing instructions|As of 1 November 2026, Arts 1–3. OSYS terms, positions and change processes.
+CZY24D|Czech Government · Civil service annual report 2024|pp. 61–62. Table 8, denominators and coverage by employees on other contracts.
+NLVP|Dutch senior civil service · Vacancy process|Steps 4–6. Selection committee, assessment and prospective colleagues.
+NLABDNUM|Algemene Bestuursdienst · 2025 annual report|ABD scope at year end. Management roles at scale 15 and above and scope exclusions.
+SGLEAD|Singapore Public Service Division · Leadership careers|Leadership Programme, General Phase, sector experience and mid-career pathways.
+SGATTR|Singapore Public Service Division · Parliamentary reply|5 May 2026. Leadership assessment, workforce outcomes and organisational health.
+CZCNB|Czech National Bank · About the CNB|Price stability mandate, independence, supervision and resolution powers.
+NLMON|De Nederlandsche Bank · ECB monetary policy|Governing Council rate decisions and the DNB president’s seat.
+NLSUP|De Nederlandsche Bank · Financial supervision|Euro area supervision of banks, ECB and domestic responsibilities.
+SGHOLD|Singapore Finance Ministry · Reserve managers|MAS liquidity requirements and mandates of GIC and Temasek.

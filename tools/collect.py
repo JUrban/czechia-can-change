@@ -35,8 +35,10 @@ def fetch(pair):
     assert re.fullmatch('[A-Za-z0-9_-]+',key) and url.startswith('https://')
     dest=cache/key
     metadata=cache/(key+".meta")
-    if not metadata.exists() or not dest.exists() or json.loads(metadata.read_text())['url'] != url:
-        p = subprocess.run(['curl','-sSL','--max-time','55','--max-filesize','75000000','--proto','=https','--retry','1','-o',dest.with_suffix('.part'),'-w','%{http_code} %{url_effective}',url],capture_output=True,text=True)
+    if metadata.exists() and json.loads(metadata.read_text())['url'] != url:
+        raise ValueError(f'ID {key} has a different URL in this cache. Assign a new ID.')
+    if not metadata.exists() or not dest.exists():
+        p = subprocess.run(['curl','-sSL','--max-time','55','--retry-max-time','70','--max-filesize','75000000','--proto','=https','--retry','1','-o',dest.with_suffix('.part'),'-w','%{http_code} %{url_effective}',url],capture_output=True,text=True)
         if p.returncode or not p.stdout.startswith('200 '):
             print(key,p.stdout,p.stderr.strip(),flush=True)
             return
@@ -46,5 +48,7 @@ def fetch(pair):
 if __name__=="__main__":
     with open(sys.argv[1]) as input_file:
         jobs = [line.strip().split(maxsplit=1) for line in input_file if line.strip() and not line.startswith('#')]
+    if len(dict(jobs))!=len(jobs):
+        raise ValueError('Duplicate ID in acquisition list')
     with concurrent.futures.ThreadPoolExecutor(5) as pool:
         list(pool.map(fetch,jobs))

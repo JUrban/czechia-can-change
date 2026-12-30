@@ -18,3 +18,12 @@ WSP_DYN_LE00_IN https://api.worldbank.org/v2/country/CZE;NLD;SGP/indicator/SP.DY
 WSP_DYN_TFRT_IN https://api.worldbank.org/v2/country/CZE;NLD;SGP/indicator/SP.DYN.TFRT.IN?format=json&per_page=300
 WSP_POP_65UP_TO_ZS https://api.worldbank.org/v2/country/CZE;NLD;SGP/indicator/SP.POP.65UP.TO.ZS?format=json&per_page=300
 WSP_POP_TOTL https://api.worldbank.org/v2/country/CZE;NLD;SGP/indicator/SP.POP.TOTL?format=json&per_page=300
+CZPS27 https://www.psp.cz/sqw/historie.sqw?o=10&t=324
+CZ371X https://www.psp.cz/sqw/text/orig2.sqw?idd=292946
+CZPACKD https://www.psp.cz/sqw/text/orig2.sqw?idd=283599
+EUFIN https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10dd_edpt1?lang=en&geo=CZ&geo=NL&unit=PC_GDP&sector=S13&sinceTimePeriod=2014
+EUCOF https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_exp?lang=en&geo=CZ&geo=NL&unit=PC_GDP&sector=S13&na_item=TE&sinceTimePeriod=2014
+IMFBAL https://www.imf.org/external/datamapper/api/v1/GGXCNL_NGDP/CZE/NLD/SGP
+IMFDEBT https://www.imf.org/external/datamapper/api/v1/GGXWDG_NGDP/CZE/NLD/SGP
+CZEXEC https://mf.gov.cz/assets/attachments/2025-12-31_Tabulka-mesicni-pokladni-plneni-12-2025.xlsx
+CZPENX https://mf.gov.cz/assets/attachments/2026-10-31_Hospodareni-systemu-duchodoveho-pojisteni.xlsx

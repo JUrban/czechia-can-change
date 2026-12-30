@@ -1,0 +1,12 @@
+CZLOCALD https://mf.gov.cz/en/fiscal-policy/monthly-reports-on-the-management-of-ter/2026/monthly-reports-on-the-management-of-ter-64893
+CZLOC https://mf.gov.cz/cs/rozpoctova-politika/uzemni-rozpocty/hospodareni-uzemnich-rozpoctu
+CZBST https://mf.gov.cz/en/fiscal-policy/state-debt/publications-and-presentations/funding-and-debt-management-strategy
+CZBY https://mf.gov.cz/en/fiscal-policy/state-debt/publications-and-presentations/government-debt-management-annual-report
+CZBQ https://mf.gov.cz/en/fiscal-policy/state-debt/publications-and-presentations/debt-portfolio-management-quarterly-review
+CZBQ3 https://mf.gov.cz/en/fiscal-policy/state-debt/publications-and-presentations/debt-portfolio-management-quarterly-review/2026/debt-portfolio-management-quarterly-report-1st-3rd-65503
+CZBST2 https://mf.gov.cz/en/fiscal-policy/state-debt/publications-and-presentations/funding-and-debt-management-strategy/2026/the-czech-republic-funding-and-debt-management-str-64597
+CZLOCALC https://mf.gov.cz/cs/rozpoctova-politika/uzemni-rozpocty/hospodareni-uzemnich-rozpoctu/mesicni-zpravy-o-hospodareni-uzemnich-ro/2026/mesicni-hospodareni-uzemnich-rozpoctu-v-64882
+CZLAUG https://mf.gov.cz/en/fiscal-policy/monthly-reports-on-the-management-of-ter/2026/report-on-the-budgetary-performance-of-municipalit-65750
+CZBQ3D https://mf.gov.cz/assets/attachments/2026-09-30_Debt-Portfolio-Management-Quarterly-Report-2026-Q3.pdf
+CZBST2D https://mf.gov.cz/assets/attachments/2026-07-17_The-Czech-Republic-Funding-and-Debt-Management-Strategy-for-2026-Second-Half-Update_v01.pdf
+CZLOCAL https://msmt.gov.cz/media/wp-content/uploads/2026/10/Model-kvalitni-mistni-skolske-spravy_.pdf
