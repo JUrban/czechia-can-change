@@ -1,0 +1,13 @@
+SGFW https://www.mom.gov.sg/employment-practices/good-work-practices/flexible-work-arrangements
+SGREQ https://www.mom.gov.sg/newsroom/press-releases/2024/0416-tripartite-guidelines-on-flexible-work-arrangement-requests
+NLFW https://business.gov.nl/regulation/working-hours-adjustment/
+NLRQ https://www.government.nl/topics/working-hours/question-and-answer/how-can-i-change-my-working-hours
+NLSC https://www.rijksoverheid.nl/onderwerpen/arbeidsovereenkomst-en-cao/vraag-en-antwoord/wanneer-mag-ik-meer-of-minder-uren-werken
+NLSH https://www.rijksoverheid.nl/onderwerpen/gemeenten/samenwerking-gemeenten
+CZPS https://www.psp.cz/docs/laws/1995/90.html
+CZLAW https://www.zakonyprolidi.cz/cs/2006-262
+SGPA https://www.parliament.gov.sg/about-us/structure/select-committees
+SGMED https://www.moh.gov.sg/newsroom/healthier-sg-enrolment-data/
+SGD https://www.life.gov.sg/
+NLJ2 https://www.rechtspraak.nl/English
+CZINV https://www.zakonyprolidi.cz/cs/1992-589

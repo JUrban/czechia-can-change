@@ -1,0 +1,51 @@
+CZP|Chamber of Deputies · Ústava České republiky|Arts 15-18, 39-42, 45-50, 54, 67-68, 80-83, 87, 97-105. Constitutional allocation of powers.
+CZPS|Chamber of Deputies · Act 90/1995 Sb.|Rules of procedure, §§86, 91-92, 94, 94a and 95. Check consolidated law before tabling.
+CZV|OECD · Public Governance Reviews, Czech Republic (2023)|pp. 26-27, ch. 3. Historical diagnosis of impact assessment and review.
+CZRL|European Commission · Czechia (17 July 2026)|Rule of Law Report, SWD(2026) 903, pp. 1-2, 5-6, 14. Justice measures and consultation.
+CZRX|Office of the Government · Ex post RIA|Opening explanation and annual review plan. Change effective January 2025.
+CZREV|Office of the Government · Published reviews|2025 and 2026 lists of ministry submissions and commission opinions.
+CZPARC|RIA Commission · Parental allowance (5 February 2026)|Opinion 46895-2025-UVCR, pp. 1-2. Evaluation design and concurrent shocks.
+NLPA|Government of the Netherlands · Parliament|States General, accountability and the role of both houses.
+NLEK|Dutch Senate · English introduction|Review, undertakings and committee scrutiny, limits on amendments.
+NLG|Government of the Netherlands · About the government|Constitutional monarchy, ministerial responsibility and state secretaries.
+NLRL|European Commission · Netherlands (17 July 2026)|Rule of Law Report, pp. 6-7. Comparable first-instance measures and programme limitations.
+NLJ|Government of the Netherlands · The Dutch court system|Independence, jurisdictions and operational remit of the Council for the Judiciary.
+NLAU|Netherlands Court of Audit · About the Court|Statutory task, Accountability Day and reports to Parliament.
+SGG|Parliament of Singapore · System of Government|Branches, unicameral legislature and roles of President and Prime Minister.
+SGP|Parliament of Singapore · Functions|Readings, Question Time and financial scrutiny by ministry.
+SGJC|Singapore Courts · Community Justice and Tribunals System|Covered tribunals, pre-filing assessment and guided applications.
+SGA|Auditor-General’s Office Singapore · Annual report|FY2025/26 report submission and tabling dates on the home page.
+SGCU|Parliament of Singapore · Public Accounts Committee|Terms of reference for examination of appropriations and accounts.
+CZE|OECD · Economic Surveys, Czechia (2025)|pp. 33-35, Table 1.7, Box 4.3 p. 96, pp. 103, 115, 117. Municipalities and education.
+CZSO|Interior Ministry · Přehled společenství|Opening totals and association list. Live page without a clear statistical reference date.
+CZLU|Interior Ministry · Sdílený úředník|§53e, Act 128/2000 Sb., expanded scope from 2025, agreement and direction of staff.
+CZLE|Interior Ministry · Školství|Shared services and the Kvalitní Místní školská správa project description.
+CZLQ|Interior Ministry · Veřejné zakázky|Administration for members versus central purchasing, Act 134/2016 Sb.
+NLR|Government of the Netherlands · Provinces|Regional accessibility, economic policy and rural spatial planning.
+NLD|Government of the Netherlands · Municipalities|Devolution and support for benefit recipients seeking work.
+SGTU|Singapore Ministry of National Development · About Town Councils|History and responsibility for common property in HDB estates.
+SGTR|Singapore Ministry of National Development · Management report|TCMR indicators, five reporting areas and performance bands.
+CZHPD|OECD and European Observatory · Czechia health profile (2025)|pp. 6, 10-11, 13. Specialist access, screening, footnote 1 and heart failure.
+NLH2D|OECD and European Observatory · Netherlands health profile (2025)|pp. 6 and 10-11. GP role and decline in screening participation.
+CZNSP|National Screening Centre · Screeningový proces|Eligibility from 1 January 2026 and follow-up of positive stool tests.
+CZNSE|Czech screening programme · Pro koho je program určen?|Eligibility, primary care distribution, colonoscopy alternative and intervals.
+CZCOVER|NZIP · Screening reach, PPS-02-08|Methods and age range. Three-year stool test or ten-year screening colonoscopy, by residence.
+CZFOLLOW|NZIP · Positive tests and colonoscopy, PPS-02-05|Field definitions T and K, six months, historical coverage 2010-24, worked regional example.
+CZWAIT|NZIP · Waiting times, PPS-02-07|Quarterly provider means, geography, volume exclusions and one-year lookback.
+NLNS|RIVM · Colorectal cancer screening programme|Age range, home kit, laboratory return, result letter and further diagnosis.
+SGHS|Ministry of Health Singapore · Healthier SG Screening|Subsidies for eligible enrolled citizens at their registered clinic.
+SGHA|Ministry of Health Singapore · Healthier SG enrolment|July 2023 rollout, paragraphs 1-4. Choice of clinic and assisted enrolment.
+FIT3|Jager et al. · Mailed outreach versus usual care (2019)|Digestive Diseases and Sciences. Abstract, seven US trials. DOI 10.1007/s10620-019-05587-6.
+PISA|OECD · PISA 2022 Results, Volume I (2023)|Tables I.1 and I.2, pp. 28-31 and sampling note, Annex A2. Mathematics, reading and science.
+NLE|Government of the Netherlands · Secondary education|VMBO, HAVO and VWO, broad curricula in lower years.
+SGE|Ministry of Education Singapore · Secondary curriculum|Full Subject-Based Banding, 2024 cohort, posting groups and exceptions.
+CZSD|MŠMT · Prohlížeče výkonových dat vysokých škol|2025 data catalogue, separate person and programme views, secondary transitions.
+CZUNI2|MŠMT · Brzké konce|All public and private universities, default table, entry years 2001-22 and non-return definition.
+NLU|Study in NL · Universities of applied sciences|Internships and duration of associate and professional bachelor programmes.
+SGU|Ministry of Education Singapore · Autonomous universities|Applied and research-intensive missions, joint Graduate Employment Survey.
+CZLAB|MPSV · Labour Code, Act 262/2006 Sb.|§241(2)-(3). Eligible requests, operational grounds and written reasons.
+CZCSS|ČSSZ · Slevy na pojistném|Employer relief from February 2023, eligibility, hours, exclusions and calculation.
+CZPART|MPSV · Review of Act 216/2022 Sb.|Executive summary pp. 2-3. Take-up, modelling of costs and proposal to modify relief.
+CZPARTC|RIA Commission · Part-time work (30 January 2026)|Opinion 48392-2025-UVCR, pp. 1-2, trends, comparisons and multiple analyses.
+NLSC|Dutch government · Wanneer mag ik meer of minder uren werken?|Written request, timing, eligibility, care exceptions and grounds for refusal.
+SGFW|Ministry of Manpower Singapore · Flexible work requests|Tripartite guidelines, formal process, two-month response and informal arrangements.

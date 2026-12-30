@@ -1,0 +1,9 @@
+CZLAB https://ppropo.mpsv.cz/zakon_262_2006
+CZCSS https://www.cssz.cz/slevy-na-pojistnem
+CZLAB2 https://www.e-sbirka.cz/sb/2006/262
+CZLAB3 https://www.mpsv.cz/prava-rodicu
+CZPSA https://www.e-sbirka.cz/sb/1995/90
+SGCU https://www.parliament.gov.sg/about-us/structure/select-committees/public-accounts-committee
+NLCP https://www.cpb.nl/en/analysis-economic-effects-financial-appendix-coalition-agreement
+NLCP2 https://www.cpb.nl/en/what-does-cpb-do
+NLGG https://www.rijksoverheid.nl/onderwerpen/gemeenten
