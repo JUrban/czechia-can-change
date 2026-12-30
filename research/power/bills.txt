@@ -1,0 +1,17 @@
+PWU0 https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nrg_pc_204?lang=en&geo=CZ&geo=NL&sinceTimePeriod=2019
+PWU1 https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nrg_pc_205?lang=en&geo=CZ&geo=NL&sinceTimePeriod=2019
+PWU2 https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nrg_pc_204_c?lang=en&geo=CZ&geo=NL&sinceTimePeriod=2019
+PWU3 https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nrg_pc_205_c?lang=en&geo=CZ&geo=NL&sinceTimePeriod=2019
+PWU4 https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nrg_bal_peh?lang=en&geo=CZ&geo=NL&sinceTimePeriod=2019&unit=GWH
+PWU5 https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nrg_bal_s?lang=en&geo=CZ&geo=NL&sinceTimePeriod=2019&unit=GWH
+PWER https://eru.gov.cz/
+PWYEAR https://eru.gov.cz/rocni-zprava-o-provozu-elektrizacni-soustavy-cr-pro-rok-2025
+PWCEZ https://www.cezdistribuce.cz/
+PWEMA https://www.ema.gov.sg/resources/singapore-energy-statistics
+PWSGP https://www.ema.gov.sg/consumer-information/electricity/buying-electricity/buying-at-regulated-tariff
+PWSGU https://www.govbenefits.gov.sg/
+PWAC https://www.acm.nl/en/energy
+PWNL https://www.rijksoverheid.nl/onderwerpen/energie-infrastructuur
+PWCEPS https://www.ceps.cz/cs/hodnoceni-zdrojove-primerenosti
+PWMPO https://mpo.gov.cz/cz/energetika/
+PWSP https://www.spgroup.com.sg/our-services/utilities/tariff-information

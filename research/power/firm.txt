@@ -1,0 +1,16 @@
+PWNEWS https://eru.gov.cz/aktualni-sdeleni
+PWSTEEL https://mpo.gov.cz/cz/prumysl/zpracovatelsky-prumysl/hutni-a-ocelarsky-prumysl/
+PWIND https://eru.gov.cz/ipnc
+PWEND https://www.ceps.cz/cs/ke-stazeni/analyza-potrebnosti-zdroju/dokument-ke-stazeni?files=zaverecna-zprava-spolecnosti-ceps.pdf
+PWMA https://www.ceps.cz/cs/ke-stazeni/zdrojova-primerenost/hodnoceni-zdrojove-primerenosti?files=maf-cz-2023.pdf
+PWNORM https://www.ceps.cz/cs/ke-stazeni/zdrojova-primerenost/metodika-pro-hodnoceni-zdrojove-primerenosti?files=aktualizace-hodnot-voll-cone-a-normy-spolehlivosti-2023.pdf
+PWSAM1 https://www.sagit.cz/info/sb25360
+PWSAM2 https://www.sagit.cz/info/sb26035
+PWSAM3 https://www.sagit.cz/info/sb26152
+PWP2 https://eru.gov.cz/aktualni-sdeleni?page=1
+PWP3 https://eru.gov.cz/aktualni-sdeleni?page=2
+PWP4 https://eru.gov.cz/aktualni-sdeleni?page=3
+PWP5 https://eru.gov.cz/aktualni-sdeleni?page=4
+PWSS https://tablebuilder.singstat.gov.sg/api/table/resourceid?keyword=power%20generation&searchOption=all
+PWSE https://www.enterprisesg.gov.sg/financial-support/energy-efficiency-grant/advanced
+PWIN https://www.sfzp.cz/dotace-a-pujcky/modernizacni-fond/vyzvy/

@@ -1,0 +1,16 @@
+PWDM https://www.cezdistribuce.cz/cs/mapy-dostupne-kapacity-distribucni-site/mapa-pro-odbery
+PWGS https://www.cezdistribuce.cz/cs/mapy-dostupne-kapacity-distribucni-site/mapa-pro-vyrobny
+PWSTO https://www.cezdistribuce.cz/cs/mapy-dostupne-kapacity-distribucni-site/mapa-pro-akumulace
+PWSA https://www.sagit.cz/info/sb25151
+PWJS https://www.ceps.cz/assets/js/functions.js
+PWCH https://www.ceps.cz/cs/rozvoj-ps
+PWNLH https://www.netbeheernederland.nl/nieuws
+PWTE https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32016R1952
+PWE https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32016R1952
+PWACM https://www.acm.nl/nl/energie
+PWEK https://eru.gov.cz/tiskove-zpravy
+PWDF https://www.mpo.gov.cz/cz/prumysl/
+PWGM https://www.mpo.gov.cz/cz/energetika/energeticka-ucinnost/
+PWEK2 https://eru.gov.cz/tiskove-zpravy?page=1
+PWGC https://www.gobusiness.gov.sg/energy-efficiency-grant/
+PWSFY https://www.enterprisesg.gov.sg/financial-support/energy-efficiency-grant

@@ -1,0 +1,17 @@
+PWA26 https://eru.gov.cz/sites/default/files/obsah/prilohy/erv022026.pdf
+PWB26 https://eru.gov.cz/sites/default/files/obsah/prilohy/erv192025.pdf
+PWL26 https://eru.gov.cz/sites/default/files/obsah/prilohy/erv182025.pdf
+PWLX26 https://eru.gov.cz/sites/default/files/obsah/prilohy/ceny-nn26-1.xlsx
+PWH26 https://eru.gov.cz/sites/default/files/obsah/prilohy/erv172025.pdf
+PWCM https://www.cezdistribuce.cz/cs/mapy-dostupne-kapacity-distribucni-site
+PWNJ0 https://opendata.cbs.nl/ODataApi/OData/84672NED/TypedDataSet?$format=json
+PWNJ1 https://opendata.cbs.nl/ODataApi/OData/84672NED/DataProperties?$format=json
+PWNJ2 https://opendata.cbs.nl/ODataApi/OData/84672NED/TableInfos?$format=json
+PWCSK https://www.ceps.cz/download-data/166894/zaverecna-zprava-spolecnosti-ceps.pdf
+PWLAW https://www.zakonyprolidi.cz/cs/2025-151
+PWLW https://www.e-sbirka.cz/sb/2025/151
+PWO https://www.psp.cz/sqw/sbirka.sqw?cz=151&r=2025
+PWNI https://www.rijksoverheid.nl/onderwerpen/energie-thuis/energiebelasting
+PWNLT https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/zakelijk/overige_belastingen/belastingen_op_milieugrondslag/energiebelasting/
+PWET https://energy.ec.europa.eu/topics/markets-and-consumers/energy-prices-and-costs-europe_en
+PWETS https://climate.ec.europa.eu/eu-action/carbon-markets/eu-emissions-trading-system-eu-ets/free-allocation_en
