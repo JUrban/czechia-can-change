@@ -17,7 +17,8 @@ def validate(read,raw):
     for a in (fund[:8],fund[8:]):
         for key in ('income','expense','basic_bank','providers_past_due','providers_not_due'):
             assert abs(sum(D(r[key]) for r in a[:-1])-D(a[-1][key]))<D('.001')
-    assert D(fund[-1]['balance'])-D(fund[-1]['providers_past_due'])+D(fund[7]['providers_past_due']) < -18992000
+    adjusted=D(fund[-1]['balance'])-D(fund[-1]['providers_past_due'])+D(fund[7]['providers_past_due'])
+    assert adjusted==D('-18992838.6301')
     with open(src/'base-years.csv') as f:comparison=list(csv.DictReader(f))
     assert len(comparison)==13
     for r in comparison:
@@ -47,6 +48,25 @@ def validate(read,raw):
         if a: assert D(a)*D(b)/10000==D(c)
         else: assert not c
     assert sum(D(r['total_czk']) for r in read('seq-school'))==2576529
+    # Catch a table that drifts away from the offline worksheet during editing.
+    first=[list(map(int,r.values()))[7:] for r in years if list(map(int,list(r.values())[:6]))==[1,0,1,5,8000,6]]
+    assert len(first)==4
+    narrow=sum(int(r['value_czk']) for r in read('seq-first'))
+    assert narrow==359200 and sum(r[6] for r in first)+narrow==5471200
+    for lang in ['e','c']:
+        def entry(suffix):
+            return Path('manuscript/00'+lang+'01p1'+suffix+'.md').read_text()
+        def money(x):
+            return f'{x:,}'.replace(',', ' ' if lang=='c' else ',')
+        lines=[l for l in entry('b').splitlines() if l.startswith('|')][2:]
+        expected=[[money(r[i]) for r in first[:2]] for i in range(7)]
+        assert [l.split('|')[2:-1] for l in lines]==expected
+        for amt in [first[0][8],first[1][8],narrow,5471200,1903200]:
+            assert money(amt) in entry('b')
+        lines=[l.split('|')[2:-1] for l in entry('c').splitlines() if l.startswith('|')][2:]
+        def money_bn(amount):
+            return f'{D(amount)/1000000:.2f}'.replace('-','−').replace('.',',' if lang=='c' else '.')
+        assert lines==[[money_bn(r[key]) for r in [fund[7],fund[-1]]] for key in ['income','expense','balance','providers_past_due']]
     if raw:
         def page(k,n):
             return ' '.join(Path('.cache/'+k+'.txt').read_text().split('\f')[n-1].split())

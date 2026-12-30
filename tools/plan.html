@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="cs">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kdo zaplatí v lednu? · Co může Česko změnit</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#122f43;--sea:#006b62;--line:#c5d5d3;--clay:#9c381d;color:var(--ink);background:#f7f8f5;font:16px/1.53 "Open Sans",Arial,sans-serif}
+body,h1,h2,p{margin:0}header{background:var(--ink);color:white}
+main,nav{max-width:1050px;margin:auto;padding:28px 4vw}nav{display:flex;gap:12px 24px;flex-wrap:wrap;justify-content:space-between;padding-block:17px}
+a{color:var(--sea);text-underline-offset:.2em}header a{color:white}
+h1,h2{font:500 clamp(2rem,4vw,3rem)/1.13 Georgia,"Liberation Serif",serif;margin:.26em 0}
+p{max-width:78ch;margin:.7em 0}
+.over{font-size:.77rem;letter-spacing:.13em;text-transform:uppercase;color:var(--sea);font-weight:bold}
+section{padding:10px 0 34px}section+section{padding-top:32px;border-top:2px solid var(--ink)}
+.grid,.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;align-items:end;margin:18px 0}
+.cards{align-items:stretch}
+label{font-weight:600;display:block;font-size:.95rem}
+input,select,button{font:inherit;background:white;border:1px solid #6f8883;color:var(--ink);border-radius:3px;padding:.55em .75em;max-width:100%;width:100%;min-height:44px;margin-top:.25em}
+button{color:var(--sea);border-color:var(--sea);cursor:pointer;font-weight:600;margin-right:8px;width:auto}
+button:hover{background:var(--ink);color:white}
+:focus-visible{outline:3px solid #de6d37;outline-offset:3px}
+input[type=checkbox]{width:20px;min-height:20px;height:20px;vertical-align:middle}
+article{border-top:4px solid var(--sea);padding:17px;background:white;font-variant-numeric:tabular-nums}
+article strong{display:block;color:var(--sea);font-size:clamp(1.34rem,2.1vw,1.8rem);margin:.23em 0;line-height:1.28}
+article .bar{height:10px;display:flex;gap:1px;margin-block:12px}
+.bar i{flex:1;background:var(--sea)}.bar i.out{background:#d77751}.bar i:nth-child(14){margin-right:5px}
+.note{font-size:.92em;color:#405865}small{display:block}
+.warn{color:var(--clay);font-weight:600}
+aside{padding:8px 18px;background:#e6f2ee;border-left:4px solid var(--sea)}
+@media(max-width:740px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.cards{grid-template-columns:1fr;gap:9px}article{padding:12px 16px}.bar{max-width:340px}}
+@media(max-width:405px){.grid{grid-template-columns:1fr;gap:8px}main{padding-top:14px}}
+
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;background:white;text-align:right}
+th,td{padding:10px 12px;border-bottom:1px solid var(--line);white-space:nowrap}th:first-child{text-align:left}
+thead{background:#e2eeec}tbody th{font-weight:600}tr.total{font-weight:bold;background:#e2eeec}
+.scroll{overflow-x:auto;margin:18px 0}article:nth-child(3){border-color:var(--clay)}
+article:nth-child(3) strong{color:var(--clay)}.visual{width:108px;padding-inline:0}.visual i{display:block;height:10px;background:var(--sea)}
+@media(max-width:740px){.visual{display:none}td,th{padding:7px 8px}article strong{display:inline-block;margin-left:10px}}
+</style>
+<body>
+<header><nav><a href="index.html#s00c01p1">← Kdo zaplatí v lednu?</a><a href="index.html#s00e01p1">English paper →</a></nav></header>
+<main>
+<section>
+<div class="over">Plán na roky 2027–2030 · model v Kč</div>
+<h1>Kdy odejdou peníze?</h1>
+<p>V prosinci proběhne vyšetření, v lednu přijde úhrada. Změňte odstup platby a porovnejte oba roky. Do výpočtu vstupují různí plátci. Závazek pojišťovny nemůže uhradit obec z peněz určených na dětskou skupinu.</p>
+<noscript>Pro výpočet zapněte JavaScript nebo použijte tabulky na konci stránky.</noscript>
+<form id="settings">
+<div class="grid">
+<label>Týmy pro zakázky obcí<select id="team"><option value="1">Jeden tým</option><option value="3">Tři týmy</option></select></label>
+<label>Zakázky a delší péče o děti<select id="renew"><option value="0">Konec v červnu 2028</option><option value="1">Až do prosince 2030</option></select></label>
+<label>Podpora výzkumné skupiny<select id="months"><option value="0">Bez podpory</option><option value="3">3 měsíce</option><option selected value="6">6 měsíců</option><option value="9">9 měsíců</option></select></label>
+<label>Nárůst účasti na vyšetření<select id="gain"><option value="0">Žádný</option><option value="2">2 procentní body</option><option selected value="5">5 procentních bodů</option><option value="8">8 procentních bodů</option></select></label>
+<label>Cena za vyšetření navíc<select id="price"><option value="4000">4 000 Kč</option><option selected value="8000">8 000 Kč</option><option value="12000">12 000 Kč</option></select></label>
+<label>Úhrada za vyšetření<select id="lag"><option value="0">Ve stejném měsíci</option><option selected value="1">O měsíc později</option><option value="2">O dva měsíce později</option></select></label>
+</div>
+<button type="button" id="sample">Tři týmy a prodloužení</button><button type="button" id="defaults">Původní příklad</button>
+</form>
+<div aria-live="polite">
+<div class="cards">
+<article>Práce v roce 2027<strong id="work"></strong><small>Hodnota poskytnutých služeb</small></article>
+<article>Platby v roce 2027<strong id="paid"></strong><small>Při zvoleném odstupu úhrady</small></article>
+<article>Do dalšího roku<strong id="due"></strong><small>Prosincový zůstatek k úhradě</small></article>
+</div>
+<aside id="explain"></aside>
+</div>
+</section>
+<section>
+<div class="over">Rozpis podle plátců</div>
+<h2>Co se v daném roce zaplatí</h2>
+<p>Odstup platby platí jen pro vyšetření navíc. Všechno ostatní oceňujeme v měsíci práce. Část mohou vykonat stávající zaměstnanci. Čísla proto nelze převzít jako požadavek na nové peníze.</p>
+<div class="scroll" tabindex="0" role="region" aria-label="Platby v jednotlivých letech">
+<table aria-label="Model plateb v Kč"><thead><tr><th>Účel a plátce</th><th>2027</th><th>2028</th><th>2029</th><th>2030</th><th>Celkem v Kč</th></tr></thead><tbody id="lines"></tbody></table>
+</div>
+<p id="tail"></p>
+<h2>Čtvrtletní vývoj</h2>
+<p>Sloupec „Zbývá“ ukazuje vyšetření čekající na úhradu ke konci čtvrtletí. Zůstatky nelze sčítat. O prodlení rozhoduje skutečná splatnost.</p>
+<div class="scroll" tabindex="0" role="region" aria-label="Práce a úhrady ve čtvrtletích">
+<table aria-label="Čtvrtletí v Kč"><thead><tr><th>Období</th><th>Práce</th><th>Platby</th><th class="visual" aria-hidden="true"></th><th>Zbývá</th></tr></thead><tbody id="quarters"></tbody></table>
+</div>
+</section>
+<section>
+<div class="over">Jak číst odhad</div>
+<h2>Které výdaje chybějí?</h2>
+<p>Navíc počítáme se 388 hodinami kontrol a příprav za 359 200 Kč bez určeného termínu. Zvlášť je potřeba ocenit zavedení služby, další léčbu, zastupování, případné ukončení smluv i vyhodnocení. Výpočet nezahrnuje plošné změny zákonů ani další školní výuku.</p>
+<p>Na jaře zkoušíme předání osmi pacientů domů. Od července 2027 běží delší otevírací doba, sdílené zakázky, případná podpora vědců a šest měsíců pomoci s objednáním pro 2 400 lidí. Vyšetření navíc rozkládáme rovnoměrně od srpna do ledna. Ceny držíme stálé. Pokračování vyžaduje nové rozhodnutí.</p>
+<p><a href="index.html#s19d1x">Návrh usnesení vlády</a> · <a href="evidence/seq-years.csv">Roční varianty v CSV</a> · <a href="evidence/seq-quarter.csv">Základní čtvrtletní příklady</a> · <a href="research/sequence/README.md">Metoda</a></p>
+</section>
+</main>
+<script>
+const el=id=>document.getElementById(id)
+const num=x=>x.toLocaleString("cs-CZ").replace(/[\u00a0\u202f]/g," ")
+const money=x=>num(x)+" Kč"
+function model(teams,renew,lag,gain,price,months,step=12){
+ let out=[],due=0
+ for(let first=1;first<=48;first+=step){
+  let amounts=Array(9).fill(0)
+  for(let m=first;m<first+step;m++){
+   let active=m>=7&&(m<=18||renew)
+   let a=active?teams*125000:0,b=m>=7&&m<=12?130000:0,c=m>=8&&m<=13?4*gain*price:0
+   let d=m>=4&&m<=6?9600:0,e=m>=7&&m<7+months?240000:0,f=active?33600:0
+   let paid=m>=8+lag&&m<=13+lag?4*gain*price:0
+   due+=c-paid
+   let cost=a+b+c+d+e+f
+   ;[a,b,c,d,e,f,cost,paid,cost+paid-c].forEach((v,i)=>amounts[i]+=v)
+  }
+  out.push([...amounts,due])
+ }
+ return out
+}
+function draw(){
+ const args=["team","renew","lag","gain","price","months"].map(k=>+el(k).value)
+ const years=model(...args),quarters=model(...args,3)
+ for(let [k,i] of [["work",6],["paid",8],["due",9]])el(k).textContent=money(years[0][i])
+ el("explain").textContent="Počet vyšetření navíc je "+24*args[3]+". Za pomoc s objednáním počítáme vždy 780 000 Kč. V roce 2028 zaplatí pojišťovna za dodatečná vyšetření "+money(years[1][7])+", z toho "+money(years[0][9])+" za práci z roku 2027."
+ const titles=["Zakázky · svazek obcí","Objednání · pojišťovna","Vyšetření · pojišťovna","Návrat domů · kraj a služby","Výzkum · univerzita","Péče o děti · obec","Platby všech plátců"]
+ el('lines').innerHTML=[0,1,7,3,4,5,8].map((k,i)=>{
+  let v=years.map(r=>r[k])
+  return '<tr class="'+(i===6?'total':'')+'"><th scope="row">'+titles[i]+'</th>'+[...v,v.reduce((a,b)=>a+b)].map(n=>'<td>'+num(n)+'</td>').join('')+'</tr>'
+ }).join('')
+ let end=years[3][8]
+ el('tail').textContent=end?"V roce 2030 stojí pokračování obou služeb "+money(end)+". Po roce 2030 by při stejném rozsahu a ceně stály stejně každý další rok.":"V roce 2029 a 2030 už žádnou z těchto šesti položek neoceňujeme. Trvající nároky pacientů a povinnosti zaměstnavatelů je třeba pokrýt zvlášť."
+ let peak=Math.max(...quarters.map(r=>r[8]))
+ el('quarters').innerHTML=quarters.map((v,i)=>'<tr><th scope="row">'+(2027+Math.floor(i/4))+' · '+(1+i%4)+'. čtvrtletí</th><td>'+num(v[6])+'</td><td>'+num(v[8])+'</td><td class="visual" aria-hidden="true"><i style="width:'+100*v[8]/peak+'%"></i></td><td>'+num(v[9])+'</td></tr>').join('')
+}
+el('settings').onchange=draw
+el('sample').onclick=()=>{el('team').value=3;el('renew').value=1;draw()}
+el('defaults').onclick=()=>{el('settings').reset();draw()}
+draw()
+</script>
+</body>
+</html>
