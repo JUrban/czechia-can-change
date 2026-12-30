@@ -11,10 +11,19 @@ def validate(read,raw):
     if raw:
         from openpyxl import load_workbook
         wb=load_workbook(open('.cache/CAPWT','rb'),read_only=True,data_only=True)
-        for t in wb['Data'].values:
+        rows=wb['Data'].values
+        fields=next(rows)
+        for t in rows:
             if (t[0],t[3]) in target:
                 r=a[t[0],t[3]]
                 assert [float(x) for x in list(r.values())[2:]]==[t[i] for i in [6,7,8,13,12,5,18]]
+                if t[0] in ('NLD','CZE','SGP') and t[3] in (1995,2023):
+                    d=dict(zip(fields,t))
+                    assert d['i_outlier']=='Regular'
+                    assert d['i_xm']==('Benchmark' if t[3]==1995 else 'Extrapolated')
+                    assert d['i_cig']==('Benchmark' if t[0]=='NLD' and t[3]==1995 else 'Extrapolated')
+                    if (t[0],t[3])==('SGP',1995):
+                        assert (round(d['csh_x'],3),round(d['csh_m'],3))==(2.757,-3.303)
                 target.remove((t[0],t[3]))
         assert not target
     def close(actual,pred,tol=.00051):

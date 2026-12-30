@@ -177,6 +177,12 @@ for p,article in zip(pdf.pages,articles):
 from briefs import root
 for lang,name in [('c','proc-cesko.pdf'),('e','why-czechia.pdf')]:
     assert sha(site/name)==sha(Path('output/pdf')/name)
+    for landing in pdf.pages[:2]:
+        assert root+name in {r.get_object().get('/A',{}).get('/URI') for r in landing['/Annots']}
+    for suffix in 'acegh':
+        assert len(elements['s00'+lang+'010'+suffix].xpath('.//blockquote'))==1
+    for suffix in 'bdf':
+        assert elements['s00'+lang+'010'+suffix].xpath('.//h2')
     short=PdfReader(site/name)
     assert len(short.pages)==10
     for page,suf in zip(short.pages,['']+['0'+x for x in 'abcdefghi']):

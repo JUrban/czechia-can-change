@@ -22,7 +22,8 @@ with tempfile.TemporaryDirectory(dir='tmp') as tmp:
         assert len(names)==len(set(names))
         assert {'index.html','handbook.pdf','.nojekyll','data.zip'}<=set(names)
         assert version[1:].encode() in z.read('index.html')
-        assert hashlib.sha256(z.read('handbook.pdf')).hexdigest()==checks['handbook.pdf']
+        for pdf in (name for name in checks if name.endswith('.pdf')):
+            assert hashlib.sha256(z.read(pdf)).hexdigest()==checks[pdf]
         for n in names:
             assert not n.startswith('/') and '..' not in n and (n=='.nojekyll' or n.split('/')[0] in ('research','evidence') or ('/' not in n and n.endswith(('.html','.pdf','.zip')))),n
             blob=git('hash-object','-w','--stdin',data=z.read(n))

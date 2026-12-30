@@ -128,6 +128,7 @@ for path in sorted(Path('manuscript').glob('*.md')):
     metadata,title,body=path.read_text().split('\n',2)
     category,label=metadata.split(' | ')
     title=title.removeprefix('# ')
+    assert not re.search(r'(?<=[^\n])\n(## |> )',body),('Separate headings and quotes from preceding text',path)
     contents=markdown(body)
     contents=contents.replace('<table','<div class="scroll"><table').replace('</table>','</table></div>')
     for k,item in extras.items():contents=contents.replace('<p>{{'+k+'}}</p>',item)
@@ -404,6 +405,12 @@ with sync_playwright() as pw:
     free=p.evaluate('''() => [...document.querySelectorAll("article")].map(s=>[s.id,Math.round(s.querySelector(".foot").getBoundingClientRect().top-s.querySelector(".copy").getBoundingClientRect().bottom)])''')
     print('Minimum footer clearance',min(free,key=lambda pair:pair[1]))
     assert all(x>8 for key,x in free),[(key,x) for key,x in free if x<=8]
+    # Relative file links are dropped when Chromium prints from an in-memory document.
+    # Preserve the handbook's internal anchors and give downloadable briefs public addresses.
+    from briefs import root
+    p.evaluate("""root => document.querySelectorAll('a[href$=".pdf"]').forEach(a=>{
+        a.href=new URL(a.getAttribute('href'), root).href
+    })""", root)
     dest=Path('output/pdf/handbook.pdf')
     dest.parent.mkdir(parents=True,exist_ok=True)
     p.pdf(path=dest,prefer_css_page_size=True,print_background=True,tagged=True,outline=True)
