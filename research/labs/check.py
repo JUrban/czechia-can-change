@@ -42,6 +42,20 @@ if '--raw' in sys.argv:
     assert 'CP2107' in norm('LAUG54')
     assert 'at least once every two years' in norm('LAIPA1')
 
+    for k,phrases in {
+        'LMRUL':['vykonává funkci školitele předseda oborové rady', 'na žádost studenta odborník jmenovaný prorektorem', 'nejvýše sto padesát hodin'],
+        'LMSCH':['18. 1. 2027','25. 1. 2027','31.1.2027','11. 2. 2027'],
+        'LMOB25':['vyplácení doktorského stipendia', 'mezi školitelem/školitelkou a studujícími'],
+        'LSSTU':['S$3,800S$3,800S$3,400S$3,000S$3,000S$2,900','availability of research funding'],
+        'LSGAP':['416 hours','six (6) months before','sixteen (16) hours'],
+        'LDNU':['binnen 3 maanden','de omvang in uren per maand', 'niet meer dan 20%','18 maanden'],
+        'LDHR':['28 maart 2025','verwerpt het beroep'],
+        'LDAP':['4.41','werkgeversgezag'],
+    }.items():
+        for phrase in phrases: assert phrase in norm(k),(k,phrase)
+    scale=[r.split() for r in Path('.cache/LDSA.txt').read_text().splitlines()[2:6]]
+    assert [r[21] for r in scale]==['3.204','3.706','3.873','4.051']
+
 def reference(wage):
     return ((wage*12+99)//100)*10
 assert reference(22400)==26880 and reference(24900)==29880
@@ -53,4 +67,6 @@ def supplements(faculty_pct):
 assert supplements(100)==(4200,2800)
 assert supplements(80)==(3360,2240)
 assert sum(supplements(100))-sum(supplements(80))==1400
+assert (416-320)//12==8 and (416-320)%12==0
+assert 6*7000==42000 and 63000-42000==21000
 print(len(records),'source entries, two dated floors, two salary examples and four publication shares checked.')

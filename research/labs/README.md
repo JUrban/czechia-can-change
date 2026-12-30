@@ -2,7 +2,7 @@
 
 Working research, 30 December 2026. A second reading of [the recruitment proposal](../../manuscript/16q.md). See the [reading register](readings.csv) for sources, page references and digests. Source IDs here identify records in that register. Distinguish the programme a university advertises from the actual offer a particular researcher signed.
 
-Read [the doctoral offer](doctoral-offer.md) for a second decision on salary, publication incentives and the funding transition. Use `python3 research/labs/check.py --raw` on the acquired inputs, or omit `--raw` for arithmetic checks. Print the collection URLs with `python3 research/labs/check.py --manifest`.
+Read [the supervision case](supervision.md) for what happens when support breaks down and [the doctoral offer](doctoral-offer.md) for the decision on salary, publication incentives and the funding transition. Use `python3 research/labs/check.py --raw` on the acquired inputs, or omit `--raw` for arithmetic checks. Print the collection URLs with `python3 research/labs/check.py --manifest`.
 
 ## A Czech institution already tried it
 
