@@ -1,0 +1,84 @@
+<!doctype html><html lang="cs"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Komu dáte poslední peníze?</title><style>
+*{box-sizing:border-box}
+body{margin:0;background:#f4f3ec;color:#102d43;font:1.04rem/1.5 system-ui,sans-serif}
+main{max-width:45rem;margin:auto;padding:1rem}
+nav{display:flex;justify-content:space-between}
+a,small,output{color:#00695d;font-weight:650;text-underline-offset:.18em}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #bd501e;outline-offset:3px}
+h1,h2{font-family:Georgia,serif;line-height:1.08;margin:.42em 0}
+h1{font-size:clamp(2rem,7vw,3rem)}h2{font-size:1.7rem}
+small{letter-spacing:.04em}
+section{background:white;padding:clamp(.85rem,3vw,1.8rem);margin:1em 0;border-top:.33rem solid #00695d}
+label{font-weight:bold;display:flex;justify-content:space-between;gap:.45rem;flex-wrap:wrap}
+input{display:block;width:100%;margin:0;accent-color:#00695d;min-height:44px}
+.steps{display:flex;gap:.5rem;flex-wrap:wrap}
+button{color:#102d43;background:#e1f3eb;border:1px solid #b9d1c9;border-radius:.28em;padding:0 .55em;font:inherit;min-height:44px;min-width:44px;cursor:pointer}
+dl{display:grid;grid-template-columns:1fr auto;column-gap:1rem}
+dd,td,output,strong{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap;margin:0}
+dt,dd,td,th{padding:.32em 0;border-bottom:1px solid #ccd7d3}
+dt:last-of-type,dd:last-of-type{font-weight:bold}
+table{width:100%;border-collapse:collapse;margin:1rem 0}
+th{text-align:left}th+th{text-align:right}
+.result{padding:.8rem 1rem;margin:.9rem 0;background:#102d43;color:white}
+@media(max-width:440px){main{padding:.6rem}td,th,button{font-size:.89rem}button{padding:0 .38em}.steps{gap:.3em}}
+@page{size:A4;margin:13mm}
+@media print{body{font-size:10pt;background:white;line-height:1.29}main{max-width:none;padding:0}
+section{padding:.45em 0;border-top:1pt solid #102d43;break-inside:avoid}
+input,nav,.steps{display:none}h1{font-size:18pt}h2{font-size:14pt}
+p,table,dl,.result{margin:.46em 0}.result{padding:.3em 0;color:#102d43;background:none;font-weight:bold}
+dt,dd,td,th{padding:.11em 0}}
+</style>
+<main><nav><a href="index.html#s00c07p1">← Komu patří mez?</a>
+<a href="strip.html" lang="en">English</a></nav>
+<h1>Komu dáte poslední peníze?</h1>
+<p>Váš region může podpořit právě jeden ze dvou stejně drahých projektů. Předpokládejte, že oba splnily ostatní podmínky. Obec má také zaplatit fakturu ještě před převodem podpory. Jde o dvě samostatná cvičení.</p>
+<noscript>Výpočet vyžaduje JavaScript. Příklady najdete v textu.</noscript>
+<section><small>01 &nbsp; / &nbsp; Komise</small>
+<h2>Může šest bodů prohrát?</h2>
+<p>Soupeř má 3 + 1 + 1. K postupu potřebujete pět bodů a v každém sloupci aspoň jeden. Měňte hodnocení, pokud se změní důkazy.</p>
+<label for="quality">Kvalita <output id="oquality" for="quality"></output></label><input id="quality" type="range" min="0" max="3" value="2">
+<label for="site">Místo a návaznost <output id="osite" for="site"></output></label><input id="site" type="range" min="0" max="3" value="2">
+<label for="kind">Předmět podpory <output id="okind" for="kind"></output></label><input id="kind" type="range" min="0" max="3" value="1">
+<div class="steps"><button type="button" value="211">A</button><button type="button" value="221">B</button><button type="button" value="311">C</button><button type="button" value="303">D</button></div>
+<p class="result" aria-live="polite" id="mark"></p>
+<p>Při rovnosti rozhoduje předseda. Vysvětlete, proč dáváte přednost jednomu účinku, a zvažte nejsilnější důkaz pro druhou žádost.</p>
+<a href="index.html#s00c07p1m">Příklady podle pravidel výzvy</a></section>
+<section><small>02 &nbsp; / &nbsp; Obec · tisíce Kč</small>
+<h2>Kdy chybí nejvíc?</h2>
+<p>Faktura na 180 je splatná před proplacením. Zkuste i plnou podporu a zamítnutí. Úrok vynechte.</p>
+<label for="reserve">Volné peníze obce <output id="oreserve" for="reserve"></output></label><input id="reserve" type="range" min="0" max="180" value="20">
+<label for="paid">Pozdější převod <output id="opaid" for="paid"></output></label><input id="paid" type="range" min="0" max="180" value="165">
+<dl aria-live="polite"><dt>Chybí při splatnosti</dt><dd id="peak"></dd>
+<dt>Výdaj obce po proplacení</dt><dd id="net"></dd>
+<dt>Chybí i po využití rezervy</dt><dd id="end"></dd></dl>
+<a href="index.html#s00c07p1o">Co ověřit před objednávkou</a> · <a href="mez.pdf">PDF</a></section>
+<footer>Smyšlené příklady. Výpočty probíhají v prohlížeči.</footer></main>
+<script>
+const at=id=>document.getElementById(id);
+const cs=document.documentElement.lang==='cs';
+const scores=['quality','site','kind'];
+function refresh(){
+  const [a,b,c,r,p]=scores.concat(['reserve','paid']).map(id=>{
+    const v=at(id).valueAsNumber;
+    at('o'+id).textContent=v;
+    return v;
+  });
+  const sum=a+b+c;
+  const rank=Math.min(a,b,c)<1?0:sum<5?1:sum===5?2:3;
+  at('mark').dataset.rank=rank;
+  at('mark').textContent=sum+' / 9 · '+(cs?
+    ['Nula brání postupu.','Chybí body do pěti.','Shoda. Rozhodne předseda.','Vaše žádost vede.']:
+    ['A zero blocks the bid.','Below five points.','Tie. The chair decides.','Your bid leads.'])[rank];
+  at('peak').textContent=180-r;
+  at('net').textContent=180-p;
+  at('end').textContent=Math.max(0,180-r-p);
+}
+document.querySelectorAll('input').forEach(el=>el.oninput=refresh);
+document.querySelectorAll('button').forEach(el=>el.onclick=()=>{
+  scores.forEach((id,j)=>at(id).value=el.value[j]);
+  refresh();
+});
+refresh();
+</script></html>

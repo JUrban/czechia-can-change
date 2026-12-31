@@ -1,0 +1,97 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Who can sign tomorrow?</title><style>
+*{box-sizing:border-box}
+body{margin:0;background:#f4f3ec;color:#102d43;font:1.04rem/1.5 system-ui,sans-serif}
+main{max-width:45rem;margin:auto;padding:1rem}
+nav{display:flex;justify-content:space-between}
+a,small,output{color:#00695d;font-weight:650;text-underline-offset:.18em}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #bd501e;outline-offset:3px}
+h1,h2{font-family:Georgia,serif;line-height:1.08;margin:.42em 0}
+h1{font-size:clamp(2rem,7vw,3rem)}h2{font-size:1.7rem}
+small{letter-spacing:.04em}
+section{background:white;padding:clamp(.85rem,3vw,1.8rem);margin:1em 0;border-top:.33rem solid #00695d}
+label{font-weight:bold;display:flex;justify-content:space-between;gap:.45rem;flex-wrap:wrap}
+input{display:block;width:100%;margin:0;accent-color:#00695d;min-height:44px}
+.steps{display:flex;gap:.5rem;flex-wrap:wrap}
+button{color:#102d43;background:#e1f3eb;border:1px solid #b9d1c9;border-radius:.28em;padding:0 .55em;font:inherit;min-height:44px;min-width:44px;cursor:pointer}
+dl{display:grid;grid-template-columns:1fr auto;column-gap:1rem}
+dd,td,output,strong{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap;margin:0}
+dt,dd,td,th{padding:.32em 0;border-bottom:1px solid #ccd7d3}
+dt:last-of-type,dd:last-of-type{font-weight:bold}
+table{width:100%;border-collapse:collapse;margin:1rem 0}
+th{text-align:left}th+th{text-align:right}
+.result{padding:.8rem 1rem;margin:.9rem 0;background:#102d43;color:white}
+@media(max-width:440px){main{padding:.6rem}td,th,button{font-size:.89rem}button{padding:0 .38em}.steps{gap:.3em}}
+@page{size:A4;margin:13mm}
+@media print{body{font-size:10pt;background:white;line-height:1.29}main{max-width:none;padding:0}
+section{padding:.45em 0;border-top:1pt solid #102d43;break-inside:avoid}
+input,nav,.steps{display:none}h1{font-size:18pt}h2{font-size:14pt}
+p,table,dl,.result{margin:.46em 0}.result{padding:.3em 0;color:#102d43;background:none;font-weight:bold}
+dt,dd,td,th{padding:.11em 0}}
+
+td label{display:grid;place-items:center;min-height:44px;cursor:pointer;background:#eef4f3}
+td input{width:22px}td span{display:none}th+th,td{text-align:center}
+.match{font-weight:bold}table{table-layout:fixed}th:first-child,th:last-child{width:18%}
+th{overflow-wrap:anywhere}td{padding:.1em}h1{overflow-wrap:anywhere}
+@media print{td label{min-height:15pt}td input:checked+span{display:inline}}
+</style><main><nav><a href="index.html#s00e04c1">← Who takes over?</a>
+<a href="nastupci.html" lang="cs">Česky</a></nav>
+<h1>Who can sign tomorrow?</h1>
+<p>All four sections need cover on the same day. Numbers 1 to 4 are fictional people. Tick a person only with the experience, authority and time to act. Each can take one section.</p>
+<noscript>Enable JavaScript for the calculation. See the paper for a worked example.</noscript>
+<section><small>01 &nbsp; / &nbsp; Simultaneous cover</small>
+<table><thead><tr><th scope="col">Section</th><th scope="col">1</th><th scope="col">2</th><th scope="col">3</th><th scope="col">4</th><th scope="col">Choice</th></tr></thead><tbody><tr><th scope="row">A</th><td><label><input type="checkbox" aria-label="Section A · Person 1" id="v01" checked><span aria-hidden="true">✓</span></label></td><td><label><input type="checkbox" aria-label="Section A · Person 2" id="v02" checked><span aria-hidden="true">✓</span></label></td><td><label><input type="checkbox" aria-label="Section A · Person 3" id="v03" checked><span aria-hidden="true">✓</span></label></td><td><label><input type="checkbox" aria-label="Section A · Person 4" id="v04" ><span aria-hidden="true">✓</span></label></td><td class="match" id="a0"></td></tr><tr><th scope="row">B</th><td><label><input type="checkbox" aria-label="Section B · Person 1" id="v11" checked><span aria-hidden="true">✓</span></label></td><td><label><input type="checkbox" aria-label="Section B · Person 2" id="v12" checked><span aria-hidden="true">✓</span></label></td><td><label><input type="checkbox" aria-label="Section B · Person 3" id="v13" checked><span aria-hidden="true">✓</span></label></td><td><label><input type="checkbox" aria-label="Section B · Person 4" id="v14" ><span aria-hidden="true">✓</span></label></td><td class="match" id="a1"></td></tr><tr><th scope="row">C</th><td><label><input type="checkbox" aria-label="Section C · Person 1" id="v21" checked><span aria-hidden="true">✓</span></label></td><td><label><input type="checkbox" aria-label="Section C · Person 2" id="v22" checked><span aria-hidden="true">✓</span></label></td><td><label><input type="checkbox" aria-label="Section C · Person 3" id="v23" checked><span aria-hidden="true">✓</span></label></td><td><label><input type="checkbox" aria-label="Section C · Person 4" id="v24" ><span aria-hidden="true">✓</span></label></td><td class="match" id="a2"></td></tr><tr><th scope="row">D</th><td><label><input type="checkbox" aria-label="Section D · Person 1" id="v31" checked><span aria-hidden="true">✓</span></label></td><td><label><input type="checkbox" aria-label="Section D · Person 2" id="v32" checked><span aria-hidden="true">✓</span></label></td><td><label><input type="checkbox" aria-label="Section D · Person 3" id="v33" checked><span aria-hidden="true">✓</span></label></td><td><label><input type="checkbox" aria-label="Section D · Person 4" id="v34" ><span aria-hidden="true">✓</span></label></td><td class="match" id="a3"></td></tr></tbody></table>
+<div class="steps"><button type="button" value="0">Three per role</button><button type="button" value="1">Add 4 for D</button><button type="button" value="2">Another loss</button><button type="button" value="3">Hidden clash</button></div>
+<div aria-live="polite" aria-atomic="true"><p class="result" id="answer"></p></div>
+<p>The last column shows one way to fill as many posts as possible. A dash means no cover. Keep four people available but let two sections rely on the same single person. Which deadline has priority?</p>
+<a href="index.html#s00e04c1e">How to get an opportunity</a></section>
+<section><small>02 &nbsp; / &nbsp; Cost of release</small>
+<h2>Who finishes the old work?</h2>
+<p>Each group needs four mentors. Assume 15 offices, 150 assessments and the same coordination effort each year. Amounts value staff time at CZK 750 an hour.</p>
+<label for="groups">Groups of eight <output id="g" for="groups"></output></label>
+<input id="groups" type="range" min="0" max="9" value="1">
+<dl aria-live="polite"><dt>Participants</dt><dd id="people"></dd>
+<dt>Participant hours to cover</dt><dd id="cover"></dd>
+<dt>All staff hours</dt><dd id="total"></dd>
+<dt>Value in CZK</dt><dd id="cost"></dd></dl>
+<p>Before adding a group name a task to drop or funding for cover. Avoid counting the same hour twice.</p>
+<a href="index.html#s00e04c1g">Cost assumptions</a> · <a href="research/succession/questions.md">Interview questions</a> · <a href="successors.pdf">PDF</a></section>
+<footer>Local exercise. A match confers no authority to act.</footer></main>
+<script>
+const byId=id=>document.getElementById(id);
+const cs=document.documentElement.lang==='cs';
+const cell=(i,k)=>byId('v'+i+k);
+function assign(rows) {
+  const role=[-1,-1,-1,-1,-1];
+  function tryRole(r,seen){
+    for(let k=1;k<=4;k++){
+      if(!(rows[r] & (1<<(k-1))) || seen[k]) continue;
+      seen[k]=true;
+      if(role[k]<0 || tryRole(role[k],seen)){role[k]=r;return true;}
+    }
+    return false;
+  }
+  for(let r=0;r<4;r++)tryRole(r,[]);
+  return [0,1,2,3].map(r=>role.indexOf(r));
+}
+function update(){
+  const rows=[0,1,2,3].map(i=>[1,2,3,4].reduce((n,k)=>n+(cell(i,k).checked?1<<(k-1):0),0));
+  const result=assign(rows);
+  result.forEach((v,i)=>byId('a'+i).textContent=v>0?v:'–');
+  const filled=result.filter(v=>v>0).length;
+  byId('answer').textContent=(cs?'Obsazeno ':'Covered ')+filled+' / 4 · '+(cs?'bez zastoupení ':'uncovered ')+(4-filled);
+  const n=byId('groups').valueAsNumber,t=1040+n*560;
+  for(const [id,value] of Object.entries({g:n,people:n*8,cover:n*384,total:t,cost:t*750})){
+    byId(id).textContent=value.toLocaleString(cs?'cs-CZ':'en-GB');
+  }
+}
+function preset(n){
+  const rows=[[7,7,7,7],[7,7,7,15],[3,3,3,11],[1,1,14,14]][n];
+  rows.forEach((mask,i)=>{for(let k=1;k<=4;k++)cell(i,k).checked=!!(mask&(1<<(k-1)));});
+  update();
+}
+document.querySelectorAll('button').forEach(el=>el.onclick=()=>preset(+el.value));
+document.querySelectorAll('input').forEach(el=>el.oninput=update);
+update();
+</script></html>

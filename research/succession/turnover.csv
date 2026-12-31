@@ -1,0 +1,10 @@
+office,baseline,check,initial,missing,remaining,pct,source
+section,2017-01,2018-01,85,30,55,35.3,LTA1
+section,2017-01,2019-01,85,39,46,45.9,LTA1
+section,2021-01,2022-01,69,15,54,21.7,LTA1
+section,2021-01,2023-01,69,32,37,46.4,LTA1
+section,2025-01,2026-01,79,30,49,38.0,LTA1
+section,2025-01,2026-04,79,38,41,48.1,LTG26
+section,2025-01,2026-07,79,41,38,51.9,LTA1
+department,2025-01,2026-04,414,132,282,31.9,LTG26
+department,2025-01,2026-07,414,140,274,33.8,LTA1

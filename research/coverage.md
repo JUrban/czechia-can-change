@@ -1,4 +1,4 @@
-# Editorial status after the diplomatic handover paper, edition 0.30.0
+# Editorial status after the succession paper, edition 0.32.0
 
 This is a work record. It distinguishes evidence already in the handbook from work still owed. No workstream has passed final legal, cost and editorial review.
 
@@ -7,6 +7,7 @@ The paired review files 00c and 00e start with the question of why Czechia trail
 |Decision that changes the earlier advice|Case|What could overturn the recommendation|
 |---|---|---|
 |Ask the manager who releases a promising employee to provide cover and a real assignment.|04a1, preparation of directors|The original team already has a successor or the new post carries no actual decision.|
+|Test simultaneous departures, actual release and signing powers before asking for new senior posts.|04c1, succession|The problem is authority or cover for current work. A functioning system may already exist.|
 |Check the separate management mark and what happened after someone objected.|04b1, appraisal|An earlier record shows the same concern before the warning.|
 |Identify the first decision a court can review while discussing an informal correction.|04j1, research grant|A different power, service date or remedy changes admissibility.|
 |Check a receiving office before rewarding faster permit handling.|08p1, missing request|The evidence shows lawful separation of requests or a delivery problem outside the agency.|
@@ -14,6 +15,8 @@ The paired review files 00c and 00e start with the question of why Czechia trail
 |Ask who bears the change after a vote on a share.|03d1, tax amendments|A falling base can overturn what looks like a gain for towns.|
 |Confirm whether the hospital accepts the referral before buying more capacity.|06f1, breast screening|A usable referral and full rosters shift the question to the availability of a diagnostic slot.|
 |Separate course payment from the first supervised use of AI.|09t1, adult education|A clarified condition can remove a payment risk while supervision still fails.|
+|Ask which part of a disputed account has independent support and who could act on a correction.|06p1, hospital and police|The reports have a common source, an earlier call never reached the ward, or a family has already been heard on the precise issue.|
+|Test tenure, points and cash separately before changing support for nature care.|07p1, landscape grants|Reimbursement or control of a site can explain non-entry even with a high score.|
 |Give the successor a case that requires correcting a previous answer.|10t1, diplomatic handover|If staff already get the decision right, work on appointments and authority to act.|
 
 The register below tracks the underlying work. The queue includes unpriced proposals.
@@ -21,7 +24,7 @@ The register below tracks the underlying work. The queue includes unpriced propo
 |Register|Draft to inspect|Next substantive investigation|
 |---|---|---|
 |01|00c03d1, 00c10t1j, 04–05c, 18zzt–18zzv, 18zzza, 18zzzn1l–18zzzn1x|Recheck packaging bills, voting conditions and EU exemptions. Elections, financing, conflict rules and EU mandate scrutiny. Check statutory schedules and defeated amendments against the adopted crosswalk.|
-|02|00c04a1, 00c04b1, 00c10t1k–s, 05, 06–06bx, 00c04f1–00c04f1g|Track the petition concerning Act 197/2026, costs of failed recruitment, exceptions to competition, staff hours, cohort boundaries and quality after manager changes.|
+|02|00c04a1, 00c04b1, 00c04c1, 00c10t1k–s, 05, 06–06bx, 00c04f1–00c04f1g|Check the working timetable, records of actual transfers, the April vacancy system and outcomes after the next leadership change. Track the petition concerning Act 197/2026, costs of failed recruitment, exceptions to competition, staff hours, cohort boundaries and quality after manager changes.|
 |03|07, 00c04j1|Verify actual remedy dates across programme types. Compare legal aid, prosecutors, case ageing, prison outcomes and probation with local evidence.|
 |04|00c06p1l–t, 00c04b1, 00c10t1a, 06, 09, 18zzzn1g–18zzzn1l|Audit follow-through, whistleblowing, access to information, remedies and ombuds institutions.|
 |05|05a–05c, 06c–06k, 09b, 09q–09ra, 09zu–09zv, 17–17x, 19a|Verify April follow-through, the source of electricity support and the ultimate beneficiaries. Price recurring offsets from self-employment rules, analyse state ownership, tax expenditures and the municipal allocation formula.|
@@ -37,7 +40,7 @@ The register below tracks the underlying work. The queue includes unpriced propo
 |15|00c08p1, 09c–09ny, 09zw–09zza, 17c–17f, 19b|Recheck transfers and applicable rules on live cases. Obtain cohort data on site activity, waiting lists, tenant return, rents by location, original condition, final bills and effective support. Verify status before any application.|
 |16|09q–09yo, 09zk–09zs, 09zzd–09zzg|Reconcile grid refusals with local connection offers and interruption terms. Bridge risk and broadband grant implementation. Verify the December export definitions, grant terms, launches, wholesale offers, connection tests and RCR53 returns. Obtain the safety plan, annual owner returns and accepted inspection reports. Explain national and road-type discrepancies. Check the operative price ruling, signed amendments, settlement statements and railway residuals. Test a second region and actual accessibility.|
 |17|03, 09o–09p, 09zt–09zzy|Check actual household incidence and January plant bills. Reconcile available firm capacity, emissions and local transition schedules. Investigate heat networks, buildings, carbon commitments, air quality and adaptation.|
-|18|18a–18zzza|Check Ostrava tickets, municipal returns, packaging clauses and study outcomes. Follow grants, renewals and price filings to settlement. Resolve VAT basis, utility and zone linkage, notice duration, treatment compliance and drought. Add farming, forestry, industrial and hazardous waste and biodiversity.|
+|18|00c07p1, 18a–18zzza|Check Ostrava tickets, municipal returns, packaging clauses and study outcomes. Follow grants, renewals and price filings to settlement. Resolve VAT basis, utility and zone linkage, notice duration, treatment compliance and drought. The working [land investigation](land/README.md) covers tenure, landscape grants and procurement. Confirm rights on a real parcel, actual awards, tenancy costs and outcomes. Add forestry, industrial and hazardous waste and biodiversity.|
 |19|00c06p1, 18a–18i, 18w–18x|Emergency services and health continuity during floods. Verify current warning capability, emergency access, police accountability and household preparedness.|
 |20|00c10t1, 18zzzn1–18zzzn1y|Reconcile the 2025 ratio, 2026 financial close and 2027 EU flexibility. Verify the current exceptions policy and settlement dates. Test Dutch scope and Singapore follow-up. Verify actual handovers, joint postings and implementation of EU agreements. Add alliances, aid and economic resilience.|
 |21|18zzzm1–18zzzm1y|Track bills 201 and 231, State aid, funding, legal review of dismissals and regulator findings. Check local ownership, commercial media, civil society and public participation. Add culture, libraries, sport and religion.|

@@ -1,0 +1,13 @@
+key,retrieved,url,sha256
+AGE00,2026-12-30,https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/ef_lus_main?lang=en&geo=CZ&geo=NL&geo=EU27_2020&sinceTimePeriod=2010,1bdc952af996c8794d8af932c9a614551aa123ea437766f79a44d589cfe90ed8
+AGE03,2026-12-30,https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/aei_pr_gnb?lang=en&geo=CZ&geo=NL&geo=EU27_2020&sinceTimePeriod=2010,f3206ad4e28fb9e20731efd2fdeb6f5e8a17e26936db4a26b7f89d45c0fb096f
+AGE09,2026-12-30,https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/env_bio2?lang=en&geo=CZ&geo=NL&geo=EU27_2020&sinceTimePeriod=2010,203d3c1a6bac2d3c311f88d9921df0391d0f53f18bdc5b9044b3cbc611f19b9d
+AGSN,2026-12-30,https://ec.europa.eu/eurostat/cache/metadata/en/aei_pr_gnb_esms.htm,cb4a8632ea0114b4d38b189d28f7581b9bf8dcd096d548a1a72d9322fa04769f
+AGBV,2026-12-30,https://ec.europa.eu/eurostat/cache/metadata/en/env_biodiv_esms.htm,1f02b851a5ed0c2a6d0cdb4cfaf21d57066ecc7b3f198d0746e6389211ebdcd5
+AGCP,2026-12-30,https://agriculture.ec.europa.eu/cap-my-country/cap-strategic-plans/czechia_en,7a77c8b8f8e8f7db16fc4be9c2238a27bec3e740994a270694156151c3d6bf38
+AGNP,2026-12-30,https://agriculture.ec.europa.eu/cap-my-country/cap-strategic-plans/netherlands_en,41ff5ed0f20f82779c7cb4ceff6b7c7d404394133f3998abd31cc8cda0ac1206
+AGCRF,2026-12-30,https://mze.gov.cz/public/portal/mze/-a98724---fKHFYFxE/vyrocni-zprava-o-vykonnosti-strategicky-plan-szp-na-obdobi-2023-2027-za-rok-2025?_linka=a735594,33cb95f226a1df712c7efd0368fc196f49d7871fd53cb5e315a3d472c158e4dd
+AGNR25,2026-12-30,https://www.netwerkplatteland.nl/site/binaries/site-content/collections/documents/2026/05/01/apr-nsp-2025/apr-nsp-2025.pdf,012dc8e591f063b435b793b3239b10ec528122d64aec9bd1df9fdd67f9e0a0da
+AGSG,2026-12-30,https://www.mse.gov.sg/policies/food/,7dbfa38d300ce50c08b538548d8e1324efb1b88ee7824992084bb10644fe04f8
+AGS25,2026-12-30,https://www.sfa.gov.sg/news-publications/newsroom/singapore-food-statistics-2025,3d11a2dc2d1816708a416069af60e1b945280bdb7d869c3d39f8e2a7dde20d6f
+AGSFO1,2026-12-30,https://www.sfa.gov.sg/api/images/c1f675bd-351c-4ac1-bef9-b6b534b6e229,ebd89cbb0095926bbafbaec7f86ef1acffdee96fab2003b9ed4601779a52a21a

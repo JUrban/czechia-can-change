@@ -1,0 +1,21 @@
+# Why change the opening advice?
+
+31 December 2026. A check against two rival accounts. Perhaps Czechia can already price major changes, but a majority can act without saying which rule will endure. Perhaps the ability to get competitive bids, rather than a general shortage of expertise, deserves its own place in the explanation of the income gap.
+
+## A fiscal estimate already existed
+
+The 2020 wage-tax amendment included an estimate. Allowing for the expected VAT response gave a public revenue loss of CZK 79.2 billion, excluding it 85.2 billion [KPC2A]. The Fiscal Council explicitly raised the missing review after two years [KPNZ78]. Members debated the consequence of leaving the future rule unspecified. Some preferred it. One expiry proposal removed wording on rates without specifying the full replacement tax base and rate [KPC3T] [KPD38] [KPCZ4]. See [the full case](../tax-amendment/README.md).
+
+The new recommendation is to vote explicitly on what happens without another majority. In a multiyear decision show standing law, a legally complete temporary alternative and the consequences of inaction. Publish the minority reply alongside the estimated range. Cabinet can request the comparison now. A binding procedure for members' amendments would require the Chamber to address its rules. A cross-party agreement may signal durability. Giving one opposition group a veto could make correction as difficult as reversal. Count disruptions without a transition plan, not every reversal. Keep the freedom to repeal a bad policy.
+
+The April 2026 IDEA brief [LTJ15] puts the 2026 loss for a package of changes in 2021–22 at CZK 117 billion plus CZK 5 billion of interest. That is a modelled comparison including later changes, nominal growth and a financing assumption. It is not a forecast error calculated against 79.2 billion or an amount available for next year's budget.
+
+## Competition can matter even if a public buyer is competent
+
+The Commission puts Czech single bidding at 41% in 2025 against a 27% EU median [RVRPT pp. 14 and 65, note 7]. The current year uses TED, the earlier series a scoreboard. It is unsafe to call this the share of all purchases by all local governments. Price collusion, restrictive criteria, scarce capacity, fixed cost of entry and specialisation can give similar counts.
+
+The October 2026 revision of Titl's working paper [LTD1] supersedes magnitudes in earlier drafts. It compares exposure to the April 2012 rule with a main window of 21 months either side. Its outcome is the winning bid relative to the engineering estimate. The reported decline is about **seven percentage points of that ratio**, not seven percent of total government expenditure. Contract composition, the estimate itself, the stability of relative trends and unobserved quality matter. Check the paper's cross-country and threshold tests. Awards with one bid persist in the study sample. Connected suppliers may shift to other contracts.
+
+Crucially the Czech rule permitting acceptance on a repeat tender was introduced in January 2014 **after** the main window. The paper cannot establish the return to a modern repeat-once rule. A blanket rule might cost months in a thin market and invite cover bids. First have the shared buyer examine repeat purchases before invitation. Compare entry costs, lots, response time and restrictive specifications. Ask why qualified non-bidders stayed out using a fair process that shares no confidential bid information. Record the opening estimate before changing the design. Compare price, number of independent qualified offers, time to delivery, failed tenders, amendments and defects against comparable purchases under usual practice. Protect urgent continuity. Check the legal power before any cancellation or repeat. Publish where cheaper bids went with longer waits. A lower sole-bid share on its own does not pass.
+
+**Judgement.** Keep four decisions. Put entry into public contracts inside the second decision, where access to a skilled buyer can be tested, and put persistence and default rules inside the third. Keep service handovers because the file contains specific high-consequence breakdowns that neither procurement nor stability would by itself remedy. Neither procurement nor handovers has an identified share in the three-country productivity gap.
