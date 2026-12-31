@@ -57,9 +57,9 @@ if '--raw' in sys.argv:
         'LXM0':['16. 2. 2027, 23:59 h','5 kalendářních dní','e-mailem s elektronickým podpisem',
                 'V případě rovnosti bodového hodnocení','delegovaný zástupce','alespoň 1 bodu',
                 'maximální počet bodů je 9 bodů','převažující plochy','Péče o registrované VKP a prvky ÚSES',
-                '90 dnů od data','do 60 dnů ode dne','přes účet krajského úřadu','pouze jednu žádost o platbu','Podpora je poskytována formou ex post'],
+                '5. 10. 2027','do 10 dnů od doručení výzvy','minimálně deseti let','90 dnů od data','do 60 dnů ode dne','přes účet krajského úřadu','pouze jednu žádost o platbu','Podpora je poskytována formou ex post'],
         'LXM3':['zvolení této možnosti budete přesměrováni','osobně nebo poštou','nutné opravenou žádost podávat'],
-        'LXM5':['Kategorie udržitelnosti','Doba udržitelnosti v letech'],
+        'LXM5':['Kategorie udržitelnosti','Doba udržitelnosti v letech','LE14','výměna kůlů. 5 NE','PD01 Budky','udržovány, aby plnily svůj účel. 5 ANO'],
         'LXNGK':['5 grondkamers','zelfstandig bestuursorgaan'],
         'LXNW':['schriftelijke toestemming','geen belangrijke bezwaren'],
         'LXNT':['Machtigingsverzoek (art. 7:348 lid 2 en 354 lid 3 BW) € '+n for n in ('337','328')],
@@ -76,7 +76,7 @@ if '--raw' in sys.argv:
         'LXS1':['six proposals from five tenderers','No award was made','Rong Fong Holdings'],
         'LXS2':['Rong Fong Holding Pte Ltd','2nd Selection: ST28I'],
         'LXSP9':['additional points','44 and 20 FairPrice outlets'],
-        'LXSP10':['13 January 2026','Alternative protein is also excluded'],
+        'LXSP10':['13 January 2026','Alternative protein is also excluded','20% of our local consumption','30% of our local consumption of eggs'],
     }
     assert set(tests)=={r['id'] for r in refs}-{'LXS5'}  # image, transcribed by inspection
     for key,fragments in tests.items():
