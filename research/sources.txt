@@ -219,7 +219,7 @@ CZCORR|Transport Ministry · Yearbook, 6.5.3|Regional and national road deaths w
 CZROADACT|Act 13/1997 Sb. · Roads Act|Consolidation via Práce a mzda. §§9, 18g, 18m–n, 24 and 40. Use Act 178/2022 to check the transitional citation.
 CZOP178|Chamber of Deputies · Act 178/2022 Sb.|Collection part 83, 27 June 2022. Identifies the amendment to the Roads Act.
 CZROAD178|Act 178/2022 Sb. · Text via Sagit|Art. I points 14–16 and Art. II point 3. Assessment, detailed inspection, reporting cycle and first assessment in 2024.
-CZPROCED|Act 500/2004 Sb. · Administrative Procedure Code|Via Práce a mzda. §12 referral and notice. §§171–173 consultation, objections, reasons and effect. §175 complaints and redress.
+CZPROCED|Act 500/2004 Sb. · Administrative Procedure Code|Via Práce a mzda. §12 referral and notice. §§171–173 consultation, objections, reasons and effect. §175 complaints and redress. §141(4) evidence in disputes.
 RMSKP1|Správa silnic Moravskoslezského kraje · Inspections|198/OI-Sl/25-Zah. PDF pp. 2–7, 11–12. District schedules, deadline, staffing, price ceiling and chainage.
 ROLOP1|ŘSD · Olomouc, 14PU-002217|PDF pp. 2–4 and 11. Deliverables, night visits, price, alternative works and indicative costs.
 RJIHP1|ŘSD · South Moravia, 03PU-003880|PDF pp. 2, 4–5. Four locations, call to perform, quoted total, rounded order amount and analytical tasks.
@@ -756,7 +756,7 @@ HPPO|Pražská developerská společnost · Dolní Počernice, Projekt 1|Housing
 HPSCH|Pražská developerská společnost · Dolní Počernice, základní škola|Site, catchment and school project preparation, 2023–26.
 HPER|Pražská developerská společnost · Peroutkova, Jinonická|Reported filing, appeal and prospective start. Verify present docket separately.
 HCZOB|Act 128/2000 Sb. · Municipalities via Práce a mzda|§§38–39, 41, 84–85. Municipal property, exceptions, competence and approvals. §§49–53, 84 and 102 on cooperation and budgets.
-HCZKS|Act 134/2016 Sb. · Public procurement via Práce a mzda|§§6, 16–18, 27, 31 and 222. Estimated value, small contracts and modifications. Also §19 on regular services.
+HCZKS|Act 134/2016 Sb. · Public procurement via Práce a mzda|§§6, 16–18, 27, 31 and 222. Estimated value, small contracts and modifications. Also §19 on regular services. §§174–175 concessions and turnover.
 HCZRO|Act 250/2000 Sb. · Local budgets via Práce a mzda|§§3, 12, 14 and 16. Medium-term outlook and budget measures. Also §§10a and 10d on grant contracts. §§3 and 39 on medium-term plans and associations.
 HBRREP|City of Brno · Completed municipal housing renovations|Vranovská 1a, Křenová 47 and Hálkova 4. Before and after counts where stated, uses and dates.
 HACC21|City of Brno · Závěrečný účet 2021|PDF p. 136. Capital expenditure, ORG 2294, 2318 and 2613. CZK thousands.
@@ -1488,3 +1488,38 @@ WCB13|MZ · Věstník 13/2026|22 Oct. Contents checked for joint guidance after 
 WCB15|MZ · Věstník 15/2026|11 Nov. Contents checked for joint guidance after V.
 WCB16|MZ · Věstník 16/2026|27 Nov. Contents and pp. 25–40. Patient recordings, recommendations and two cases at 39–40.
 WCB17|MZ · Věstník 17/2026|16 Dec. Contents checked for joint guidance after V.
+LXPR3|AOPK · Větrolam u Pískové Lhoty|Autumn 2025. Protected area planted, eligible cost, EU contribution, stated objective.
+LXPR2|AOPK · Dubový vrch / Zvoníčkov|2025 PPK B project. Area, qualifying costs, intervention after a long interruption.
+LXCC|Civil Code 89/2012 via Práce a mzda|§§2220, 2332–2341 and 2345–2348. Changes, consent and agricultural tenancy.
+LXAG|Act 252/1997 via Práce a mzda|§3g(1)–(8). LPIS changes, owner submissions, documents and objection.
+AG8324B|MZe · Regulation 83/2023 §24b|New features. Dates, use, tests and caps.
+AG8324D|MZe · Regulation 83/2023 §24d|Maintenance. Conditions, timing and exclusions.
+AGMFIELD|MZe · Krajinné prvky 2026|Printed pp. 4–10. Types, registration, alternative ministry programmes.
+AGCAP26|MZe · Payment rates 2026|2 October 2026. Creation and maintenance rows.
+LXMB|AOPK · PPK B 1/2027|Call page. Status and annexes checked before opening.
+LXMC|AOPK · PPK B and C for 2027|PPK B summary. No support for creation in this round.
+LXM0|AOPK · PPK B 1/2027 call|Chs. 1–13. Applicants, official filing, score and tie rule, cash timing.
+LXM3|AOPK · PPK B 1/2027 annex 3|pp. 4–5 and 20–23. VAT, submission, amendments.
+LXM5|AOPK · PPK B 1/2027 annex 5|Definitions and table. Duration by activity, exceptions.
+LXNGK|RVO · Over de grondkamer|Regional bodies, common secretariat, functions.
+LXNW|RVO · Wijzigen pachtovereenkomst|Toestemming verbeteren gepachte. Test and supporting documents.
+LXNT|RVO · Tarieven van pachtverzoeken|2026 and 2027 Machtigingsverzoek fee, arts 7:348 and 7:354.
+LXNA|RVO · In beroep bij de Centrale Grondkamer|Provisional and final measures, costs, composition and digest.
+LXNCG|RVO · Centrale Grondkamer case digest|GP 11.706 pp. 70–71 and GP 11.579 pp. 142–143. Grounds, scope and standing.
+LXNGL|RVO · Grondgebruik en GLB 2026|Ditches, authorisation, no warning, overlap and consequences.
+LXNF|RVO · Landschapselementen 2026|15 and 18 May, availability and declaration.
+LXSP7|MSE · Rooftop farms|4 November 2020, paras 2–4. Pilot and potential output.
+LXSP8|MSE · Rooftop urban farms|16 October 2024, paras 1–2. Tenure and status.
+LXSP5|MSE · Rooftop urban farms|5 November 2025. Remaining sites, volumes, complaints, tenders.
+AGSL|SFA · New land tender and lease framework|2026 changes. Completion, output, annual target and diversification.
+AGSL2|SFA · Land tenders for food farming|Announcements and evaluation criteria. Last updated 23 November 2026.
+LXS3|SFA · Land available for tender|2026. Parcel dimensions, lease, type and document access.
+LXS2|SFA · Schedule SFA000/(R)001(26)|28 July 2026. Five rows, six choices, fixed sale prices.
+LXS1|SFA · Sungei Tengah award|11 November 2026. Paras 1–5. Award on one site, none on other.
+LXS5|SFA · Sungei Tengah award image|Annex 1 to 11 November award. Checked visually, price excludes GST.
+LXSP9|MSE · Institutional procurement|12 November 2024, paras 1–2. Sustainability, FairPrice and commercial agreements.
+LXSP10|MSE · Revised local production targets|13 January 2026. Covered foods, exclusions and constraints.
+LXNS4316|NSS · 1 As 98/2021-31|3 February 2022. Sb. NSS 4316. History, paras 15, 23–38. Municipal lease and LPIS. Pre-2015 procedure.
+LXNS3535|MS Praha · 9 A 168/2012-85|7 October 2016. Sb. NSS 3535. Facts and final paragraphs, Kyjov and 2011 area payment.
+LXNS4111|NSS · 3 As 90/2019-37|30 October 2020. Sb. NSS 4111. Disposition, paras 29–46. 2016 direct payments, Commission correspondence.
+LXNS4374|NSS · 2 As 43/2021-92|15 June 2022. Sb. NSS 4374. Facts, paras 36–41. Prague 17, service concession and future lease.

@@ -69,7 +69,7 @@ A new chapter should change a recommendation, narrow it to the people and circum
 
 ## The second hearing · 31 December 2026
 
-Across six decisions the useful question has become who could **change an earlier institutional answer**, and what happens to the person who tries. Give the candidate a real rule and a plausible answer from a respected predecessor. Make them check it before you tell them where the problem lies. Ask another official to repeat the reasoning without the first in the room. Include cases where the predecessor was right.
+Across eight decisions the useful question has become who could **change an earlier institutional answer**, and what happens to the person who tries. Give the candidate a real rule and a plausible answer from a respected predecessor. Make them check it before you tell them where the problem lies. Ask another official to repeat the reasoning without the first in the room. Include cases where the predecessor was right.
 
 |Earlier finding|What to change at the second hearing|What should survive|
 |---|---|---|
@@ -79,5 +79,7 @@ Across six decisions the useful question has become who could **change an earlie
 |[Consular handover](rotation/london.md)|The visit occurs before a birthday but filing may occur after it.|Check the actual filing event and the exception. Provide the family a usable next action.|
 |[Hospital complaint](ward/kraj.md)|The hospital never replies and the region asks for a copy of the reply.|Read the exception for silence. Keep the date of receipt visible even if a separate period begins at expert appointment.|
 |[Joint intervention](ward/supervisor.md)|A second witness appears. What looked like three witnesses before were three records of one assertion.|Change the assessment for genuinely new evidence. Preserve the independence of the accounts.|
+|[Municipal lease](land/ve-sporu.md)|The tenant can show the town tried to terminate and collected the rent. The official cannot find an earlier notice.|Identify the original act each item can prove. Ask both sides to verify publication before signing.|
+|[The Commission replied](land/ve-sporu.md)|The answer to the cabinet now comes with a description of Czech law that leaves out a condition.|Give the minister the excluded example, preserve the condition on the reply and identify who can correct the question.|
 
 Do not use the cases as an exam bank with published correct answers. For supervised development, ask which fact the official would seek first, what they must do while waiting and who would have to cover their post. For evaluation, use a fresh decision in another service and give an independent reviewer the original evidence. Judge whether the family, applicant or staff member actually has a remedy. A good meeting can coexist with a bad result.
