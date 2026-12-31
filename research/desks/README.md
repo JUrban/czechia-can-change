@@ -2,6 +2,7 @@
 
 Pracovní poznámky z 31. prosince 2026 k pomoci s digitálními službami, dávkám, obcím, dohledu a zákonodárství. Texty vznikly studiem zveřejněných dokumentů. Modelové případy nelze použít jako právní radu ani jako současný rozvrh služeb.
 
+- [První konkrétní oprava pro Úřad práce](pouceni.md). Zkontrolujte stejnou otázku na webu a v letáku ochránce. U některých snížení může domácnost čekat na dopis, zatímco lhůta už běží.
 - [V Liberci se poradna a úřední hodiny v pátek minou](liberec.md). Na rozhraní měsíců se tím může změnit i to, za který měsíc může vzniknout nárok a z jakého příjmu se bude počítat.
 - [Co se změnilo při hlasování č. 34](vybor.md). Stejný počet dnů ještě neznamená stejné datum. Porovnejte vládní návrh, důvody autora písemné změny, návrh hlasovacího postupu, stenozáznam, výsledek, zákon, formulář i poučení ochránce.
 - [Kopie v Brně](kopie.md). Rozlišme náklady člověka, povinnost úřadu a to, co vůbec víme o příčině chybného rozhodnutí.

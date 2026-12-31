@@ -72,6 +72,12 @@ def raw():
     assert 'podpisy na souhlasu nemusejí být úředně ověřené' in txt('LIB66')
     assert '5c8ab8e7-509f-693e-f812-b65066637402' in records['LIB101']['url']
     assert all('5c8ab8e7-509f-693e-f812-b65066637402' in Path('.cache/'+k+'.links').read_text() for k in ['LIB81','LIB82'])
+    answer=txt('LIB61').split('Jak se odvolat proti rozhodnutí o dávce státní sociální pomoci?')[1].split('Přehodnocování dávky')[0]
+    assert '30 dnů ode dne jeho doručení' in answer and 'v doručeném dopise' in answer
+    assert 'vložení' not in answer and 'vyloučili' not in answer
+    assert 'Kdybyste čekali až na výplatu dávky' in txt('LIB66')
+    assert 'vložením uvedeného rozhodnutí do spisu' in txt('TXCZLAW')
+    assert 'výše dávky klesla na 0 Kč' in txt('TXCZLAW')
     assert 'Nárok na dávku vzniká nejdříve za měsíc' in txt('PWLAB')
     assert 'nemají nárok na náhradu nákladů' in txt('REL119')
     assert 'na náklady účastníka' in txt('CZPROCED')
