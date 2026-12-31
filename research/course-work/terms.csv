@@ -1,0 +1,5 @@
+route,id,absence_clause,excluded_points,partial_charge_clause,charge_cross_refs,provider_refund_clause,ordinary_hours,ordinary_percent
+general,QCD2,9,5+7,10,7+9,38,40,80
+general,QCD3,11,5+7,12,2+11,,40,80
+low_income,QCD4,10,5+7,11,8,38,40,80
+low_income,QCD5,12,6+8,13,2+12,,40,80
