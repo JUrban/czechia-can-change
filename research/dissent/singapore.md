@@ -1,0 +1,39 @@
+# Who teaches the boss?
+
+Research note, 31 December 2026. [Source register](readings.csv). Read alongside the [director paper](../leadership/README.md). Two distinct questions govern the comparison. How does a junior official get a second opinion? Who can receive the actual report?
+
+## A practical response to a full classroom
+
+The strongest new lead came from the Civil Service College itself. In 2016 demand for programmes for first-time managers exceeded places. Its Institute of Leadership and Organisation Development helped the Ministry of Social and Family Development develop managers in house. Experienced middle managers facilitated the learning. Chia Nah Nah, who helped pioneer the initiative, recalls the greatest growth among the facilitators. Explaining a decision to a less experienced colleague made a manager examine their own practice [WKC573, *Innovating Outward*].
+
+This is a valuable observation from a programme designer with an interest in the outcome. It supplies neither an independent measure of progress nor a comparison of like managers. Volunteers chosen to teach may already reflect unusually well. They may also become more visible to their superiors. In a Czech trial, assess the teachers as well as the new managers. Ask a reader who missed the session to judge how each dealt with a different case later. Rotate the teaching assignment so the invitation itself cannot become a private promotion signal.
+
+The development of the idea can be traced past the classroom.
+
+* In November 2022 the Head of Civil Service described the workgroup led by Permanent Secretaries Joseph Leong and Chng Kai Fong. Its Leadership Xchange Directory asked senior colleagues to list experiences they could share. An officer could approach someone for a single conversation about, say, inheriting a unit in crisis. There was no need to secure a permanent sponsor. The second initiative made discussion of personal leadership experience more systematic [WPS583 §§25–31].
+* In September 2024 Leo Yip said he had joined over a hundred colleagues in the network [WPS586 §§51–52]. His description confirms volunteers. It leaves open who gets a reply, how often an outsider is helped and what happens when the officer has embarrassed a superior.
+* The college describes piloting coaching for teams on its most senior programmes and, at the end of 2025, a series for people who had already been directors for six to twelve years [WKC573]. A director who expects to stay at that level still has something to teach and a reason to learn.
+
+The parallel feedback system matters. Yip reports a first round in 2020 for permanent secretaries, deputy secretaries and chief executives, with input from above, alongside and below. In 2022 he described debriefs, coaching and work on how the team fit together. In October 2023 he reported the second round under way. He asked leaders to show their teams how they themselves were developing [WPS583 §§20–24, WPS584 §§26–28]. This can give the junior a second chance to be heard. It does not establish that criticism is safe. A small team's comments may identify a source.
+
+Consider the incentives for **the person doing the teaching**. A manager can offer a model answer in front of other directors and still punish the employee who challenged a favourite project. The most useful check is the next actual decision within the teacher's own authority. Eleanor Ng at the college describes learners giving positive course ratings and finding little opportunity to put the lesson into practice. Her feedback workshop is an illustration of a diagnosis. It supplies no estimate of impact. Heavy workloads, unclear expectations and weak backing from above would each call for a different remedy [WKC567].
+
+## The day something goes wrong
+
+Someone who thinks a minister is making a mistake needs professional advice. Someone who reasonably suspects corruption needs an appropriate receiving authority. Making an adviser the unofficial intake point risks delay, disclosure and a false sense of protection.
+
+| Situation | What the Public Service Division told Parliament | Limit |
+|---|---|---|
+| A request seems improper or unrelated to official business | Seek guidance. If it comes from above, the officer can go directly to the permanent secretary, agency head, Head of Civil Service or minister responsible for the service [WPS250 §§24–25]. | A directory conversation carries no promise of official receipt. |
+| Wrongful practice inside a ministry | The Internal Disclosure Policy permits reporting to the permanent secretary. Statutory boards have their own arrangements. The 2023 reply describes confidentiality efforts and no action against a good-faith reporter even when the practice is not established [WPS250 §27]. | A statement of policy supplies no independent career follow-up. Earlier replies expected identification, mentioned possible discipline for an intentionally false report and offered a complaint to the permanent secretary for unfair treatment [WPS649, WPS302]. |
+| Reason to believe corruption may have occurred | Officers are expected to report directly to the Police or the Corrupt Practices Investigation Bureau at the earliest opportunity. CPIB takes anonymous reports. The February 2024 answer expressly addresses going outside the organisation if superiors may be compromised [WPS250 §28, WPS637]. | Under §36 the courts protect an informer's identity in evidence subject to judicial exceptions, including specified wilful falsehood and the interests of justice in other proceedings. This provision does not guarantee a promotion or conceal identity from colleagues who can infer it [WVSE]. |
+
+The service reinforces the code at induction, in later career programmes and through annual quizzes [WPS250 §26]. This makes the route familiar before use. To see the public message in action, follow the firefighter who stopped a motorist leaving a collision on 20 June 2013, refused S$1,000 and assisted the police. Police referred the case to CPIB. A three-month prison sentence followed in February 2014. In January 2015 the prime minister told the story to a public service conference [WCS6, WCS465 §11]. These are two accounts of one event. The person offering the money had no authority over the firefighter's next performance review. That is the missing test.
+
+One tempting inference fails. The 2023 answer records zero referrals to CPIB from the internal channel over 2020–22 and 13 anonymous sources among 83 investigations registered by CPIB in 2022 [WPS250 §§27–29]. The channel, period and populations differ. Direct reporting was itself expected. Neither figure tells us the proportion of civil servants who stayed silent or suffered retaliation.
+
+## A bounded Czech transfer
+
+Make managers practise hearing an objection about their own decision. Offer access to a senior peer outside the reporting line for an abstract professional question. Have the peer decline names, evidence and identifiable detail, and point immediately to the proper recipient if anything reportable arises. No rule should require that conversation before any formal route. A different authorised person should inspect the ordinary reasons for the next management assessment. Never put protected reports, the identities of those seeking advice, or individual peer feedback into an informal promotion file.
+
+The comparative judgement is strongest about the **continuity of preparation**. We can trace a ministry trial, people willing to teach across boundaries, repeat feedback at the top, publicly taught routes and support for experienced directors. The evidence about what happens to the career of a person who challenges their own boss is substantially weaker. The Dutch and Czech cases are a reason to ask that question in Singapore too. A more public dispute record cannot by itself rank one service below another.
