@@ -62,3 +62,24 @@ if '--raw' in sys.argv:
              'Předsednictvo je nadřízeným správním orgánem Technologické agentury',rule)
     print('Original documents, 39 proposals and contradictory date passages checked.')
 print('Two calendars, proportion selected, legislative chronology and training cost checked.')
+
+assert (date(2014,5,15)-date(2014,4,4)).days==41
+assert date(2018,11,20)<date(2019,6,26)
+assert 2*750000==1500000
+if '--raw' in sys.argv:
+    contains('RNOB','within six weeks of the date of the decision','You may bring an interpreter',
+             'will be conducted in Dutch','no more than 45 minutes')
+    contains('JRNB','ECLI:NL:RVS:2024:2812','25 januari 2022','8 november 2022',
+             'other parties, to be hired for the execution of the research','ECLI:NL:RVS:2019:1984',
+             'Het hoger beroep is ongegrond')
+    contains('JRNF','26 juni 2019','20 november 2018','750.000,00','70% uit personeelskosten',
+             'tijdelijk dienstverband','Het hoger beroep is gegrond')
+    contains('JRNE','22 januari 2020','drie keer een A+','plaats 20','plaats 35','de 34 hoogst',
+             'het cv van referent 3','pagina 12 tot en met pagina 18','Het hoger beroep is ongegrond')
+    contains('JRSP','14 March 2011','15 July 2013','28 March 2014','4 April 2014','15 May 2014',
+             'satisfactorily accounted for the delay','nevertheless dismiss their appeal',
+             '$22,000','$15,000','reduced by a third')
+    contains('JRSME','1993','September 2005','has not accounted for the delay','a reasonable argument')
+    contains('JRSG','within 3 months after the date of the omission','2 working days after it is filed',
+             'Unless the summons is filed within 14 days after such permission was granted')
+    print('Dutch standing and assessment, Singapore letters, time and costs checked.')
