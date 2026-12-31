@@ -95,8 +95,11 @@ if '--raw' in sys.argv:
     assert 'specializované nemocnice / centra" (n = 8)' in ' '.join(pages[31].split()).lower()
     assert table['S'][-2] == 9
     tests = {
+        'WCX7P': ['nevyřešena pouze jedna významná otázka', 'od ledna 2027', 'v říjnu 2027'],
+        'WCB16': ['stížnost jako důvodnou', 'ani počátek poporodní péče'],
+        'WCOM2623': ['February 15, 2019', 'own initiative'],
         'WSSJ': ['hours rather than days', 'case note made the day after', 'I find that Rosli made up',
-                 'did not have an honest belief', 'general damages of $20,000', 'an individual lapse'],
+                 'did not have an honest belief', 'general damages of $20,000', 'an individual lapse', 'the battery apparently ran out'],
         'WSM1670': ['Auxiliary Police Officers on a 24/7 basis', '12 cases'],
         'WSM2635': ['six occasions', 'persons-in-custody at hospitals'],
         'WSM1650': ['course based on their vocation'],
