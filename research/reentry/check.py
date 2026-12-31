@@ -61,7 +61,10 @@ def raw_doc(key):
     with (HERE/'sources.csv').open() as f:
         source = next(r for r in csv.DictReader(f) if r['id']==key)
     assert sha256(path.read_bytes()).hexdigest()==source['sha256']
-    return subprocess.check_output(['pdftotext','-layout',path,'-']).decode().split('\f')
+    # The Dutch report's icon fonts generate repeated Poppler notices.
+    # Require successful extraction and verify text anchors at the cited pages.
+    result = subprocess.run(['pdftotext','-layout',path,'-'], capture_output=True, check=True)
+    return result.stdout.decode().split('\f')
 
 
 def raw_brno(row):
@@ -158,6 +161,40 @@ def peers(raw):
         assert phrase in answer, phrase
 
 
+def journeys(raw):
+    assert sum([10,15,25,35,15]) == 100
+    assert 20_000//2 - 8800 == 1200
+    assert 3*450 - (20_000//2 - 8800) == 150
+    assert (6 + 2 + 2)*600 == 6000
+    assert [len(set(records)) for records in (
+        [(0,0)]*4, [(0,day) for day in range(4)], [(person,0) for person in range(4)]
+    )] == [1,4,4]
+    if not raw:
+        return
+    from zipfile import ZipFile
+    from xml.etree import ElementTree as ET
+    def text(key):
+        with ZipFile(CACHE/key) as z:
+            xml=ET.fromstring(z.read('word/document.xml'))
+        return ' '.join(' '.join(''.join(p.itertext()) for p in xml.findall('.//{*}p')).split())
+    rules=text('REL237')
+    for s in ['do vězeňských zařízení','platby za převoz klienta','20 000 Kč na každý jeden celý úvazek',
+              'Za každý den a klienta je počítána jedna jednotka','Je-li celková rozdělovaná částka nižší',
+              '19 % z vyšší','Počet případů za uzavřený předchozí rok (SZSP)']:
+        assert s in rules,s
+    assert 'do 2. dubna 2026' in text('REL236')
+    old=raw_doc('REL238')
+    assert 'vězeňských zařízení' in old[5] and 'platby za převoz klienta' in old[10]
+    form=raw_doc('REL216')
+    assert 'vyplňte nový formulář' in form[0]
+    assert 'Datum propuštění' in form[1] and 'Ostatní společně posuzované osoby' in form[1]
+    assert 'v hotovosti' in form[3]
+    book=raw_doc('REL181')
+    assert 'driekwart van de kortverblij' in book[116] and 'Samen Starten' in book[196]
+    assert 'Binnen de eerste 15 dagen' in raw_doc('REL188')[0]
+    print('Grant exclusions, travel, the emergency form and Zwolle timing verified.')
+
+
 if __name__ == '__main__':
     if '--list' in sys.argv:
         with (HERE/'sources.csv').open() as f:
@@ -177,3 +214,4 @@ if __name__ == '__main__':
         assert (CACHE/'REL176').read_bytes()==(CACHE/'REL177').read_bytes()
     parole('--raw' in sys.argv)
     peers('--raw' in sys.argv)
+    journeys('--raw' in sys.argv)
