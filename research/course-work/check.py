@@ -78,6 +78,11 @@ def peer_checks():
         audit = next(row for row in csv.DictReader(f) if row['id'] == 'DEAGO')
     assert sha256((cache / 'DEAGO').read_bytes()).hexdigest() == audit['sha256']
     passages = {
+        'QCH25R': ['seznámili s aplikací Auris One', 'významně ulehčuje administrativu', 'otevření paliativní ambulance'],
+        'QCH16': ['absolventkám kurzu', 'Auris One', 'novou paní doktorku a zdravotní sestřičku'],
+        'QCC162': ['z 15 na 6 minut', '2–3 hodiny týdně', '80 % záznamů'],
+        'QCAEU': ['27 July 2026', 'does not require providers or deployers to guarantee'],
+        'QCSS': ['prohloubení kvalifikace se považuje za výkon práce', 'prohlubování kvalifikace je povinen hradit zaměstnavatel'],
         'DEAGO': ['886 courses with $232,100', 'not stated in 23 FAs', '92 instances of delayed', '6 to 554 days', '$4.22 million in ETSS'],
         'QSG21': ['4,217,500', '156 of the 212', 'incorrect attendance records for 38', '$13,300'],
         'QSM2312': ['8,000 learners', '44% found new roles', 'not tracked the wage outcomes', 'shorter courses'],
@@ -131,6 +136,7 @@ def run():
                     assert 16000 <= value <= 20000 and value * total == 20000 * (actual + accepted)
                 else:
                     assert Fraction(actual + accepted, total) < Fraction(4, 5)
+    assert [i for i in range(50) if 120 <= (15 - 6)*i <= 180] == list(range(14, 21))
     print(count, 'sources, four documents, conflicting references and conditional examples checked.')
 
 
