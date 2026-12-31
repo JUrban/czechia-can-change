@@ -1548,3 +1548,67 @@ LTF1|NZ Public Service Commission · Talent information protocol|Accuracy, acces
 LTG20|Heywood and Meyer-Sahling · Ministerial bureaucracy in Poland|2008. PDF pp. 39–40, KSAP alumni under successive governments. Qualitative account.
 LTD1|Vítězslav Titl · Enforcing Competition in Public Procurement|CESifo 11697, October 2026. Abstract, 2012 reform window, notes 4–5 and price specifications.
 LTJ15|IDEA · Neblahé dědictví zrušení superhrubé mzdy|April 2026, pp. 1, 3–5. Multi-measure counterfactual and interest, graph 2.
+RCS62|Školský zákon 561/2004 Sb. via Práce a mzda|§166(1–11), §167. Vacancy and absence are distinct.
+RCS63|Vyhláška 54/2005 Sb. via Práce a mzda|§§1–6, amendment 306/2025. Notice, invitation, committee and ordering.
+RCS64|MŠMT · Metodicko-výkladová příručka|January 2026 ed. Parts I, IV and V, especially pp. 4–5 on status and fixed-term employment, 12–13 and 17–18.
+RCS65|MŠMT · Konkursní řízení a novela|Pp. 1–2. Six-year periods and effect on the incumbent, retaining two roles.
+RCS67|ČŠI · Konkurzní řízení 2023–24|Printed pp. 8, 10–14, 16–20. Tables 3–5, note 6 and denominator changes.
+RCS68|ČŠI · Rozšiřující informace|Pp. 1–2. Expert involvement and school sizes in table 2.
+RCS70|Singapore MOE · 49 schools|7 October 2026 paras 1–4. Announced appointments for 2027.
+RCS81|Singapore MOE · Appointment and posting annex|Current or last-held post. Table 3 entries 17, 19, 28, 40, 41, 46 and 49.
+RCS101|Hai Sing Catholic School · School Leaders|24 November 2026 displayed update. Vice-principal list.
+RCS103|Jiemin Primary · Principal's message|2026 greeting on page stamped 31 December 2026.
+RCS104|Jiemin Primary · School Management Committee|17 December 2026 displayed update. Principal.
+RCS117|Si Ling Primary · Who We Are|30 December 2026 displayed update. School Leadership Directory.
+RCS74|Singapore MOE · Leadership training|25 September 2025 response paras 2–3. Durations and content.
+RCS71|Singapore MOE · Supervisory conduct|7 July 2026 combined response paras 1–4. No numeric count.
+RCS72|Singapore MOE · Whistleblowing|7 July 2026 referral to oral PQ 91.
+RCS86|Ascenda · Bestuursaccount|Schooldirecteuren registreren zich and Verlengen van de registratie.
+RCS113|Arbeidsmarktplatform PO · Sterk van start|Pp. 8–9, figures 4.2 and 4.3, pp. 37–38. Methods, coaching and practical help.
+RCS91|Ascenda · Reflecties van schooldirecteuren|2026 Monitor, part 3 summary p. 2. External support.
+LTG34|Muñoz and Otero · Managers and Public Hospital Performance|AER 2025, pp. 4044, 4047–48, 4053–56, table 1, note 7. Competitive hiring and pay.
+LTG35|Akhtari, Moreira and Trucco · Political Turnover|AER 2022, 112(2), 442–493. Journal abstract.
+RCS18|Akhtari, Moreira and Trucco · Author copy|Manuscript pp. 23 and 34, footnote 57. Personnel changes and competing explanations.
+RCS40|Gallegos · Replication|I4R DP 39, 2023. Tables 1–2 and section 3 on baseline scores.
+RCS19|Diana Moreira · Reply to replication|P. 1. Baseline choice, precision and missing Chilean staffing outcomes.
+RCS7|Bertrand et al. · The Glittering Prizes|Accepted manuscript, pp. 4–5 and 16–20, tables 5–6. Changed retirement age and promotion constraints.
+RCS149|Nejvyšší soud · rozsudek 21 Cdo 2683/2015|15 January 2016. Facts alleged, first instance, appeal, invalidity of appointment and continuing employment. Historical law.
+RCS158|Nejvyšší soud · rozsudek 21 Cdo 2668/2012|7 October 2013. Last paragraphs on the usual scope of deputy authority under the earlier Civil Code and remittal.
+RCS165|Zákoník práce 262/2006 Sb. via Práce a mzda|§§ 40(1), 73a, 84, 109, 124 and 132. Appointment, expiry, scheduling, salary regime and supplements.
+RCS166|Občanský zákoník 89/2012 Sb. via Práce a mzda|§ 166(1–2). Usual role, public appearance and internal limits on representation.
+RCS178|Zákon 563/2004 Sb. via Práce a mzda|§§ 3, 5(1–3), 23 and 23a. Qualifications, management studies, teaching load and terms.
+RCS162|Nejvyšší soud · rozsudek 21 Cdo 2871/2022|26 April 2023. Paras 1–5, 18–25. The inspection, communication, objective danger, fault and remittal.
+RCS172|Nejvyšší soud · usnesení 21 Cdo 1250/2024|26 June 2024. Orders I–II, district and appellate dates, assessment of other allegations, reviewability.
+RCS179|Ústavní soud · usnesení I. ÚS 2626/24|4 March 2025. Paras 1–12, especially 4 and 8–11. Constitutional complaint and the established facts.
+HDS93|Šlapanice · výpis z 35. schůze RM|25 January 2012, item 18. Temporary responsibility from February pending the competition.
+HDS96|Šlapanice · výpis z 38. schůze RM|7 March 2012, item 4. Published extract, one page. No clear reconstruction of 4.1.
+HDS97|Šlapanice · výpis z 39. schůze RM|21 March 2012, item 16, pp. 2–3. Earlier reference and school committee.
+HDS100|Šlapanice · výpis ze 42. schůze RM|18 April 2012, item 15. Appointment effective in July and registration request.
+HDS134|Praha 7 · 0089/26-R|18 February 2026. Resignation effective 27 April. Decision to open a competition.
+HDS145|Praha 7 · harmonogram MŠ U Uranie|0089/26-R annex 3. Target dates, including written notice, appointment and effective date.
+HDS148|Praha 7 · vyhlášení konkursu|0210/26-R annex 3. Notice citing 0089/26-R, pp. 1–3. Mentor, application requirements, closing and interview dates.
+HDS127|Praha 7 · 0174/26-R|24 March 2026. Committee appointment and non-member secretary.
+HDS150|Praha 7 · první jednání komise|0281/26-R annex 2, 1 April 2026. Scan p. 1 read visually. One timely application, no supplementary assessment, meeting plan.
+HDS124|Praha 7 · 0210/26-R|14 April 2026. Fixed-term appointment from 28 April until regular appointment, signing and preparation.
+HDS147|Praha 7 · důvodová zpráva k dočasnému jmenování|0210/26-R annex 1. Continuity and §166(10). Anticipated start.
+HDS151|Praha 7 · druhé jednání komise|0281/26-R annex 3, 5 May 2026. Scan pp. 1–2 read visually. Attendance, candidate and suitability.
+HDS149|Praha 7 · důvodová zpráva po konkursu|0281/26-R annex 1. Posting dates, meetings, handover to founder and written notification on 7 May.
+HDS128|Praha 7 · 0281/26-R|19 May 2026. Appointment effective 1 June, implementation and changes in registers.
+HDS118|Nařízení vlády 75/2005 Sb. via Práce a mzda|§§1, 2(1–6), 4, 4a–g and annexes 1 and 2. First four weeks and subsequent teaching load.
+HDS123|MPSV · Příplatek za vedení|XX.8.1. Separate rules for standing deputies and prolonged full cover. Who determines the allowance.
+HDS157|MPSV · Přímá pedagogická činnost nad stanovený rozsah|XX.8.8. Double average hourly earnings for qualifying additional work.
+HDS168|Nejvyšší soud · rozsudek 21 Cdo 2964/2023|11 November 2024, paras 20–26, 28. Timetables and payment for additional teaching.
+HDS158|MŠMT · Podpora ředitelů jako pedagogických lídrů a manažerů|Guidance to founders. Scope of responsibility and first period in post.
+HDS179|MŠMT · Systém podpory a vedení ředitelů škol|2025–27 priorities, MSMT-5241/2025-2, pp. 20–21. Distinct targets for KOMPAS and new heads, finance options.
+HDS183|MŠMT · Kompetenční rámec ředitele a ředitelky školy|May 2026 version, MSMT-7178/2026-2, pp. 8–9 and 17. Distributed leadership, constraints and safety.
+HDS86|ČŠI · KOMPAS, Reflexe zkušeností|2025. Pp. 6–7, table 1 and pp. 28–29, figures 13–14. Long support only.
+HDS87|ČŠI · Shrnutí KOMPAS|P. 1. Two forms of support and interpretation of effects. Read against full evaluation.
+HDS49|Učitel naživo · Evaluace programu Ředitel naživo|2023, pp. 19 and 31. Staff groups, observation and trust.
+HDS24|CAO Primair Onderwijs 2025–2027 · AOb copy|March 2026 PDF, pp. 43–44, 47–48. Arts 5.1(7), 5.2(6), 6.2 and 6.3. Identical digest to AVS copy.
+HDS85|AVS · Geen adjunct-directeur op school|31 July 2025. Higher duties during an absence. Check the subsequent expiry in CAO art. 6.2(4).
+HDS91|Openbaar Onderwijs Groningen · Managementstatuut|Effective 26 June 2024, definitions, arts 4.1–4.8 and annex on signatories. Thresholds, contracts and staff.
+HDS137|Openbaar Onderwijs Groningen · Jaarverslag 2025|Onze collega’s. Opleidingstraject tot Schoolleider PO and Kweekvijver schoolleiders PO.
+HDS56|Singapore MOE · LEP graduation|Lawrence Wong, 4 December 2020, paras 5–6 and 11. Declining a promotion, teaching track and mentoring.
+HDS28|Singapore MOE · SAFRA Yishun|24 February 2021, paras 2–3. Incident and suspension pending review.
+HDS57|Singapore MOE · Progressive resumption|28 November 2022, paras 2–4. Activity leaders, accreditation, exception and dates for reduced capacity.
+HDS29|Singapore MOE · First day at Jalan Bahtera|1 February 2023, paras 2–9. Activities, capacity at the centre, supervision and inspection.

@@ -1,6 +1,6 @@
 # Kdo učí pátý týden?
 
-Modelový příklad pro ředitelku, zřizovatele a mzdovou účetní. 31. prosince 2026. [Předpisy a judikatura](readings.csv) · [Výpočet](check.py).
+Modelový příklad pro ředitelku, zřizovatele a mzdovou účetní. 31. prosince 2026. [Předpisy a judikatura](readings.csv) · [Výpočet](https://github.com/JUrban/czechia-can-change/blob/main/research/heads/check.py).
 
 Základní škola provozuje první i druhý stupeň. Ředitel bude chybět osm týdnů. Vyučuje sedm hodin týdně. Na poradě je už někdo rozdělil ostatním. Máme vystaráno?
 

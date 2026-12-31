@@ -1,6 +1,6 @@
 # Kdo v pondělí povede obě školy?
 
-Pracovní poznámka k přípravě vedoucích, 31. prosince 2026. Další ověření po textu [Kdo převezme sekci?](../succession/README.md). Podklady pro příští redakci. [Prameny a místa v dokumentech](readings.csv) · [Co lze doložit o účincích](effects.md) · [Výpočet](check.py).
+Pracovní poznámka k přípravě vedoucích, 31. prosince 2026. Další ověření po textu [Kdo převezme sekci?](../succession/README.md). [Kdo učí pátý týden?](https://josefurban.eu/czechia-can-change/paty-tyden.pdf) · [Who teaches in week five?](https://josefurban.eu/czechia-can-change/week-five.pdf) · [Rozvrh](https://josefurban.eu/czechia-can-change/paty-tyden.html) · [Timetable](https://josefurban.eu/czechia-can-change/week-five.html). [Prameny a místa v dokumentech](readings.csv) · [Co lze doložit o účincích](effects.md) · [Výpočet](https://github.com/JUrban/czechia-can-change/blob/main/research/heads/check.py).
 
 Zřizovatel má dvě školy a v první zítra nebude ředitel. Ředitelka druhé školy by práci zvládla. Starosta by ji rád představil rodičům ještě dnes. Co musí přinést na radu obce? A kdo zítra přijde za učiteli do její původní školy?
 
