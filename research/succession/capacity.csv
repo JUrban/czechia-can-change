@@ -1,0 +1,4 @@
+scenario,assessments,offices,groups_of_eight,review_hours,office_hours,central_hours,assignment_hours,total_hours,czk_at_750,participant_cover_czk
+initial,150,15,1,600,120,320,560,1600,1200000,288000
+expanded,150,15,3,600,120,320,1680,2720,2040000,864000
+annual_200,200,15,25,800,120,320,14000,15240,11430000,7200000

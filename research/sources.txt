@@ -609,7 +609,7 @@ MAPRES|Environment Committee · Resolution 36, print 193/2|30 September 2026, I�
 MAPEURD|European Commission · Packaging and Packaging Waste Regulation FAQ|pp. 62–64, XIX–XX, especially XX questions 1, 4 and 5. Guidance on separate targets, exemptions and denominators.
 RVGOVP|Vláda ČR · Programové prohlášení vlády|January 2026. Důchody. Age cap, real wage component and demanding occupations. Veřejnoprávní média, fees, independence and NKÚ. Also the defence commitments on financial management and acquisitions. Sociální služby, funding and register.
 RVGOVD|Vláda ČR · První rok v úřadu|15 December 2026. Government assessment, accompanying report and reference period.
-RVGOVR|Vláda ČR · Plnění programového prohlášení za rok 2026|PDF spreads 3–35, odd pages, Srovnání. Spread 20, printed pp. 38–39 on the second pension amendment. Also spread 20, central register and service finance.
+RVGOVR|Vláda ČR · Plnění programového prohlášení za rok 2026|PDF spreads 3–35, odd pages, Srovnání. Spread 20, printed pp. 38–39 on the second pension amendment. Also spread 20, central register and service finance. P. 26, strategy approval.
 RVBH|Poslanecká sněmovna · Tisk 270, 10. období|History through 30 December 2026. Chamber approval and return with Senate amendments.
 RVBT4|Poslanecká sněmovna · Tisk 270/4|Chamber text referred to Senate. Part I, §2(2), proposed one-time CZK 2,000 payment.
 RVBT5|Senát · Usnesení 60, tisk 270/5|16 December 2026. Annex, amendments 1–2 on deletion of Part I and renumbering.
@@ -620,7 +620,7 @@ RVMOM|Singapore Ministry of Manpower · Retirement|Retirement protection and qua
 RVMRE|Singapore Ministry of Manpower · Responsible re-employment|Eligibility, applicable birth dates and change in the upper age from 1 July 2026.
 RVCCI|Council of the EU · European Semester 2026|10 July 2026. Adoption notice and links to national recommendations.
 RVCCZ|Council of the EU · Czechia, ST 11115/26|Recital 17 p. 9. Recommendations 1 and 3 p. 25, 6 p. 27. Employment, administration, housing, care and schools.
-RVRPT|European Commission · 2026 Country Report, Czechia|Printed p. 28, pension reforms. Table A3.1 p. 46 and note 57. Single-earner labour tax wedge and EUROMOD. Childcare p. 113.
+RVRPT|European Commission · 2026 Country Report, Czechia|Printed p. 28, pension reforms. Table A3.1 p. 46 and note 57. Single-earner labour tax wedge and EUROMOD. Childcare p. 113. Pp. 12, 14, 65 and 77. Single bids and government changes.
 RVPAQP|PAQ Research · Daňový ráj Evropy|Property and capital taxation. Czech property revenue, 2024. Definitions matter for any tax shift.
 RVITP|Zorzi et al. · Mortality after a positive FIT|Gut 2022, 71, 561–567. Veneto cohort, ten-year cumulative mortality and limitations. Full text via PMC.
 RVT1|Coronado et al. · Patient navigation after an abnormal stool test|Ann Intern Med 2025. Randomised trial, one year, 967 analysed. Abstract via Europe PMC.
@@ -996,7 +996,7 @@ OFSLM|Slovak deposit administrator · Site finder|Search filters including manda
 OF13|Advokátní deník · State health payments|5 November 2026. Original rate, Chamber amendment and expected changes in other receipts. Check subsequent enactment.
 OF14|Zdravé zprávy · VZP draft plan for 2027|30 November 2026. Report following board meeting, annual spending and projected surplus. Verify final approved plan.
 OFH76|Chamber of Deputies · Print 76, employment in state administration|Senate resolution 511, presidential return 17 September, Chamber vote 14 October and publication 22 October 2026.
-OFL195|State Employees Act 195/2026 Sb. via Práce a mzda|§§24–49, 58–61, 70–72, 95–97. Recruitment, renewal, probation, removal, orders, pay, examinations, appraisal and transition.
+OFL195|State Employees Act 195/2026 Sb. via Práce a mzda|§§24–49, 58–61, 70–72, 95–97. Recruitment, renewal, probation, removal, orders, pay, examinations, appraisal and transition. §§6, 23, 78–83 and 95(45–46).
 OFL197|Companion Act 197/2026 Sb. via Práce a mzda|Part 54, Articles LXI–LXII, especially transition point 2, and commencement. Existing local office heads. Art LXXXIV pts 44–45 and XCII. Overseas handover.
 OFL312|Act 312/2002 Sb. on local officials via Práce a mzda|§§2, 11 and 12. Definition, council option, other employment and removal.
 OFUS|Czech Constitutional Court · Pending plenary cases|Entry Pl. ÚS 30/26. Check for decisions before acting.
@@ -1069,7 +1069,7 @@ TUR|Noordegraaf et al. · Kwaliteit van mobiliteit|Utrecht, December 2020, pp. 1
 TZV|MV a Úřad vlády · Státní služba 2.0|December 2025, pp. 7–8 and 25–26. Supervisory workload, staff perceptions and interviews with political actors.
 TZW|Pohled úředníka/ce · Zpráva z průzkumu 2024|Pp. 2 and 19–20. Population, participation and constructive feedback. Anonymous responses.
 TZK|Úřad vlády · Akční plán pro rozvoj lidských zdrojů|Adoption on 29 June 2026 by government resolution 433. Preceding pilots and scope for 2026–29.
-TZH|Úřad vlády · Akční plán pro rozvoj lidských zdrojů, červen 2026|Printed pp. 23–24, 29–30 44–45 and 64. P1.6 selection, P2.1 development, P4.5 shared work on succession and rotation.
+TZH|Úřad vlády · Akční plán pro rozvoj lidských zdrojů, červen 2026|Printed pp. 23–24, 29–30 44–45 and 64. P1.6 selection, P2.1 development, P4.5 shared work on succession and rotation. P1.1 careers portal.
 PZA1|František Konečný · Zprávy a informace ČKAIT 2024/04|Jeden z mnoha konkrétních problémů. First-person professional account of the request to KHS and a grant at risk.
 PVN562|Frymburský zpravodaj · June 2024|p. 23, ČOV Přední Výtoň, mayor on planning and the intended 2025 grant.
 PVN566|Frymburský zpravodaj · September 2024|p. 12, ČOV Přední Výtoň. Mayor on retrieval at the building authority and help from Český Krumlov.
@@ -1523,3 +1523,28 @@ LXNS4316|NSS · 1 As 98/2021-31|3 February 2022. Sb. NSS 4316. History, paras 15
 LXNS3535|MS Praha · 9 A 168/2012-85|7 October 2016. Sb. NSS 3535. Facts and final paragraphs, Kyjov and 2011 area payment.
 LXNS4111|NSS · 3 As 90/2019-37|30 October 2020. Sb. NSS 4111. Disposition, paras 29–46. 2016 direct payments, Commission correspondence.
 LXNS4374|NSS · 2 As 43/2021-92|15 June 2022. Sb. NSS 4374. Facts, paras 36–41. Prague 17, service concession and future lease.
+LTG31|Úřad vlády · Hospodářská strategie Česko 2.0|February 2026 copy on archi.gov.cz. Printed pp. 32 and 45, 5.1.1–3 and timetable notes.
+LTB1|MPO · Česko, Země pro budoucnost 2.0|February 2026. Printed p. 70 and PDF pp. 94–95. Codes differ. Inspect the raster note on PDF p. 95.
+LTB2|Úřad vlády · Odbor koordinace právních poměrů|Department tasks and Oddělení strategického rozvoje. HR plan, data and analytical duties.
+LTE1|Úřad vlády · Informační systém o státní službě|Legacy system. List of registers, including pending vacancies. Read with §95.
+LTF2|Úřad vlády · Seznam správních úřadů|1 November 2026. Opening chart, six groups. List ends at 149.
+LTA1|Stát ve formě · Jak stabilní je česká státní správa?|Method, three January comparisons and July 2026 update. People, excluded roles and changes.
+LTG26|Stát ve formě · Vládní změny|First half-year assessment. First section on January and April section and department counts.
+LTG29|Stát ve formě · Jan Schneider|Interview summary. Fortnightly meetings and two handovers. Personal account.
+LTA8|EU · General Data Protection Regulation|2016/679, arts 5–6, 13–16, 25 and 35. Purpose, basis, access, correction and risk.
+LTG0|James Low · Milestone programs|ANU Press 2016, ch. 9, pp. 188–190. Historical posting and promotion design.
+LTG1|Singapore PSD · Entry into Administrative Service|14 February 2012. 2002–11 entrants, age range and denominator for later entry.
+LTG2|Singapore PSD · Permanent secretary appointments|16 April 2026. Paras 10–12. Tan Chye Hee career and announced transition.
+LTG5|Leo Yip · Administrative Service Dinner 2025|15 April, paras 21–28. Succession planning, thin fields and handover.
+LTG8|Jason Lim · Singapore civil service, 1959–84|Southeast Asian Studies, advance publication, DOI 10.20495/seas.26006. Abstract and conclusion on neutrality.
+LTB4|Estonian Government Office · Selection|Committee, ministry interviews, final assessment and recommendation. Updated 6 August 2025.
+LTG16|Estonian Government Office · Newton|Objectives, cohort VII dates, 24 participants and later cohorts.
+LTG17|Stát ve formě · Politicko-administrativní rozhraní|Estonian secretary general, pp. 12–13. Secondary account of conditions and two releases.
+LTG18|OECD · Innovative capacity in Estonia|2026. Box 5.2 on Newton and p. 112 on delivery below the top tier.
+LTG11|NZ Public Service Commission · Appointing leaders|Recommendation, referral and decision. Government input at three points.
+LTG12|New Zealand · Follow-up review of SSC|September 2015, printed pp. 11–12. Career Boards, moves and gaps after identification.
+LTG13|NZ Public Service Commission · Strategic Intentions|2026/27–2029/30, printed p. 11. Executive Talent Cohort development measure.
+LTF1|NZ Public Service Commission · Talent information protocol|Accuracy, access, use, participation and advice to ministers. Inactive profiles and correction.
+LTG20|Heywood and Meyer-Sahling · Ministerial bureaucracy in Poland|2008. PDF pp. 39–40, KSAP alumni under successive governments. Qualitative account.
+LTD1|Vítězslav Titl · Enforcing Competition in Public Procurement|CESifo 11697, October 2026. Abstract, 2012 reform window, notes 4–5 and price specifications.
+LTJ15|IDEA · Neblahé dědictví zrušení superhrubé mzdy|April 2026, pp. 1, 3–5. Multi-measure counterfactual and interest, graph 2.
