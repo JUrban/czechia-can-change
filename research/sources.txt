@@ -421,8 +421,8 @@ RPROJECT|European Commission, NextReason|CORDIS 101200949. Signature, host and b
 RECC|European Commission, Horizon Europe CSV archive|Project, organisation, policy priorities and EuroSciVoc files. Snapshot in register.
 RUU|University of Gothenburg, Josef Urban|University staff listing and affiliation.
 REGA|European Commission, annotated grant agreement|ERC provisions on portability and amendments, pp. 423–424.
-RNJ|NSS, 2 As 287/2023-58, 28 November 2025|ČVUT and the Technology Agency. Operative decision and paragraphs 33–34.
-RSA|Act 328/2025 Sb., via Sagit|Research, development and innovation. §§70–74, 95, 102.
+RNJ|NSS, 2 As 287/2023-58, 28 November 2025|ČVUT and the Technology Agency. Orders I–II and paragraphs 1–8, 16–18 and 28–34.
+RSA|Act 328/2025 Sb., via Sagit|Research, development and innovation. §§26, 31, 70–74, 95, 102.
 RCSA|Act 197/2026 Sb., via Sagit|Article XCI. Amendment to Act 328/2025 Sb.
 RPU|Chamber of Deputies, 328/2025 Sb.|Enactment and subsequent amendment register.
 RX27|GA ČR, EXPRO 2027 competition rules|Section 4.7, p. 31. Procedural complaints.
@@ -431,7 +431,7 @@ RTAL|GA ČR, 29 October 2026|2027 awards, combined applications and GRITA.
 RARP|GA ČR, 2024 annual report|Supervisory board complaints, p. 6.
 RNG|NWO, Vici 2026 call|Non-referees and section 4.2.8 on rebuttal.
 RNEV|NWO, applying for funding|Sequence of external assessment and committee deliberation.
-RNOB|NWO, lodging an objection|Informal contact and formal six-week period.
+RNOB|NWO, lodging an objection|Informal contact, six weeks, language, interpreter, independent committee and hearing.
 RBZ|World Bank, researchers in R&D|SP.POP.SCIE.RD.P6. Full-time equivalents per million inhabitants.
 RES|Eurostat, domestic R&D expenditure|rd_e_gerdtot, percentage of GDP by performing sector.
 RESF|Eurostat, financing R&D|rd_e_gerdfund, domestic and foreign sources by performing sector.
@@ -1277,3 +1277,27 @@ HFCCH|National Screening Centre · Cheb gastroenterology, Karlovarská krajská 
 HFCCHP|Karlovarská krajská nemocnice · Cheb, Interní oddělení|Gastroenterologie subsection, relocation, booking number and eligibility wording. No inference about actual access.
 HFCKV|National Screening Centre · Karlovy Vary gastroenterology, Karlovarská krajská nemocnice|Directory entry, contact and reported waits dated 12 August 2026.
 HFCKVP|Karlovarská krajská nemocnice · Karlovy Vary, Interní oddělení|Gastroenterologická a endoskopická ambulance section and its booking contact and hours.
+JRGA|Nejvyšší správní soud · 10 As 216/2015-34|14 September 2016, §§33–36. SEVAPHARMA, Technology Agency and a warning about time.
+JRTA|TA ČR · Národní centra kompetence, second competition|Results and public notice. Board decision of 24 November 2022 and what the agency said about complaints.
+JRTP|TA ČR · Second National Competence Centres competition, support|Eighteen proposals initially selected. Match by project number.
+JRTL|TA ČR · Second National Competence Centres competition, insufficient funds|TACR/8-29/2022, p. 4, item 4. TN02000056 among twelve proposals.
+JRTX|TA ČR · Second National Competence Centres competition, negative recommendations|TACR/8-30/2022. Nine other entries.
+JRTR|Nejvyšší správní soud · 2 As 287/2023-36|15 October 2024, §§11–14, 27. Referral, complaint and suit. Compare filing dates with §§8 and 23 of the enlarged chamber order.
+JRRE|Nejvyšší správní soud · 2 As 287/2023-51|5 November 2025, §§7–8, 22–29. Two versions of timing. Reason for sending the case back to the panel.
+JRLAWJ|Act 150/2002 Sb. via Práce a mzda|Code of Administrative Justice, §§40, 65, 68, 72, 82–85. Check applicable version and form of action.
+JRTV|TA ČR · Vnitřní předpisy|Official directory. Follow Směrnice to SME-08 and the specimen forms.
+JRDF|TA ČR · SME-08 Stížnosti ve veřejné soutěži v7|Public folder. Version 7 and forms T-059 and T-062 dated 4 March 2025.
+JRDV|TA ČR · SME-08 version 7|pp. 1, 4–8. Complaint, eligible filer, time for receipt and decision, correcting submissions.
+JRDI|TA ČR · T-059 Stížnost|Complaint form and footnotes. Lead role and authority.
+JRDT|TA ČR · T-062 Rozhodnutí o stížnosti|Model complaint disposition, final instruction. Compare wording with 2 As 287/2023-58 §18.
+JRSI195|TA ČR · SIGMA 16 bilateral projects|Results page updated 18 December 2026. Complaint, judicial time and separate contact about assessment.
+JRSI191|TA ČR · SIGMA 19 early career researchers|Call announced 2 December 2026. Closing date 20 January 2027, results due by 30 June.
+JRSZ|TA ČR · SIGMA 19 updated competition documentation|Act 130/2002. Printed pp. 24 and 28, section 8.7 and the reference to SME-08 v7.
+JRBH|Poslanecká sněmovna · Tisk 885|Bill history. Government submission 30 December 2024 and final stages.
+JRB1|Poslanecká sněmovna · Tisk 885/0, t088500|Draft §73(7) on p. 50. Explanatory memorandum for draft §§72–73, pp. 145–148, including explicit reference to 10 As 216/2015.
+JRNB|Raad van State · ECLI NL RVS 2024 2812|10 July 2024. §§2–6. Who applied for Multihelix Smart Health 4U, the complainant's claims, prospect of employment and ruling.
+JRNF|Raad van State · ECLI NL RVS 2019 1984|26 June 2019. §§1–2 and 5.2–6. Kunstenbond, the Metropole Orkest staffing budget and the order for a fresh decision.
+JRNE|Raad van State · ECLI NL RVS 2020 199|22 January 2020. §§3–4, 6, 8–10. Vici interview, change in pool, expert competence and a challenge to reconsideration.
+JRSP|Singapore Court of Appeal · Per Ah Seng Robin and another v Housing and Development Board and another|[2015] SGCA 62. §§10–15, 19–28, 33, 54–61, 95–97. Final correspondence, alternative ground, merits and costs.
+JRSME|Singapore Court of Appeal · Teng Fuh Holdings Pte Ltd v Collector of Land Revenue|[2007] SGCA 14. §§20–23 and 40–43. Public information, unexplained delay and possible argument for leave.
+JRSG|Singapore Statutes Online · Rules of Court 2021|Order 24, rules 5 and 6. Permission and subsequent application. Version displayed as at 31 December 2026.
