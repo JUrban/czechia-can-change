@@ -1,5 +1,11 @@
 # Why did a reasonable person take that decision?
 
+## When the first answer is no, 31 December 2026
+
+[Friday after court](reentry/README.md) changes the handover question. Before a hospital discharge it can be possible to secure care before the person leaves. Prison release must go ahead when legally due. Requiring prior confirmation of housing as a condition of departure would be dangerous. Ask a deputy to handle both situations. In which one can the outgoing institution wait? Who can still act at 14.30, with whose permission and with what money? Try the case again after the deputy leaves. A colleague who knows whom to call on a private number can conceal a gap in the arrangements.
+
+The cross-country test is unusually direct. [A Singapore delegation visited a Czech probation house](reentry/pisek.md). That establishes contact. To establish learning we would need a changed instruction, an adoption date, the people it reached and evidence about what happened to them. Test the same sequence before crediting a study visit by school leaders, grant administrators or senior officials.
+
 ## Revision of the research method, 30 December 2026
 
 A waiting time tells us where to look. It cannot tell us whether the patient waited because there was no bed, because nobody could book it or because accepting a complex patient would cost the provider money. Those explanations can lead to three different decisions. We will revisit the earlier chapters in that spirit. Until then, a numerical comparison is a starting point.

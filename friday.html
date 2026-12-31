@@ -1,0 +1,126 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1"><title>Who can help on Friday?</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f4f3ec;color:#102d43;font:1.04rem/1.5 system-ui,sans-serif}
+main{max-width:45rem;margin:auto;padding:1rem}
+nav{display:flex;justify-content:space-between}
+a,small,output{color:#00695d;font-weight:650;text-underline-offset:.18em}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #bd501e;outline-offset:3px}
+h1,h2{font-family:Georgia,serif;line-height:1.08;margin:.42em 0}
+h1{font-size:clamp(2rem,7vw,3rem)}h2{font-size:1.7rem}
+small{letter-spacing:.04em}
+section{background:white;padding:clamp(.85rem,3vw,1.8rem);margin:1em 0;border-top:.33rem solid #00695d}
+label{font-weight:bold;display:flex;justify-content:space-between;gap:.45rem;flex-wrap:wrap}
+input{display:block;width:100%;margin:0;accent-color:#00695d;min-height:44px}
+.steps{display:flex;gap:.5rem;flex-wrap:wrap}
+button{color:#102d43;background:#e1f3eb;border:1px solid #b9d1c9;border-radius:.28em;padding:0 .55em;font:inherit;min-height:44px;min-width:44px;cursor:pointer}
+dl{display:grid;grid-template-columns:1fr auto;column-gap:1rem}
+dd,td,output,strong{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap;margin:0}
+dt,dd,td,th{padding:.32em 0;border-bottom:1px solid #ccd7d3}
+dt:last-of-type,dd:last-of-type{font-weight:bold}
+table{width:100%;border-collapse:collapse;margin:1rem 0}
+th{text-align:left}th+th{text-align:right}
+.result{padding:.8rem 1rem;margin:.9rem 0;background:#102d43;color:white}
+@media(max-width:440px){main{padding:.6rem}td,th,button{font-size:.89rem}button{padding:0 .38em}.steps{gap:.3em}}
+@page{size:A4;margin:13mm}
+@media print{body{font-size:10pt;background:white;line-height:1.29}main{max-width:none;padding:0}
+section{padding:.45em 0;border-top:1pt solid #102d43;break-inside:avoid}
+input,nav,.steps{display:none}h1{font-size:18pt}h2{font-size:14pt}
+p,table,dl,.result{margin:.46em 0}.result{padding:.3em 0;color:#102d43;background:none;font-weight:bold}
+dt,dd,td,th{padding:.11em 0}}
+
+nav{gap:1em}nav a:last-child{flex:none}a,h1,h2,button{overflow-wrap:anywhere}
+button[aria-pressed=true]{background:#00695d;color:white}
+h2{margin-bottom:.65em}.result{border-left:.42em solid #ecb354}small{font-size:.84rem}
+.clock{display:flex;justify-content:space-between;font-size:.81em;font-variant-numeric:tabular-nums}
+.line{height:.95rem;background:#efede4;margin:.48rem 0;position:relative}
+.line i{background:#00695d;position:absolute;inset:0 auto 0 0}
+#axis i{width:33.333%;background:repeating-linear-gradient(45deg,#155968,#155968 4px,#98cfc3 4px,#98cfc3 7px)}
+#axis b{background:#00695d;position:absolute;inset:0 0 0 95.83333%}
+#axis span{position:absolute;top:-.24rem;height:1.43rem;width:4px;background:#a64010;transform:translateX(-50%)}
+#roles{margin-top:1.4rem}.print{display:none}.source{font-size:.93em}
+@media print{#roster{break-before:page}.line,.clock{display:none}.print{display:block}
+main{font-size:12pt}.result{border:0}.print p{padding:1.6em 0;border-bottom:1px solid #6b7479}}
+</style>
+<main><nav><a href="index.html#s00e04r1">← Friday after court</a><a href="patek.html" lang="cs">Česky</a></nav>
+<h1>Who can help on Friday?</h1>
+<p>A fictional case for a staff meeting in Brno. A woman has just left prison. Her phone is dead and it is unsafe to go home. This exercise cannot give current service information. Never call about a fictional case.</p>
+<noscript>Enable JavaScript for the calculations or use the worked cases in the paper.</noscript>
+<section><small>01 &nbsp; / &nbsp; Municipal worker</small>
+<h2>What can she still reach?</h2>
+<label for="time">Arrival on Křenová <output id="hour" for="time"></output></label>
+<input id="time" type="range" min="480" max="1200" step="15" value="870">
+<div aria-hidden="true"><div class="line" id="axis"><i></i><b></b><span id="pin"></span></div>
+<div class="clock"><span>08:00</span><span>12:00</span><span>16:00</span><span>20:00</span></div></div>
+<p class="steps" id="times"><button value="675">11:15</button><button value="870">14:30</button><button value="1170">19:30</button></p>
+<dl aria-live="polite">
+<dt>Until noon on the more generous reading</dt><dd id="noon"></dd>
+<dt>Until the night shelter opens at 19:30</dt><dd id="wait"></dd>
+</dl>
+<p class="result" id="route" role="status"></p>
+<p>City guidance says both 08:00–12:00 and closed Friday. At a different address, the Labour Office lists no Friday public hours for non-insurance benefits. Remote applications exist. Where can she get help without a phone?</p>
+<h2 id="roles">What have you established?</h2>
+<div class="steps" id="choices"><button aria-pressed="false">Phone referral</button><button aria-pressed="false">Bed accepted</button><button aria-pressed="false">No safe option</button></div>
+<p class="result" role="status"><b id="choice"></b> <span id="action"></span></p>
+<p>Assistance is voluntary. Protect the address and never delay release. The crisis service has chairs and separate admission criteria.</p>
+<p class="source"><a href="index.html#s00e04r1g">Two addresses</a> · <a href="index.html#s00e04r1l">Admission rules</a> · <a href="index.html#s00e04r1v">Meeting plan</a></p>
+<div class="print"><p>Who can offer an alternative today and cover the fare?</p></div>
+</section>
+<section id="roster"><small>02 &nbsp; / &nbsp; Service manager</small>
+<h2>How many beds are free on Friday?</h2>
+<p>Masná reported 42.8 users on average and 85.5% utilisation in 2025. Try keeping both figures. We invented 15,610 stays with 50 beds for 365 nights. Every night needs a whole number of people.</p>
+<label for="beds">Occupied each Friday <output id="count" for="beds"></output></label>
+<input id="beds" type="range" min="0" max="50" value="50">
+<div class="steps" id="patterns"><button value="0">Empty</button><button value="43">43</button><button value="50">Full</button></div>
+<dl aria-live="polite">
+<dt>Stays on 52 Fridays</dt><dd id="part"></dd>
+<dt>Stays on 313 other nights</dt><dd id="other"></dd>
+<dt>Total stays</dt><dd>15,610</dd></dl>
+<p>Beds used on Fridays <strong id="rate"></strong></p><div class="line" aria-hidden="true"><i id="bar"></i></div>
+<p>Beds used on other nights <strong id="rest"></strong></p><div class="line" aria-hidden="true"><i id="restbar"></i></div>
+<div class="result" role="status">One possible allocation on the other nights<br><b id="split"></b></div>
+<p>Nine of the fifty beds are for women. Even with nine places free, every bed for women could be occupied. Check suitable places and refusals on the actual shift.</p>
+<p class="source"><a href="index.html#s00e04r1m">Calculation</a> · <a href="index.html#s00e04r1n">2024 repairs</a> · <a href="index.html#s00e04r1w">Decision</a></p>
+<div class="print"><p>How would you distinguish a missed bus from a shortage of places?</p>
+<p>Who will check other refusals and when?</p></div>
+</section>
+<div class="steps"><button onclick="window.print()">Print both sheets</button></div></main>
+<script>
+const at=id=>document.getElementById(id);
+const show=(id,s)=>at(id).textContent=s;
+const number=n=>n.toLocaleString('en-GB');
+const pad=n=>String(n).padStart(2,'0');
+const choices=[...at('choices').children];
+function choose(i){
+ choices.forEach((el,k)=>el.setAttribute('aria-pressed',String(i===k)));
+ show('choice',choices[i].textContent+'.');
+ show('action',[
+ 'Admission requires agreement in person. Who stays available if no suitable bed is free at 19:30?',
+ 'Suppose both sides agreed at the shelter that evening. Did she stay overnight? How can that lawfully be checked?',
+ 'Who arranges immediate help if life or health is at risk? Who can pay for a journey elsewhere?'
+ ][i]);
+}
+function update(){
+ const v=+at('time').value;
+ const clock=pad(Math.floor(v/60))+':'+pad(v%60);
+ at('time').setAttribute('aria-valuetext',clock);show('hour',clock);
+ at('pin').style.left=((v-480)/720*100)+'%';
+ show('noon',Math.max(0,720-v)+' min');show('wait',Math.max(0,1170-v)+' min');
+ show('route',v<720?'First check whether anyone is taking walk-ins today.':v<1170?
+ 'Even the longer listed window has ended. Where can she wait safely?':
+ 'Opening time has arrived. Is a suitable bed available and can she get there in time?');
+ const beds=+at('beds').value, left=15610-52*beds, q=Math.floor(left/313), r=left%313;
+ show('count',beds+' / 50');show('part',number(52*beds));show('other',number(left));
+ for(const [label,bar,pct] of [['rate','bar',beds*2],['rest','restbar',left/15650*100]]){
+    show(label,pct.toFixed(1).replace('.', '.')+' %');at(bar).style.width=pct+'%';
+ }
+ show('split',(313-r)+' × '+q+(r?' + '+r+' × '+(q+1):'')+' = '+number(left));
+}
+for(const [group,slider] of [['times','time'],['patterns','beds']]){
+ at(slider).oninput=update;
+ for(const el of at(group).children)el.onclick=()=>{at(slider).value=el.value;update()};
+}
+choices.forEach((el,i)=>el.onclick=()=>choose(i));
+choose(0);update();
+</script></html>

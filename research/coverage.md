@@ -1,4 +1,4 @@
-# Editorial status after the voucher investigation, edition 0.35.0
+# Editorial status after the prison release investigation, edition 0.36.0
 
 This is a work record. It distinguishes evidence already in the handbook from work still owed. No workstream has passed final legal, cost and editorial review.
 
@@ -6,6 +6,7 @@ The paired review files 00c and 00e start with the question of why Czechia trail
 
 |Decision that changes the earlier advice|Case|What could overturn the recommendation|
 |---|---|---|
+|Name a substitute who can act if the first offer fails. Find a lawful source for the fare. Test sudden and short releases.|04r1, [Friday after court](reentry/README.md)|Safe help may already be available off the published schedule. A shortage of suitable places requires a different remedy.|
 |Withhold the extra voucher allocation. Check what changed for the customer, the workshop and competing providers.|01v1, [orders](orders/README.md)|Buyers can specify a missing test, firms cannot otherwise purchase it, and verified gains justify support against the best alternative.|
 |Have a second team member replay entry and acceptance before inviting bids. Look at the first delivery when the expert has left.|04p1, [purchasing](procurement/README.md)|The proposed alternative has no capacity, a binding rule is needed or the real delay is on the buyer’s side at acceptance. Check original catalogues and live inspection files.|
 |Ask the manager who releases a promising employee to provide cover and a real assignment.|04a1, preparation of directors|The original team already has a successor or the new post carries no actual decision.|
@@ -28,7 +29,7 @@ The register below tracks the underlying work. The queue includes unpriced propo
 |---|---|---|
 |01|00c03d1, 00c10t1j, 04–05c, 18zzt–18zzv, 18zzza, 18zzzn1l–18zzzn1x|Recheck packaging bills, voting conditions and EU exemptions. Elections, financing, conflict rules and EU mandate scrutiny. Check statutory schedules and defeated amendments against the adopted crosswalk.|
 |02|00c04p1, 00c04a1, 00c04b1, 00c04c1, 00c10t1k–s, 05, 06–06bx, 00c04f1–00c04f1g|Check the working timetable, records of actual transfers, the April vacancy system and outcomes after the next leadership change. Track the petition concerning Act 197/2026, costs of failed recruitment, exceptions to competition, staff hours, cohort boundaries and quality after manager changes.|
-|03|07, 00c04j1|Verify actual remedy dates across programme types. Compare legal aid, prosecutors, case ageing, prison outcomes and probation with local evidence.|
+|03|07, 00c04j1, 00c04r1|Check actual help on short notice, housing at six months, interruption and completion dates in Písek. Verify remedy dates across programme types. Investigate access to counsel, prosecutor discretion and case ageing.|
 |04|00c06p1l–t, 00c04b1, 00c10t1a, 06, 09, 18zzzn1g–18zzzn1l|Audit follow-through, whistleblowing, access to information, remedies and ombuds institutions.|
 |05|05a–05c, 06c–06k, 09b, 09q–09ra, 09zu–09zv, 17–17x, 19a|Verify April follow-through, the source of electricity support and the ultimate beneficiaries. Price recurring offsets from self-employment rules, analyse state ownership, tax expenditures and the municipal allocation formula.|
 |06|00c04p1, 00c06p1q–w, 08–09b, 09w–09x, 09ye–09yh, 09z–09zj|Verify school coefficient by host town, regional registers, Prague, rural reach and delegated functions.|
