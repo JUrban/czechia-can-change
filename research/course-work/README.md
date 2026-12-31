@@ -28,6 +28,10 @@ Suppose a learner with full low-income support at CZK 20,000 attends 30 of 50 ho
 3. **Private charge.** Low-income terms pt 11 refers to the registration clause alone. Point 38 on p. 9 commits the provider to forgo charging for the course and to return any price difference paid where non-completion is for qualifying serious reasons. Yet the notice pt 13 includes the serious-reason route in its language permitting the provider to seek the difference. In the general project pt 10 reaches both grounds and pt 38 separately requires a partial or full refund of the advance for qualifying serious reasons. Never infer a collectible debt by subtracting the public payment from the price.
 4. **Practical remedy.** The [Czech note](cesko.md) sets out the first call, proposed escalation, version control and retrospective check. Test both a refusal and a payment. Distinguish inconsistent advice, a misapplied decision, a bill and money actually collected. No evidence here establishes any of the latter three.
 
+## Singapore
+
+[Who gets to pick the two courses?](singapore.md) follows the selection of what an assessor sees, a trainer's decision to change a task, the separate payment and renewal rules, and how an agency discovers a problem with its own reviews.
+
 ### Reproduce
 
 Run `python3 research/course-work/check.py` from the repository root. Add `--raw` with the original materials in the untracked cache. The test deliberately preserves the conflict in the retrieved documents. If the ministry corrects a file, register the new version and date before comparing it with this one.
