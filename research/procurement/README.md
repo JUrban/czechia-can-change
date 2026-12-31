@@ -11,6 +11,10 @@ Obec čeká na nabídky na službu, kterou nemůže ze dne na den přerušit. N�
 
 Pro první dvě situace ověřte předběžnou tržní konzultaci a její zachycení v dokumentaci podle § 33 a § 36 odst. 4, pravidla pro části podle § 35, zákaz bezdůvodných překážek podle § 36 odst. 1 a postup při změně podle § 99 zákona č. 134/2016 Sb. [HCZKS]. Předem připravte kritéria spojená s předmětem zakázky a pravidla hodnocení podle § 115 a § 116. Ověřte účinné znění, režim a zvláštní podmínky konkrétního případu s právníkem. Země mají jiné právo i jiné možnosti přezkumu.
 
+## Co rozhodne o příštím nákupu
+
+[Zkouška pro budoucího vedoucího](porada.md) začíná dvacet minut před poradou na kraji. Proč stejný návrh vychází ekonomovi jako příležitost ušetřit 30 tisíc Kč a vedoucí provozu jako ztráta 18 tisíc? [Rozbor studie o české reformě](price.md) zkouší nejsilnější námitku proti doporučení sdílet zkušeného nákupčího. Dokáže takový člověk něco změnit tam, kde dnešní uspořádání vyhovuje dodavateli i zadavateli?
+
 ## Reproducing the file checks
 
 Run `python3 research/procurement/check.py` from the repository. The optional `--raw` check uses the local copies of the 39 documents and their text extracts. To acquire the listed public documents, use the repository collector with lxml, curl and pdftotext installed. The two compressed workbooks alone total about 148 MB. Use an empty cache to compare a fresh acquisition with the original fingerprints. Sources may change or become unavailable.

@@ -78,6 +78,48 @@ def extract(key):
             print(key, i - 1, 'data rows inspected')
 
 
+def cost_checks():
+    # Teaching assumptions from porada.md. Cash staff cost is unchanged in this scenario.
+    exercise = (HERE/'porada.md').read_text(encoding='utf-8')
+    number = lambda n: f'{n:,}'.replace(',', ' ')
+    time, premium, saving = 80 * 600, 2_000, 300_000
+    for d in (0, 30, 60, 90, 150):
+        extra = d * premium
+        all_in = extra + time
+        share = 100 * all_in / saving
+        assert f'|{d} dní|{number(extra)} Kč|{number(all_in)} Kč|{share:.0f} %' in exercise
+    for risk, cash, net in ((0, 30_000, -18_000), (.2, -10_000, -58_000)):
+        assert .5 * saving - risk * 200_000 - 60 * premium == cash
+        assert cash - time == net
+        assert all(number(abs(n)) + ' Kč' in exercise for n in (cash, net))
+
+
+def study_checks(text=None):
+    """Check transcriptions and normal intervals. No re-estimation."""
+    paper = (HERE/'price.md').read_text(encoding='utf-8')
+    # Table title, interaction row substring, column in that row, coefficient, SE, decimal places
+    rows = [
+        ('Table 3: Effect', 'Treated × After -0.0895', 3, -.0799, .0183, 2),
+        ('Table 3: Effect', 'Treated × After (>75%)', 0, -.0700, .0325, 2),
+        ('Table A13: Main', 'Treated × After -0.0634', 1, -.0620, .0262, 2),
+        ('Table A13: Main', 'Treated × After -0.0634', 2, -.0497, .0335, 2),
+        ('Table A17: Reform', 'Treated × After -0.000599', 2, .00416, .0045, 3),
+        ('Table 4: Construction', 'Treated × After 0.0230', 2, .0231, .1425, 2),
+        ('Table OA6: Relative', 'Treated × After (2014–2015)', 3, .00494, .0170, 2),
+        ('Table OA6: Relative', 'Treated × After (2015–)', 3, .0109, .0173, 2)]
+    lines = [' '.join(s.split()) for s in text.splitlines()] if text else []
+    for table, row, col, b, se, places in rows:
+        if lines:
+            first = next(i for i, s in enumerate(lines) if s.startswith(table))
+            i = next(i for i in range(first, first+40) if lines[i].startswith(row))
+            vals = lambda s: [float(x) for x in re.findall(r'-?\d+\.\d+', s)]
+            assert vals(lines[i])[col] == b and vals(lines[i+1])[col] == se, (table, row)
+        for val in (b, b - 1.96 * se, b + 1.96 * se):
+            n = f'{100 * val:+.{places}f}'.replace('-', '−')
+            assert n in paper, n
+    assert f'{.0702/.0971:.1%}' in paper and f'{.211 * .07:.3%}' in paper
+
+
 def raw_checks(sources, records):
     for k, item in sources.items():
         with (CACHE/k).open('rb') as f:
@@ -91,6 +133,9 @@ def raw_checks(sources, records):
         return ' '.join(unicodedata.normalize('NFKC', text).split())
 
     anchors = {
+        'LTD1': ['-0.0971∗∗∗ -0.0702∗∗∗', 'Within-supplier (disciplining) 72% 86%',
+                 'Main pre-period Treated 465 15.7 5 80.9% 50.8%', '0.700 2.839 28.85',
+                 'Delivery delays are unavailable', 'Long-window single-bid share > 75% 2.48'],
         'BID46': ['až do doby rozhodnutí o výběru nejvhodnější nabídky, pokud byla'],
         'BID91': ['do dne 1. 10. 2020', 'ze dne 26. 10. 2021', '22. 2. 2022',
                   'nevznikaly časové mezery'],
@@ -112,6 +157,7 @@ def raw_checks(sources, records):
         'DEAGO': ['7 key compliance areas', 'clearance are obtained for single bids',
                   'their bids might not have been genuine']
     }
+    study_checks((CACHE/'LTD1.txt').read_text(encoding='utf-8'))
     for k, checks in anchors.items():
         text = body(k)
         for anchor in checks:
@@ -166,6 +212,9 @@ def main():
     assert elapsed(award[-1]['contract_date'], published['302069']) == 143
     assert published['262891'] < published['280352'] < published['280784'] < published['282120']
     print('39 records cited. Six publications, three references, four award rows, two supplier names.')
+    cost_checks()
+    study_checks()
+    print('Five delay scenarios, two price risks and eight uncertainty intervals checked.')
     if raw:
         raw_checks(sources, records)
 
