@@ -12,7 +12,7 @@ The April 2026 IDEA brief [LTJ15] puts the 2026 loss for a package of changes in
 
 ## Competition can matter even if a public buyer is competent
 
-The Commission puts Czech single bidding at 41% in 2025 against 27% for the EU [RVRPT pp. 14 and 65, note 7]. The current year uses TED, the earlier series a scoreboard. It is unsafe to call this the share of all purchases by all local governments. Price collusion, restrictive criteria, scarce capacity, fixed cost of entry and specialisation can give similar counts.
+The Commission puts Czech single bidding at 41% in 2025 against a 27% EU median [RVRPT pp. 14 and 65, note 7]. The current year uses TED, the earlier series a scoreboard. It is unsafe to call this the share of all purchases by all local governments. Price collusion, restrictive criteria, scarce capacity, fixed cost of entry and specialisation can give similar counts.
 
 The October 2026 revision of Titl's working paper [LTD1] supersedes magnitudes in earlier drafts. It compares exposure to the April 2012 rule with a main window of 21 months either side. Its outcome is the winning bid relative to the engineering estimate. The reported decline is about **seven percentage points of that ratio**, not seven percent of total government expenditure. Contract composition, the estimate itself, the stability of relative trends and unobserved quality matter. Check the paper's cross-country and threshold tests. Awards with one bid persist in the study sample. Connected suppliers may shift to other contracts.
 
