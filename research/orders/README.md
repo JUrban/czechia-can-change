@@ -1,6 +1,6 @@
 # Objedná si ještě jednou?
 
-Pracovní podklad k prvnímu [doporučení vládě](https://josefurban.eu/czechia-can-change/proc-cesko.pdf#page=4), 31. prosince 2026. **Navrhujeme změnit pořadí kroků před další výzvou.** [Doklady a konkrétní místa](readings.csv) · [České částky](counts.csv) · [Nizozemská a singapurská zkouška](follow-up.md)
+Pracovní podklad k prvnímu [doporučení vládě](https://josefurban.eu/czechia-can-change/proc-cesko.pdf#page=4), 31. prosince 2026. **Navrhujeme změnit pořadí kroků před další výzvou.** [Doklady a konkrétní místa](readings.csv) · [Dílna a licence](pytlik.md) · [Dvě továrny a nákup](dilna.md) · [Další podpora](portfolio.csv) · [České částky](counts.csv) · [Nizozemská a singapurská zkouška](follow-up.md)
 
 Malá firma představí vzorek. Odběratel chce nejdřív zkoušku. Firma získá dotaci, laboratoř dodá výsledek, podnik převezme protokol, agentura uzavře projekt. O rok později si firma objedná druhou zkoušku. Má ministerstvo hlásit úspěch?
 

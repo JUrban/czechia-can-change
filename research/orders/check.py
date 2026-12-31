@@ -24,7 +24,7 @@ def bin_index(x):
     return 6 if x==760000 else 7
 
 
-def source_rows():
+def source_rows(awards):
     from openpyxl import load_workbook
     # Include every row in both full project-code ranges. Match by code only.
     with (CACHE/'DGDEC').open('rb') as f:
@@ -37,14 +37,26 @@ def source_rows():
                 assert 'žádostech o platbu celkové způsobilé' in r[31]
                 assert 'příspěvek Unie' in r[28] and 'příspěvek Unie' in r[32]
                 assert 'hodnota veřejné zakázky' in r[45] and 'Cena veřejné zakázky' in r[46]
+            if n>5 and r[7] and r[14] and r[27]:
+                # Compare the first act dates in each call with other projects in the workbook.
+                # Project keys can repeat for several procurement records.
+                key=str(r[14])
+                if key.isdigit() and len(key)==8:
+                    other=(r[17],r[1])
+                    assert awards[key].setdefault(r[7],other)==other
             for k in CALLS:
                 if str(r[7]).startswith('CZ.01.01.01/05/'+k+'/'):
                     yield k,n,r
         assert n==50905
 
 
+PORTFOLIO=['sample','recipients','any','pre','prior_ids','between_ids','later_ids',
+           'prior','between','later','ties','optak']
+
+
 def compute():
-    all_rows=list(source_rows())
+    awards=defaultdict(dict)
+    all_rows=list(source_rows(awards))
     assert len(set(r[7] for k,n,r in all_rows))==len(all_rows)==811
     assert all(len(str(r[14]))==8 for k,n,r in all_rows)
     by_firm={}
@@ -110,7 +122,43 @@ def compute():
         print('Distinct recipient numbers, II, IV, both',label,sizes)
         if label=='all': assert sizes==(365,382,110)
         if label=='closed': assert sizes==(336,174,59)
-    return [[str(v) for v in row] for row in output]
+    # Use the same signed-act condition as in the paired comparison. Do not select by title.
+    common={str(k) for k,(a,b) in paired.items() if a and b}
+    assert len(common)==100
+    profiles=[]
+    for group,ids in [('both_calls',common),('one_per_call',{str(a[14]) for a,b in singles})]:
+        stats=Counter()
+        for key in ids:
+            all_acts=awards[key]
+            dates=[[d for name,(d,p) in all_acts.items() if name.startswith('CZ.01.01.01/05/'+c+'/')] for c in CALLS]
+            a,b=map(min,dates)
+            assert a<b
+            other=[(d,p) for name,(d,p) in all_acts.items() if not any(
+                   name.startswith('CZ.01.01.01/05/'+c+'/') for c in CALLS)]
+            counts=Counter('prior' if d<a else 'between' if d<b else 'later' for d,p in other)
+            stats.update(counts)
+            stats['any']+=bool(other)
+            stats['ties']+=sum(d in (a,b) for d,p in other)
+            stats['pre']+=any(d<b for d,p in other)
+            stats['optak']+=sum(p.startswith('Operační program Technologie') for d,p in other)
+            for phase in counts:
+                stats[phase+'_ids']+=1
+        profiles.append([group,len(ids),*[stats[k] for k in PORTFOLIO[2:]]])
+    assert len(awards['25036441'])==5
+    assert {q.split('/')[-1] for q in awards['25036441']}=={'0001718','0007061','0010707','0002889','0008923'}
+    for n,key,amt,aid,end in [
+        (1413,'25036441',1971000,985500,'2024-11-25'),
+        (1444,'28742893',490000,367500,'2024-09-12'),
+        (1664,'25576909',495000,371250,'2025-01-15'),
+        (1830,'28742893',490000,367500,'2026-03-26'),
+        (1880,'25576909',750000,562500,'2026-04-20'),
+        (1965,'25036441',1995000,1496250,None)]:
+        row=next(r for k,i,r in all_rows if i==n)
+        assert str(row[14])==key and row[27]==amt and row[28]==aid
+        assert (str(row[20])[:10] if row[20] else None)==end
+        if n in [1444,1830]:
+            assert not row[36] and row[31:33]==(amt,aid)
+    return [[str(v) for v in row] for row in output],profiles
 
 
 def check():
@@ -124,16 +172,33 @@ def check():
     used=set()
     for path in HERE.glob('*.md'):
         used.update(re.findall(r'\[([A-Z][A-Z0-9]+)\b',path.read_text()))
-    assert len(used)==len(readings)==20 and used=={r['id'] for r in readings}
+    assert len(used)==len(readings)==49 and used=={r['id'] for r in readings}
+    portfolio=HERE/'portfolio.csv'
     if args.raw or args.write:
         for record in readings:
             assert hashlib.sha256((CACHE/record['id']).read_bytes()).hexdigest()==record['sha256']
-        actual=compute()
+        actual,profiles=compute()
         if args.write:
             with file.open('w') as f:
                 w=csv.writer(f,lineterminator='\n')
                 w.writerow(FIELDS)
                 w.writerows(actual)
+            with portfolio.open('w') as f:
+                writer=csv.writer(f,lineterminator='\n')
+                writer.writerow(PORTFOLIO)
+                writer.writerows(profiles)
+    with portfolio.open() as f:
+        names,*items=csv.reader(f)
+    assert names==PORTFOLIO
+    assert [r[:11] for r in items]==[
+        ['both_calls','100','55','52','20','45','17','30','75','24','1'],
+        ['one_per_call','82','44','42','17','37','12','25','62','13','0']]
+    assert items[0][-1]=='118'
+    if args.raw or args.write:
+        assert [[str(x) for x in r] for r in profiles]==items
+    assert D('1646.4')*114==D('187689.60')
+    assert D('2725500')*D('1.21')==3297855
+    assert 490000*2*3//4==735000 and 50000//5==10000
     with file.open() as f:
         header,*rows=csv.reader(f)
     assert header==FIELDS and len(rows)==6
