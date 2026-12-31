@@ -1,6 +1,6 @@
 """Independent counts for two OP TAK voucher calls. No personal data in the extract."""
 import csv
-from collections import Counter
+from collections import Counter, defaultdict
 from decimal import Decimal as D
 from pathlib import Path
 import hashlib
@@ -86,6 +86,24 @@ def compute():
             assert sum(r[27]>750000 for r in records.values() if r[27] is not None)==52
             assert [records[1965][j] for j in (27,45,46)]==[1995000,2700000,2725500]
             assert [records[1927][j] for j in (27,45,46,47)]==[1967000,2000000,1967000,1967000]
+    paired=defaultdict(lambda: [[],[]])
+    for call,n,r in all_rows:
+        if r[27] is not None:
+            paired[r[14]][CALLS.index(call)].append(r)
+    singles=[(a[0],b[0]) for a,b in paired.values() if len(a)==len(b)==1]
+    assert len(singles)==82 and all(a[17]<b[17] for a,b in singles)
+    assert sum(a[21]==b[21] for a,b in singles)==80
+
+    def group(r):
+        x=r[27]
+        return 'L' if 490000<=x<500000 else 'H' if 740000<=x<=750000 else 'O'
+
+    transitions=Counter((group(a),group(b)) for a,b in singles)
+    assert transitions=={('L','L'):5,('L','H'):9,('L','O'):23,('O','L'):3,('O','H'):5,('O','O'):37}
+    done=[pair for pair in singles if all(r[11] in ('PP41','PP42') for r in pair)]
+    assert len(done)==44
+    assert [sum(group(pair[j])==k for pair in done) for j in (0,1) for k in ('L','H')]==[19,0,6,7]
+    print('Same-recipient comparison',len(singles),'both closed',len(done),'transition counts',transitions)
     a,b=by_firm.values()
     for label in a:
         sizes=(len(a[label]),len(b[label]),len(a[label]&b[label]))

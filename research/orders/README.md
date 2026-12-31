@@ -34,6 +34,20 @@ Ve výzvě II se těsně pod půlmilionem soustředí 48,1 % právních aktů s 
 
 Výsledek nás překvapil při čtení rozložení, intervaly jsme vybrali až poté. Zveřejňujeme jej jako námět pro kontrolu. Nelze z něj vyvozovat porušení povinnosti, umělé dělení nákupů, předražení ani účinek změny předpisu. Změnily se podmínky, skladba firem, čas na dokončení i ceny. Nevidíme zamítnuté či nepodané žádosti. I bez pravidla se částky mohou soustředit u kulatých čísel.
 
+## Nepřišly jen jiné podniky?
+
+U stovky stejných IČ existuje v obou výzvách neprázdná částka podle právního aktu. Nechme stranou příjemce s více takovými projekty v některé z výzev, abychom jim nemuseli vybírat vhodnější z dvojice cen. Zůstane 82 dvojic. U všech je akt ve výzvě II starší. U 80 se shoduje i pole s krajským kódem místa realizace. Používáme vždy částku v právním aktu. [DGDEC]
+
+|Částka ve II|Ve IV od 490 do méně než 500 tisíc|Ve IV od 740 do 750 tisíc včetně|Ve IV mimo obě pásma|Celkem|
+|---|---:|---:|---:|---:|
+|490 až pod 500 tisíc|5|9|23|37|
+|Ostatní|3|5|37|45|
+|Celkem|8|14|60|82|
+
+Jen devět z původních 37 se později ocitlo ve vyšším pásmu. I u stejných příjemců klesá počet částek těsně pod půlmilionem z 37 na osm. Ani při omezení na 44 dvojic s finančním ukončením v obou výzvách rozdíl nezmizí. Ve spodním pásmu se počty mění z 19 na šest, v horním z nuly na sedm. Složení příjemců tedy nevysvětluje všechno. Titíž příjemci ovšem mohou pořizovat úplně jiné služby. Navíc vybíráme jen ty, kteří se znovu objevili mezi podpořenými.
+
+**Jak zvolit první protichůdné příklady.** Proti podniku, který přešel do vyššího pásma, postavte podnik, který u stejné hranice zůstal, a zvažte i jeden z 23, které skončily jinde. Nechte věcného hodnotitele porovnat seznam zkoušek a rozsah měření bez částek. Dokáže z technické náročnosti správně odhadnout, kde bude cena výrazně vyšší? Teprve potom mu ukažte kalkulaci a okamžik, kdy se nabídka změnila.
+
 ## Proč nevystavit kontrolorovi seznam podezřelých firem
 
 Ve výzvě IV má 52 projektů v právním aktu způsobilé výdaje nad 750 tisíc Kč. Pole s názvem veřejné zakázky najdeme jen u dvanácti projektů. Prázdné pole není důkazem, že se nesoutěžilo. A u čtyř z těch dvanácti se liší cena smlouvy bez DPH a způsobilé výdaje podle právního aktu. Vezměte dva řádky z téhož veřejného sešitu. [DGDEC]
