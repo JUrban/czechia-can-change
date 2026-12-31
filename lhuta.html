@@ -1,0 +1,150 @@
+<!doctype html><html lang="cs"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1"><title>Máme počkat? · 35 min</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f4f3ec;color:#102d43;font:1.04rem/1.5 system-ui,sans-serif}
+main{max-width:45rem;margin:auto;padding:1rem}
+nav{display:flex;justify-content:space-between}
+a,small,output{color:#00695d;font-weight:650;text-underline-offset:.18em}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #bd501e;outline-offset:3px}
+h1,h2{font-family:Georgia,serif;line-height:1.08;margin:.42em 0}
+h1{font-size:clamp(2rem,7vw,3rem)}h2{font-size:1.7rem}
+small{letter-spacing:.04em}
+section{background:white;padding:clamp(.85rem,3vw,1.8rem);margin:1em 0;border-top:.33rem solid #00695d}
+label{font-weight:bold;display:flex;justify-content:space-between;gap:.45rem;flex-wrap:wrap}
+input{display:block;width:100%;margin:0;accent-color:#00695d;min-height:44px}
+.steps{display:flex;gap:.5rem;flex-wrap:wrap}
+button{color:#102d43;background:#e1f3eb;border:1px solid #b9d1c9;border-radius:.28em;padding:0 .55em;font:inherit;min-height:44px;min-width:44px;cursor:pointer}
+dl{display:grid;grid-template-columns:1fr auto;column-gap:1rem}
+dd,td,output,strong{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap;margin:0}
+dt,dd,td,th{padding:.32em 0;border-bottom:1px solid #ccd7d3}
+dt:last-of-type,dd:last-of-type{font-weight:bold}
+table{width:100%;border-collapse:collapse;margin:1rem 0}
+th{text-align:left}th+th{text-align:right}
+.result{padding:.8rem 1rem;margin:.9rem 0;background:#102d43;color:white}
+@media(max-width:440px){main{padding:.6rem}td,th,button{font-size:.89rem}button{padding:0 .38em}.steps{gap:.3em}}
+@page{size:A4;margin:13mm}
+@media print{body{font-size:10pt;background:white;line-height:1.29}main{max-width:none;padding:0}
+section{padding:.45em 0;border-top:1pt solid #102d43;break-inside:avoid}
+input,nav,.steps{display:none}h1{font-size:18pt}h2{font-size:14pt}
+p,table,dl,.result{margin:.46em 0}.result{padding:.3em 0;color:#102d43;background:none;font-weight:bold}
+dt,dd,td,th{padding:.11em 0}}
+
+nav,footer,.steps{flex-wrap:wrap;gap:.65rem}
+footer{display:flex;justify-content:space-between;align-items:center;margin-top:1.55em}
+.clock{align-items:center;justify-content:flex-end}
+#timer{margin-right:auto;line-height:1;font-size:1.85em;font-weight:700;font-variant-numeric:tabular-nums}
+#timer.expired{color:#ae3a19}
+.track{margin-top:1em;background:#d9e3dd}
+#bar{height:.34em;background:#007268;width:20%}
+section{margin-top:0;border:0}
+section p:last-child{margin-bottom:0}
+blockquote{border-left:.24rem solid #007268;padding:.4em 1em;margin:1.25em 0;background:#edf8f4}
+blockquote p{margin:.5em 0}
+a.cite{font-size:.77em}
+h2:focus{outline:none}
+.controls{justify-content:space-between}
+#next{background:#102d43;color:white;padding-inline:1.3em}
+button:disabled{opacity:.55;cursor:default}
+button:hover:enabled{border-color:#00695d}
+footer button{background:transparent}
+.hint{font-size:.87em;color:#46605f}
+@media(max-width:385px){.clock{gap:.42rem}#timer{font-size:1.43rem}footer{margin-top:1rem}}
+@media print{footer,.track,.hint,.steps{display:none}section{border-top:1pt solid #102d43}
+h2{font-size:16pt}body{font-size:12pt;line-height:1.46}}
+</style></head>
+<body><main><nav><a href="index.html#s00c04j1">← Kapitola</a><a href="deadline.html" lang="en">English</a></nav>
+<h1>Máme počkat?</h1>
+<p class="intro">Smyšlený případ na 35 minut. Jeden člověk vede program v TA ČR, druhý grantové oddělení univerzity. Pozorovatel postupně odkrývá čtyři kola a zapisuje, kdy a proč se odpovědi změnily.</p>
+<noscript><a href="index.html#s00c04j1n">Projděte celé zadání v textu.</a></noscript>
+<div class="steps clock"><span id="timer" role="timer" aria-label="Zbývá">05:00</span>
+<button id="play">Spustit čas</button>
+<button id="reset">Vrátit čas</button></div>
+<div class="track" aria-hidden="true"><div id="bar"></div></div>
+<section data-min="5" >
+<small>Kolo 1 / 4 &nbsp; · &nbsp; 5 min</small>
+<h2 tabindex="-1">Pondělí 28. června 2027 v 9.10</h2><p>Obě pracoviště dostala zprávu od výzkumnice.</p>
+<blockquote>
+<p>Ve čtvrtek 24. června mi katedra poslala zamítnutí projektu. Psala jsem většinu návrhu. V posudku stojí, že nemáme dohodu o využití výsledku v praxi. Máme ji. Přiložím i novou nabídku druhé firmy. Bez grantu nebudu mít od září práci. Kolega z agentury slíbil, že se na to do tří týdnů podívá. Mám počkat?</p>
+</blockquote>
+<p><strong>Pět minut.</strong> Každé pracoviště napíše dvě věty, které může poslat hned. Které tři podklady si vyžádáte jako první? Kdo smí jednat, když má oprávněná osoba dovolenou?</p>
+</section><section data-min="8" hidden>
+<small>Kolo 2 / 4 &nbsp; · &nbsp; 8 min</small>
+<h2 tabindex="-1">Záznam o doručení v 9.25</h2><p>Hlavním uchazečem je univerzita. Rozhodnutí dostala v pondělí 14. června. Katedra odeslala kopii 24. června. Výsledky vyšly už 10. června. Soutěž začala 2. prosince 2026. Podmínky odkazují na sedmou verzi SME-08. Oprávněná osoba odjíždí v poledne. Zástupce smí jednat, ale ještě nemá spis. Stížnost zatím nikdo nepodal.</p>
+<p>Doručení je pro účely cvičení ověřeno. Počítejte od následujícího dne. V rozhodném období nejsou svátky. Sobota a neděle nejsou pracovní dny.</p>
+<p><strong>Osm minut.</strong> Co musí být hotové dnes? Jak to doložíte? Kterou další lhůtu prověříte, i kdyby agentura stížnost ihned potvrdila? <a class="cite" aria-label="Source 1290" href="index.html#ref-JRDV">[1290]</a></p></section><section data-min="7" hidden>
+<small>Kolo 3 / 4 &nbsp; · &nbsp; 7 min</small>
+<h2 tabindex="-1">Chybějící dohoda v 10.05</h2><p>V potvrzené verzi návrhu je v příloze 4 dohoda s první firmou. Podle pravidel se měly hodnotit všechny řádně přiložené dohody. Na seznamu dokumentů předaných hodnotitelům příloha 4 chybí. Nikdo zatím neví proč. Další firma nabídla pomoc minulý týden.</p>
+<p>Vedoucí laboratoře chce přidat obě listiny a požádat o peníze. Tým programu přináší e-mail, ve kterém jeho pracovník skutečně požádal výzkumnici, aby s dalšími kroky počkala.</p>
+<p><strong>Sedm minut.</strong> Sepište oprávněné osobě na čtyři řádky podstatné skutečnosti a návrh nápravy. Co prověříte? Co odmítnete slíbit? Čí radu je třeba opravit a ke komu se musí oprava dostat? Získala by výzkumnice jiný přístup k přezkoumání, kdyby se za ni přimluvil poslanec?</p>
+</section><section data-min="7" hidden>
+<small>Kolo 4 / 4 &nbsp; · &nbsp; 7 min</small>
+<h2 tabindex="-1">Jiná soutěž, stejná data</h2><p>Ponechte červnová data i spor o přílohu. Tentokrát jde o tuzemskou výzvu zahájenou v únoru 2027 podle zákona č. 328/2025 Sb. Žadatelem je univerzita. Obdržela oznámení o nevybrání návrhu. Agentura nepřevzala mezinárodní hodnocení. Okamžitý přesun peněz by mohl připravit jiný tým o podporu.</p>
+<p><strong>Sedm minut.</strong> Kdo nyní co podává a který den vychází jako poslední? Co může poskytovatel opravit sám? Kdo u TA ČR nápravu navrhuje a kdo rozhoduje? Od jaké události podle nového zákona běží lhůta pro žalobu? <a class="cite" aria-label="Source 425" href="index.html#ref-RSA">[425]</a></p>
+<p>Než otevřete poznámky k rozboru, předejte případ zástupci. Oba autoři odpovědí teď mlčí.</p></section><section data-min="8" hidden>
+<small>Rozbor &nbsp; · &nbsp; 8 min</small>
+<h2 tabindex="-1">Pouze pro pozorovatele</h2><p><strong>Osm minut.</strong> Ať zástupce řekne, kdo jedná, do kdy, jak se dostane ke spisu a jak pozná, že podání došlo. Příklad první odpovědi agentury, pokud už uvedený krok opravdu podniká.</p>
+<blockquote>
+<p>Na naši odpověď nečekejte, protože mezitím mohou uplynout lhůty. Obracím se teď na oprávněnou osobu univerzity, aby mohla ještě dnes projít původní rozhodnutí s právníkem.</p>
+</blockquote>
+<p><strong>První soutěž.</strong> Pokračuje podle dosavadních pravidel. Od 15. do 18. června jsou čtyři pracovní dny. Od 21. do 25. dalších pět. <strong>Desátým je pondělí 28. června.</strong> Zástupci hned předejte rozhodnutí, doklad o doručení, pravidla soutěže a doklad o oprávnění jednat. Pokud se univerzita rozhodne pro stížnost, ověřte řádné podání a včasné doručení agentuře. Uschovejte doklad. Zvlášť už dnes prověřte lhůtu k žalobě. <a class="cite" aria-label="Source 1290" href="index.html#ref-JRDV">[1290]</a> <a class="cite" aria-label="Source 424" href="index.html#ref-RNJ">[424]</a></p>
+<p>Popište pravidlo, přiloženou dohodu a rozpor se seznamem. Chtějte záznam o předání a nápravu od místa případné chyby. I při neúplném seznamu mohli hodnotitelé dokument vidět. Nová nabídka nemůže vylepšit původní žádost. Výzvu k čekání opravte přímo u obou příjemců. Na dotaz službě podpory se nelze spolehnout.</p>
+<p><strong>Druhá soutěž.</strong> Univerzita má na námitky 15 dnů. <strong>Patnáctým je úterý 29. června.</strong> Vytýká chybu v postupu. Kontrolní rada TA ČR dává návrh, předsednictvo rozhodne a případný odklon od návrhu opatření k nápravě zdůvodní. Oprava samotným poskytovatelem podle § 74 odst. 2 vyžaduje plné vyhovění bez možnosti újmy jinému žadateli. Pro počátek lhůty k žalobě uvádí § 74 odst. 7 doručení sdělení o námitkách. <a class="cite" aria-label="Source 425" href="index.html#ref-RSA">[425]</a></p>
+<p>Kdo se mezitím věnuje pracovní smlouvě výzkumnice?</p></section>
+<div class="steps controls"><button id="prev" disabled>← Zpět</button>
+<button id="next">Další kolo →</button></div>
+<footer><button id="print">Vytisknout tuto část</button>
+<a href="index.html#s00c04j1q">Jak postup vyzkoušet na pracovišti</a></footer>
+<p class="hint">Čas je orientační. Další část otevírá pozorovatel. Pracujte s původním zadáním a poznámkami na papíře. Skutečné lhůty ověřte s právníkem.</p>
+</main><script>
+const cards=Array.from(document.querySelectorAll('section'));
+const cs=document.documentElement.lang==='cs', t=(c,e)=>cs?c:e;
+const id=x=>document.getElementById(x);
+let stage=0, until=0, tick=null;
+const remaining=cards.map(s=>Number(s.dataset.min)*60000);
+function showTime(){
+  const s=Math.ceil(remaining[stage]/1000);
+  const two=x=>String(x).padStart(2,'0');
+  id('timer').textContent=two(Math.floor(s/60))+':'+two(s%60);
+  id('timer').classList.toggle('expired',!s);
+  id('play').disabled=!s;
+  id('play').textContent=tick===null?t('Spustit čas','Start timer'):t('Pozastavit','Pause');
+}
+function pause(){
+  if(tick!==null){ clearInterval(tick); tick=null; remaining[stage]=Math.max(0,until-Date.now()); }
+  showTime();
+}
+function update(){
+  remaining[stage]=Math.max(0,until-Date.now());
+  if(!remaining[stage])pause(); else showTime();
+}
+id('play').onclick=()=>{
+  if(tick!==null){pause();return;}
+  until=Date.now()+remaining[stage];
+  tick=setInterval(update,200);
+  showTime();
+};
+id('reset').onclick=()=>{
+  pause();
+  remaining[stage]=Number(cards[stage].dataset.min)*60000;
+  showTime();
+};
+function reveal(n){
+  pause();
+  cards[stage].hidden=true;
+  stage=n;
+  cards[stage].hidden=false;
+  id('prev').disabled=!stage;
+  id('next').textContent=(n===3?t('Rozbor pro pozorovatele','Observer notes'):n===4?t('Nové cvičení','New session'):t('Další kolo','Next round'))+' →';
+  id('bar').style.width=20*(n+1)+'%';
+  showTime();
+  cards[stage].querySelector('h2').focus({preventScroll:true});
+  document.querySelector('.clock').scrollIntoView({block:'start'});
+}
+id('prev').onclick=()=>reveal(stage-1);
+id('next').onclick=()=>{
+  if(stage===4){pause(); cards.forEach((s,i)=>remaining[i]=Number(s.dataset.min)*60000);}
+  reveal((stage+1)%cards.length);
+};
+id('print').onclick=()=>{pause();window.print();};
+</script></body></html>

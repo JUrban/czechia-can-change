@@ -226,3 +226,11 @@ The committee trial now follows interactions and the timing of a correction. The
 The [Czech pilot](clinical-return/README.md) forced us to separate attendance inside the project, a reimbursed procedure anywhere and a clinical conclusion. We revised the brief and the proposed insurer trial. The hospital examples are desk checks of public instructions. We have no evidence that the illustrative patient would be turned away. The pilot itself cannot tell us why individual records differ.
 
 The [Dutch interviews](clinical-return/netherlands.md) exposed costs of a convenient default. In [Singapore](clinical-return/singapore.md), the exchange between an organiser and the ministry gave us a way to ask who drops out before a service starts counting. The discussion for regional directors now asks which hour of work will help a particular patient and which cases will be absent from their first report. The [payment exercise](clinical-return/insurer.md) uses a public specimen. Only an authoritative interpretation or the terms of an actual agreement can settle the disputed arithmetic in practice.
+
+## 31 December 2026 · A judicial warning and a grant decision
+
+Three separate lists place a [Czech proposal for a centre in cybernetics and AI](appeals/README.md) in the insufficient funds group. The court records disagree about timing. The ordinary deadline would have passed by early April on either account, but the disputed day of service matters to what the agency could have known when it rejected the complaint. We have no verified decision on the merits after remand. The agency's recent notice and the original parliamentary bill changed the recommendation. Test that the right advice survives in individual letters for both generations of competition.
+
+A [Dutch grant case](appeals/netherlands.md) and [two Singapore property decisions](appeals/singapore.md) helped separate access to review from the substantive result. The revised leadership trial now includes a deputy who must act without the original director. The [teaching cases](appeals/porada.md) are invented. The dates are checked separately from the facts of the real cases.
+
+The source pages now show the access date of the materials on each page. The earlier edition displayed the edition date for all pages. The dated registry already distinguished the days of acquisition.

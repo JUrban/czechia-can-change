@@ -28,6 +28,8 @@ The [tax vote](tax-amendment/README.md) changes the purpose of the committee req
 
 A [Czech screening pilot](clinical-return/README.md) gave different answers about the same seven positive results. The project specialist saw one person. Insurer records captured five. Neither count tells us how many people understood the eventual conclusion. That changes the proposed trial. Require a clinically appropriate examination confirmed from the record, then check whether the result reached the patient. Even if every [payment](clinical-return/insurer.md) works as intended, a provider can earn the same amount with every follow-up outstanding. The applicant for a regional leadership post has to find out which handover broke down before buying another shift.
 
+A [Czech funding dispute](appeals/README.md) changes the task for court administrators. Look at the first explanation the person acted on, often sent by another institution. A court form may already be too late. In the [Dutch case](appeals/netherlands.md), even offering a procedure did not give a would-be researcher the necessary legal interest. The [Singapore case](appeals/singapore.md) shows why the agency's own requests for more evidence belong with the last reply. Add a second attempt to the director assignment. Let the deputy handle a similar refusal with a different rule and explain why the first answer could now do harm. The [meeting script](appeals/porada.md) uses two competitions with the same delivery date.
+
 ## Where to look next
 
 These are research questions and suggested records. The list makes no claim that all records exist, are public or have been obtained. Each line names one decision on which the diagnosis could turn.
