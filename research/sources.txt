@@ -219,7 +219,7 @@ CZCORR|Transport Ministry · Yearbook, 6.5.3|Regional and national road deaths w
 CZROADACT|Act 13/1997 Sb. · Roads Act|Consolidation via Práce a mzda. §§9, 18g, 18m–n, 24 and 40. Use Act 178/2022 to check the transitional citation.
 CZOP178|Chamber of Deputies · Act 178/2022 Sb.|Collection part 83, 27 June 2022. Identifies the amendment to the Roads Act.
 CZROAD178|Act 178/2022 Sb. · Text via Sagit|Art. I points 14–16 and Art. II point 3. Assessment, detailed inspection, reporting cycle and first assessment in 2024.
-CZPROCED|Act 500/2004 Sb. · Administrative Procedure Code|Via Práce a mzda. §12 referral and notice. §§171–173 consultation, objections, reasons and effect. §175 complaints and redress. §141(4) evidence in disputes.
+CZPROCED|Act 500/2004 Sb. · Administrative Procedure Code|Via Práce a mzda. §12 referral and notice. §§171–173 consultation, objections, reasons and effect. §175 complaints and redress. §141(4) evidence in disputes. §§1, 37–41, 82–86, 92 on filing, timing and appeals.
 RMSKP1|Správa silnic Moravskoslezského kraje · Inspections|198/OI-Sl/25-Zah. PDF pp. 2–7, 11–12. District schedules, deadline, staffing, price ceiling and chainage.
 ROLOP1|ŘSD · Olomouc, 14PU-002217|PDF pp. 2–4 and 11. Deliverables, night visits, price, alternative works and indicative costs.
 RJIHP1|ŘSD · South Moravia, 03PU-003880|PDF pp. 2, 4–5. Four locations, call to perform, quoted total, rounded order amount and analytical tasks.
@@ -533,7 +533,7 @@ WAPUBT|PUB · Water Price|Household potable tariff, water conservation and water
 WAPUBI|PUB · Potable water tariff image|Household rows, from April 2025, before GST. Extract linked on Water Price.
 WAPUBP|PUB · Water price announcement, September 2023|Annex and FAQ 7. Excess volume only in the second block, monthly threshold.
 USSG|Inland Revenue Authority of Singapore · Current GST rates|9% standard rate. Verify the taxable base and rounding on the actual invoice.
-USGST|GovBenefits · GST Voucher|FY2026 U-Save table, eligibility, timing, crediting and use. Separate from S&CC rebates.
+USGST|GovBenefits · GST Voucher|FY2026 U-Save table, eligibility, timing, crediting and use. Separate from S&CC rebates. GSTV Cash sign-up through 20 June 2027 and income year.
 MAEU|Eurostat · Municipal waste by management operations|ENV_WASMUN. 2024 GEN, TRT, RCY and disposal routes. Keep the 2017 Czech break.
 MAEUC|Eurostat · Recycling rate of municipal waste|CEI_WM011, 2024, RCY, percentages. Use this rate instead of dividing rounded kilograms.
 MAEUN|Eurostat · Municipal waste metadata|Definitions, comparability and recycling operations. Excludes conversion to fuels.
@@ -1809,3 +1809,47 @@ REL248|PMS · Probační dům v Písku navštívila delegace ze Singapuru, 23 Ju
 REL251|PMS · Probační dům, information leaflet|Eight rooms, costs, suitability, hours, exceptions and programme application.
 REL252|PMS · Parole, information leaflet|Four months before filing, officer discretion, work by the centre at the intended destination.
 REL256|PMS · Probační a mediační služba úspěšně dokončila projekt Zpátky do života, 8 April 2024|Article date from metadata. Opening, placements, completions to date, programme centres and total project budget.
+LIB43|Ombudsman · Matka musela vyjít s méně než třemi tisíci měsíčně|12 March 2026. Rent comparison, copy costs, refusal, redress and payment for two months.
+LIB68|Act 634/2004 Sb. · administrative fees via Práce a mzda|§8(2)(a), benefit and material need exemptions. Distinguish other costs.
+LIB67|Ombudsman · Mimořádná okamžitá pomoc|October 2026, p. 6. Notice and objection contrasted with decision and appeal.
+LIB87|Chamber of Deputies · History of bill 799, ninth term|First table through adoption, written proposal 6129 and original DOCX link 27385-42587.
+LIB102|Government bill 799/0 and explanatory memorandum|23 Sept 2024. §87 on p. 41, explanations for §§83–87 on pp. 102–104. Compare §73(d).
+LIB142|Chamber of Deputies · Marian Jurečka, SD 6129|12 Feb 2025, DOCX. Items 33, 34, 37, the reasons for each and comparative wording.
+LIB131|Chamber of Deputies · 799/3, published amendments|pp. 8 and 11–13, attribution of G, text of G33–34 and G37.
+LIB132|Chamber of Deputies · Committee on Social Policy, 799/4|pp. 1–3. Sequence 34, opinion 33. G split between votes.
+LIB152|Chamber of Deputies · 134th sitting, part 14|26 March 2025, after vote 33. Description and announcement of vote 34.
+LIB155|Chamber of Deputies · Roll call 134/34|26 March 2025 at 11.12. Aggregate voting record.
+LIB133|Chamber of Deputies · 799, adopted text|PDF pp. 37–38 and 40–41, §§73–79 and 85–87.
+LIB66|Ombudsman · Superdávka|October 2026, pp. 14–16. Assistance, consent, service, exclusion, appeal and month of payment.
+LIB61|Úřad práce ČR · Dávka státní sociální pomoci|Jak se odvolat, general 30-day statement and the letter. Compare LIB66 pp. 15–16. Assisted filing, documents and later submissions.
+LIB81|MPSV · Udělení souhlasu člena domácnosti, full title|Attachment for state social assistance consent. Compare the second link.
+LIB82|MPSV · Udělení souhlasu člena domácnosti, short title|DSSP attachment under the short link. Compare LIB81.
+LIB101|MPSV · Příloha DSSP, consent to continued proceedings|Single page. Text, signature field and footnote. Form linked from LIB81 and LIB82.
+LIB21|National Library · Spolupráce knihoven s Úřadem práce|Jsem v kurzu, local information sessions and regions where pilots were planned.
+LIB41|Labour Office and National Library · Memorandum o spolupráci|21 June 2024. Arts II–V, pp. 3–5. Capacity, materials, finance, duration and termination.
+LIB108|Krajská vědecká knihovna v Liberci · Digitální poradna|Two services. Staff, audience, price, booking, Friday and Wednesday times.
+LIB109|Krajská vědecká knihovna v Liberci · Digitální služby státu|Monthly government services introduction and registration rule.
+LIB111|Úřad práce · Liberec|Nepojistné sociální dávky, opening times, Friday and year-end notice.
+LIB135|Krajská vědecká knihovna v Liberci · Ceník služeb|Section 12, monochrome A4 with an active account or unregistered.
+LIB143|Krajská vědecká knihovna v Liberci · Zpráva o činnosti 2025|PDF p. 17 left column. Phone and tablet course participants.
+LIB144|Krajská vědecká knihovna v Liberci · Zpráva o výkonu regionálních funkcí 2025|Printed p. 9, PDF p. 10. Training across all subjects, attendance constraint and director meetings.
+LIB146|Liberec region · Meeting of designated libraries|25 March 2025, item 6, pp. 3–4. Plans for state services training.
+LIB48|MARE for BZK · Bezoekersbeleving Informatiepunt Digitale Overheid|September 2024, pp. 4–5, 37–39, 44. Sample, returns, disappointment, referrals and privacy.
+LIB90|Rotterdam · Jeugdtegoed|Help by phone, repeated award question. Compare conditional advice on application page.
+LIB91|Rotterdam · Jeugdtegoed aanvragen|2026 window, birth dates, Huis van de Wijk, debt arrangements, letter by 12 March, documents.
+LIB106|Verordening AOW- en Jeugdtegoed Rotterdam 2026|Adopted 29 January 2026. Arts 1, 3–10, age date, hardship, delivery and expiry.
+LIB29|Singapore PSD · Welcome to ServiceSG|13 August 2026. Appointments, extra help and Woodlands queue cut-off.
+LIB51|ServiceSG · List of frequently transacted services|General and financial support, non-exhaustive list.
+LIB28|Singapore PSD · Opening of ServiceSG Centre Woodlands|15 March 2025, paras 7–10, moving from HDB questions to CPF, retraining and process changes.
+LIB27|Singapore PSD · Criteria on opening a ServiceSG Centre|Written reply, 2 March 2026. Scope and site choice.
+LIB95|Singapore MSF · Online applications for ComCare SMTA|6 November 2023, paras 1–3. Online share, time per case, costs, hours.
+LIB97|Singapore MSF · Review period for renewal of ComCare SMTA|28 November 2022, para 2. Documents and starting point for processing.
+LIB96|Singapore MSF · Success rate of ComCare applications|5 July 2021, paras 2–3 and 6. 2020 special rules, incomplete submissions and appeals.
+LIB157|College van Beroep voor het bedrijfsleven · ECLI NL CBB 2024 31|30 January 2024, §§3–5. Limited fault, prompt filing and distinction between kinds of assistance.
+LIB158|CBb · ECLI NL CBB 2024 32|30 January 2024, 23/182, §§2–5. Attempt, assistance, 23 minutes and reopening.
+LIB159|CBb · ECLI NL CBB 2024 33|30 January 2024, 22/2531, §§1–5. Professional representation, incomplete filing and final dismissal.
+LIB184|Rechtspraak Open Data · CBb decisions dated 2024|Partial Atom response. Match 23/182 in titles to both decisions. Verify via LIB187.
+LIB187|CBb · ECLI NL CBB 2024 920|17 December 2024, 23/182. Procedural history, §§2–4 and annex, three errors and refusal on merits.
+LIB162|Singapore MSF · Rejections of renewed support|3 April 2022, paras 2–3 and 5, all applications and missing documents.
+LIB163|Singapore MSF · Co-location at social service offices|28 January 2019, paras 2–4. Joint interviews at Geylang Serai.
+LIB171|Singapore GovBenefits · Assisting your loved ones|23 October 2026. Medical inability to transact, eligibility to help and documentation.
