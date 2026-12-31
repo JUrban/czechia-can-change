@@ -43,4 +43,10 @@ SFA describes imports above 90% and supply from over 180 countries and regions. 
 
 ## Next checks
 
-Obtain the 2026–27 claim rules, drought and erosion measures, ecological practice schedules and a worked counterexample to average support comparisons. Follow grazing, nitrate and land use commitments in the Netherlands. Review Czech food balance sheets by product and Singapore’s separate supply and capacity statistics. Examine the consequences for rents, farm succession, local food access, forestry and protected areas. Verify the formal thresholds and survey breaks for the farm size series.
+The [second note](field-notes.md) checks 2026 choices, drought, Dutch 2027 payment changes, Czech supply by product and a Singapore procurement example. Verify the effect on rents and succession, local food access, forestry and protected areas. Check survey breaks and other evidence on erosion.
+
+## A decision for January 2027
+
+[Komu patří mez?](mez.md) starts at two sites, one with a new windbreak and another where care resumed after long neglect. It follows the Czech application into the regional committee, the first invoice and the handover. The formal Czech call was still listed as in preparation when checked. Confirm its terms before acting. [The shed, the ditch and the rooftop](comparison.md) tests the proposed remedy against two Dutch decisions on tenant improvements, Dutch agricultural declarations, three Singapore parliamentary replies spanning five years and a new Singapore tender.
+
+The 31 sources in [tenure.csv](tenure.csv) include three reused from the second note. Use the id and url columns in a space-separated file for `tools/collect.py`. Run `python3 research/land/check_tenure.py` from the repository root, adding `--raw` when the cache is present. LXS5 is an image annex linked from LXS1. Verify the transcription visually. The tests reproduce the fictional cases and points rule. Awards are still unknown. The digest of Dutch decisions uses unusual spacing. Verify the printed pages before quoting.

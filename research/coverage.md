@@ -1,4 +1,4 @@
-# Editorial status after the diplomatic handover paper, edition 0.30.0
+# Editorial status after the joint intervention paper, edition 0.31.0
 
 This is a work record. It distinguishes evidence already in the handbook from work still owed. No workstream has passed final legal, cost and editorial review.
 
@@ -14,6 +14,7 @@ The paired review files 00c and 00e start with the question of why Czechia trail
 |Ask who bears the change after a vote on a share.|03d1, tax amendments|A falling base can overturn what looks like a gain for towns.|
 |Confirm whether the hospital accepts the referral before buying more capacity.|06f1, breast screening|A usable referral and full rosters shift the question to the availability of a diagnostic slot.|
 |Separate course payment from the first supervised use of AI.|09t1, adult education|A clarified condition can remove a payment risk while supervision still fails.|
+|Ask which part of a disputed account has independent support and who could act on a correction.|06p1, hospital and police|The reports have a common source, an earlier call never reached the ward, or a family has already been heard on the precise issue.|
 |Give the successor a case that requires correcting a previous answer.|10t1, diplomatic handover|If staff already get the decision right, work on appointments and authority to act.|
 
 The register below tracks the underlying work. The queue includes unpriced proposals.
@@ -37,7 +38,7 @@ The register below tracks the underlying work. The queue includes unpriced propo
 |15|00c08p1, 09c–09ny, 09zw–09zza, 17c–17f, 19b|Recheck transfers and applicable rules on live cases. Obtain cohort data on site activity, waiting lists, tenant return, rents by location, original condition, final bills and effective support. Verify status before any application.|
 |16|09q–09yo, 09zk–09zs, 09zzd–09zzg|Reconcile grid refusals with local connection offers and interruption terms. Bridge risk and broadband grant implementation. Verify the December export definitions, grant terms, launches, wholesale offers, connection tests and RCR53 returns. Obtain the safety plan, annual owner returns and accepted inspection reports. Explain national and road-type discrepancies. Check the operative price ruling, signed amendments, settlement statements and railway residuals. Test a second region and actual accessibility.|
 |17|03, 09o–09p, 09zt–09zzy|Check actual household incidence and January plant bills. Reconcile available firm capacity, emissions and local transition schedules. Investigate heat networks, buildings, carbon commitments, air quality and adaptation.|
-|18|18a–18zzza|Check Ostrava tickets, municipal returns, packaging clauses and study outcomes. Follow grants, renewals and price filings to settlement. Resolve VAT basis, utility and zone linkage, notice duration, treatment compliance and drought. Add farming, forestry, industrial and hazardous waste and biodiversity.|
+|18|18a–18zzza|Check Ostrava tickets, municipal returns, packaging clauses and study outcomes. Follow grants, renewals and price filings to settlement. Resolve VAT basis, utility and zone linkage, notice duration, treatment compliance and drought. The working [land investigation](land/README.md) covers tenure, landscape grants and procurement. Confirm rights on a real parcel, actual awards, tenancy costs and outcomes. Add forestry, industrial and hazardous waste and biodiversity.|
 |19|00c06p1, 18a–18i, 18w–18x|Emergency services and health continuity during floods. Verify current warning capability, emergency access, police accountability and household preparedness.|
 |20|00c10t1, 18zzzn1–18zzzn1y|Reconcile the 2025 ratio, 2026 financial close and 2027 EU flexibility. Verify the current exceptions policy and settlement dates. Test Dutch scope and Singapore follow-up. Verify actual handovers, joint postings and implementation of EU agreements. Add alliances, aid and economic resilience.|
 |21|18zzzm1–18zzzm1y|Track bills 201 and 231, State aid, funding, legal review of dismissals and regulator findings. Check local ownership, commercial media, civil society and public participation. Add culture, libraries, sport and religion.|
