@@ -1612,3 +1612,110 @@ HDS56|Singapore MOE · LEP graduation|Lawrence Wong, 4 December 2020, paras 5–
 HDS28|Singapore MOE · SAFRA Yishun|24 February 2021, paras 2–3. Incident and suspension pending review.
 HDS57|Singapore MOE · Progressive resumption|28 November 2022, paras 2–4. Activity leaders, accreditation, exception and dates for reduced capacity.
 HDS29|Singapore MOE · First day at Jalan Bahtera|1 February 2023, paras 2–9. Activities, capacity at the centre, supervision and inspection.
+BID189|Sbírka zákonů · 55/2012 Sb.|Art. I points 109, 127 and Art. III. Unopened envelope, cancellation after assessment and exceptions.
+BID188|Zákonné opatření Senátu · 341/2013 Sb.|Art. I points 11, 26 and Art. IV. Repeat with an identified earlier procedure and changes, effective 1 January 2014.
+BID63|MMR · Zadávací řízení navazující na řízení zrušené z důvodu jedné nabídky|Archived answer about earlier Act 137/2006, conditions in a new notice.
+BID187|MMR · 40/2015 Sb. via ASPI|Art. I points 7 and 21, entry into force on promulgation.
+BID102|Sněmovna · tisk 300, 7. období|Sbírka zákonů, 6 March 2015. Check the enacted text against the date.
+BID51|MMR · Jediná nabídka po novele ZVZ č. 40/2015 Sb.|Archived answer on the removal of mandatory cancellation.
+BID46|Zákon 137/2006 Sb. via Práce a mzda|§84(3)(b), after amendment and before repeal. Decision to select.
+BID159|Sbírka zákonů · 134/2016 Sb.|Original §§50, 127(2)(h) and 279, timing of selection notice and commencement.
+BID91|ÚOHS · rozhodnutí S0610/2021/VZ|3 February 2022, finality entry, paras 1–9, 63–75, 78–90, 93 and 102–112. Compare documents and communications.
+BID161|ÚOHS · 04167/2022/500, PDF|Same ruling as BID91. Caption, operative order and date.
+BID110|Sněmovna · tisk 249/0|June 2022. Explanatory notes on §50 point 57 and §§123, 128. Compare bill and marked-up statute.
+BID137|Výbor pro veřejnou správu a regionální rozvoj · tisk 249/2|6 October 2022. Recommendation I, item 4 on deleting the end of §127(2)(h).
+BID141|Sněmovna · tisk 249/6|March 2023, collected changes following repeated second reading. §127.
+BID143|Sněmovna · tisk 249/8|Text sent to Senate. Art. I point 151.
+BID93|Sněmovna · historie tisku 249, 9. období|Second reading repeated, original text retained after Senate return, promulgation 16 June 2023.
+BID175|Sněmovna · hlasování 170, schůze 53|24 March 2023, bill vote. Present and yes votes.
+BID176|Sněmovna · hlasování 117, schůze 65|30 May 2023, bill vote. Present and yes votes.
+BID160|Sbírka zákonů · 166/2023 Sb.|Art. I points 66 and 151. Art. II transitional provisions and Art. IV commencement.
+BID173|MMR · úplné znění ZZVZ k 1. lednu 2024|Historical cross-check of §§50, 122 and 127 after amendment. Use HCZKS to check later numbering.
+BID149|Court of Justice · Fracasso and Leitschutz, C-27/98|Paras 23–33. Only remaining suitable bidder under earlier works directive.
+BID150|Court of Justice · Croce Amica One Italia, C-440/13|Paras 33–37 and operative part, including review of withdrawal.
+BID24|Singapore MOF · Procurement Professional Programme|Page updated 27 April 2026. Two years, two agencies and DSTA–SUSS certificate.
+BID29|Singapore MOF · Training on Procurement Procedures for Officers in Public Service|3 October 2023. Reply on compulsory module and learning from lapses.
+BID26|Singapore MOF · Local SMEs as a Percentage of Tender Applicants and Awardees|4 March 2024. CY2023 firm shares and commencement of Tender Lite.
+BID165|Rechtbank Den Haag · ECLI:NL:RBDHA:2021:13382|15 November 2021. Events leading to withdrawal of the IND tender, reasons, lot design and prospective compensation.
+BID180|Commissie van Aanbestedingsexperts · Advies 634|4 June 2021. Summary and §§1, 5.2–5.4. Lots, experience, market consultation and different outcomes.
+BID179|TenderNed · Dataset 2016–2020|June 2026 workbook. OpenData sheet, rows 128455–128456. Publication 214845 and reference 293845.
+BID190|TenderNed · Dataset 2021–2026 Q3|October 2026 workbook. OpenData sheet, rows 47641–44, 63505, 63860, 65102–04 and 83167. Cross-read notice types U and V.
+BID192|IND · TN-293845, publication 214845|18 December 2020, §§II.1.6, II.2.4–5. Original split, estimates, maximum per bidder.
+BID194|IND · TN-293845, publication 280352|22 November 2022, §§IV.2.1, V. Both lots ended without award.
+BID196|IND · TN-363441, publication 262891|1 June 2022, §§II.1.6, II.2. Four lots and hours. Ceiling for lots 1 and 2 combined.
+BID198|IND · TN-363441, publication 282120|10 December 2022, §V. Order numbers 1, 2, 4 counts and contract dates. Non-award at order 3.
+BID200|IND · TN-388586, publication 280784|27 November 2022, §§II and IV. Compare description, volume, ceiling and accelerated timetable.
+BID202|IND · TN-388586, publication 302069|29 June 2023, §§II, IV and V. Award date, bids and value fields.
+BID233|MSK · DNS na nákup léčivých přípravků|Regional case study on the national portal. Pp. 1–3 price guarantees and joint purchasing, pp. 4–6 ties, savings definition, substitution, exits and lot size.
+BID246|Moravskoslezský kraj · profil zadavatele, strana 1|31 December snapshot. Purchases VII/2026 through IV/2024. Match titles and links, exclude medical material.
+BID283|Moravskoslezský kraj · profil zadavatele, strana 2|Older purchase URLs and the separate admission procedure. Follow the links even where reference P22V00000001 recurs.
+BID300|MSK · Z2020-033359, profile 2194|Publication 25 September 2020, expected value and opening period. Documents include a separate written report and five changes or clarifications.
+BID306|MSK 114150/2020 · 124/2020 zadávací dokumentace|Preamble pp. 1–2 and articles 10–11. The six authorising hospitals, initial expectations, admission and later price offers.
+BID311|MSK 117729/2024 · změna č. 5|31 October 2024. System established 5 November 2020, duration extended to 5 November 2028.
+BID312|MSK 137392/2020 · písemná zpráva zadavatele|Pp. 1–2. No contract yet at admission. Count firms satisfying the stated conditions.
+BID266|MSK · Nákup léčivých přípravků VII/2026 · P26V00000010|Profile publication 04.12.2026. All 8 categories. Stav kategorie, Seznam účastníků and Specifikace vybraného dodavatele.
+BID267|MSK · Nákup léčivých přípravků IV/2026 · P26V00000008|Profile publication 18.09.2026. All 25 categories. Stav kategorie, Seznam účastníků and Specifikace vybraného dodavatele.
+BID268|MSK · Nákup léčivých přípravků V/2026 · P26V00000007|Profile publication 07.09.2026. All 1 categories. Stav kategorie, Seznam účastníků and Specifikace vybraného dodavatele.
+BID269|MSK · Nákup léčivých přípravků II/2026 · P26V00000006|Profile publication 11.08.2026. All 33 categories. Stav kategorie, Seznam účastníků and Specifikace vybraného dodavatele.
+BID270|MSK · Nákup léčivých přípravků III/2026 · P26V00000005|Profile publication 11.08.2026. All 6 categories. Stav kategorie, Seznam účastníků and Specifikace vybraného dodavatele.
+BID271|MSK · Nákup léčivých přípravků I/2026 · P26V00000004|Profile publication 21.04.2026. All 5 categories. Stav kategorie, Seznam účastníků and Specifikace vybraného dodavatele.
+BID272|MSK · Nákup léčivých přípravků VI/2025 · P26V00000002|Profile publication 28.01.2026. All 17 categories. Stav kategorie, Seznam účastníků and Specifikace vybraného dodavatele.
+BID273|MSK · Nákup léčivých přípravků V/2025 · P26V00000001|Profile publication 28.01.2026. All 25 categories. Stav kategorie, Seznam účastníků and Specifikace vybraného dodavatele.
+BID274|MSK · Nákup léčivých přípravků IV/2025 · P25V00000007|Profile publication 13.10.2025. All 6 categories. Stav kategorie, Seznam účastníků and Specifikace vybraného dodavatele.
+BID275|MSK · Nákup léčivých přípravků III/2025 · P25V00000006|Profile publication 15.09.2025. All 30 categories. Stav kategorie, Seznam účastníků and Specifikace vybraného dodavatele.
+BID276|MSK · Nákup léčivých přípravků II/2025 · P25V00000005|Profile publication 29.07.2025. All 4 categories. Stav kategorie, Seznam účastníků and Specifikace vybraného dodavatele.
+BID277|MSK · Nákup léčivých přípravků I/2025 · P25V00000004|Profile publication 15.07.2025. All 26 categories. Stav kategorie, Seznam účastníků and Specifikace vybraného dodavatele.
+BID278|MSK · Nákup léčivých přípravků VIII/2024 · P25V00000002|Profile publication 08.01.2025. All 24 categories. Stav kategorie, Seznam účastníků and Specifikace vybraného dodavatele.
+BID279|MSK · Nákup léčivých přípravků VII/2024 · P25V00000001|Profile publication 08.01.2025. All 21 categories. Stav kategorie, Seznam účastníků and Specifikace vybraného dodavatele.
+BID280|MSK · Nákup léčivých přípravků VI/2024 · P24V00000008|Profile publication 11.10.2024. All 6 categories. Stav kategorie, Seznam účastníků and Specifikace vybraného dodavatele.
+BID281|MSK · Nákup léčivých přípravků V/2024 · P24V00000007|Profile publication 28.08.2024. All 21 categories. Stav kategorie, Seznam účastníků and Specifikace vybraného dodavatele.
+BID282|MSK · Nákup léčivých přípravků IV/2024 · P24V00000006|Profile publication 28.08.2024. All 26 categories. Stav kategorie, Seznam účastníků and Specifikace vybraného dodavatele.
+BID286|MSK · Nákup léčivých přípravků III/2024 · P24V00000005|Profile publication 29.07.2024. All 4 categories. Stav kategorie, Seznam účastníků and Specifikace vybraného dodavatele.
+BID287|MSK · Nákup léčivých přípravků I/2024 · P24V00000004|Profile publication 27.06.2024. All 23 categories. Stav kategorie, Seznam účastníků and Specifikace vybraného dodavatele.
+BID288|MSK · Nákup léčivých přípravků II/2024 · P24V00000003|Profile publication 29.05.2024. All 4 categories. Stav kategorie, Seznam účastníků and Specifikace vybraného dodavatele.
+BID289|MSK · Nákup léčivých přípravků VI/2023 · P24V00000002|Profile publication 04.01.2024. All 31 categories. Stav kategorie, Seznam účastníků and Specifikace vybraného dodavatele.
+BID290|MSK · Nákup léčivých přípravků V/2023 · P24V00000001|Profile publication 03.01.2024. All 17 categories. Stav kategorie, Seznam účastníků and Specifikace vybraného dodavatele.
+BID291|MSK · Nákup léčivých přípravků IV/2023 · P23V00000004|Profile publication 27.11.2023. All 6 categories. Stav kategorie, Seznam účastníků and Specifikace vybraného dodavatele.
+BID292|MSK · Nákup léčivých přípravků III/2023 · P23V00000003|Profile publication 18.08.2023. All 20 categories. Stav kategorie, Seznam účastníků and Specifikace vybraného dodavatele.
+BID293|MSK · Nákup léčivých přípravků II/2023 · P23V00000002|Profile publication 18.08.2023. All 14 categories. Stav kategorie, Seznam účastníků and Specifikace vybraného dodavatele.
+BID294|MSK · Nákup léčivých přípravků I/2023 · P23V00000001|Profile publication 31.05.2023. All 16 categories. Stav kategorie, Seznam účastníků and Specifikace vybraného dodavatele.
+BID295|MSK · Nákup léčivých přípravků III/2022 · P22V00000004|Profile publication 06.12.2022. All 46 categories. Stav kategorie, Seznam účastníků and Specifikace vybraného dodavatele.
+BID296|MSK · Nákup léčivých přípravků IV/2022 · P22V00000003|Profile publication 21.11.2022. All 17 categories. Stav kategorie, Seznam účastníků and Specifikace vybraného dodavatele.
+BID297|MSK · Nákup léčivých přípravků II/2022 · P22V00000002|Profile publication 09.08.2022. All 22 categories. Stav kategorie, Seznam účastníků and Specifikace vybraného dodavatele.
+BID298|MSK · Nákup léčivých přípravků I./2022 · P22V00000001|Profile publication 02.06.2022. All 17 categories. Stav kategorie, Seznam účastníků and Specifikace vybraného dodavatele.
+BID299|MSK · Nákup léčivých přípravků I. · P22V00000001|Profile publication 05.01.2022. All 20 categories. Stav kategorie, Seznam účastníků and Specifikace vybraného dodavatele.
+BID211|MMR · Kompetenční centrum veřejného zadávání|Services, eligible users and scheduled online sessions on 11 January and 1 February 2027. Listing does not establish available capacity.
+BID224|Odpovědné veřejné zadávání · Univerzita Karlova, Zajištění úklidových služeb|Good practice report pp. 1–6. Four criteria, reported distribution of scores and missing or repeated references. Not the award minutes.
+BID225|Univerzita Karlova · RUK – SBZ – Zajištění úklidových služeb 2021 – 2025|E-ZAK 4671. Participants, chosen firm, contract and actual cost fields at access.
+BID226|Jihomoravský kraj · Úklid, profil zakázky|E-ZAK 24838. Four participants, selection and 41 lines including zeros in Skutečně uhrazená cena.
+BID229|Liberecký kraj · Centrální nákup, popis modelu|National procurement portal, pp. 25, 27–28, 38. Advice, allocation of work on amendments, feedback and market consultations.
+BID230|Plzeňský kraj · Centrální nákup, popis modelu|National procurement portal, pp. 7–9, 15–18, 23. Workload, training cost and allocation of responsibility.
+BID234|Univerzita Karlova · Příloha 4, protokol – potvrzení o řádném provedení úklidu|Blank tender template, 2021, section Kvalita provedení úklidu, signature fields.
+BID235|Univerzita Karlova · Písemná zpráva zadavatele, úklid|§§3, 5–7, 12–13. Wording of price, date, supplier selection, no exclusions, decision to combine sectors.
+BID236|Registr smluv · Univerzita Karlova, 19210095|Contract record. Price field, attachments, date.
+BID237|Jihomoravský kraj · Zadávací dokumentace, úklid|§§3, 4.3, 5.2, 9, 11.3.2 and 21. Draft agreement arts. 8.11–13, 9.16–17, 12.14–17. Distinguish the version issued at signature.
+BID238|Jihomoravský kraj · Písemná zpráva zadavatele, JMK 51316/2022|4 April 2022. Parts IV–VII, routine and optional prices, term and award ranking.
+BID239|Registr smluv · Jihomoravský kraj, 19850827|Initial framework, price and attachment directory. The working inspection files were not verified.
+BID240|Registr smluv · Jihomoravský kraj, 28143067|First amendment. Publication date 27 March 2024.
+BID241|Registr smluv · Jihomoravský kraj, 31509836|Second amendment. Publication date 19 December 2024.
+BID242|Registr smluv · Jihomoravský kraj, 36052225|Third amendment. Publication date 15 December 2025.
+BID247|Univerzita Karlova · Zadávací dokumentace, úklid|§§4.1, 7.1–2 and 9.1–4. Annual bid, low price check, satisfaction of former clients, scoring, tie rule.
+BID251|Registr smluv · Univerzita Karlova, příloha 24070295|Contract text, file labelled Návrh smlouvy. Arts. V–VII, VIII.26–27, IX.4 and 7, X.4 and 7, XI. Filled wage and verification terms.
+BID252|Registr smluv · Univerzita Karlova, příloha 24070299|Annex 1, sectors A–H and annual price schedule including VAT.
+BID256|Jihomoravský kraj · JMK075356/22/1|Amendment 1, reasons, articles 1, 2 and 3, effective date rule and appended prices.
+BID257|Jihomoravský kraj · JMK075356/22/2|Amendment 2, articles 1, 2 and 3, minimum wage indexation, effective date rule and appended prices.
+BID258|Jihomoravský kraj · JMK075356/22/3|Amendment 3, articles 1, 2 and 3, effective date rule, monthly price and full evaluation basket.
+BID285|Univerzita Karlova · Vysvětlení zadávací dokumentace č. 2|§§2.1 and 3. Who may sign a satisfaction form and effect on deadline.
+BID329|Univerzita Karlova · Vysvětlení zadávací dokumentace č. 1|§§2–3. Worked scoring example, missing worker field, extension of deadline.
+BID330|Jihomoravský kraj · Předběžná tržní konzultace k úklidu|E-ZAK publication 54, date, subject and attachments.
+BID332|Jihomoravský kraj · Podklady k předběžné tržní konzultaci|Eleven questions, especially 7 and 10. Scope and quality control.
+BID333|Jihomoravský kraj · Cenový přehled, příloha 3|Tender workbook, prices for the evaluation basket in B37 and referenced cells.
+BID334|Jihomoravský kraj · Checklist KPI ZN, příloha 4a|Tender workbook, sheet 8 rows 7–14, weekly A3 and B3, monthly B3:C9.
+BID335|Jihomoravský kraj · Checklist KPI Cejl, příloha 4b|Tender workbook, sheet 8 rows 7–15, weekly A3 and B3, monthly B3:C9.
+BID340|Jihomoravský kraj · Vysvětlení zadávací dokumentace č. 2|First query on general cleaning and whether ordered.
+BID341|Jihomoravský kraj · Vysvětlení zadávací dokumentace č. 3|First query on the price formula and reply confirming illustrative quantities.
+BID343|Jihomoravský kraj · Checklist KPI ZN, příloha 5|Earlier market consultation. Sheet 8, weekly and monthly tabs compared to annex 4a.
+BID344|Jihomoravský kraj · Checklist KPI Cejl, příloha 6|Earlier market consultation. Sheet 8, weekly and monthly tabs compared to annex 4b.
+BID345|Microsoft · PRODUCT function|Treatment of empty cells in referenced ranges.
+BID346|Microsoft · MMULT function|Matrix product including a one-by-one case.
+BID347|Microsoft · IMDIV function|Order of numerator and denominator.

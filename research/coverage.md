@@ -1,4 +1,4 @@
-# Editorial status after the school leadership paper, edition 0.33.0
+# Editorial status after the public purchasing paper, edition 0.34.0
 
 This is a work record. It distinguishes evidence already in the handbook from work still owed. No workstream has passed final legal, cost and editorial review.
 
@@ -6,6 +6,7 @@ The paired review files 00c and 00e start with the question of why Czechia trail
 
 |Decision that changes the earlier advice|Case|What could overturn the recommendation|
 |---|---|---|
+|Have a second team member replay entry and acceptance before inviting bids. Look at the first delivery when the expert has left.|04p1, [purchasing](procurement/README.md)|The proposed alternative has no capacity, a binding rule is needed or the real delay is on the buyer’s side at acceptance. Check original catalogues and live inspection files.|
 |Ask the manager who releases a promising employee to provide cover and a real assignment.|04a1, preparation of directors|The original team already has a successor or the new post carries no actual decision.|
 |Test simultaneous departures, actual release and signing powers before asking for new senior posts.|04c1, succession|The problem is authority or cover for current work. A functioning system may already exist.|
 |Ask about employment after the assignment and measure work displaced from week five.|09r1, school leadership|Where continuity is already assured, check subject cover, access to the first qualifying assignment or the actual mandate to decide.|
@@ -25,13 +26,13 @@ The register below tracks the underlying work. The queue includes unpriced propo
 |Register|Draft to inspect|Next substantive investigation|
 |---|---|---|
 |01|00c03d1, 00c10t1j, 04–05c, 18zzt–18zzv, 18zzza, 18zzzn1l–18zzzn1x|Recheck packaging bills, voting conditions and EU exemptions. Elections, financing, conflict rules and EU mandate scrutiny. Check statutory schedules and defeated amendments against the adopted crosswalk.|
-|02|00c04a1, 00c04b1, 00c04c1, 00c10t1k–s, 05, 06–06bx, 00c04f1–00c04f1g|Check the working timetable, records of actual transfers, the April vacancy system and outcomes after the next leadership change. Track the petition concerning Act 197/2026, costs of failed recruitment, exceptions to competition, staff hours, cohort boundaries and quality after manager changes.|
+|02|00c04p1, 00c04a1, 00c04b1, 00c04c1, 00c10t1k–s, 05, 06–06bx, 00c04f1–00c04f1g|Check the working timetable, records of actual transfers, the April vacancy system and outcomes after the next leadership change. Track the petition concerning Act 197/2026, costs of failed recruitment, exceptions to competition, staff hours, cohort boundaries and quality after manager changes.|
 |03|07, 00c04j1|Verify actual remedy dates across programme types. Compare legal aid, prosecutors, case ageing, prison outcomes and probation with local evidence.|
 |04|00c06p1l–t, 00c04b1, 00c10t1a, 06, 09, 18zzzn1g–18zzzn1l|Audit follow-through, whistleblowing, access to information, remedies and ombuds institutions.|
 |05|05a–05c, 06c–06k, 09b, 09q–09ra, 09zu–09zv, 17–17x, 19a|Verify April follow-through, the source of electricity support and the ultimate beneficiaries. Price recurring offsets from self-employment rules, analyse state ownership, tax expenditures and the municipal allocation formula.|
-|06|00c06p1q–w, 08–09b, 09w–09x, 09ye–09yh, 09z–09zj|Verify school coefficient by host town, regional registers, Prague, rural reach and delegated functions.|
+|06|00c04p1, 00c06p1q–w, 08–09b, 09w–09x, 09ye–09yh, 09z–09zj|Verify school coefficient by host town, regional registers, Prague, rural reach and delegated functions.|
 |07|07, 09z–09zj, 09zs, 12|Verify the live ID and address procedures, statutory consolidation, catalogue decisions, failed alerts and post-login accessibility. Seek evidence of completion and repeat visits.|
-|08|00c06p1, 00c06f1, 10–13, 13z1–13z1y|Test care continuity during the first fortnight. Confirm 2024 maturity, 2026 policy and insurer practices. Verify delivery of joint guidance and waiting times for independent review. [Six hospitals](procurement/leky.md) traces shared buying to the last reported category. Verify the three selected original catalogues, signed terms, replacement orders and receipts before estimating reliable medicine access. Extend work on mental health, dentistry and workforce.|
+|08|00c04p1, 00c06p1, 00c06f1, 10–13, 13z1–13z1y|Test care continuity during the first fortnight. Confirm 2024 maturity, 2026 policy and insurer practices. Verify delivery of joint guidance and waiting times for independent review. [Six hospitals](procurement/leky.md) traces shared buying to the last reported category. Verify the three selected original catalogues, signed terms, replacement orders and receipts before estimating reliable medicine access. Extend work on mental health, dentistry and workforce.|
 |09|13–13z1y, 18|Verify regional routing, prices, spare shifts and family burden. Add residential alternatives, disability benefits, child protection and care workforce.|
 |10|09a, 13a–13x, 14–14y|[School leadership](heads/README.md) in 09r1. Check with MŠMT how many promised mentors started and with founders which work they did. Trace a live offer of temporary responsibility, the old employment contract and cover at the sending school. Seek a Czech example of an ordinary repair request handled on time. Count actual §13b requests, hours, fees, staffing and refusals. Check expiry of allowance and the cost of 150 hours. Verify recent longitudinal evidence on selection including CLoSE, actual places taken, teachers by subject, travel, family costs, segregation and disability access. Audit pupil pathways after transfer.|
 |11|00c09t1, 09zzo–09zzp, 09zzr, 15|Verify the regional confirmation, binding aid limits, training starts and retained jobs. Trace transition cohorts to original sources. Verify the provider and learner terms with the responsible office, then test learning against assignments and employer contributions.|
