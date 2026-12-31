@@ -73,8 +73,11 @@ def validate(read,raw):
     options=read('gap-decisions')
     for r in options:
         assert int(r['units'])*int(r['unit_czk'])==int(r['czk'])
-    maximum=int(next(r['unit_czk'] for r in options if r['action']=='firms'))
+    review,=[r for r in options if r['action']=='firms']
+    assert review['year']=='once' and int(review['czk'])==(24*3+24+16)*600
+    assert sum(int(r['czk']) for r in options if r['year']=='once')==216000
+    maximum=250000  # Retain the former, withdrawn option for comparison only.
     for cost,current_topup,new_topup in [(300000,75000,150000),(600000,150000,350000)]:
         assert cost-cost*3//4==current_topup and cost-min(cost//2,maximum)==new_topup
-    assert len(options)==7 and sum(int(r['czk']) for r in options if r['year']=='annual')==sum([125000000, 24084000, 30000000, 7500000, 44728875])
+    assert len(options)==7 and sum(int(r['czk']) for r in options if r['year']=='annual')==sum([24084000, 30000000, 7500000, 44728875])
     print('Checked 203 PWT rows, 522 decompositions, 42 changes, 18 historical comparisons and seven cost lines.')

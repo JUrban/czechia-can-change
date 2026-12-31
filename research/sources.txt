@@ -1719,3 +1719,43 @@ BID344|Jihomoravský kraj · Checklist KPI Cejl, příloha 6|Earlier market cons
 BID345|Microsoft · PRODUCT function|Treatment of empty cells in referenced ranges.
 BID346|Microsoft · MMULT function|Matrix product including a one-by-one case.
 BID347|Microsoft · IMDIV function|Order of numerator and denominator.
+ORD30|API · Inovační vouchery, výzva II|Dates, extensions, support rates and application status.
+ORD31|MPO · Inovační vouchery II|Page 1, 01_23_009. Section 9.1(a) and (b), eligible amounts and two rates.
+ORD36|MPO · Inovační vouchery II, příloha 2|Project and procurement scope, aggregation of related services.
+ORD32|MPO · Inovační vouchery IV, příloha 6|Business plan. Need, use, benefit, service outputs and budget.
+ORD33|MPO · Inovační vouchery IV, příloha 7|Provider offer. Service outputs and budget.
+ORD34|MPO · Inovační vouchery IV, předávací protokol|Template, 23 June 2025. Confirmation of transfer relative to provider offer.
+ORD37|API · Výběr dodavatele|Methodology, archive and version dates.
+ORD38|MPO · Pravidla pro výběr dodavatelů, verze 5|Effective 1 May 2025. Sections 2.1, 3–4, 5.1.1–5.1.4 and 5.3.1–5.3.2. Procedure dates, limits, conflicts, three invitations and bid time.
+ORD39|API · Archiv metodiky výběru dodavatele|ZIP. PDFs with dates 7 November 2022, 13 October 2023 and 1 November 2024. Search 500 000 and 2 000 000 in §2.1.
+ORD18|CPB · Cornet, van der Steeg and Vroomen, 2007|Document 140, pp. 9–11. Tables 4.1, 5.1, 6.5, E3. Follow-up commissions, innovation outcomes, insufficient sales responses.
+ORD25|Singapore · Low Yen Ling, 7 October 2025|Full remarks, Importance of Queen Bee Programme. Two named examples and the stated lack of a prior supplier relationship.
+ORD23|City Developments Limited · Integrated Sustainability Report 2026|PDF pages 35 and 75, supplier cohort. Search V-Plus Agritech and CDL MicroFarm for the partnership at City Square Mall.
+ORD131|Hlídač státu · INVALA and TUL, S/0909/2024|Record 29994048. Date and attachment link for the first commission.
+ORD148|TUL and INVALA · S/0909/2024|Hlídač text of the register attachment. Sections through Předávací řízení, call II, prototype, contract purpose, price, deadline, protected results and handover.
+ORD144|T-UNI · Pečivo v něm vydrží pět až devět dní jako čerstvé|9 October 2024, prototype decisions, supplier search, owner, six months, expected market launch. Participant account.
+ORD132|Hlídač státu · TUL and INVALA, S/0923/2024|Record 30707660. Signature and publication of the know-how agreement.
+ORD149|TUL and INVALA · 2024 know-how licence|Hlídač text. Arts I–III, exclusivity for food applications, separate accounts, per-bag fee and annual settlement.
+ORD133|Hlídač státu · TUL and INVALA, S/0007/2025|Record 32064580, signed 7 February 2025.
+ORD150|TUL and INVALA · S/0007/2025|Hlídač text. Parties and arts I–III. Buyer, 1,646.4 square metres of treated knit, price, invoice after acceptance.
+ORD143|T-UNI · Pytlík na pečivo z TULky v britském časopise Baking Europe|10 February 2025, first paragraph. Report of orders, no sales ledger.
+ORD134|Hlídač státu · INVALA and TUL, S/0046/2025|Record 34720489. Signature and publication of the second commission.
+ORD151|TUL and INVALA · S/0046/2025|Hlídač text. Sections through Předávací řízení, code ending 0007458, three outputs, deadline, protected results and handover.
+ORD119|Hlídač státu · INVALA, S/0004/2026|Record 37309885. Signature 23 March, amount absent, link to licence.
+ORD145|TUL and co-licensor · Food packaging licence|Hlídač text. Arts I–III and VIII. Utility model application, annual unit statement, CZK 5 net, termination of 2024 agreement.
+ORD120|Hlídač státu · INVALA, S/0029/2026|Record 40167493, signed 29 October, published 2 November.
+ORD146|TUL · Licence for a washing indicator|Hlídač text. Art. I, utility model 37271. A different invention.
+ORD112|INVALA · Čerstvý pytlík, linen bag|Retail listing, two sizes, prices, TUL attribution. Seller statements only.
+ORD110|NAREX Ždánice · Spolupráce s VUT pokračuje|15 April 2026 in datePublished metadata. Partnership statement, link to poster.
+ORD121|NAREX Ždánice · Řezné zkoušky univerzálního závitníku|Project poster on the firm’s site. Measurements and intended use in design selection.
+ORD47|HARMONIKAS · Hlasy|Product description, centring, riveting and clearances.
+ORD54|HARMONIKAS · Projekty EU|Poster index. Images 513, 516 and 535.
+ORD91|HARMONIKAS · Kartáčovací stroj|Poster 513. Project code 0002889. Deburring after grinding.
+ORD89|HARMONIKAS · Automatické vkládání nýtů|Poster 535. Intended placement before fitting the reed tongues.
+ORD90|HARMONIKAS · Prezentace na zahraničních trzích|Poster 516. Four planned fairs in three countries. Separate sales channel.
+ORD100|Wilfred Dolfsma · De innovatievoucher nader bekeken|ESB print p. 476, 27 July 2007. Selected visits, abandoned routes, research demands, prior contacts and intellectual property.
+ORD56|RVO · MIT Kennisvouchers|Checked 5 February 2026. Closed 2024 terms, caps and percentages, pooling and four-month deadline.
+ORD57|RVO · MIT Kennisvouchers na uw aanvraag|Steps 1–3. Signed order or quotation, transfer on completion, redemption, extension and sample checks.
+ORD40|Singapore trade ministry · Written reply on PACT|15 August 2016, questions and paragraphs 1–3. Approved lists, project totals and changes in scope.
+ORD152|Enterprise Singapore · EDGE Product Development|Eligibility, excluded first product, prototypes, supporting documents, testing and three-year projections.
+ORD153|Enterprise Singapore · EDGE FAQ|Retrospective applications, three quotations, vendor selection, related parties and authorised submitters.

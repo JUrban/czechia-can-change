@@ -6,7 +6,7 @@ from decimal import Decimal as D, ROUND_HALF_UP
 from collections import defaultdict
 escape=html.escape
 from datetime import date
-version='0.34.0'
+version='0.35.0'
 def rows(name):
     with open('evidence/'+name+'.csv') as f:return list(csv.DictReader(f))
 def f(value,places=2):
@@ -160,7 +160,7 @@ shutil.copy('research/care/README.md',out/'research/care-notes.md')
 shutil.copy('research/schools/README.md',out/'research/school-notes.md')
 shutil.copy('research/homes/README.md',out/'research/supply-notes.md')
 shutil.copy('research/media/README.md',out/'research/media-notes.md')
-for folder in ('research/labs','research/tax-amendment','research/clinical-return','research/appeals','research/dissent','research/course-work','research/rotation','research/ward','research/land','research/succession','research/heads','research/procurement'):
+for folder in ('research/labs','research/tax-amendment','research/clinical-return','research/appeals','research/dissent','research/course-work','research/rotation','research/ward','research/land','research/succession','research/heads','research/procurement','research/orders'):
     (out/folder).mkdir(parents=True,exist_ok=True)
     for path in Path(folder).iterdir():
         if path.suffix in ('.md','.csv'):shutil.copy(path,out/path)
@@ -175,8 +175,8 @@ for i,sheet in enumerate(division.pages):
 import bonus
 for i,sheet in enumerate(bonus.pages):
     (out/sheet).write_text(bonus.render(i))
-import land, succession, heads, bids
-for module in (land,succession,heads,bids):
+import land, succession, heads, bids, orders
+for module in (land,succession,heads,bids,orders):
     for i,sheet in enumerate(module.pages):
         (out/sheet).write_text(module.render(i))
 import witness
@@ -213,6 +213,10 @@ def page(key,category,label,title,contents,cls=''):
         name='English' if lang=='cs' else 'Česky'
         alternate=f'<a href="#s{pair}">{name} · {locations[pair]} →</a>'
     tool=''
+    if key.startswith('00') and key[3:].startswith('01v1'):
+        action='Co dokládá spis?' if lang=='cs' else 'Read the file'
+        dest='pytlik.html' if lang=='cs' else 'orders.html'
+        tool=f'<a class="tool" href="{dest}">{action} →</a>'
     if key.startswith('00') and key[3:].startswith('04p1'):
         action='Přepočítat nabídky' if lang=='cs' else 'Compare bids'
         dest='soutez.html' if lang=='cs' else 'bids.html'
@@ -679,13 +683,14 @@ with sync_playwright() as pw:
     succession.check(browser,out)
     heads.check(browser,out)
     bids.check(browser,out)
+    orders.check(browser,out)
     witness.check(browser,out)
     journey.check(browser,out)
     course.check(browser,out)
     browser.close()
 from zipfile import ZipFile, ZIP_DEFLATED
 # Resolve the site contents only after data.zip is written, including on the first build.
-for name,files in [('site/data.zip',list(out.glob('evidence/*'))+list(out.glob('research/*.md'))+list(out.glob('research/defence/*'))+list(out.glob('research/longcare/*'))+list(out.glob('research/sequence/*'))+list(out.glob('research/officials/*'))+list(out.glob('research/causes/*'))+list(out.glob('research/leadership/*'))+list(out.glob('research/permit-decisions/*'))+list(out.glob('research/labs/*'))+list(out.glob('research/tax-amendment/*'))+list(out.glob('research/clinical-return/*'))+list(out.glob('research/appeals/*'))+list(out.glob('research/dissent/*'))+list(out.glob('research/course-work/*'))+list(out.glob('research/rotation/*'))+list(out.glob('research/ward/*'))+list(out.glob('research/land/*'))+list(out.glob('research/succession/*'))+list(out.glob('research/heads/*'))+list(out.glob('research/procurement/*'))),('output/github-pages.zip',out.rglob('*'))]:
+for name,files in [('site/data.zip',list(out.glob('evidence/*'))+list(out.glob('research/*.md'))+list(out.glob('research/defence/*'))+list(out.glob('research/longcare/*'))+list(out.glob('research/sequence/*'))+list(out.glob('research/officials/*'))+list(out.glob('research/causes/*'))+list(out.glob('research/leadership/*'))+list(out.glob('research/permit-decisions/*'))+list(out.glob('research/labs/*'))+list(out.glob('research/tax-amendment/*'))+list(out.glob('research/clinical-return/*'))+list(out.glob('research/appeals/*'))+list(out.glob('research/dissent/*'))+list(out.glob('research/course-work/*'))+list(out.glob('research/rotation/*'))+list(out.glob('research/ward/*'))+list(out.glob('research/land/*'))+list(out.glob('research/succession/*'))+list(out.glob('research/heads/*'))+list(out.glob('research/procurement/*'))+list(out.glob('research/orders/*'))),('output/github-pages.zip',out.rglob('*'))]:
     with ZipFile(name,'w',compression=ZIP_DEFLATED) as z:
         for file in files:
             if file.is_file():z.write(file,file.relative_to(out))
