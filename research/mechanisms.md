@@ -26,6 +26,8 @@ A [Czech research appointment](labs/README.md) made us reconsider the proposed s
 
 The [tax vote](tax-amendment/README.md) changes the purpose of the committee request. Finance did put a cost to the combination that passed the Chamber that night. A demand for an estimate alone would miss the dispute over who would have to assemble a new majority two years later. Let a payroll adviser read the operative clause and let the sponsor explain any difference in public. Record the estimate again after a Senate return. In [Singapore](tax-amendment/singapore.md) the distinction between identifying an error and getting a refund to someone matters even when nobody has used the formal objection route. A future director should have to demonstrate both.
 
+A [Czech screening pilot](clinical-return/README.md) gave different answers about the same seven positive results. The project specialist saw one person. Insurer records captured five. Neither count tells us how many people understood the eventual conclusion. That changes the proposed trial. Require a clinically appropriate examination confirmed from the record, then check whether the result reached the patient. Even if every [payment](clinical-return/insurer.md) works as intended, a provider can earn the same amount with every follow-up outstanding. The applicant for a regional leadership post has to find out which handover broke down before buying another shift.
+
 ## Where to look next
 
 These are research questions and suggested records. The list makes no claim that all records exist, are public or have been obtained. Each line names one decision on which the diagnosis could turn.

@@ -8,6 +8,8 @@ def render(browser,doc,style,out,version):
     book=html.fromstring(doc)
     for code,lang,heading,site,review,name,keys in [
         ('c','cs','Proč Česko ztrácí a co s tím','Co může Česko změnit','Text vytvořil OpenAI Codex (AI). Nezávislé odborné posouzení chybí.','proc-cesko.pdf',['01']+['010'+s for s in 'abcdefghi']),
+        ('c','cs','Kdo se ozve pacientce?','Co může Česko změnit','Text vytvořil OpenAI Codex (AI). Nezávislé odborné posouzení chybí.','pacientka.pdf',['06f1']+['06f1'+s for s in 'abcdefghijklmnopq']),
+        ('e','en','Who calls the patient?','What Czechia can change','Written by OpenAI Codex (AI). Independent expert review is outstanding.','patient.pdf',['06f1']+['06f1'+s for s in 'abcdefghijklmnopq']),
         ('c','cs','Po hlasování','Co může Česko změnit','Text vytvořil OpenAI Codex (AI). Nezávislé odborné posouzení chybí.','hlasovani.pdf',['03d1']+['03d1'+s for s in 'abcdefghijklmnopq']),
         ('e','en','After the vote','What Czechia can change','Written by OpenAI Codex (AI). Independent expert review is outstanding.','vote.pdf',['03d1']+['03d1'+s for s in 'abcdefghijklmnopq']),
         ('c','cs','Kdo převezme tým','Co může Česko změnit','Text vytvořil OpenAI Codex (AI). Nezávislé odborné posouzení chybí.','tym.pdf',['10l1']+['10l1'+s for s in 'abcdefghijklmnopq']),
@@ -24,7 +26,7 @@ def render(browser,doc,style,out,version):
             contents=html.tostring(art.xpath('./div[@class="copy"]')[0],encoding='unicode')
             contents=contents.replace('href="#','href="'+root+'#')
             pages.append(f"""<article id="{k}" lang="{lang}" class="sheet paper">
-<div class="running"><a href="{root}">{site}</a><span>30. 12. 2026 · {version}</span></div>
+<div class="running"><a href="{root}">{site}</a><span>31. 12. 2026 · {version}</span></div>
 {contents}
 <div class="foot"><a href="{root}#guide">{review}</a><span>{i} / {len(keys)}</span></div></article>""")
         css='.paper .foot a:last-of-type{margin-left:0;color:#526675}.paper .foot{font-size:9pt}'
