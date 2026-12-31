@@ -11,13 +11,17 @@ Obec čeká na nabídky na službu, kterou nemůže ze dne na den přerušit. N�
 
 Pro první dvě situace ověřte předběžnou tržní konzultaci a její zachycení v dokumentaci podle § 33 a § 36 odst. 4, pravidla pro části podle § 35, zákaz bezdůvodných překážek podle § 36 odst. 1 a postup při změně podle § 99 zákona č. 134/2016 Sb. [HCZKS]. Předem připravte kritéria spojená s předmětem zakázky a pravidla hodnocení podle § 115 a § 116. Ověřte účinné znění, režim a zvláštní podmínky konkrétního případu s právníkem. Země mají jiné právo i jiné možnosti přezkumu.
 
+## Co už umí český kraj
+
+[Tři firmy, stejná cena, žádná smlouva](leky.md) sleduje nákupy šesti nemocnic v Moravskoslezském kraji. Projděte si [541 kategorií](categories.csv) a rozlište, co se dá zjistit z veřejného profilu a co musí lékárník doložit z jiného záznamu. [Reprodukce v Pythonu](https://github.com/JUrban/czechia-can-change/blob/main/research/procurement/profiles.py).
+
 ## Co rozhodne o příštím nákupu
 
 [Zkouška pro budoucího vedoucího](porada.md) začíná dvacet minut před poradou na kraji. Proč stejný návrh vychází ekonomovi jako příležitost ušetřit 30 tisíc Kč a vedoucí provozu jako ztráta 18 tisíc? [Rozbor studie o české reformě](price.md) zkouší nejsilnější námitku proti doporučení sdílet zkušeného nákupčího. Dokáže takový člověk něco změnit tam, kde dnešní uspořádání vyhovuje dodavateli i zadavateli?
 
 ## Reproducing the file checks
 
-Run `python3 research/procurement/check.py` from the repository. The optional `--raw` check uses the local copies of the 39 documents and their text extracts. To acquire the listed public documents, use the repository collector with lxml, curl and pdftotext installed. The two compressed workbooks alone total about 148 MB. Use an empty cache to compare a fresh acquisition with the original fingerprints. Sources may change or become unavailable.
+Run `python3 research/procurement/check.py` from the repository. The optional `--raw` check uses the local copies of the 77 documents and their text extracts. To acquire the listed public documents, use the repository collector with lxml, curl and pdftotext installed. The two compressed workbooks alone total about 148 MB. Use an empty cache to compare a fresh acquisition with the original fingerprints. Sources may change or become unavailable.
 
 ```sh
 python3 -c 'import csv
@@ -25,6 +29,7 @@ for row in csv.DictReader(open("research/procurement/readings.csv")):
     print(row["id"], row["url"])' > /tmp/handbook-purchase-sources.txt
 python3 tools/collect.py /tmp/handbook-purchase-sources.txt
 python3 research/procurement/check.py --raw
+python3 research/procurement/profiles.py --raw
 ```
 
 The check reads all 129,370 and 198,334 data rows from the respective OpenData sheets and keeps the twelve rows belonging to three selected reference numbers. It checks column BH within each procedure. Matching the subject of one procedure with a lot in another still requires judgement. An unchanged PDF fingerprint verifies the version read, and a phrase match checks the locator. Neither verifies the legal reading, gives supplier costs or establishes why a firm stayed out. The same Czech decision is available as both webpage and PDF. Count that as one case.
