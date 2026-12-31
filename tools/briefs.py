@@ -4,9 +4,9 @@ import shutil
 from lxml import html
 
 root='https://josefurban.eu/czechia-can-change/'
-def render(browser,doc,style,out,version):
-    book=html.fromstring(doc)
-    for code,lang,heading,site,review,name,keys in [
+papers=[
+        ('c','cs','Dobré výsledky','Co může Česko změnit','Text vytvořil OpenAI Codex (AI). Nezávislé odborné posouzení chybí.','hodnoceni.pdf',['04b1']+['04b1'+s for s in 'abcdefghijklmnopqrs']),
+        ('e','en','A good rating','What Czechia can change','Written by OpenAI Codex (AI). Independent expert review is outstanding.','rating.pdf',['04b1']+['04b1'+s for s in 'abcdefghijklmnopqrs']),
         ('c','cs','Máme počkat?','Co může Česko změnit','Text vytvořil OpenAI Codex (AI). Nezávislé odborné posouzení chybí.','lhuta.pdf',['04j1']+['04j1'+s for s in 'abcdefghijklmnopq']),
         ('e','en','Should we wait?','What Czechia can change','Written by OpenAI Codex (AI). Independent expert review is outstanding.','deadline.pdf',['04j1']+['04j1'+s for s in 'abcdefghijklmnopq']),
         ('c','cs','Proč Česko ztrácí a co s tím','Co může Česko změnit','Text vytvořil OpenAI Codex (AI). Nezávislé odborné posouzení chybí.','proc-cesko.pdf',['01']+['010'+s for s in 'abcdefghi']),
@@ -20,7 +20,11 @@ def render(browser,doc,style,out,version):
         ('e','en','Missing applications','What Czechia can change','Written by OpenAI Codex (AI). Independent expert review is outstanding.','permits.pdf',['08p1']+['08p1'+s for s in 'abcdefghijk']),
         ('c','cs','Kdo naučí ředitele rozhodovat?','Co může Česko změnit','Text vytvořil OpenAI Codex (AI). Nezávislé odborné posouzení chybí.','lide.pdf',['04a1']+['04a1'+s for s in 'abcdefghijklmno']),
         ('e','en','Who teaches a director to decide?','What Czechia can change','Written by OpenAI Codex (AI). Independent expert review is outstanding.','leaders.pdf',['04a1']+['04a1'+s for s in 'abcdefghijklmno']),
-        ('e','en','Why Czechia trails and what to change','What Czechia can change','Written by OpenAI Codex (AI). Independent expert review is outstanding.','why-czechia.pdf',['01']+['010'+s for s in 'abcdefghi'])]:
+        ('e','en','Why Czechia trails and what to change','What Czechia can change','Written by OpenAI Codex (AI). Independent expert review is outstanding.','why-czechia.pdf',['01']+['010'+s for s in 'abcdefghi'])]
+
+def render(browser,doc,style,out,version):
+    book=html.fromstring(doc)
+    for code,lang,heading,site,review,name,keys in papers:
         pages=[]
         for i,suf in enumerate(keys,1):
             k='s00'+code+suf

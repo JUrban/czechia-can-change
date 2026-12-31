@@ -243,3 +243,16 @@ article[id*="04j1"] .scroll :is(td,th){padding:.55em .28em;overflow-wrap:anywher
 article[id*="06f1"] .scroll :is(td,th){overflow-wrap:anywhere;padding:.56em .32em}
 :is(#s00c06f1i,#s00e06f1i) tbody td{white-space:nowrap}
 }
+
+/* Put the download beside each title and keep numbers and links legible at narrow widths. */
+.outline>div>span{display:grid;grid-template-columns:1fr 3.75em;gap:.45em;align-items:baseline}
+.outline .dl{justify-self:end;font-size:.81em;font-weight:650;white-space:nowrap;letter-spacing:.015em}
+.guide .outline>div{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media screen and (max-width:760px){
+.outline>div>span{display:block}
+.outline .dl{display:inline-flex;min-height:2em;align-items:center;margin-top:.32em}
+}
+@media print{
+.guide .outline>div{padding:.116em 0;gap:1.55em}
+.paper:is([id^="s00c04b1"],[id^="s00e04b1"]) .copy{font-size:12.4pt;line-height:1.53}
+}
