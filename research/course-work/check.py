@@ -71,6 +71,38 @@ def paired_text(terms):
     assert 'vrátí účastníkovi kurzu poměrnou část' in text('QCD2')
 
 
+def peer_checks():
+    from xml.etree import ElementTree
+    from zipfile import ZipFile
+    with (here.parents[1] / 'evidence/sources.csv').open() as f:
+        audit = next(row for row in csv.DictReader(f) if row['id'] == 'DEAGO')
+    assert sha256((cache / 'DEAGO').read_bytes()).hexdigest() == audit['sha256']
+    passages = {
+        'DEAGO': ['886 courses with $232,100', 'not stated in 23 FAs', '92 instances of delayed', '6 to 554 days', '$4.22 million in ETSS'],
+        'QSG21': ['4,217,500', '156 of the 212', 'incorrect attendance records for 38', '$13,300'],
+        'QSM2312': ['8,000 learners', '44% found new roles', 'not tracked the wage outcomes', 'shorter courses'],
+        'QST24F': ['no longer requires a minimum 75% attendance', 'completed surveys verified against', 'up to the most recent 24 months'],
+        'QSTFN': ['1 July 2027', '12-month historical', '75% course attendance score', '40% of enrolment'],
+        'QSTPQ': ['10 working days', '$3,052', 'Effective 1 Jan 2027'],
+        'QSTSW': ['within six (6) months', 'fourteen (14) calendar days from the assessment date'],
+        'QST2R': ['Engage the industry', 'Inform learners of assessment results, and appeal process.'],
+        'QSF6550': ['1,795 WSPostDip and 749 WSCert participants', 'one-to-one nearest neighbour'],
+        'QNINT': ['29% tegenover 24%', '12 maanden nadat de opleiding is gestart'],
+        'QNFIN': ['Totaal -0,3% -0,3% 72.990', 'Totaal -0,2% 0,4% 35.626', 'in de eerste twee tijdvakken', '5,2 procentpunten meer'],
+        'QNLOR': ['Staatscourant 2021, 35685', 'aanwezigheids- of deelnemingspercentage van ten minste 80%'],
+        'QNL23': ['ingang van 4 september 2023', 'ten onrechte een bewijs van deelname heeft verstrekt'],
+        'QNMQA': ['Bij vroegtijdig stoppen hoeft de subsidie niet terugbetaald te worden.', 'Er wordt niet geloot.'],
+        'QNMP': ['Binnen 35 weken', 'ondertekend zijn door de deelnemer en de opleider'],
+    }
+    for k, strings in passages.items():
+        page = text(k)
+        for excerpt in strings:
+            assert excerpt in page, (k, excerpt)
+    with ZipFile(cache / 'QNMFM') as z:
+        form = ' '.join(ElementTree.fromstring(z.read('content.xml')).itertext())
+    assert all(s in form for s in ('gestart met', 'kosteloos', 'Handtekening deelnemer', 'Handtekening opleider/docent'))
+
+
 def run():
     count = examine()
     terms = load('terms.csv')
@@ -81,6 +113,7 @@ def run():
     assert [terms[k]['charge_cross_refs'] for k in sorted(terms)] == ['7+9', '2+11', '8', '2+12']
     if '--raw' in sys.argv:
         paired_text(terms)
+        peer_checks()
     assert full_price_share(20000, 35000) == (15346, 4654)
     assert full_price_share(20000, 10000) == (10000, 10000)
     assert full_price_share(20000, 35000, False) == (20000, 0)

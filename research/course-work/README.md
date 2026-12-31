@@ -32,6 +32,10 @@ Suppose a learner with full low-income support at CZK 20,000 attends 30 of 50 ho
 
 [Who gets to pick the two courses?](singapore.md) follows the selection of what an assessor sees, a trainer's decision to change a task, the separate payment and renewal rules, and how an agency discovers a problem with its own reviews.
 
+## Netherlands
+
+[When an unemployed graduate finds a job](netherlands.md) follows the 2022–23 STAP grant from registration to possible recovery. The interim and final studies answer different questions. The newer employer instrument buys a different promise again.
+
 ### Reproduce
 
 Run `python3 research/course-work/check.py` from the repository root. Add `--raw` with the original materials in the untracked cache. The test deliberately preserves the conflict in the retrieved documents. If the ministry corrects a file, register the new version and date before comparing it with this one.
