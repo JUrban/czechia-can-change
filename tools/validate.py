@@ -11,7 +11,7 @@ from manifest import manifests
 manifests()
 import runpy
 evidence_hashes={s['id']:s['sha256'] for s in read('sources')}
-for folder in ('research/labs','research/tax-amendment','research/clinical-return','research/appeals','research/dissent','research/course-work','research/rotation','research/ward','research/land','research/succession'):
+for folder in ('research/labs','research/tax-amendment','research/clinical-return','research/appeals','research/dissent','research/course-work','research/rotation','research/ward','research/land','research/succession','research/heads'):
     runpy.run_path(folder+'/check.py')
     assert all(record['sha256']==evidence_hashes[record['id']]
                for record in csv.DictReader(Path(folder+'/readings.csv').open()))
@@ -136,7 +136,7 @@ for link in tree.xpath('//a/@href'):
         assert (site/path).is_file()
         if path in ('hodnoceni.html','rating.html','kurz.html','course.html') and fragment:
             assert fragment in html.parse(str(site/path)).xpath('//@id')
-for extra_file in ['cash-model.html','clinic.html','grants.html','power.html','selection.html','flood.html','water.html','waste.html','pay.html','care.html','schools.html','housing.html','media.html','defence.html','homecare.html','plan.html','porada.html','lhuta.html','deadline.html','hodnoceni.html','rating.html','kurz.html','course.html','cesta.html','journey.html','svedek.html','witness.html','mez.html','strip.html','nastupci.html','successors.html','odmena.html','bonus.html','nabidka.html','offer.html','podil.html','share.html','find.html']:
+for extra_file in ['cash-model.html','clinic.html','grants.html','power.html','selection.html','flood.html','water.html','waste.html','pay.html','care.html','schools.html','housing.html','media.html','defence.html','homecare.html','plan.html','porada.html','lhuta.html','deadline.html','hodnoceni.html','rating.html','kurz.html','course.html','cesta.html','journey.html','svedek.html','witness.html','mez.html','strip.html','nastupci.html','successors.html','paty-tyden.html','week-five.html','odmena.html','bonus.html','nabidka.html','offer.html','podil.html','share.html','find.html']:
     calculator=html.parse(str(site/extra_file))
     for link in calculator.xpath('//a/@href'):
         if link.startswith('https://'):continue
@@ -157,7 +157,7 @@ for entry in read('sources'):
     stamp=entry['retrieved']
     assert stamp in ref.text_content() or date.fromisoformat(stamp).strftime('%d %B %Y') in header, entry['id']
 guide=elements['guide']
-assert len(guide.xpath('.//div[@class="outline"]//a[b]'))==60
+assert len(guide.xpath('.//div[@class="outline"]//a[b]'))==62
 from briefs import papers
 all_papers={item[-2] for item in papers}
 assert {a.get('href') for a in guide.xpath('.//a[@class="dl"]')}==all_papers
@@ -166,7 +166,7 @@ assert featured=={'nastupci.pdf','successors.pdf','lide.pdf','leaders.pdf','proc
 for link in guide.xpath('.//div[@class="outline"]//a[b]'):
     assert articles[int(link.xpath('./b')[0].text)-1].get('id')==link.get('href')[1:]
 front=[a for a in articles if a.get('id').startswith('s00')]
-assert len(front)==646
+assert len(front)==686
 for lang in 'ce':
     spread=[elements['s00'+lang+'01'+suffix] for suffix in 'ab']
     assert [len(a.xpath('.//tbody/tr')) for a in spread]==[7,7]
@@ -204,7 +204,7 @@ for p,article in zip(pdf.pages,articles):
     assert norm(article.xpath('./div[@class="copy"]')[0].text_content())[-32:] in t
     assert not any(c in t for c in ['�','{{','}}'])
 from briefs import root
-for lang,name in [('c','proc-cesko.pdf'),('e','why-czechia.pdf'),('c','lide.pdf'),('e','leaders.pdf'),('c','rizeni.pdf'),('e','permits.pdf'),('c','tym.pdf'),('e','lab.pdf'),('c','hlasovani.pdf'),('e','vote.pdf'),('c','pacientka.pdf'),('e','patient.pdf'),('c','lhuta.pdf'),('e','deadline.pdf'),('c','hodnoceni.pdf'),('e','rating.pdf'),('c','kurz.pdf'),('e','course.pdf'),('c','cesta.pdf'),('e','journey.pdf'),('c','svedek.pdf'),('e','witness.pdf'),('c','mez.pdf'),('e','strip.pdf'),('c','nastupci.pdf'),('e','successors.pdf')]:
+for lang,name in [('c','proc-cesko.pdf'),('e','why-czechia.pdf'),('c','lide.pdf'),('e','leaders.pdf'),('c','rizeni.pdf'),('e','permits.pdf'),('c','tym.pdf'),('e','lab.pdf'),('c','hlasovani.pdf'),('e','vote.pdf'),('c','pacientka.pdf'),('e','patient.pdf'),('c','lhuta.pdf'),('e','deadline.pdf'),('c','hodnoceni.pdf'),('e','rating.pdf'),('c','kurz.pdf'),('e','course.pdf'),('c','cesta.pdf'),('e','journey.pdf'),('c','svedek.pdf'),('e','witness.pdf'),('c','mez.pdf'),('e','strip.pdf'),('c','nastupci.pdf'),('e','successors.pdf'),('c','paty-tyden.pdf'),('e','week-five.pdf')]:
     is_leadership=name in ('lide.pdf','leaders.pdf')
     keys=(['04a1']+['04a1'+x for x in 'abcdefghijklmno']) if is_leadership else (['01']+['010'+x for x in 'abcdefghi'])
     if name in ('rizeni.pdf','permits.pdf'):
@@ -216,6 +216,15 @@ for lang,name in [('c','proc-cesko.pdf'),('e','why-czechia.pdf'),('c','lide.pdf'
         for suffix,count in [('h',4),('i',3),('n',2),('o',5)]:
             assert len(elements['s00'+lang+'10l1'+suffix].xpath('.//tbody/tr'))==count
         assert len(elements['s00'+lang+'10l1p'].xpath('.//blockquote'))==1
+    if name in ('paty-tyden.pdf','week-five.pdf'):
+        keys=['09r1']+['09r1'+x for x in 'abcdefghijklmnopqrs']
+        used={c.get('href')[5:] for suffix in keys for c in elements['s00'+lang+suffix].xpath('.//a[@class="cite"]')}
+        assert {r['id'] for r in csv.DictReader(Path('research/heads/readings.csv').open())} == used
+        def head_rows(suffix):
+            return elements['s00'+lang+'09r1'+suffix].xpath('.//tbody/tr')
+        assert [len(head_rows(x)) for x in 'bdhkm']==[3,5,4,7,3]
+        assert [tuple(int(re.sub('[^0-9]','',cell.text_content())) for cell in row.xpath('./td')[1:]) for row in head_rows('d')[-2:]]==[(116,72),(81200,50400)]
+        assert [int(r.xpath('./td')[-1].text_content()) for r in head_rows('h')]==[12,10,16,22]
     if name in ('nastupci.pdf','successors.pdf'):
         keys=['04c1']+['04c1'+x for x in 'abcdefghi']
         def succession_rows(x):
@@ -313,6 +322,10 @@ for lang,name in [('c','proc-cesko.pdf'),('e','why-czechia.pdf'),('c','lide.pdf'
         assert norm(a.xpath('./div[@class="copy"]')[0].text_content())[-32:] in t
         assert '�' not in t and 'OpenAICodex(AI)' in t
         targets={str(ref.get_object()['/A']['/URI']) for ref in page['/Annots']}
+        if name in ('paty-tyden.pdf','week-five.pdf'):
+            exercise=root+name[:-3]+'html'
+            assert exercise in targets
+            targets.remove(exercise)
         assert all(dest==root or (dest.startswith(root+'#') and dest.split('#')[1] in destinations) for dest in targets),targets
         assert all(root+href in targets for href in a.xpath('./div[@class="copy"]//a/@href')),targets
     print(name,'text and all public destinations verified')
@@ -324,7 +337,7 @@ for zfile in ['output/github-pages.zip','site/data.zip']:
             expected={p.relative_to(site).as_posix() for p in site.rglob('*') if p.is_file()}
             assert 'data.zip' in expected and '.nojekyll' in expected
             assert len(z.namelist())==len(expected) and set(z.namelist())==expected,expected.symmetric_difference(z.namelist())
-        for path in [*Path('research/defence').iterdir(),*Path('research/longcare').iterdir(),*Path('research/sequence').iterdir(),*Path('research/officials').iterdir(),*Path('research/causes').iterdir(),*Path('research/leadership').iterdir(),*Path('research/permit-decisions').iterdir(),*Path('research/succession').glob('*.md'),*Path('research/succession').glob('*.csv'),*Path('research/land').glob('*.md'),*Path('research/land').glob('*.csv'),*Path('research/ward').glob('*.md'),*Path('research/ward').glob('*.csv'),*Path('research/rotation').glob('*.md'),*Path('research/rotation').glob('*.csv'),*Path('research/course-work').glob('*.md'),*Path('research/course-work').glob('*.csv'),*Path('research/dissent').glob('*.md'),*Path('research/dissent').glob('*.csv'),*Path('research/appeals').glob('*.md'),*Path('research/appeals').glob('*.csv'),*Path('research/clinical-return').glob('*.md'),*Path('research/clinical-return').glob('*.csv'),*Path('research/tax-amendment').glob('*.md'),*Path('research/tax-amendment').glob('*.csv'),*Path('research/labs').glob('*.md'),*Path('research/labs').glob('*.csv'),Path('research/mechanisms.md')]:
+        for path in [*Path('research/defence').iterdir(),*Path('research/longcare').iterdir(),*Path('research/sequence').iterdir(),*Path('research/officials').iterdir(),*Path('research/causes').iterdir(),*Path('research/leadership').iterdir(),*Path('research/permit-decisions').iterdir(),*Path('research/heads').glob('*.md'),*Path('research/heads').glob('*.csv'),*Path('research/succession').glob('*.md'),*Path('research/succession').glob('*.csv'),*Path('research/land').glob('*.md'),*Path('research/land').glob('*.csv'),*Path('research/ward').glob('*.md'),*Path('research/ward').glob('*.csv'),*Path('research/rotation').glob('*.md'),*Path('research/rotation').glob('*.csv'),*Path('research/course-work').glob('*.md'),*Path('research/course-work').glob('*.csv'),*Path('research/dissent').glob('*.md'),*Path('research/dissent').glob('*.csv'),*Path('research/appeals').glob('*.md'),*Path('research/appeals').glob('*.csv'),*Path('research/clinical-return').glob('*.md'),*Path('research/clinical-return').glob('*.csv'),*Path('research/tax-amendment').glob('*.md'),*Path('research/tax-amendment').glob('*.csv'),*Path('research/labs').glob('*.md'),*Path('research/labs').glob('*.csv'),Path('research/mechanisms.md')]:
             if path.is_file():assert z.read(str(path))==path.read_bytes()
         for file in z.namelist():
             assert z.read(file)==(site/file).read_bytes()

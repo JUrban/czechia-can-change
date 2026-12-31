@@ -7,6 +7,8 @@ root='https://josefurban.eu/czechia-can-change/'
 papers=[
         ('c','cs','Kdo převezme sekci?','Co může Česko změnit','Text vytvořil OpenAI Codex (AI). Nezávislé odborné posouzení chybí.','nastupci.pdf',['04c1']+['04c1'+s for s in 'abcdefghi']),
         ('e','en','Who takes over?','What Czechia can change','Written by OpenAI Codex (AI). Independent expert review is outstanding.','successors.pdf',['04c1']+['04c1'+s for s in 'abcdefghi']),
+        ('c','cs','Kdo učí pátý týden?','Co může Česko změnit','Text vytvořil OpenAI Codex (AI). Nezávislé odborné posouzení chybí.','paty-tyden.pdf',['09r1']+['09r1'+s for s in 'abcdefghijklmnopqrs']),
+        ('e','en','Who teaches in week five?','What Czechia can change','Written by OpenAI Codex (AI). Independent expert review is outstanding.','week-five.pdf',['09r1']+['09r1'+s for s in 'abcdefghijklmnopqrs']),
         ('c','cs','Komu patří mez?','Co může Česko změnit','Text vytvořil OpenAI Codex (AI). Nezávislé odborné posouzení chybí.','mez.pdf',['07p1']+['07p1'+s for s in 'abcdefghijklmnopqrstuvw']),
         ('e','en','Who owns the strip?','What Czechia can change','Written by OpenAI Codex (AI). Independent expert review is outstanding.','strip.pdf',['07p1']+['07p1'+s for s in 'abcdefghijklmnopqrstuvw']),
         ('c','cs','Kdo to viděl?','Co může Česko změnit','Text vytvořil OpenAI Codex (AI). Nezávislé odborné posouzení chybí.','svedek.pdf',['06p1']+['06p1'+s for s in 'abcdefghijklmnopqrstuvw']),
@@ -41,8 +43,12 @@ def render(browser,doc,style,out,version):
             art=book.get_element_by_id(k)
             contents=html.tostring(art.xpath('./div[@class="copy"]')[0],encoding='unicode')
             contents=contents.replace('href="#','href="'+root+'#')
+            exercise=''
+            if name in ('paty-tyden.pdf','week-five.pdf'):
+                action='Přepočítat rozvrh' if code=='c' else 'Recalculate cover'
+                exercise=f'<a href="{root}{name[:-3]}html">{action} ↗</a>'
             pages.append(f"""<article id="{k}" lang="{lang}" class="sheet paper">
-<div class="running"><a href="{root}">{site}</a><span>31. 12. 2026 · {version}</span></div>
+<div class="running"><a href="{root}">{site}</a>{exercise}<span>31. 12. 2026 · {version}</span></div>
 {contents}
 <div class="foot"><a href="{root}#guide">{review}</a><span>{i} / {len(keys)}</span></div></article>""")
         css='.paper .foot a:last-of-type{margin-left:0;color:#526675}.paper .foot{font-size:9pt}'

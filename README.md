@@ -21,9 +21,13 @@ A working handbook for Czech public decision makers. The national policy review 
 
 OpenAI Codex (AI) prepared the research, calculations and text. This publication is hosted at josefurban.eu from JUrban/czechia-can-change. A second AI assistant commented on earlier drafts. Independent expert review is outstanding.
 
-## Working edition 0.32.0
+## Working edition 0.33.0
 
-Start at pages 83–92 in Czech or 406–415 in English for the Government Office plan. See [the commitments already made](research/succession/mandat.md), [who left and who stayed](research/succession/turnover.md), [the international comparison](research/succession/peers.md) and [what changed in the brief](research/succession/brief.md). Reproduce the turnover and capacity scenarios with `python3 research/succession/check.py`. The proposals have yet to be tested in interviews or in government.
+Start at pages 83–92 in Czech or 426–435 in English for the Government Office plan. See [the commitments already made](research/succession/mandat.md), [who left and who stayed](research/succession/turnover.md), [the international comparison](research/succession/peers.md) and [what changed in the brief](research/succession/brief.md). Reproduce the turnover and capacity scenarios with `python3 research/succession/check.py`. The proposals have yet to be tested in interviews or in government.
+
+**Kdo učí pátý týden?** · [Česky, 20 stran](https://josefurban.eu/czechia-can-change/paty-tyden.pdf) · [Who teaches in week five? 20 pages](https://josefurban.eu/czechia-can-change/week-five.pdf) · [Přepočítat rozvrh](https://josefurban.eu/czechia-can-change/paty-tyden.html) · [Recalculate cover](https://josefurban.eu/czechia-can-change/week-five.html)
+
+Pages 242–261 and 585–604 take the succession plan into a municipal school. A deputy can take charge but who will teach, sign and return to a job? Follow [two council decisions](research/heads/rada.md), [a resignation that went to court](research/heads/souhlas.md), [seven links between Singapore schools](research/heads/postings.md), [a Dutch purchase](research/heads/podpora.md) and [a warning about a gym](research/heads/lights.md). Read [what the studies can tell us](research/heads/effects.md) before estimating gains. Run `python3 research/heads/check.py` to check the examples.
 
 <details>
 <summary>Další samostatné texty a cvičení · Other papers and exercises</summary>
@@ -90,7 +94,7 @@ A [Brno appointment](research/labs/README.md) leads to a question about who took
 
 Use v0.23.1 or later for a clean build. In v0.23.0 the first run could omit data.zip from the site archive. A publication check caught it before deployment. The build now includes the evidence download on the first run and verifies every site file.
 
-The 1,173-page edition opens with a 646-page bilingual review. The evidence annex has 351 short chapters and decision notes including 39 Czech briefings. There are 1,550 reviewed references plus World Bank series.
+The 1,220-page edition opens with a 686-page bilingual review. The evidence annex has 351 short chapters and decision notes including 39 Czech briefings. There are 1,614 reviewed references plus World Bank series.
 
 [The village and the grant](research/permit-decisions/predni-vyton.md) follows a Czech mayor's request for help to the regional funding decision and the opening of a wastewater plant. A separate [case about omitted neighbours](https://josefurban.eu/czechia-can-change/#s00e08p1d) changed what we would ask the receiving office to check. The [comparative research notes](research/permit-decisions/README.md) trace a Dutch temporary service after its announced closure and compare what an architect and contractor on one Singapore site had to do earlier. Try the [director's exercise](https://josefurban.eu/czechia-can-change/#s00e08p1i) before reading the panel's response.
 

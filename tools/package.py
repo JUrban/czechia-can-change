@@ -40,7 +40,7 @@ if __name__=='__main__':
         print('Restored history, rebuilt HTML and matched packaged evidence.')
         release=work/'release'
         release.mkdir()
-        for file in (archive,bundle,root/'github-pages.zip',root/'pdf/handbook.pdf',root/'pdf/proc-cesko.pdf',root/'pdf/why-czechia.pdf',root/'pdf/lide.pdf',root/'pdf/leaders.pdf',root/'pdf/rizeni.pdf',root/'pdf/permits.pdf',root/'pdf/tym.pdf',root/'pdf/lab.pdf',root/'pdf/hlasovani.pdf',root/'pdf/vote.pdf',root/'pdf/pacientka.pdf',root/'pdf/patient.pdf',root/'pdf/lhuta.pdf',root/'pdf/deadline.pdf',root/'pdf/hodnoceni.pdf',root/'pdf/rating.pdf',root/'pdf/kurz.pdf',root/'pdf/course.pdf',root/'pdf/cesta.pdf',root/'pdf/journey.pdf',root/'pdf/svedek.pdf',root/'pdf/witness.pdf',root/'pdf/mez.pdf',root/'pdf/strip.pdf',root/'pdf/nastupci.pdf',root/'pdf/successors.pdf'):
+        for file in (archive,bundle,root/'github-pages.zip',root/'pdf/handbook.pdf',root/'pdf/proc-cesko.pdf',root/'pdf/why-czechia.pdf',root/'pdf/lide.pdf',root/'pdf/leaders.pdf',root/'pdf/rizeni.pdf',root/'pdf/permits.pdf',root/'pdf/tym.pdf',root/'pdf/lab.pdf',root/'pdf/hlasovani.pdf',root/'pdf/vote.pdf',root/'pdf/pacientka.pdf',root/'pdf/patient.pdf',root/'pdf/lhuta.pdf',root/'pdf/deadline.pdf',root/'pdf/hodnoceni.pdf',root/'pdf/rating.pdf',root/'pdf/kurz.pdf',root/'pdf/course.pdf',root/'pdf/cesta.pdf',root/'pdf/journey.pdf',root/'pdf/svedek.pdf',root/'pdf/witness.pdf',root/'pdf/mez.pdf',root/'pdf/strip.pdf',root/'pdf/nastupci.pdf',root/'pdf/successors.pdf',root/'pdf/paty-tyden.pdf',root/'pdf/week-five.pdf'):
             shutil.copy(file,release/file.name)
         (release/'SHA256SUMS').write_text(''.join(f'{sha(f)}  {f.name}\n' for f in sorted(release.iterdir())))
         release.rename(dest)

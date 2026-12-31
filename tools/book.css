@@ -290,3 +290,14 @@ article[id*="06f1"] .scroll :is(td,th){overflow-wrap:anywhere;padding:.56em .32e
 :is([id^="s00c07p1"],[id^="s00e07p1"],[id^="s00c04c1"],[id^="s00e04c1"]) table{min-width:0;font-size:.83em}
 :is(#s00c07p1m,#s00e07p1m) table{font-size:.77em}
 }
+@media print{
+.guide .copy{font-size:.955em}
+.guide .outline>div{padding:.005em 0}
+.paper:is([id^="s00c09r1"],[id^="s00e09r1"]) .copy{font-size:13.6pt;line-height:1.6}
+}
+:is(#s00c09r1b,#s00e09r1b,#s00c09r1k,#s00e09r1k,#s00c09r1m,#s00e09r1m) :is(td,th){text-align:left}
+:is(#s00c09r1b,#s00e09r1b) :is(td,th):first-child{width:32%}
+:is(#s00c09r1h,#s00e09r1h) :is(td,th):nth-child(2){text-align:left}
+@media screen and (max-width:530px){
+:is([id^="s00c09r1"],[id^="s00e09r1"]) .scroll :is(td,th){padding:.55em .24em;overflow-wrap:anywhere}
+}
