@@ -27,7 +27,7 @@ Both bodies could criticise the employer and still accept an independent reason 
 
 The two later records fit together unusually well. The employee tried on **29 July 2026** to add the inquiry and news item in cassation. The municipality objected. The judge handling the docket refused the filing after the written debate had closed. The separate April 2024 advice was already known. On 13 November the Advocate General recommended rejecting both challenges. That recommendation is advisory [WHCP §2.12, §§3.19–3.26, conclusion and citation of WHC2].
 
-Recheck by docket **26/00220**. In the 31 December retrieval the Dutch open data search for decisions of the Hoge Raad in calendar 2026 with published text yielded 2,148 entries across three pages of results. No corresponding final ruling was located by docket. The opinion is in the separate Parket series. Recheck before publication or legal reliance. Publication can lag a decision.
+Recheck by docket **26/00220**. See the [five query pages and identifiers](dockets.csv). In the 31 December retrieval the Dutch open data search for decisions of the Hoge Raad in calendar 2026 with published text yielded 2,148 entries across three pages of results. No corresponding final ruling was located by docket. The opinion is in the separate Parket series. Recheck before publication or legal reliance. Publication can lag a decision.
 
 ## Counterexample from a research organisation
 
