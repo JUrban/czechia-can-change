@@ -2,6 +2,8 @@
 
 Czech research note, 31 December 2026. Compare [who can object in the Netherlands](netherlands.md) and [what a request to wait meant in Singapore](singapore.md). A question for the management of a funding agency and a university. [Primary materials, locations and checksums](readings.csv). This is a reconstruction of the public record. Anyone dealing with a live case needs immediate advice on the applicable law, documents and dates.
 
+[Run the Czech exercise](porada.md) in 35 minutes. Distribute the four parts one at a time and withhold the discussion notes until the end. The dates and parties in that exercise are fictional.
+
 Imagine the researcher who wrote most of a proposal walks into the grants office with a refusal. A staff member opens the current law and gives an impeccable account of what it says. The university could lose access to court if this is the wrong generation of competition. Before asking about the science, find out when the competition began, who applied and who received what.
 
 ## What did the judges put right?

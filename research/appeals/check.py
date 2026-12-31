@@ -26,6 +26,13 @@ assert max(ends)<date(2023,4,5)<date(2023,4,6)
 assert date(2024,10,15)<date(2024,12,30)<date(2025,11,5)<date(2025,11,28)
 assert date(2026,12,2)<date(2027,1,1)<date(2027,1,20)<date(2027,6,30)
 assert 6*4*750==18000
+# Synthetic exercise. The period is deliberately free of Czech public holidays.
+served=date(2027,6,14)
+days=[served+timedelta(days=n) for n in range(1,16)]
+working=[d for d in days if d.weekday()<5]
+assert working[9]==date(2027,6,28) and days[-1]==date(2027,6,29)
+assert working[9].weekday()==0 and days[-1].weekday()==1
+assert 5+8+7+7+8==35
 
 if '--raw' in sys.argv:
     cache=Path('.cache')
@@ -61,7 +68,7 @@ if '--raw' in sys.argv:
     contains('RSA','§ 74 Vyřízení námitek','do 15 dnů ode dne doručení','§ 95','1. ledna 2027',
              'Předsednictvo je nadřízeným správním orgánem Technologické agentury',rule)
     print('Original documents, 39 proposals and contradictory date passages checked.')
-print('Two calendars, proportion selected, legislative chronology and training cost checked.')
+print('Conflicting calendars, list totals, legislative chronology, costs and both training deadlines checked.')
 
 assert (date(2014,5,15)-date(2014,4,4)).days==41
 assert date(2018,11,20)<date(2019,6,26)
