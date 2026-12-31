@@ -32,6 +32,8 @@ A [Czech funding dispute](appeals/README.md) changes the task for court administ
 
 A [Czech appraisal](dissent/README.md) shows why even a satisfactory headline can leave room to penalise someone who raised an awkward question. Review the reason for the management mark in the next ordinary file, keeping reporting records separate. The [Singapore experience](dissent/singapore.md) suggests assessing how the teacher learns as well. In the [Dutch case](dissent/netherlands.md), the witnesses and correspondence a later inquiry obtained could not simply be added to the court file. Have a director identify who can lawfully preserve contemporaneous evidence before the first formal dispute. See the [trial](dissent/pilot.md).
 
+A [Czech course for adults](course-work/README.md) changes who has to show what they learnt. Have the trainer and supervisor solve the same case first. Ask the receiving organisation for evidence that it entrusted a graduate with a second task. If the class moved and someone withdrew, find the old timetable before attributing fault. A receipt, an assessment and a credible comparison of employment after the subsidy each answer different questions.
+
 ## Where to look next
 
 These are research questions and suggested records. The list makes no claim that all records exist, are public or have been obtained. Each line names one decision on which the diagnosis could turn.

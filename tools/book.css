@@ -253,6 +253,7 @@ article[id*="06f1"] .scroll :is(td,th){overflow-wrap:anywhere;padding:.56em .32e
 .outline .dl{display:inline-flex;min-height:2em;align-items:center;margin-top:.32em}
 }
 @media print{
-.guide .outline>div{padding:.116em 0;gap:1.55em}
+.guide .outline>div{padding:.102em 0;gap:1.55em}
+.paper:is([id^="s00c09t1"],[id^="s00e09t1"]) .copy{font-size:12.15pt;line-height:1.51}
 .paper:is([id^="s00c04b1"],[id^="s00e04b1"]) .copy{font-size:12.4pt;line-height:1.53}
 }

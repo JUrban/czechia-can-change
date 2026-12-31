@@ -242,3 +242,11 @@ An assessment can leave a manager in the same overall band and open a possible g
 A [Singapore ministry](dissent/singapore.md) found an unexpected use for the time of its experienced managers. The [next exercise](dissent/porada.md) asks the instructor to commit to an answer before the novice speaks. Verify job practice afterwards, without opening protected reports or using the pilot for promotion. In the [Dutch case](dissent/netherlands.md) the late filing was refused. The November opinion advises the Supreme Court. The final ruling remains unverified.
 
 Links to standalone papers now sit beside the chapter titles on the bilingual guide. The direct calculation opens the final discussion. For teaching use the first round and choose one of two files before revealing the reasoning.
+
+## 31 December 2026 · Who pays the balance?
+
+The [Czech document check](course-work/cesko.md) found two relevant disagreements in one pair of notices. Under a hypothetical calculation a school could have CZK 4,000 uncovered. We cannot conclude who owes it or whether anyone has actually been charged. A first legal and service check can go ahead independently of the [teaching trial](course-work/trial.md).
+
+In [Semily](course-work/semily.md) the receiving organisation confirms adoption, while estimates of time released come from the training side. Keep the supervisor's last assignment distinct from course completion. The [Dutch comparison](course-work/netherlands.md) changed who should be in a subsequent employment study. The [Singapore check](course-work/singapore.md) changed who should choose courses for inspection, and where we would look for a missing review.
+
+The two papers use 46 records in the [reading list](course-work/readings.csv), including the Labour Code already recorded under CZLAB. They also revisit the earlier DEAGO audit. The 45 additions bring the catalogue to 1,378 sources plus World Bank series. The print and browser exercises keep a valid order in each pair. A hidden amendment lets the instructor decide before the situation changes.
