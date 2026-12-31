@@ -68,7 +68,16 @@ def fetch(pair):
         if key in yearbook_tables:
             assert url=='https://statis.msmt.gov.cz/rocenka/rocenka.asp'
             params=['--data','tab='+yearbook_tables[key]]
-        p = subprocess.run(['curl','-sSL',*params,'--max-time','130','--retry-max-time','150','--max-filesize','275000000' if key in ('F24','MERAD25') else '75000000','--proto','=https','--retry','1','-o',dest.with_suffix('.part'),'-w','%{http_code} %{url_effective}',url],capture_output=True,text=True)
+        limit = '275000000' if key in ('F24','MERAD25') else '75000000'
+        timeout, retry = '130', '150'
+        if key in ('BID179','BID190'):  # TenderNed OpenData workbooks
+            assert url.startswith('https://www.tenderned.nl/cms/sites/default/files/')
+            params.append('--http1.1')
+            limit, timeout, retry = '110000000', '510', '525'
+        p = subprocess.run(['curl','-sSL',*params,'--max-time',timeout,'--retry-max-time',retry,
+                            '--max-filesize',limit,'--proto','=https','--retry','1','-o',
+                            dest.with_suffix('.part'),'-w','%{http_code} %{url_effective}',url],
+                           capture_output=True,text=True)
         if p.returncode or not p.stdout.startswith('200 '):
             print(key,p.stdout,p.stderr.strip(),flush=True)
             return

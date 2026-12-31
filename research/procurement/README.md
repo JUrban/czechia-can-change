@@ -1,0 +1,26 @@
+# Má jediný zájemce dostat zakázku?
+
+Podklad pro přípravu rozhodnutí, 31. prosince 2026. **Pracovní verze pro posouzení.** Přílohy k [doporučení vládě](../succession/brief.md). [Přehled pramenů](readings.csv) · [Šest nizozemských oznámení](notices.csv)
+
+Obec čeká na nabídky na službu, kterou nemůže ze dne na den přerušit. Někdo se při poradě zeptá, co budeme dělat, když přijde jediná. Dobrá první otázka pro ředitele odboru zní **„Můžeme ještě něco změnit na podmínkách?“** Na odpovědi závisí, jak může pomoci zkušenější kolega.
+
+1. **Ještě připravujeme zakázku.** Vytáhněte jednu spornou podmínku. Co se minule při plnění skutečně pokazilo? Bránila by tomu? Jak může schopnost vyřešit problém doložit někdo, kdo zatím pracoval jinde? [Nizozemský spor o tlumočení](tolken.md) umožňuje sledovat vyřazenou možnost, změněné rozdělení práce a jednu chybějící část. Zjistěte, zda různí zprostředkovatelé nepočítají se stejnými lidmi ve stejnou dobu.
+2. **Lhůta ještě běží.** V otevřeném nadlimitním řízení čtěte § 99. Jestliže přípustná změna může rozšířit okruh možných účastníků, musí od odeslání změny zbývat nejméně celá původní délka lhůty. Předem určete, kdo do té doby a po vyhodnocení zajistí službu. Při nepřípustné změně to pouhé přidání dnů nevyřeší.
+3. **Lhůta uplynula.** [Český případ](rok.md) trval od konce lhůty do rozhodnutí o zrušení 390 dní. Rozpoznejte, kdy má další zkouška ještě smysl. [Kdo je pořád účastníkem?](pravo.md) porovnává pět změn zákona, jiné účinky rozhodnutí a odeslání a původ poslední změny ve Sněmovně.
+4. **Vyhodnocujeme nebo už platíme.** [Singapurský audit](singapore.md) vysvětluje, proč bylo rozumné bát se změny dodavatele a proč schvalovatel přesto potřeboval vidět podrobné hodnocení. Vyzkoušejte nového vedoucího i na rozdílu mezi objednaným, dodaným a fakturovaným množstvím. Nechte ho zjistit, co se stalo s lidmi, pro které mělo jídlo přijít.
+
+Pro první dvě situace ověřte předběžnou tržní konzultaci a její zachycení v dokumentaci podle § 33 a § 36 odst. 4, pravidla pro části podle § 35, zákaz bezdůvodných překážek podle § 36 odst. 1 a postup při změně podle § 99 zákona č. 134/2016 Sb. [HCZKS]. Předem připravte kritéria spojená s předmětem zakázky a pravidla hodnocení podle § 115 a § 116. Ověřte účinné znění, režim a zvláštní podmínky konkrétního případu s právníkem. Země mají jiné právo i jiné možnosti přezkumu.
+
+## Reproducing the file checks
+
+Run `python3 research/procurement/check.py` from the repository. The optional `--raw` check uses the local copies of the 39 documents and their text extracts. To acquire the listed public documents, use the repository collector with lxml, curl and pdftotext installed. The two compressed workbooks alone total about 148 MB. Use an empty cache to compare a fresh acquisition with the original fingerprints. Sources may change or become unavailable.
+
+```sh
+python3 -c 'import csv
+for row in csv.DictReader(open("research/procurement/readings.csv")):
+    print(row["id"], row["url"])' > /tmp/handbook-purchase-sources.txt
+python3 tools/collect.py /tmp/handbook-purchase-sources.txt
+python3 research/procurement/check.py --raw
+```
+
+The check reads all 129,370 and 198,334 data rows from the respective OpenData sheets and keeps the twelve rows belonging to three selected reference numbers. It checks column BH within each procedure. Matching the subject of one procedure with a lot in another still requires judgement. An unchanged PDF fingerprint verifies the version read, and a phrase match checks the locator. Neither verifies the legal reading, gives supplier costs or establishes why a firm stayed out. The same Czech decision is available as both webpage and PDF. Count that as one case.
