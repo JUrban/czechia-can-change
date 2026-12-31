@@ -1,6 +1,6 @@
 # V pátek po soudu
 
-Pracovní poznámky k justici, vězeňství a obcím, 31. prosince 2026. Podklady pro ověření hypotézy. Žádné rozhovory, pozorování provozu ani údaje o konkrétním propuštěném. [Prameny, místa v dokumentech a otisky](sources.csv) · [účty a kapacita](brno.csv) · [výpočet](check.py).
+Pracovní poznámky k justici, vězeňství a obcím, 31. prosince 2026. Podklady pro ověření hypotézy. Žádné rozhovory, pozorování provozu ani údaje o konkrétním propuštěném. [Prameny, místa v dokumentech a otisky](sources.csv) · [účty a kapacita](brno.csv) · [výpočet](check.py) · [Singapur a Nizozemsko](peers.md).
 
 První krok pro vedení věznice a brněnský magistrát je levný. Vezměte tentýž smyšlený případ dvakrát. Člověk po propuštění nemůže domů, je soběstačný, do Brna dorazí v pátek jednou v 11.15 a podruhé ve 14.30. Kdo s ním dokáže domluvit bezpečný nocleh a co může skutečně slíbit? A co udělá, když první služba odmítne? Nechte odpovědět odděleně sociálního pracovníka věznice, kurátora a člověka ze směny v noclehárně. Zkouška patří na pracovní schůzku, ne na krizovou linku.
 

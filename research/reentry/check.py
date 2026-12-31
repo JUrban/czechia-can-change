@@ -122,6 +122,42 @@ def parole(raw):
         assert 'v pátek' in doc[140]
 
 
+def peers(raw):
+    # If and only if both Dutch publications concern the same 119 signers.
+    assert 119 == 23 + 96 and 96 == 16 + 15 + 65 == 17 + 79
+    assert 79 == 44 + 12 + 23 and 103 == 96 + 7
+    overlaps = [x for x in range(97) if 0 <= 103-x <= 23]
+    assert (min(overlaps), max(overlaps)) == (80, 96)
+    assert round(23/96*100) == 24 and round(23/119*100) == 19
+    print('Dutch comparison, starters among matched', min(overlaps), max(overlaps))
+    if not raw:
+        return
+    with (HERE/'sources.csv').open() as f:
+        rows = list(csv.DictReader(f))
+    assert len({r['id'] for r in rows}) == len(rows)
+    for row in rows:
+        key = row['id']
+        assert sha256((CACHE/key).read_bytes()).hexdigest() == row['sha256'], key
+    pages = {
+        'REL128': {3:['360,5','152,7','3,5','1,5','gedeeld door 4,3'],
+                   4:['60%','19%','niet significant']},
+        'REL129': {10:['119 van de 223'],17:['103 deelnemers'],19:['96 unieke','96 + 7 = 103']},
+        'REL130': {38:['Wonen 76% 66%'],39:['65 deelnemers'],40:['23 nooit gestart 17 uitgevallen'],
+                   42:['12 van die 23'],43:['11 PI’s en 51 gemeenten'],44:['slechts drie, ook']},
+        'REL74': {7:['18.2% 19.9%', '21.3% 21.9%', 'day reporting order'],
+                  9:['4,545 4,448 4,887']}}
+    for key, checks in pages.items():
+        doc=raw_doc(key)
+        for page, anchors in checks.items():
+            body=' '.join(doc[page-1].split())
+            for phrase in anchors:
+                assert phrase in body, (key, page, phrase)
+    from lxml import html
+    answer = ' '.join(html.fromstring((CACHE/'REL106').read_bytes().decode()).itertext())
+    for phrase in ['versus non-participants', '29.1%', '28.9%', '18.2%', '19.9%', '159 inmates', '31st December']:
+        assert phrase in answer, phrase
+
+
 if __name__ == '__main__':
     if '--list' in sys.argv:
         with (HERE/'sources.csv').open() as f:
@@ -140,3 +176,4 @@ if __name__ == '__main__':
         assert '40,-- Kč' in fee and '25. dni' in fee and 'Podnásepní' in fee and 'Masná' in fee
         assert (CACHE/'REL176').read_bytes()==(CACHE/'REL177').read_bytes()
     parole('--raw' in sys.argv)
+    peers('--raw' in sys.argv)
