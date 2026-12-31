@@ -1759,3 +1759,53 @@ ORD57|RVO · MIT Kennisvouchers na uw aanvraag|Steps 1–3. Signed order or quot
 ORD40|Singapore trade ministry · Written reply on PACT|15 August 2016, questions and paragraphs 1–3. Approved lists, project totals and changes in scope.
 ORD152|Enterprise Singapore · EDGE Product Development|Eligibility, excluded first product, prototypes, supporting documents, testing and three-year projections.
 ORD153|Enterprise Singapore · EDGE FAQ|Retrospective applications, three quotations, vendor selection, related parties and authorised submitters.
+REL92|IKSP · Jan Rozum a kol., Institut podmíněného propuštění v aplikační praxi (2025)|pp. 93–97, 100, 103–106 and 139. Origin, incomplete work, conclusions, tables 5–6 and NGO responses.
+REL93|IKSP · Tereza Raszková a kol., Cesta ke svobodě (2025)|pp. 54 and 127–130 on release timing, staffing and open comments. Appendix 6, pp. 194–196 on scheduled release.
+REL20|Act 169/1999 Sb. · imprisonment, Práce a mzda consolidation|§§39k, 40(2), 41(4), 73–75. Money, short sentences, application, order and preparation.
+REL140|Brno · Oddělení sociální kurátoři|Office address and weekly contact panel.
+REL148|Brno · Sociální práce pro lidi ohrožené sociálním vyloučením|Popis, Způsob vyřízení, Navštivte nás, weekly hours for Křenová 20.
+REL163|CSS Brno · Masná, Noclehárna|Okruh osob, Kapacita, Časový rozsah služby.
+REL164|CSS Brno · Masná, Informace pro zájemce|Separate admission sections for Krizová pomoc and Noclehárna. Fee attachment dated 24 May 2023.
+REL166|CSS Brno · Masná, Krizová pomoc|Okruh osob, Kapacita, Časový rozsah služby and description of chairs and access.
+REL168|CSS Brno · DSP Podnásepní, Noclehárna|Kapacita, Časový rozsah služby and user charges.
+REL169|CSS Brno · DSP Podnásepní, Informace pro zájemce|Separate sections on residence and night shelter. Admission limitations and fee attachment dated 24 May 2023.
+REL172|CSS Brno · Výroční zprávy|Full reports for 2023, 2024 and 2025, separate from freedom-of-information reports.
+REL176|CSS Brno · Úhrada za poskytování sociální služby Noclehárna, Masná download|Both sites, CZK per person per night, payment deadline.
+REL177|CSS Brno · Úhrada za poskytování sociální služby Noclehárna, Podnásepní download|Second route to the same tariff, identical bytes to REL176.
+REL180|CSS Brno · Výroční zpráva 2023|pp. 15–16, capacity and utilisation. Tables 3a and 6 on pp. 38 and 40, charges and grants.
+REL179|CSS Brno · Výroční zpráva 2024|pp. 15–16, capacity and utilisation. Tables 3a and 6 on pp. 37 and 38, charges and grants.
+REL178|CSS Brno · Výroční zpráva 2025|pp. 15–16, capacity and utilisation. Tables 3a and 6 on pp. 37 and 38, charges and grants.
+REL128|de Kok and Verweij · Social Impact Bond Werk na detentie, factsheet effectiviteit|pp. 1–4. Matched groups, hours, months, employment target and recidivism estimates.
+REL129|de Kok, Verweij and Weijters · Onderzoeksverantwoording van de Social Impact Bond Werk na detentie (2021)|pp. 5, 10–11, 17–20, 22, 24–25. Selection, matching with reuse, work, case definitions and limits.
+REL130|Jacobs with Van der Reijden and Moors · Binnen is binnen, leeropbrengsten van de Social Impact Bond Werk na detentie (2021)|pp. 37–40 and 42–44. Table 4.1, stages, payments, scope, local contacts and cost omissions.
+REL21|Singapore Prison Service · Release Locations and Timing|Direct release, home and residential placement, mandatory aftercare and exceptions.
+REL115|Singapore Prison Service · Community Based Programmes|Overview, pre-emplacement, day of emplacement, conditions and recall.
+REL116|Singapore Prison Service · Conditional Remission System and Mandatory Aftercare Scheme|Remission period, supervision and possible residential phase.
+REL108|Singapore MHA · Visit to Rise Above Halfway House, 6 September 2022|Speech, paragraphs 5–13, intended population, local partners and first intake expected.
+REL104|Singapore MHA · Official Launch of Rise Above Halfway House, 4 July 2023|Speech, paragraphs 9–10, 16–17 and 20, relationship with MHA, entries and matches.
+REL106|Singapore MHA · Participation rates of employment preparation scheme and recidivism outcomes, 27 February 2026|Question, answer paragraphs 1–3, table 1 and both population notes.
+REL74|SPS and Yellow Ribbon Singapore · Annual Statistics Release for 2025|pp. 7 and 9, two-year rates, convicted penal inmate stock and definitions in notes 5–9 and 17.
+REL37|Act 40/2009 Sb. · Criminal Code, Práce a mzda consolidation|§88(1)–(4). Conditional release, alternatives and special cases.
+REL38|Act 141/1961 Sb. · Criminal Procedure Code, Práce a mzda consolidation|§§331 and 333. Petition, notice, hearing, exceptions and complaints.
+REL36|Act 108/2006 Sb. · Social Services Act, Práce a mzda consolidation|§92(a),(b),(d) and §103. Emergency, curator, territorial coordination and grant.
+REL119|Act 111/2006 Sb. · material need, Práce a mzda consolidation|§§2(4)–(5), 37, 38, 42–43, 67, 69. Cross-check the internal references in §37 with primary text.
+REL122|MPSV · Mimořádná okamžitá pomoc|Items 3 and 6. Separate grounds, payment ceilings and assessment.
+REL200|MPSV · Žádost o mimořádnou okamžitou pomoc|Co k žádosti potřebuji, sample and blank application form.
+REL216|MPSV · Žádost o mimořádnou okamžitou pomoc, blank print form 23 10 01 511|pp. 1–2 and 4, boxes B, E, F and I, note 12.
+REL202|Úřad práce ČR · Brno-město|Služby pracoviště, Nepojistné sociální dávky, weekly and exceptional hours.
+REL203|Úřad práce ČR · Mimořádná okamžitá pomoc, updated 3 August 2026|Benefit types, application channels, ex officio initiation, documents and appeal.
+REL234|MPSV · Dotace 2026, výkon činností sociální práce|List of instruments, including notice and methodology.
+REL236|MPSV · Vyhlášení dotačního řízení na výkon činností sociální práce 2026|Termíny pro podávání, hodnocení a opravy žádostí, decision authority.
+REL237|MPSV · Příkaz ministra č. 2/2026, Metodika SP 2026|Operating costs, employee travel. Part V ineligible expenditure. Part VI award calculation for ORP including the lower total provision.
+REL238|MPSV · Metodika na výkon činností sociální práce 2025|pp. 6–7, 11, 13–14. Earlier travel, exclusions and allocation formula.
+REL181|Doekhie, Koenraadt and den Besten · Van bajes naar buiten, Leiden / WODC (2024)|pp. 117–119, 132, 135–136, 194, 197–198. Interview evidence and the Zwolle example.
+REL182|Doekhie, Koenraadt and den Besten · Van bajes naar buiten, English summary|pp. 28–32. Sample, follow-up, access and record comparison. Same study as REL181.
+REL188|VNG · Samen Starten, Zwolle|One-page pilot sheet. Convening within 15 days, participants and intended division of responsibilities.
+REL240|MPSV · Sociální pracovník – sociální kurátor|2019 page linking to the 2018 handout.
+REL241|RUBIKON Centrum · Kroky na svobodě (2018)|Před propuštěním, Cestovné and Ubytování. Historical orientation only.
+REL242|PMS · Probační dům Písek|Co je, Pro koho, Doporučený postup. Capacity, six months, judicial order with probation, fixed departures excluded.
+REL243|PMS · Parole|Who starts cooperation, verification work, report and subsequent supervision.
+REL248|PMS · Probační dům v Písku navštívila delegace ze Singapuru, 23 June 2023|Visit by Yellow Ribbon Singapore and Singapore Prison Service. Date from article metadata.
+REL251|PMS · Probační dům, information leaflet|Eight rooms, costs, suitability, hours, exceptions and programme application.
+REL252|PMS · Parole, information leaflet|Four months before filing, officer discretion, work by the centre at the intended destination.
+REL256|PMS · Probační a mediační služba úspěšně dokončila projekt Zpátky do života, 8 April 2024|Article date from metadata. Opening, placements, completions to date, programme centres and total project budget.
