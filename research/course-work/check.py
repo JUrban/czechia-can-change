@@ -82,7 +82,7 @@ def peer_checks():
         'QCH16': ['absolventkám kurzu', 'Auris One', 'novou paní doktorku a zdravotní sestřičku'],
         'QCC162': ['z 15 na 6 minut', '2–3 hodiny týdně', '80 % záznamů'],
         'QCAEU': ['27 July 2026', 'does not require providers or deployers to guarantee'],
-        'QCSS': ['prohloubení kvalifikace se považuje za výkon práce', 'prohlubování kvalifikace je povinen hradit zaměstnavatel'],
+        'CZLAB': ['prohloubení kvalifikace se považuje za výkon práce', 'prohlubování kvalifikace je povinen hradit zaměstnavatel'],
         'DEAGO': ['886 courses with $232,100', 'not stated in 23 FAs', '92 instances of delayed', '6 to 554 days', '$4.22 million in ETSS'],
         'QSG21': ['4,217,500', '156 of the 212', 'incorrect attendance records for 38', '$13,300'],
         'QSM2312': ['8,000 learners', '44% found new roles', 'not tracked the wage outcomes', 'shorter courses'],
