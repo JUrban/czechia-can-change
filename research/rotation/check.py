@@ -41,6 +41,27 @@ if '--raw' in sys.argv:
         'HCOTT2': ['či vyplněné žádosti a dotazníku', 'mladší 1 roku'],
         'HCSGP2': ['Od 1. listopadu 2026', 'delší čekací lhůty na termín'],
         'HCSGP3': ['rodný list v případě nově narozených občanů do 1 roku věku', 'český rodný list s uvedeným rodným číslem'],
+        'HNWW2543': ['Dit is niet verplicht', 'dan moet u de geboorte ook in Nederland aangeven'],
+        'HNWW1575': ['U kunt een noodpaspoort aanvragen voor uw baby', 'Uw kind moet altijd aanwezig zijn'],
+        'HNWW480': ['geen spoedaanvraag doen bij VFS Global', 'tijdens de afspraak ongeldig gemaakt', 'Pas dan stuurt de ambassade'],
+        'HNWW445': ['binnen 1 tot 3 werkdagen bericht', 'binnen 10 werkdagen ophalen'],
+        'HNDELAY': ['De paspoortpiek', 'De uitrol van dit systeem kostte extra tijd en capaciteit'],
+        'HNBORDER': ['Schiphol8 - 10 wekenJa', 'vooraf of uw documenten compleet zijn'],
+        'HNBORDER2': ['bij het ophalen van uw nieuwe paspoort', 'of u uw nieuwe document kunt laten opsturen'],
+        'HNOM869': ['zelf aannemen', 'onvolledige informatie', 'een deel van de extra kosten', '21 november 2026'],
+        'HNOCS': ['Comma', 'IOB heeft geen inzage gehad', 'DCV/CA'],
+        'HNOCR': ['toegang tot Comma', 'fysieke leervormen zal meer aandacht krijgen'],
+        'HSCC1': ['does not register births that occur overseas'],
+        'HSLC6': ['in tandem with the Citizenship applications', 'ceased taking in applications'],
+        'HSGC3': ['within 1 month', 'Some applications may take longer'],
+        'HSCC2': ['5–10 mins', "around 4 to 6 weeks upon ICA's receipt"],
+        'HSLC5': ['Singapore public holidays and UK bank holidays', 'at least once'],
+        'HSCC3': ['children below 6 years old', 'present at the Singapore Overseas Mission in person at least once'],
+        'HSLC11': ['one-time use travel document'],
+        'HSM1827': ['only when the child is below 16 years of age'],
+        'HSM2618': ['April, May and June 2022 respectively', 'about 6,000 passport applications', 'Those on day-offs have been recalled'],
+        'HSM2772': ['Mr Dennis Tan Lip Fong', 'at least six weeks', '13 June'],
+        'HSP5653': ['Since 27 November 2017', 'local authorities and airlines', 're-opened on 29 November 2017'],
         'HC10': ['očekává v roce 2027', 'Jazykový audit', 'Psychologické posouzení'],
         'HC21': ['2. února 2026', 'kteří jsou zařazeni jako koncipienti', 'Jaroslava Šedivého'],
         'HC12': ['Sedm nových juniorních diplomatů', '11. srpna 2026', 'simulačních cvičení'],
@@ -65,4 +86,12 @@ if '--raw' in sys.argv:
         doc = ' '.join((cache / (k + '.txt')).read_text().split())
         for s in strings:
             assert s in doc, (k, s)
+    answers = []
+    for k in ('HSM2618', 'HSM2772'):
+        q, a = (cache / (k + '.txt')).read_text().split('Answer:')
+        assert 'Question:' in q and '10. To prioritise' in a
+        answers.append((' '.join(q.split()), ' '.join(a.split())))
+    assert answers[0][0] != answers[1][0] and answers[0][1] == answers[1][1]
+    form = next(r['url'] for r in refs if r['id'] == 'HCFO')
+    assert form.split('/')[-1].encode() in (cache / 'HCK8').read_bytes()
 print(len(refs), 'readings plus four existing references checked.')
