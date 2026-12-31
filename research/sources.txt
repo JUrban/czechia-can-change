@@ -1233,3 +1233,47 @@ KPSG380A|Singapore Statutes Online · S 380 of 2024 as originally published|30 A
 KPG787|Singapore Finance · October follow-up on fees|14 October 2024, Liang Eng Hwa and Chee Hong Tat. Revised denominator, amount refunded, newly taxable fees and temporary absorption.
 KPSGTRA|Land Transport Authority · Historical GST refund notice|Nine fee types. FAQ on older claims, required documents, deadline and payment channel. The window described is historical.
 KPSGO1051|Office of the Public Guardian · Refunds on two fees|Notice, paragraphs 1 and 3–5. Power of attorney, deputy registration, payment options and deceased payers.
+HFC24|Ministry of Health · Věstník 16/2024, colorectal screening|Page 51, §§5.1–5.5. Roles of registering physicians, test details, reporting and GP coordination. Page 52, §5.6 on 15118.
+HFC25|Ministry of Health · Věstník 22/2025, Program screeningu kolorektálního karcinomu|Issued 19 December 2025. Article 1.2 replaces 16/2024. Page 286, §§5.1–5.6, six-month review, reporting to GP, coordination and management code.
+HFC26|Ministry of Health · Věstník 14/2026, new programme and centre call|4 November 2026. Pages 9–14, §§1.2, 1.5, 3.1, 4 and 5. Effective 1 January 2027, referral, reporting, histology, screen versus diagnostic codes and age boundary.
+HFCLE|National Screening Centre · Legislativa, formuláře, doporučené postupy|Official directory linking the consecutive editions of the programme. Use date of effect in each document.
+HFCRS|National Screening Centre · Centrální registrační systém|Who can book, availability to centres without an online system and dated manuals. No uptake inferred.
+HFCRC|Ministry · Návod k nastavení kalendáře pro screening v CRS|Steps 0–6, PDF pp. 3–4. Insurers must be set at facility level. Slots, procedures and calendar verification.
+HFCRU|Ministry · CRS 2.0, Uživatelská příručka, administrační aplikace|24 August 2026. Printed pp. 26, 36 and 51 on optional confirmation or rejection and email. Figure 122 on p. 76 illustrates a colonoscopy calendar.
+HFCLB|National Screening Centre · Liberec regional hospital, gastroenterology|Accredited centre directory, contact and website. Check the named provider's instructions separately.
+HFCLO|Krajská nemocnice Liberec · Gastroenterologie|Contacts, preventive booking declarations above the two calendar links, telephone check and adult consent documents. Public route only.
+HFCLDOC|Krajská nemocnice Liberec · Informovaný souhlas, adult colonoscopy|Document linked by gastroenterology department, paragraph beginning Po terapeutickém výkonu. Escort and driving restrictions after analgosedation.
+HFCVB|Kroupa et al. · Czech perspectives on colorectal screening|Design and participants, Figure 2 and discussion. 2013–15 Brno recruitment, future barriers among those with screening experience.
+HFCSZ|National Centre for Electronic Health · Systém Sdílený zdravotní záznam|§34a reference, patient rights to restrict sharing and provider roles. System description, no local coverage inferred.
+HFCZAD|National Centre for Electronic Health · Systém eŽádanky|Patient notices and provider roles as requesters or recipients. Description of capabilities.
+HFCZAP|National Centre for Electronic Health · eŽádanky, presentation|Slides 10–13. Diagrams for completion, cancellation, impossibility and return to circulation, notification and availability to others.
+HFCEST|Národní portál elektronického zdravotnictví · Zaznamenané výsledky screeningů|Categories including colorectal participation and colonoscopy result. Aggregate count spans multiple screening programmes.
+HFN15|RIVM · Uitvoeringskader bevolkingsonderzoek darmkanker, version 15.0|June 2026. Pages 17–20, 29–30 and 52. Allocation of intake capacity, GP notification, return after non-attendance, diagnosis and recall.
+HFNVO|RIVM · Vervolgonderzoek, gesprek en kijkonderzoek|13 August 2026 update. Intake options, GP information and avenues for changing an appointment.
+HFNK|RIVM · Kosten, bevolkingsonderzoek darmkanker|Home test, insurance deductible, contract and changing hospitals.
+HFN25|RIVM · Monitor bevolkingsonderzoek Darmkanker 2025|November 2026 edition, p. 2 observation window and pp. 5–6, advised investigations, scheduled intake, non-response and table 5.
+HFNQ|Bertels et al. · Motives for non-adherence to colonoscopy advice after a positive colorectal cancer screening test result|PMCID PMC7781896. Methods and recruitment, analysis of 17 interviews, themes on directive appointments, decision support and trust. Accounts R13 and R05.
+HFSLH|Ho Kheng Tiong · End of free test kit distribution can hurt fight against cancer here|The Straits Times, Forum, 14 July 2025. Reader's account of community distribution and change of route.
+HFSLY|Daniel Yao · Miscalculation to end distribution of test kits to detect cancer|The Straits Times, Forum, 18 July 2025. Former Singapore Cancer Society staff member on organising volunteers and practical barriers.
+HFSAM|Singapore Ministry of Health · Subsidised colorectal cancer screening available with family doctors|Forum reply, 21 July 2025. Earlier role of the charity, rationale for family doctor route, subsidies and continuing outreach.
+HFSCP|Singapore Cancer Society · Screening for colorectal cancer|2025 transition, distribution history, eligibility and charges by enrolment, citizenship and setting. See the FIT questions.
+HFSHP|HealthHub Singapore · Healthier SG Screening|Subsidies for eligible enrolled citizens and scope of one follow-up consultation.
+HFSQ|Lim et al. · Factors predicting improved compliance towards colonoscopy in individuals with positive FIT|PMCID PMC8559494. Sections 2.2, 2.4 and 3.1, tables 1 and 4, discussion of family, convenience, three days and limitations.
+HFSVQ|Chua et al. · Evaluation of Intervention Strategies to Improve Follow-Up Colonoscopy After Abnormal FIT/FOBT Result|JAMA Internal Medicine, DOI 10.1001/jamainternmed.2026.4827. Abstract via Europe PMC, PMID 42832233. Intervention groups and heterogeneity.
+HFCGYB|VZP PLUS · Motivace a na ně navazující bonifikace, ambulatory gynaecologists|Preventive activity table and link to 2026 specimen. Check the linked addendum for an additional colorectal component.
+HFCGYP|VZP PLUS · Model 2026 addendum for ambulatory gynaecologists|Articles I–III, V.3, VII and VIII. Eligibility, windows, levels, improvement branch, reporting and settlement. Model only.
+HFCGPU|VZP PLUS · GP participation conditions|2026 offer and signing deadline. Participation conditional on entering the agreement.
+HFCGPC|VZP PLUS · Podmínky úhrady bonifikace, general practice|Final criterion. Years and age boundaries for registration and testing, affected payment base, 20% threshold and 10% reduction.
+HFCGPB|VZP PLUS · 2026 GP model calculation for Telč|Illustrative practice and screening line. Not an actual contract or an offer for a named patient.
+HFCVSC|VZP · Číselník zdravotních výkonů|Version list and effective dates. Codebook assigns points. No inference of paid prices.
+HFC41A|VZP · VYKONY 01241|1 January 2020, code 15403, incomplete colonoscopy or sigmoidoscopy.
+HFC80A|VZP · VYKONY 01280|1 January 2021, code 15403. Cross-check against Czech pilot.
+HFC16|VZP · VYKONY 01416|1 January 2024, code 15403. Compare with NZIP broad K group.
+HFC31|VZP · VYKONY 01431|1 November 2024, codes 15403 and 15404.
+HFC49|VZP · VYKONY 01449|1 June 2025, code 15403 during follow-up for the latest historical cohort.
+HFC83|VZP · VYKONY 01483|1 December 2026, rows 15118, 15120, 15121, 15403 and 15404. Compare with the programme and January schedule.
+HFC84|VZP · VYKONY 01484|1 January 2027, rows 15108, 15118, 15121, 15403, 15405, 15407, 15415 and 15417. Distinguish points from crowns.
+HFCCH|National Screening Centre · Cheb gastroenterology, Karlovarská krajská nemocnice|Directory entry, contact and separate waits, dated 12 June 2026. Compare the hospital page.
+HFCCHP|Karlovarská krajská nemocnice · Cheb, Interní oddělení|Gastroenterologie subsection, relocation, booking number and eligibility wording. No inference about actual access.
+HFCKV|National Screening Centre · Karlovy Vary gastroenterology, Karlovarská krajská nemocnice|Directory entry, contact and reported waits dated 12 August 2026.
+HFCKVP|Karlovarská krajská nemocnice · Karlovy Vary, Interní oddělení|Gastroenterologická a endoskopická ambulance section and its booking contact and hours.
