@@ -1,0 +1,102 @@
+<!doctype html><html lang="cs"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1"><title>Přijde dopis?</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f4f3ec;color:#102d43;font:1.04rem/1.5 system-ui,sans-serif}
+main{max-width:45rem;margin:auto;padding:1rem}
+nav{display:flex;justify-content:space-between}
+a,small,output{color:#00695d;font-weight:650;text-underline-offset:.18em}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #bd501e;outline-offset:3px}
+h1,h2{font-family:Georgia,serif;line-height:1.08;margin:.42em 0}
+h1{font-size:clamp(2rem,7vw,3rem)}h2{font-size:1.7rem}
+small{letter-spacing:.04em}
+section{background:white;padding:clamp(.85rem,3vw,1.8rem);margin:1em 0;border-top:.33rem solid #00695d}
+label{font-weight:bold;display:flex;justify-content:space-between;gap:.45rem;flex-wrap:wrap}
+input{display:block;width:100%;margin:0;accent-color:#00695d;min-height:44px}
+.steps{display:flex;gap:.5rem;flex-wrap:wrap}
+button{color:#102d43;background:#e1f3eb;border:1px solid #b9d1c9;border-radius:.28em;padding:0 .55em;font:inherit;min-height:44px;min-width:44px;cursor:pointer}
+dl{display:grid;grid-template-columns:1fr auto;column-gap:1rem}
+dd,td,output,strong{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap;margin:0}
+dt,dd,td,th{padding:.32em 0;border-bottom:1px solid #ccd7d3}
+dt:last-of-type,dd:last-of-type{font-weight:bold}
+table{width:100%;border-collapse:collapse;margin:1rem 0}
+th{text-align:left}th+th{text-align:right}
+.result{padding:.8rem 1rem;margin:.9rem 0;background:#102d43;color:white}
+@media(max-width:440px){main{padding:.6rem}td,th,button{font-size:.89rem}button{padding:0 .38em}.steps{gap:.3em}}
+@page{size:A4;margin:13mm}
+@media print{body{font-size:10pt;background:white;line-height:1.29}main{max-width:none;padding:0}
+section{padding:.45em 0;border-top:1pt solid #102d43;break-inside:avoid}
+input,nav,.steps{display:none}h1{font-size:18pt}h2{font-size:14pt}
+p,table,dl,.result{margin:.46em 0}.result{padding:.3em 0;color:#102d43;background:none;font-weight:bold}
+dt,dd,td,th{padding:.11em 0}}
+
+nav{gap:1em}nav a:last-child{flex:none}a,h1,h2,button,dt{overflow-wrap:anywhere}
+button[aria-pressed=true]{background:#00695d;color:white}strong{white-space:normal}
+.result{border-left:.4em solid #ecb354}small{font-size:.85rem}
+.bar{height:.8rem;background:#eceae2;margin:.3rem 0 .8rem}
+.bar span{display:block;height:100%;background:#03675b}.bar #bar2{background:#b04d14}
+#pair{display:grid;grid-template-columns:1fr 1fr;gap:.8em;font-size:.95em}
+#pair b{display:block;font-size:1.65em;font-variant-numeric:tabular-nums}
+#pair div{padding:.65em;background:#ecf5f0;border-bottom:3px solid #00695d}
+[hidden],.print{display:none}
+@media print{#start{break-before:page}.print{display:block}.bar{display:none}
+main{font-size:12pt}.result{border:0}.print p{padding:1.4em 0;border-bottom:1px solid #6b7479}}
+</style>
+<main><nav><a href="index.html#s00c08s1">← Případ a prameny</a><a href="letter.html" lang="en">English</a></nav>
+<h1>Přijde dopis?</h1>
+<p>Dvě smyšlené situace pro poradu. Skutečnou lhůtu zde nelze určit. V živé věci si ihned zajistěte odbornou pomoc.</p>
+<noscript>Zapněte JavaScript nebo použijte příklady v textu.</noscript>
+<section><small>01 &nbsp; / &nbsp; Odvolání</small>
+<h2>Kterým dnem začít?</h2>
+<p>Obě domácnosti jsou bez zpřístupněné datové schránky. První vyloučila doručování do Jendy, druhá je používá. Rozhodnutí je ve spise 11. ledna 2027 a u druhé domácnosti téhož dne v Jendě. Předpokládáme řádné poučení, funkční upozornění a nezměněná pravidla.</p>
+<p class="steps" id="cases"><button value="0">Zbývá 3 000 Kč</button><button value="1">Pokles na nulu</button><button value="2">Zamítnuto</button></p>
+<div id="login"><b>První přihlášení druhé domácnosti</b>
+<div class="steps" id="dates"><button value="11">11. 1.</button><button value="13">13. 1.</button><button value="18">18. 1.</button><button value="19">19. 1.</button><button value="20">20. 1.</button></div></div>
+<div aria-live="polite"><p><strong id="mode"></strong> · <span id="event"></span></p>
+<div id="answers"><p>Poslední den v příkladu</p>
+<div id="pair"><div>Bez Jendy<b>10. 2.</b></div>
+<div>V Jendě<b id="end"></b></div></div>
+<p>Počet dnů navíc u druhé domácnosti <b id="gap"></b></p></div>
+<p class="result" id="why"></p></div>
+<p>Pracujeme jen s přihlášeními před desetidenní fikcí doručení. Nečekejte na výplatu. Ptejte se i na přístup k důvodům.</p>
+<a href="index.html#s00c08s1d">Porovnat se zněním před změnou</a>
+<div class="print"><p>Který záznam budu potřebovat?</p>
+<p>Jak pomůžeme bez přihlášení?</p></div></section>
+<section id="start"><small>02 &nbsp; / &nbsp; První žádost</small>
+<h2>Sedmdesát hodin do února</h2>
+<p>Pátek 29. ledna 2027 v 10 hodin. Paní je v knihovně v Liberci. Nemá elektronickou identitu. Další uvedené úřední hodiny místního pracoviště jsou od pondělí 1. února v 8 hodin. Co se změní u nové žádosti?</p>
+<p>Započitatelný příjem v listopadu i prosinci je 18 000 Kč. Změňte příjmy v říjnu a lednu.</p>
+<div class="steps" id="swap"><button value="0">Pokles</button><button value="1">Růst</button><button value="2">Beze změny</button></div>
+<div aria-live="polite"><dl><dt>Říjen</dt><dd id="oct"></dd><dt>Leden</dt><dd id="jan"></dd></dl>
+<p>Průměr za tři předchozí měsíce v Kč</p>
+Podání v lednu · <b id="a"></b><div class="bar"><span id="bar1"></span></div>
+Podání v únoru · <b id="b"></b><div class="bar"><span id="bar2"></span></div>
+<p class="result">Rozdíl průměrů <b id="delta"></b>. I při stejném průměru může únorové podání připravit domácnost o leden. Výši dávky zde nepočítáme.</p></div>
+<p>Kdo dnes ověří, zda ji ještě může přijmout jiné pracoviště? Otevírací dobu a rozsah pomoci ověřte před cestou.</p>
+<a href="index.html#s00c08s1g">Tři služby v knihovně</a>
+<div class="print"><p>Kdo může žádost přijmout?</p><p>Co může počkat?</p></div></section>
+</main><script>
+const at=id=>document.getElementById(id), cs=document.documentElement.lang==='cs';
+const why=[
+'Při snížení z 5 000 Kč na kladnou částku může první domácnosti běžet čas už od vložení do spisu. U druhé jej zde spouští přihlášení.',
+'U první domácnosti se výslovně vyžaduje i pošta. Vyžádejte si písemný výklad vztahu §85 a §87 bez prodlení. Nespoléhejte na delší čas.',
+'Ověřte skutečné doručení. U první domácnosti hledejte doklad o doručení poštou. Pravidlo pro přiznání dávky nelze použít automaticky.'];
+const values={cases:0,dates:18,swap:0};
+function update(){
+ for(const [k,v] of Object.entries(values))for(const el of at(k).children)el.setAttribute('aria-pressed',+el.value===v);
+ const {cases:c,dates:d,swap:s}=values;
+ for(const id of ['login','answers'])at(id).hidden=c!==0;
+ at('mode').textContent=at('cases').children[c].textContent;
+ at('event').textContent=c?(cs?'Ověřte podklady':'Check records'):(cs?'Přihlášení '+d+'. ledna':'Login '+d+' January');
+ at('end').textContent=c?'':d-1+(cs?'. 2.':' Feb');
+ at('gap').textContent=c?'':d-11;
+ at('why').textContent=why[c];
+ const fmt=n=>n.toLocaleString(cs?'cs-CZ':'en-GB');
+ const [oct,jan]=[[21000,12000],[12000,21000],[18000,18000]][s];
+ const a=(oct+36000)/3,b=(jan+36000)/3;
+ for(const [k,v] of Object.entries({oct,jan,a,b,delta:b-a}))at(k).textContent=fmt(v);
+ at('bar1').style.width=a/210+'%';at('bar2').style.width=b/210+'%';
+}
+for(const k of Object.keys(values))for(const el of at(k).children)el.onclick=()=>{values[k]=+el.value;update()};
+update();
+</script></html>

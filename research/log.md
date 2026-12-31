@@ -330,3 +330,11 @@ The [Czech investigation](reentry/README.md) starts with a practitioner account 
 [Peer cases](reentry/peers.md) include a Dutch woman’s reason for refusing shelter, the worker who stayed responsible pending a replacement, a discrepancy between the numbers contracted and served, and a Singapore parliamentary comparison with a broader group than requested. The Singapore delegation to Písek came after opening. We found no evidence that one service adopted the other's practice as a result. The ten hours in the last page are a meeting and correction scenario. They do not pay for a new service. No contact with staff or service users.
 
 Both language versions use all [50 readings](reentry/sources.csv). Rechecked original records with the local cache. Corrected stale page ranges in README and added a comparison against printed chapter positions.
+
+## Edition 0.37.0 • 31 December 2026
+
+The [benefits paper](desks/README.md) changes the legislative check in 010e and the assistance proposal in 09zf and 09zi. A technical amendment left the stated period at thirty days. In two worked cases the resulting deadlines are a week apart. The omission in one public answer is observable. We cannot tell how often it led to lost appeals. The proposed wording needs legal review and an offline test. Original records for the 54 readings were checked against the local cache. Ten overlap with earlier work.
+
+### Checkpoint for resuming
+
+Start with [the gaps by area](coverage.md) and [the comparisons that changed decisions](mechanisms.md). Keep the working draft distinct from final publication. First check the currently effective statutory texts, the zero-amount case and the actual notice a household can obtain offline. Then test whether the same proposed senior officials, municipal specialists or budget allocations have been promised twice across the leadership, hospital, library and education proposals. Revisit recruitment and retention in AI labs with evidence on who could have made a different appointment, when and from which funds. Independent review, including legal and fiscal checks, remains outstanding. No interview or agency contact is implied.

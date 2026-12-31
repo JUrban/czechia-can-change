@@ -1,5 +1,11 @@
 # Why did a reasonable person take that decision?
 
+## Who has time to object? 31 December 2026
+
+A Czech ministry could win every appeal it receives and still give poor advice. [The Brno mother](desks/kopie.md) never filed. Conversely a Dutch ministry [won a challenge](desks/po-lhute.md) in which it acknowledged three mistaken awards to others. Ask a future director which files to inspect, including cases that generated no complaint. Protect private records. Check the next decision against the corrected rule. An increase in timely objections after a correction could mean better access.
+
+The first question for a manager contemplating a joint desk is what authority and time it adds. [Singapore's joint interview](desks/peers.md) can save a second account of personal circumstances. If a Czech applicant lacks an appointment before the month ends, shared interviewing later cannot restore January. If the barrier is the reasons for a cut, the first call is to the office holding the file.
+
 ## When the first answer is no, 31 December 2026
 
 [Friday after court](reentry/README.md) changes the handover question. Before a hospital discharge it can be possible to secure care before the person leaves. Prison release must go ahead when legally due. Requiring prior confirmation of housing as a condition of departure would be dangerous. Ask a deputy to handle both situations. In which one can the outgoing institution wait? Who can still act at 14.30, with whose permission and with what money? Try the case again after the deputy leaves. A colleague who knows whom to call on a private number can conceal a gap in the arrangements.

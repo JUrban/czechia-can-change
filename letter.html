@@ -1,0 +1,102 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1"><title>Will a letter come?</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f4f3ec;color:#102d43;font:1.04rem/1.5 system-ui,sans-serif}
+main{max-width:45rem;margin:auto;padding:1rem}
+nav{display:flex;justify-content:space-between}
+a,small,output{color:#00695d;font-weight:650;text-underline-offset:.18em}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #bd501e;outline-offset:3px}
+h1,h2{font-family:Georgia,serif;line-height:1.08;margin:.42em 0}
+h1{font-size:clamp(2rem,7vw,3rem)}h2{font-size:1.7rem}
+small{letter-spacing:.04em}
+section{background:white;padding:clamp(.85rem,3vw,1.8rem);margin:1em 0;border-top:.33rem solid #00695d}
+label{font-weight:bold;display:flex;justify-content:space-between;gap:.45rem;flex-wrap:wrap}
+input{display:block;width:100%;margin:0;accent-color:#00695d;min-height:44px}
+.steps{display:flex;gap:.5rem;flex-wrap:wrap}
+button{color:#102d43;background:#e1f3eb;border:1px solid #b9d1c9;border-radius:.28em;padding:0 .55em;font:inherit;min-height:44px;min-width:44px;cursor:pointer}
+dl{display:grid;grid-template-columns:1fr auto;column-gap:1rem}
+dd,td,output,strong{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap;margin:0}
+dt,dd,td,th{padding:.32em 0;border-bottom:1px solid #ccd7d3}
+dt:last-of-type,dd:last-of-type{font-weight:bold}
+table{width:100%;border-collapse:collapse;margin:1rem 0}
+th{text-align:left}th+th{text-align:right}
+.result{padding:.8rem 1rem;margin:.9rem 0;background:#102d43;color:white}
+@media(max-width:440px){main{padding:.6rem}td,th,button{font-size:.89rem}button{padding:0 .38em}.steps{gap:.3em}}
+@page{size:A4;margin:13mm}
+@media print{body{font-size:10pt;background:white;line-height:1.29}main{max-width:none;padding:0}
+section{padding:.45em 0;border-top:1pt solid #102d43;break-inside:avoid}
+input,nav,.steps{display:none}h1{font-size:18pt}h2{font-size:14pt}
+p,table,dl,.result{margin:.46em 0}.result{padding:.3em 0;color:#102d43;background:none;font-weight:bold}
+dt,dd,td,th{padding:.11em 0}}
+
+nav{gap:1em}nav a:last-child{flex:none}a,h1,h2,button,dt{overflow-wrap:anywhere}
+button[aria-pressed=true]{background:#00695d;color:white}strong{white-space:normal}
+.result{border-left:.4em solid #ecb354}small{font-size:.85rem}
+.bar{height:.8rem;background:#eceae2;margin:.3rem 0 .8rem}
+.bar span{display:block;height:100%;background:#03675b}.bar #bar2{background:#b04d14}
+#pair{display:grid;grid-template-columns:1fr 1fr;gap:.8em;font-size:.95em}
+#pair b{display:block;font-size:1.65em;font-variant-numeric:tabular-nums}
+#pair div{padding:.65em;background:#ecf5f0;border-bottom:3px solid #00695d}
+[hidden],.print{display:none}
+@media print{#start{break-before:page}.print{display:block}.bar{display:none}
+main{font-size:12pt}.result{border:0}.print p{padding:1.4em 0;border-bottom:1px solid #6b7479}}
+</style>
+<main><nav><a href="index.html#s00e08s1">← Case and sources</a><a href="dopis.html" lang="cs">Česky</a></nav>
+<h1>Will a letter come?</h1>
+<p>Two fictional cases for a staff meeting. This exercise cannot determine a real deadline. Seek qualified help immediately in a live case.</p>
+<noscript>Enable JavaScript or use the worked examples in the paper.</noscript>
+<section><small>01 &nbsp; / &nbsp; Appeal</small>
+<h2>Which day starts the count?</h2>
+<p>Neither household has an active official data mailbox. The first opted out of delivery through Jenda. The second uses it. Entry in the file and delivery into the second household’s account both occur on 11 January 2027. Assume proper instructions, working alerts and unchanged rules.</p>
+<p class="steps" id="cases"><button value="0">CZK 3,000 left</button><button value="1">Reduced to zero</button><button value="2">Refused</button></p>
+<div id="login"><b>Second household’s first login</b>
+<div class="steps" id="dates"><button value="11">11 Jan</button><button value="13">13 Jan</button><button value="18">18 Jan</button><button value="19">19 Jan</button><button value="20">20 Jan</button></div></div>
+<div aria-live="polite"><p><strong id="mode"></strong> · <span id="event"></span></p>
+<div id="answers"><p>Last day in this example</p>
+<div id="pair"><div>Opted out<b>10 Feb</b></div>
+<div>In Jenda<b id="end"></b></div></div>
+<p>Extra days for the second household <b id="gap"></b></p></div>
+<p class="result" id="why"></p></div>
+<p>Logins here all precede the ten-day deemed service rule. Avoid waiting for payment. Ask how to get the reasons too.</p>
+<a href="index.html#s00e08s1d">Compare with the original bill</a>
+<div class="print"><p>Which record do I need?</p>
+<p>How will we help someone offline?</p></div></section>
+<section id="start"><small>02 &nbsp; / &nbsp; First application</small>
+<h2>Seventy hours to February</h2>
+<p>Friday 29 January 2027 at 10 am. A visitor at Liberec library has no electronic identity. The local office next lists public hours from Monday 1 February at 8 am. What changes for a new application?</p>
+<p>Assessable income in November and December is CZK 18,000 each. Change October and January income.</p>
+<div class="steps" id="swap"><button value="0">Falling</button><button value="1">Rising</button><button value="2">Flat</button></div>
+<div aria-live="polite"><dl><dt>October</dt><dd id="oct"></dd><dt>January</dt><dd id="jan"></dd></dl>
+<p>Mean for the preceding three months in CZK</p>
+January filing · <b id="a"></b><div class="bar"><span id="bar1"></span></div>
+February filing · <b id="b"></b><div class="bar"><span id="bar2"></span></div>
+<p class="result">Change in mean <b id="delta"></b>. Even with equal means, filing in February can cost the household January. No award amount is calculated here.</p></div>
+<p>Who checks today whether another office can take her application? Confirm hours and authority before travel.</p>
+<a href="index.html#s00e08s1g">Three library services</a>
+<div class="print"><p>Who can receive the application?</p><p>What could wait?</p></div></section>
+</main><script>
+const at=id=>document.getElementById(id), cs=document.documentElement.lang==='cs';
+const why=[
+'For a cut from CZK 5,000 to a positive amount the first household can be on the clock from entry in the file. Here login starts time for the second.',
+'Postal delivery is expressly required for the first household. Obtain written advice on §§85 and 87 immediately. Do not assume more time.',
+'Verify actual service. Look for proof of postal delivery for the first household. The rule for an award cannot simply be applied.'];
+const values={cases:0,dates:18,swap:0};
+function update(){
+ for(const [k,v] of Object.entries(values))for(const el of at(k).children)el.setAttribute('aria-pressed',+el.value===v);
+ const {cases:c,dates:d,swap:s}=values;
+ for(const id of ['login','answers'])at(id).hidden=c!==0;
+ at('mode').textContent=at('cases').children[c].textContent;
+ at('event').textContent=c?(cs?'Ověřte podklady':'Check records'):(cs?'Přihlášení '+d+'. ledna':'Login '+d+' January');
+ at('end').textContent=c?'':d-1+(cs?'. 2.':' Feb');
+ at('gap').textContent=c?'':d-11;
+ at('why').textContent=why[c];
+ const fmt=n=>n.toLocaleString(cs?'cs-CZ':'en-GB');
+ const [oct,jan]=[[21000,12000],[12000,21000],[18000,18000]][s];
+ const a=(oct+36000)/3,b=(jan+36000)/3;
+ for(const [k,v] of Object.entries({oct,jan,a,b,delta:b-a}))at(k).textContent=fmt(v);
+ at('bar1').style.width=a/210+'%';at('bar2').style.width=b/210+'%';
+}
+for(const k of Object.keys(values))for(const el of at(k).children)el.onclick=()=>{values[k]=+el.value;update()};
+update();
+</script></html>
