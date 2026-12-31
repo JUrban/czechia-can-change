@@ -1,0 +1,109 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Who calls the mother now?</title><style>
+*{box-sizing:border-box}
+body{margin:0;background:#f4f3ec;color:#102d43;font:1.04rem/1.5 system-ui,sans-serif}
+main{max-width:45rem;margin:auto;padding:1rem}
+nav{display:flex;justify-content:space-between}
+a,small,output{color:#00695d;font-weight:650;text-underline-offset:.18em}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #bd501e;outline-offset:3px}
+h1,h2{font-family:Georgia,serif;line-height:1.08;margin:.42em 0}
+h1{font-size:clamp(2rem,7vw,3rem)}h2{font-size:1.7rem}
+small{letter-spacing:.04em}
+section{background:white;padding:clamp(.85rem,3vw,1.8rem);margin:1em 0;border-top:.33rem solid #00695d}
+label{font-weight:bold;display:flex;justify-content:space-between;gap:.45rem;flex-wrap:wrap}
+input{display:block;width:100%;margin:0;accent-color:#00695d;min-height:44px}
+.steps{display:flex;gap:.5rem;flex-wrap:wrap}
+button{color:#102d43;background:#e1f3eb;border:1px solid #b9d1c9;border-radius:.28em;padding:0 .55em;font:inherit;min-height:44px;min-width:44px;cursor:pointer}
+dl{display:grid;grid-template-columns:1fr auto;column-gap:1rem}
+dd,td,output,strong{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap;margin:0}
+dt,dd,td,th{padding:.32em 0;border-bottom:1px solid #ccd7d3}
+dt:last-of-type,dd:last-of-type{font-weight:bold}
+table{width:100%;border-collapse:collapse;margin:1rem 0}
+th{text-align:left}th+th{text-align:right}
+.result{padding:.8rem 1rem;margin:.9rem 0;background:#102d43;color:white}
+@media(max-width:440px){main{padding:.6rem}td,th,button{font-size:.89rem}button{padding:0 .38em}.steps{gap:.3em}}
+@page{size:A4;margin:13mm}
+@media print{body{font-size:10pt;background:white;line-height:1.29}main{max-width:none;padding:0}
+section{padding:.45em 0;border-top:1pt solid #102d43;break-inside:avoid}
+input,nav,.steps{display:none}h1{font-size:18pt}h2{font-size:14pt}
+p,table,dl,.result{margin:.46em 0}.result{padding:.3em 0;color:#102d43;background:none;font-weight:bold}
+dt,dd,td,th{padding:.11em 0}}
+
+blockquote{margin:1rem 0;padding:.85rem 1rem;border-left:4px solid #00695d;background:#f4f3ec;font:1.28rem/1.48 Georgia,serif}
+.record{background:#ffefd9;border-color:#a54c19}
+[aria-pressed=true]{color:white;background:#00695d;border-color:#00695d}
+[hidden]{display:none!important}
+.write{font-size:.92em;margin-top:1.6em;color:#526675;font-weight:650}
+.write:after{display:block;content:'';height:5.5em;background:repeating-linear-gradient(white 0,white calc(1.8em - 1px),#b9cbc8 calc(1.8em - 1px),#b9cbc8 1.8em)}
+footer{margin-top:1rem;font-size:.86em;color:#526675}
+h2:focus{outline:none}
+@page{size:A4;margin:18mm}
+@media print{
+nav,button,div.steps{display:none!important}
+section{padding:1em 0;break-inside:avoid}
+h1{font-size:23pt}h2{font-size:18pt}
+body{font-size:12pt;line-height:1.37}
+.write:after{height:9.1em}
+blockquote{font-size:14pt}
+}
+</style>
+<main><nav><a href="index.html#s00e10t1">← The second visit</a>
+<a id="locale" lang="cs" href="cesta.html">Česky</a></nav>
+<h1>Who calls the mother now?</h1>
+<p>A fictional case for three colleagues. Work on paper. The supervisor tries the first task too. Reveal each sheet only after the previous decision.</p>
+<noscript><a href="index.html#s00e10t1p">Read the full exercise in the handbook.</a></noscript>
+<div class="steps"><button data-page="0" type="button">1 · Booking</button><button data-page="1" type="button">2 · Urgency</button><button data-page="2" type="button">3 · Complaint</button><button data-page="3" type="button">4 · Review</button></div><section id="call" >
+<small>01 &nbsp; / &nbsp; Booking</small><h2 tabindex="-1">A mother asks for an appointment</h2>
+<blockquote>We live in Britain. Our child turns one in three weeks. I’ve been a Czech citizen since birth. The first appointment they offered is a month away. In six months we want to visit Czechia and then come back here. What should I do today?</blockquote><p>Write the first three sentences of your answer independently. What changes on the birthday? How will you check whether booking is enough? What will the child need for the second trip?</p>
+
+<div class="write">Reply to the family and next action</div>
+</section><section id="urgent" hidden>
+<small>02 &nbsp; / &nbsp; Urgency</small><h2 tabindex="-1">The reason for travel changes</h2>
+<blockquote>I’m calling back. We need to travel to Czechia for medical reasons as soon as possible. Our child turns one in three weeks. We still need to get back to Britain.</blockquote><p>The newcomer has two minutes to pass the work on. The colleague has not seen the first answer. Whom will they call immediately? What do they need to check about documents? Which parts of the original advice stand?</p>
+
+<div class="write">Reply to the family and next action</div>
+</section><section id="reply" hidden>
+<small>03 &nbsp; / &nbsp; Complaint</small><h2 tabindex="-1">Prague upholds a complaint</h2>
+<blockquote>The ministry has replied. They agreed with me. Can I come and collect the travel document today?</blockquote><p>The supervisor selects one record. Reveal it only after the first answer. Explain what you will check, whose decision you need and who will contact the family.</p>
+<div class="steps"><button data-record="0" type="button">A · Delivery</button><button data-record="1" type="button">B · Opinion</button><button data-record="2" type="button">C · New fact</button></div><blockquote class="record" hidden><b>A · Delivery</b><br>The file confirms delivery to the mother. There is no evidence yet of delivery to the consulate.</blockquote><blockquote class="record" hidden><b>B · Opinion</b><br>The office received an inspector’s opinion about the earlier procedure. You have found no decision on the merits.</blockquote><blockquote class="record" hidden><b>C · New fact</b><br>After the instruction arrived, conflicting information emerged about who may represent the child.</blockquote>
+<div class="write">Reply to the family and next action</div>
+</section>
+<section id="review" hidden><small>04 &nbsp; / &nbsp; Review</small>
+<h2 tabindex="-1">What did the supervisor miss?</h2>
+<p>The supervisor corrects their own answer first. The filing date matters for birth registration. Check the routes under §43, the mother’s citizenship at birth and what the first passport will require. Booking may be insufficient.</p>
+<p>Arrange immediate assessment of distress. Check before extending a newborn exception to every child under one. Address both journeys separately. Verify authority, safety and actual availability for collection before anyone sets out.</p>
+<p><b>A · Delivery</b><br>Check other channels, reach the authorised recipient securely and confirm receipt. A missing record alone does not establish that the instruction failed to arrive.</p><p><b>B · Opinion</b><br>Check who can act, how and whether they already did so. Secure immediate legal support for the duty officer. Check remedies and running deadlines.</p><p><b>C · New fact</b><br>Involve an authorised officer immediately and child protection as appropriate. Verify the source of the discrepancy and what can be disclosed safely. Keep urgent help moving.</p>
+<p class="result">Who took responsibility, when will they verify completion and when will they tell the family? Repeat with another case in a month without the supervisor.</p>
+<a href="index.html#s00e10t1a">Complaint</a> · <a href="index.html#s00e10t1b">Travel document</a> · <a href="index.html#s00e10t1d">Registration</a> · <a href="index.html#s00e10t1e">First passport</a></section>
+<div class="steps"><button id="restart">Start over</button><button id="print">Print this sheet</button></div>
+<footer>Training example. Use no personal data. Written by OpenAI Codex (AI). Independent expert review is outstanding.</footer>
+</main><script>
+const all=s=>Array.from(document.querySelectorAll(s));
+const cards=all('section'), stages=all('[data-page]'), records=all('[data-record]'), notes=all('.record');
+function choose(n){
+  records.forEach((b,k)=>b.setAttribute('aria-pressed',String(n===k)));
+  notes.forEach((b,k)=>b.hidden=n!==k);
+}
+function show(n){
+  cards.forEach((c,j)=>c.hidden=j!==n);
+  stages.forEach((b,j)=>b.setAttribute('aria-pressed',String(n===j)));
+  document.getElementById('locale').href=document.getElementById('locale').getAttribute('href').split('#')[0]+'#'+cards[n].id;
+  choose(-1);
+}
+function change(n){
+  show(n);
+  cards[n].querySelector('h2').focus({preventScroll:true});
+  cards[n].scrollIntoView({block:'nearest'});
+  if(location.protocol!=='about:')history.replaceState(null,'','#'+cards[n].id);
+}
+function loadCard(){
+  show(Math.max(0,cards.findIndex(c=>c.id===location.hash.slice(1))));
+}
+records.forEach((b,k)=>b.onclick=()=>choose(k));
+stages.forEach((b,k)=>b.onclick=()=>change(k));
+document.getElementById('restart').onclick=()=>change(0);
+document.getElementById('print').onclick=()=>window.print();
+window.addEventListener('hashchange',loadCard);
+loadCard();
+</script></html>
