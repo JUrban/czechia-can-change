@@ -48,7 +48,34 @@ apart = [(1, 1, 0, 0), (0, 0, 1, 1)]
 assert project(joint) == project(apart) == [2, 1, 1, 1, 1]
 assert [sum(any(row) for row in h) for h in (joint, apart)] == [1, 2]
 
+with (here / 'regions.csv').open() as f:
+    data = csv.reader(f)
+    header = next(data)
+    yr = [tuple(map(int, row)) for row in data]
+assert [r[0] for r in yr] == list(range(2020, 2026))
+assert [sum(q) for q in list(zip(*yr))[1:4]] == [2290, 554, 93]
+assert sum(n - e - c for _, n, e, c, *_ in yr) == 1643
+assert [r[-2] - r[-1] for r in yr] == [157, 72, 141, 84, 78, 46]
+assert yr[-1][4] - yr[-1][5] == 91
+assert 2 * (12 + 4 + 4) * 750 == 30000
+
 if '--raw' in sys.argv:
+    # Read only template labels. Do not copy any workbook rows into the evidence.
+    with zipfile.ZipFile(cache / 'WCOMB2') as z:
+        def xml(path):
+            return ET.fromstring(z.read(path))
+        names = [s.get('name') for s in xml('xl/workbook.xml').findall('.//{*}sheet')]
+        text = [''.join(t.itertext()) for t in xml('xl/sharedStrings.xml').findall('{*}si')]
+        for title in ('Evidence stížností 2024', 'Vzorový list'):
+            sheet = xml(f'xl/worksheets/sheet{names.index(title)+1}.xml')
+            labels = {c.get('r'): text[int(c.findtext('{*}v'))]
+                      for c in sheet.findall(".//{*}row[@r='4']/{*}c") if c.get('t') == 's'}
+            assert [labels[a] for a in ('B4', 'C4', 'S4', 'T4')] == [
+                'Jméno', 'Příjmení', 'Odpovědná osoba', 'Splnění nápravného opatření']
+    report = (cache / 'WCZF9.txt').read_text().split('\f')
+    for r in yr:
+        for i, p in enumerate([8, 8, 8, 10, 10, 11, 11], 1):
+            assert str(r[i]) in report[p - 1].split(), (r, p)
     def get(k):
         if zipfile.is_zipfile(cache / k):
             with zipfile.ZipFile(cache / k) as z:
@@ -68,10 +95,20 @@ if '--raw' in sys.argv:
     assert 'specializované nemocnice / centra" (n = 8)' in ' '.join(pages[31].split()).lower()
     assert table['S'][-2] == 9
     tests = {
+        'WCL290': ['161. V § 93', 'identifikační údaje stěžovatelů se v evidenci', 'dnem 1. ledna 2026'],
+        'WCO15': ['přečte zapisující celý zápis', 'jmenný rejstřík', 'elektronicky e-mailem'],
+        'WCO43': ['jmenován ředitelem FNOL', 'pouze v rámci Fakultní nemocnice Olomouc'],
+        'WCOP2': ['by registered mail', 'cannot be used for complaints and applications', 'guaranteed electronic signature'],
+        'WCOLP': ['ve lhůtě 60 dnů', 'aniž se k ní nejprve vyjádřil', 'do 120 dnů', '19. 1. 2026'],
+        'WCZF9': ['3 správními orgány', 'v průměru do 46 dnů', 'Centrální seznam nezávislých odborníků'],
+        'WCZF2': ['Proběhlo 8 rozhovorů', 'obava z následků'],
+        'WCZF7': ['150 odpovědí', 'Disk/složka mimo'],
+        'WCOMB1': ['Jméno a příjmení stěžovatele'],
         'WCPO': ['Zákrok, při kterém bylo použito', 'při použití pout podle § 54'],
         'WCMP': ['O každém použití donucovacích prostředků', 'vyrozumět nejbližší útvar policie'],
         'LTHOSP': ['pro každé pracoviště zdravotnického zařízení zvlášť', 'nejpozději do 60 dnů',
-                   'zavést interní systém hodnocení kvality', 'pokud z tohoto zákona'],
+                   'zavést interní systém hodnocení kvality', 'pokud z tohoto zákona', '5 pracovních dnů', 'náhrada platu nebo mzdy',
+                   '60 dnů ode dne doručení jejího vyřízení', 'lhůta pro vyřízení stížnosti podle bodu 2 nebo 3'],
         'WCENG': ['by five votes to two', 'unanimously, that there has been a violation',
                   'twenty days and one month', 'the information exchanged between the police officers'],
         'WCDEC': ['26074/18', '123. Soud nejprve'],
@@ -95,4 +132,4 @@ if '--raw' in sys.argv:
         doc = get(k)
         for fragment in fragments:
             assert fragment in doc, (k, fragment)
-print(len(refs), 'readings, 7 provider groups, 7 column totals and 2 contrasting histories checked.')
+print(len(refs), 'readings plus LTHOSP, SHNU, 2 histories and regional series checked.')
