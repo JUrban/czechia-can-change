@@ -1,0 +1,139 @@
+"""Independent counts for two OP TAK voucher calls. No personal data in the extract."""
+import csv
+from collections import Counter
+from decimal import Decimal as D
+from pathlib import Path
+import hashlib
+import argparse
+import re
+
+HERE = Path(__file__).resolve().parent
+CACHE = HERE.parents[1] / '.cache'
+CALLS = ('23_009','24_043')
+FIELDS = ['call','basis','observed','under_490','490_to_lt500','500_to_lt510','510_to_lt740',
+          '740_to_lt750','at_750','gt750_to_760','over_760','czk','eu_czk']
+BINS = (490000,500000,510000,740000,750000,760000)
+
+
+def bin_index(x):
+    for i,limit in enumerate(BINS):
+        if x < limit:
+            return i if i<5 else 6
+        if limit==750000 and x==limit:
+            return 5
+    return 6 if x==760000 else 7
+
+
+def source_rows():
+    from openpyxl import load_workbook
+    # Include every row in both full project-code ranges. Match by code only.
+    with (CACHE/'DGDEC').open('rb') as f:
+        book=load_workbook(f,read_only=True,data_only=True)
+        assert book.sheetnames==['Sheet1']
+        for n,r in enumerate(book.active.values,1):
+            if n==4:
+                assert r[7]=='Registrační číslo projektu' and r[14]=='IČ příjemce'
+                assert 'právních aktech celkové způsobilé' in r[27]
+                assert 'žádostech o platbu celkové způsobilé' in r[31]
+                assert 'příspěvek Unie' in r[28] and 'příspěvek Unie' in r[32]
+                assert 'hodnota veřejné zakázky' in r[45] and 'Cena veřejné zakázky' in r[46]
+            for k in CALLS:
+                if str(r[7]).startswith('CZ.01.01.01/05/'+k+'/'):
+                    yield k,n,r
+        assert n==50905
+
+
+def compute():
+    all_rows=list(source_rows())
+    assert len(set(r[7] for k,n,r in all_rows))==len(all_rows)==811
+    assert all(len(str(r[14]))==8 for k,n,r in all_rows)
+    by_firm={}
+    output=[]
+    for call,bounds in zip(CALLS,[(1308,1702),(1814,2229)]):
+        records={n:r for k,n,r in all_rows if k==call}
+        assert sorted(records)==list(range(bounds[0],bounds[1]+1))
+        by_firm[call]={}
+        for label,j in [('all',None),('act',27),('claim',31),('closed',31)]:
+            data=[r for r in records.values() if j is None or
+                  (r[j] is not None and (label!='closed' or r[11] in ('PP41','PP42')))]
+            by_firm[call][label]={r[14] for r in data}
+            if label=='all':
+                print(call,'observed statuses',Counter(r[11] for r in data))
+                continue
+            assert all(r[j+1] is not None for r in data)
+            vals=[D(str(r[j])) for r in data]
+            eu=[D(str(r[j+1])) for r in data]
+            for x,y in zip(vals,eu):
+                assert min(abs(y-x*D(f)) for f in (['.75'] if call=='24_043' else ['.50','.75'])) <= D('.01')
+            bins=Counter(map(bin_index,vals))
+            output.append([call,label,len(data)]+[bins[i] for i in range(8)]+[sum(vals),sum(eu)])
+            if call=='24_043' and label=='closed':
+                assert sum(min(x/2,250000) for x in vals)==D('39303286.82')
+                assert sum(eu)==D('84917510.07')
+        # Reconcile the same project in two columns. A claim is not a new independent observation.
+        lo,hi=(490000,500000) if call=='23_009' else (740000,750000)
+        def inside(x):
+            return x is not None and (lo<=x<hi if call=='23_009' else lo<=x<=hi)
+        band=[r for r in records.values() if inside(r[27])]
+        overlap=(len(band), len({r[14] for r in band}), sum(r[31] is not None for r in band),
+                 sum(inside(r[31]) for r in band))
+        assert overlap==((173,165,172,166) if call=='23_009' else (108,105,42,41))
+        print('Projects, recipients, with claim, within same band',call,overlap)
+        if call=='24_043':
+            listed=[r for r in records.values() if r[36]]
+            assert len(listed)==12 and sum(r[47] is not None for r in listed)==1
+            assert sum(r[27]!=r[46] for r in listed)==4
+            assert sum(r[27]>750000 for r in records.values() if r[27] is not None)==52
+            assert [records[1965][j] for j in (27,45,46)]==[1995000,2700000,2725500]
+            assert [records[1927][j] for j in (27,45,46,47)]==[1967000,2000000,1967000,1967000]
+    a,b=by_firm.values()
+    for label in a:
+        sizes=(len(a[label]),len(b[label]),len(a[label]&b[label]))
+        print('Distinct recipient numbers, II, IV, both',label,sizes)
+        if label=='all': assert sizes==(365,382,110)
+        if label=='closed': assert sizes==(336,174,59)
+    return [[str(v) for v in row] for row in output]
+
+
+def check():
+    parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--raw',action='store_true')
+    parser.add_argument('--write',action='store_true')
+    args=parser.parse_args()
+    file=HERE/'counts.csv'
+    with (HERE/'readings.csv').open() as source:
+        readings=list(csv.DictReader(source))
+    used=set()
+    for path in HERE.glob('*.md'):
+        used.update(re.findall(r'\[([A-Z][A-Z0-9]+)\b',path.read_text()))
+    assert len(used)==len(readings)==20 and used=={r['id'] for r in readings}
+    if args.raw or args.write:
+        for record in readings:
+            assert hashlib.sha256((CACHE/record['id']).read_bytes()).hexdigest()==record['sha256']
+        actual=compute()
+        if args.write:
+            with file.open('w') as f:
+                w=csv.writer(f,lineterminator='\n')
+                w.writerow(FIELDS)
+                w.writerows(actual)
+    with file.open() as f:
+        header,*rows=csv.reader(f)
+    assert header==FIELDS and len(rows)==6
+    assert [bin_index(n) for n in (489999,490000,499999,500000,510000,740000,750000,750001,760000,760001)]==[0,1,1,2,3,4,5,6,6,7]
+    assert 24*3+24+16==112 and 112*600==67200
+    assert 30-(25+5)==0 and (30+20)-25==25
+    if args.raw or args.write:
+        assert actual==rows
+    for row in rows:
+        assert int(row[2])==sum(int(x) for x in row[3:11])
+    assert [int(r[2]) for r in rows]==[360,359,359,402,185,181]
+    assert [int(r[4]) for r in rows[:2]]==[173,166]
+    assert [int(r[7])+int(r[8]) for r in rows[3:5]]==[108,41]
+    assert all(int(r[9])==0 for r in rows[3:])
+    assert D(rows[-1][-1])-D('39303286.82')==D('45614223.25')
+    assert D(499999)*D('.75')-D(500000)*D('.50')==D('124999.25')
+    print('Six distributions checked. The scenario fixes quantities and participation.')
+
+
+if __name__=='__main__':
+    check()

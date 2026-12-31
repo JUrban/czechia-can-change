@@ -1,0 +1,41 @@
+# Who places the next order?
+
+Working note, 31 December 2026. A check on the first recommendation in the [cabinet brief](https://josefurban.eu/czechia-can-change/why-czechia.pdf#page=4). [Czech files and revised advice](README.md) · [Sources](readings.csv)
+
+The vouchers helped firms order work from scientists. A Czech minister wants customers to order goods from those firms. Look at the direction of the invoice before claiming that one finding supports the other.
+
+## Go back to the Dutch lottery after the first invoice
+
+The first evaluation of the Dutch September 2004 lottery put additional assignments to research institutions at about eight per ten vouchers [CANLV]. A later CPB study returned to the applicants. It also studied two 2005 rounds [ORD18]. Its findings change the weight we give the example.
+
+**Did the first result travel?** Table 6.1 in the later study puts the effect on the probability of giving a knowledge institution work during the two 2005 rounds at +73 points (95% interval +62 to +84) and +52 (+36 to +68). The difference owes much to what firms that lost did. Even the deadline matters. Some firms redeemed late. Footnote 14 explains why counting those winners without knowing subsequent commissions among controls could overstate the effect. Ask the Czech evaluator to collect outcomes over the same period for both groups.
+
+**Whose answers survived?** Start with 100 winners and 944 unsuccessful applicants in 2004. Table 4.1 lists 98 and 345 in the survey sample. Only 47 and 169 answered. Similar response percentages among those sampled, about 48% and 49%, can conceal different reasons for answering. The lottery helped with selection at the start. It could not make missing survey responses random.
+
+**Did a firm commission more work later?** Table 6.5 estimates a change in the probability of assigning work to a knowledge institution after the voucher period. The adjusted marginal effect for 2004 is **+11 percentage points, 95% interval −6 to +28**. Follow-up extended a little over a year and a half beyond the voucher period. Table E3 has 43 winners and 155 others in this model. Its 0.51 is a logit coefficient, with p = 0.18. We use the reported probability effect. The estimate permits a meaningful lasting gain as well as no gain. Calling persistence proven or disproven would go too far.
+
+This model adjusts for employment and later participation and wins in the 2005 rounds. Those later events might themselves respond to the first win. Conditioning on them could block part of a lasting effect or introduce a difference between the groups. We would want the unconditional comparison by original assignment as well. In the 2005 rounds the estimated changes were +3 points (−14 to +20) and −9 (−26 to +7). The firms had even less time for another commission. A project brought forward could depress the later count.
+
+**Did anything change in the workshop?** Table 5.1 reports +19 points for completing an improvement to an existing process, with rounded bounds of 0 to +37. For a new process the estimate was −2 points (−16 to +12). For process innovation as a whole it was +9 (−8 to +27). Respondents might describe the same activity differently. There are several outcomes in the table. The authors are cautious. Improving a process already in use may be valuable even if the firm never orders anything more from the laboratory.
+
+**Did sales follow?** Section 5.1 says too few winners supplied the relevant information to analyse the share of sales from new or substantially improved products. That measure would still fall short of observing whether a particular customer came back. A Czech follow-up that loses the sales records will inherit the same problem.
+
+## The Singapore firm that had never supplied the buyer
+
+In 2024 City Developments Limited (CDL) started helping SMEs measure emissions and prepare reports with support from Enterprise Singapore [CASGQ]. A larger firm has its own reason to help. It needs information from its supply chain to account for indirect emissions. Its staff can say precisely what evidence is missing. In the official remarks of 7 October 2025 the graduating group numbered 42 [ORD25].
+
+Two stories in the speech describe different gains. Paints and materials company Gush mapped its product life cycle and identified higher-emission activities, including logistics as a target for change. The minister reports cost savings. There is no cost ledger in the speech. For a Czech analyst an improved production process would deserve separate attention even without a new buyer.
+
+V-Plus Agritech reportedly had no prior supplier relationship with CDL. The minister attributes a partnership on a demonstration farm to programme participation. CDL’s 2026 report describes work with V-Plus to establish the MicroFarm at City Square Mall [ORD23]. That is more evidence of a concrete collaboration than a graduation count. The buyer and the speaker are both parties to the programme story. The report cannot establish what would have happened without it. Neither source gives a paid repeat order, quantity, margin, procurement method or a comparison with other potential suppliers. A demonstration can serve education, publicity and testing all at once.
+
+## What to ask the Czech buyer before inviting suppliers
+
+A buyer should give a real, non-exclusive problem and a performance requirement before seeing grant applications. Let more than one laboratory offer a route to verification. Publish equivalent ways to demonstrate capability where possible. If the buyer can select the entrants, certify their readiness and then insist on exclusive rights to the result, public funding may end up paying for its private supplier development. Check intellectual property, independence, competition and state aid before the invitation. Participating in a voucher scheme confers no right to a later public order.
+
+Give the [regional purchasing team](../procurement/druhy.md) a case to rehearse. A small manufacturer passes a test but cannot finance the first run. A second has enough finance and fails. A third has an interested customer, passes and receives only a subsidised demonstration order. Ask each officer to identify the missing decision and the party who can change it. Then ask which of the three should count as a repeat customer. None yet.
+
+**Proposed evidence rule.** Count two distinct paid commercial commitments for the supported output by the same independent customer, excluding a split invoice on the original contract, related-party purchases and purchases paid for by the pilot. Verify a sample with authority from the parties. Report the first order, repeat orders, other new customers and internal cost savings separately. Record the date of the order and the date paid. A late-paying customer can move an otherwise identical order beyond the observation window. For capital goods rarely reordered within two years, publish the longer follow-up in advance and use installation and independent follow-on buyers as separate outcomes.
+
+**Cost the follow-up before promising it.** A first review of 24 authorised cases at three hours each, plus 24 hours for second readings and 16 for a summary, would use 112 hours. At an illustrative loaded CZK 600 an hour this is CZK 67,200 of staff time. Buyer and firm time, secure access and any external review are additional. Use an existing monitoring allocation only if allowed and name the work displaced. Without authority to access sensitive records, start with voluntary de-identified examples and report the resulting selection limits. No firm has been contacted.
+
+A file review cannot estimate an effect. If a future oversubscribed call lawfully allows a draw among equally eligible firms, predeclare assignment, outcomes and follow-up for all entrants, recording which firms share customers. Keep the treatment groups intact when some winners never order a test. Show missing outcomes explicitly. For example, 30 verified repeat sales and 20 unknowns among 100 winners give bounds of 30–50%. With 25 verified and 5 unknown among 100 controls the range is 25–30%. The possible difference starts at zero and ends at 25 points, even before sampling uncertainty. These invented figures show why counting replies alone can be misleading.
