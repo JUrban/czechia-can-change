@@ -6,7 +6,7 @@ from decimal import Decimal as D, ROUND_HALF_UP
 from collections import defaultdict
 escape=html.escape
 from datetime import date
-version='0.31.0'
+version='0.32.0'
 def rows(name):
     with open('evidence/'+name+'.csv') as f:return list(csv.DictReader(f))
 def f(value,places=2):
@@ -160,7 +160,7 @@ shutil.copy('research/care/README.md',out/'research/care-notes.md')
 shutil.copy('research/schools/README.md',out/'research/school-notes.md')
 shutil.copy('research/homes/README.md',out/'research/supply-notes.md')
 shutil.copy('research/media/README.md',out/'research/media-notes.md')
-for folder in ('research/labs','research/tax-amendment','research/clinical-return','research/appeals','research/dissent','research/course-work','research/rotation','research/ward'):
+for folder in ('research/labs','research/tax-amendment','research/clinical-return','research/appeals','research/dissent','research/course-work','research/rotation','research/ward','research/land','research/succession'):
     (out/folder).mkdir(parents=True,exist_ok=True)
     for path in Path(folder).iterdir():
         if path.suffix in ('.md','.csv'):shutil.copy(path,out/path)
@@ -175,6 +175,10 @@ for i,sheet in enumerate(division.pages):
 import bonus
 for i,sheet in enumerate(bonus.pages):
     (out/sheet).write_text(bonus.render(i))
+import land, succession
+for module in (land,succession):
+    for i,sheet in enumerate(module.pages):
+        (out/sheet).write_text(module.render(i))
 import witness
 for i,sheet in enumerate(witness.pages):
     (out/sheet).write_text(witness.render(i,parts))
@@ -209,6 +213,14 @@ def page(key,category,label,title,contents,cls=''):
         name='English' if lang=='cs' else 'Česky'
         alternate=f'<a href="#s{pair}">{name} · {locations[pair]} →</a>'
     tool=''
+    if key.startswith('00') and key[3:] in ('04c1','04c1e','04c1g','04c1i'):
+        action='Obsadit čtyři sekce' if lang=='cs' else 'Cover four sections'
+        dest='nastupci.html' if lang=='cs' else 'successors.html'
+        tool=f'<a class="tool" href="{dest}">{action} →</a>'
+    if key.startswith('00') and key[3:] in ('07p1','07p1m','07p1n','07p1o','07p1w'):
+        action='Změnit body a rezervu' if lang=='cs' else 'Change the scores and reserve'
+        dest='mez.html' if lang=='cs' else 'strip.html'
+        tool=f'<a class="tool" href="{dest}">{action} →</a>'
     if key.startswith(('00c06p1','00e06p1')) and key[5:] in ('p1','p1i','p1l','p1q','p1r','p1v','p1w'):
         action='Rozdat tři výpovědi' if lang=='cs' else 'Run the witness exercise'
         dest=witness.pages[int(lang=="en")]
@@ -334,7 +346,7 @@ pages.append(f'''<article id="start" lang="cs" class="sheet cover"><div class="r
 <p class="subtitle" lang="en">What Czechia can change</p>
 <p class="choices"><a href="#s00c01">Čtyři rozhodnutí →</a><a href="#s00e01" lang="en">Four decisions →</a></p>
 {graphic()}
-<p class="covernote"><a href="proc-cesko.pdf">10 stran PDF ↓</a> &nbsp; / &nbsp; <a href="why-czechia.pdf" lang="en">10-page PDF ↓</a> &nbsp; / &nbsp; <a href="#guide">Všechna PDF · All papers</a><br><a href="svedek.pdf">Kdo to viděl? ↓</a> &nbsp; / &nbsp; <a href="witness.pdf" lang="en">Who saw it? ↓</a><br><a href="lide.pdf">Jak vychovat ředitele ↓</a> &nbsp; / &nbsp; <a href="leaders.pdf" lang="en">Developing directors ↓</a><br><a href="#s00c01a">14 rozhodnutí v kostce</a> &nbsp; / &nbsp; <a href="#s00e01a" lang="en">14 decisions at a glance</a></p>
+<p class="covernote"><a href="proc-cesko.pdf">10 stran PDF ↓</a> &nbsp; / &nbsp; <a href="why-czechia.pdf" lang="en">10-page PDF ↓</a> &nbsp; / &nbsp; <a href="#guide">Všechna PDF · All papers</a><br><a href="nastupci.pdf">Kdo převezme sekci? ↓</a> &nbsp; / &nbsp; <a href="successors.pdf" lang="en">Who takes over? ↓</a><br><a href="lide.pdf">Jak vychovat ředitele ↓</a> &nbsp; / &nbsp; <a href="leaders.pdf" lang="en">Developing directors ↓</a><br><a href="#s00c01a">14 rozhodnutí v kostce</a> &nbsp; / &nbsp; <a href="#s00e01a" lang="en">14 decisions at a glance</a></p>
 <p class="credit">Text a výpočty vytvořil OpenAI Codex (AI). Nezávislé odborné posouzení dosud chybí.<br><span lang="en">Written by OpenAI Codex (AI). Independent expert review is outstanding.</span><br>josefurban.eu &nbsp; · &nbsp; JUrban/czechia-can-change</p></div>
 <div class="foot"><a href="#contents">Příloha &nbsp; / &nbsp; Evidence annex →</a><span>31. 12. 2026</span></div></article>''')
 from math import ceil
@@ -655,13 +667,15 @@ with sync_playwright() as pw:
     bonus.check(browser,out)
     deadline.check(browser,out)
     dissent.check(browser,out)
+    land.check(browser,out)
+    succession.check(browser,out)
     witness.check(browser,out)
     journey.check(browser,out)
     course.check(browser,out)
     browser.close()
 from zipfile import ZipFile, ZIP_DEFLATED
 # Resolve the site contents only after data.zip is written, including on the first build.
-for name,files in [('site/data.zip',list(out.glob('evidence/*'))+list(out.glob('research/*.md'))+list(out.glob('research/defence/*'))+list(out.glob('research/longcare/*'))+list(out.glob('research/sequence/*'))+list(out.glob('research/officials/*'))+list(out.glob('research/causes/*'))+list(out.glob('research/leadership/*'))+list(out.glob('research/permit-decisions/*'))+list(out.glob('research/labs/*'))+list(out.glob('research/tax-amendment/*'))+list(out.glob('research/clinical-return/*'))+list(out.glob('research/appeals/*'))+list(out.glob('research/dissent/*'))+list(out.glob('research/course-work/*'))+list(out.glob('research/rotation/*'))+list(out.glob('research/ward/*'))),('output/github-pages.zip',out.rglob('*'))]:
+for name,files in [('site/data.zip',list(out.glob('evidence/*'))+list(out.glob('research/*.md'))+list(out.glob('research/defence/*'))+list(out.glob('research/longcare/*'))+list(out.glob('research/sequence/*'))+list(out.glob('research/officials/*'))+list(out.glob('research/causes/*'))+list(out.glob('research/leadership/*'))+list(out.glob('research/permit-decisions/*'))+list(out.glob('research/labs/*'))+list(out.glob('research/tax-amendment/*'))+list(out.glob('research/clinical-return/*'))+list(out.glob('research/appeals/*'))+list(out.glob('research/dissent/*'))+list(out.glob('research/course-work/*'))+list(out.glob('research/rotation/*'))+list(out.glob('research/ward/*'))+list(out.glob('research/land/*'))+list(out.glob('research/succession/*'))),('output/github-pages.zip',out.rglob('*'))]:
     with ZipFile(name,'w',compression=ZIP_DEFLATED) as z:
         for file in files:
             if file.is_file():z.write(file,file.relative_to(out))

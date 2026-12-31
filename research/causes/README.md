@@ -33,7 +33,11 @@ Combine recruitment with access to specialists. A better selection panel alone c
 
 Require a comparison of work quality, review outcomes, waiting time and the cost of cover at *both* offices. Review cancelled competitions and people who did not accept. Audit requests for help from small municipalities, including requests that could not be served. The Dutch merger evidence (CALOC) weakens the case for changing municipal boundaries solely for economy. It leaves particular local reorganisations open.
 
-### 3. Price a promise while the vote can change it
+Two additions in 0.32.0. Use the [simultaneous vacancy test](../succession/README.md) to check for repeated names and hidden losses elsewhere. In buying, ask whether suppliers can enter even where expertise is strong. The [2012 evidence](../succession/brief.md) suggests a role for tender design. Test quality, time and total cost before requiring another round.
+
+### 3. Price the final text and vote on what endures
+
+The [2020 vote](../tax-amendment/README.md) changes the test. A cost and warning were available. Require a second demonstration of what the law will actually do if nobody votes again. Ask a payroll clerk to implement the text on the first day after the advertised expiry. Offer a durable and a complete temporary option. Review what the majority intended and the amounts paid separately. A difference of political views can survive a correct calculation.
 
 Combine advance costing with a return for a later decision. Dutch CPB assessed eight parties' submissions voluntarily in 2023 (CA10). CAAUD separately found problems with the justification of nearly two thirds of 26 bills from 2020. A party manifesto and a government bill are different objects. Singapore's protection of past reserves (CA8) is institutionally distinct. Czechia already has evaluation, with weak use in decisions reported by the OECD (CA3).
 

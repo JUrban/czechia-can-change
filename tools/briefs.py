@@ -5,6 +5,10 @@ from lxml import html
 
 root='https://josefurban.eu/czechia-can-change/'
 papers=[
+        ('c','cs','Kdo převezme sekci?','Co může Česko změnit','Text vytvořil OpenAI Codex (AI). Nezávislé odborné posouzení chybí.','nastupci.pdf',['04c1']+['04c1'+s for s in 'abcdefghi']),
+        ('e','en','Who takes over?','What Czechia can change','Written by OpenAI Codex (AI). Independent expert review is outstanding.','successors.pdf',['04c1']+['04c1'+s for s in 'abcdefghi']),
+        ('c','cs','Komu patří mez?','Co může Česko změnit','Text vytvořil OpenAI Codex (AI). Nezávislé odborné posouzení chybí.','mez.pdf',['07p1']+['07p1'+s for s in 'abcdefghijklmnopqrstuvw']),
+        ('e','en','Who owns the strip?','What Czechia can change','Written by OpenAI Codex (AI). Independent expert review is outstanding.','strip.pdf',['07p1']+['07p1'+s for s in 'abcdefghijklmnopqrstuvw']),
         ('c','cs','Kdo to viděl?','Co může Česko změnit','Text vytvořil OpenAI Codex (AI). Nezávislé odborné posouzení chybí.','svedek.pdf',['06p1']+['06p1'+s for s in 'abcdefghijklmnopqrstuvw']),
         ('e','en','Who saw it?','What Czechia can change','Written by OpenAI Codex (AI). Independent expert review is outstanding.','witness.pdf',['06p1']+['06p1'+s for s in 'abcdefghijklmnopqrstuvw']),
         ('c','cs','Druhá návštěva','Co může Česko změnit','Text vytvořil OpenAI Codex (AI). Nezávislé odborné posouzení chybí.','cesta.pdf',['10t1']+['10t1'+s for s in 'abcdefghijklmnopqrs']),

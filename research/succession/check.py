@@ -49,4 +49,8 @@ if '--raw' in sys.argv:
         doc=' '.join((cache/(key+'.txt')).read_text().split())
         for s in terms:
             assert s in doc,(key,s)
+guide=(here/'questions.md').read_text().split('## ')[1:9]
+assert len(guide)==8
+for part in guide:
+    assert [line[:2] for line in part.splitlines()[1:] if line[:1].isdigit()]==[str(i)+'.' for i in range(1,9)]
 print('Nine turnover rows, shared candidates, three resource cases and the five-year ramp checked.')
