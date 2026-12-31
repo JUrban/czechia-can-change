@@ -266,3 +266,15 @@ article[id*="06f1"] .scroll :is(td,th){overflow-wrap:anywhere;padding:.56em .32e
 :is([id^="s00c10t1"],[id^="s00e10t1"]) :is(td,th){overflow-wrap:anywhere;padding:.6em .24em}
 :is([id^="s00c10t1"],[id^="s00e10t1"]) table{min-width:0;font-size:.88em}
 }
+@media print{
+.guide .outline>div{padding:.039em 0}
+.paper:is([id^="s00c06p1"],[id^="s00e06p1"]) .copy{font-size:13.35pt;line-height:1.58}
+.paper:is(#s00c06p1e,#s00e06p1e,#s00c06p1f,#s00e06p1f,#s00c06p1k,#s00e06p1k,#s00c06p1q,#s00e06p1q,#s00c06p1w,#s00e06p1w) .copy{font-size:12.85pt;line-height:1.54}
+}
+:is([id^="s00c06p1"],[id^="s00e06p1"]) :is(td,th){text-align:left}
+:is(#s00c06p1w,#s00e06p1w,#s00c06p1f,#s00e06p1f,#s00c06p1t,#s00e06p1t) :is(td,th):not(:first-child){text-align:right}
+@media screen and (max-width:530px){
+:is([id^="s00c06p1"],[id^="s00e06p1"]) .scroll :is(td,th){overflow-wrap:anywhere;padding:.6em .24em;hyphens:auto}
+:is([id^="s00c06p1"],[id^="s00e06p1"]) table{min-width:0;font-size:.88em}
+:is(#s00c06p1t,#s00e06p1t,#s00c06p1f,#s00e06p1f) table{font-size:.77em}
+}

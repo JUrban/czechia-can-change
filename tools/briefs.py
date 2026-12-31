@@ -5,6 +5,8 @@ from lxml import html
 
 root='https://josefurban.eu/czechia-can-change/'
 papers=[
+        ('c','cs','Kdo to viděl?','Co může Česko změnit','Text vytvořil OpenAI Codex (AI). Nezávislé odborné posouzení chybí.','svedek.pdf',['06p1']+['06p1'+s for s in 'abcdefghijklmnopqrstuvw']),
+        ('e','en','Who saw it?','What Czechia can change','Written by OpenAI Codex (AI). Independent expert review is outstanding.','witness.pdf',['06p1']+['06p1'+s for s in 'abcdefghijklmnopqrstuvw']),
         ('c','cs','Druhá návštěva','Co může Česko změnit','Text vytvořil OpenAI Codex (AI). Nezávislé odborné posouzení chybí.','cesta.pdf',['10t1']+['10t1'+s for s in 'abcdefghijklmnopqrs']),
         ('e','en','The second visit','What Czechia can change','Written by OpenAI Codex (AI). Independent expert review is outstanding.','journey.pdf',['10t1']+['10t1'+s for s in 'abcdefghijklmnopqrs']),
         ('c','cs','Kdo doplatí kurz?','Co může Česko změnit','Text vytvořil OpenAI Codex (AI). Nezávislé odborné posouzení chybí.','kurz.pdf',['09t1']+['09t1'+s for s in 'abcdefghijklmnopqrs']),
