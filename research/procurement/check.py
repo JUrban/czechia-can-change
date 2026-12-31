@@ -185,7 +185,7 @@ def main():
     raw = parser.parse_args().raw
     readings = read_csv('readings.csv')
     sources = {r['id']: r for r in readings}
-    assert len(sources) == len(readings) == len({r['sha256'] for r in readings}) == 77
+    assert len(sources) == len(readings) == len({r['sha256'] for r in readings}) == 112
     for r in readings:
         assert r['locator'] and r['url'].startswith('https://')
         assert re.fullmatch('[a-f0-9]{64}', r['sha256'])
@@ -212,7 +212,7 @@ def main():
     assert elapsed(published['280784'], '2022-12-12') == 15
     assert elapsed(award[-1]['contract_date'], published['302069']) == 143
     assert published['262891'] < published['280352'] < published['280784'] < published['282120']
-    print('77 records cited. Six publications, three references, four award rows, two supplier names.')
+    print('112 records cited. Six publications, three references, four award rows, two supplier names.')
     cost_checks()
     study_checks()
     print('Five delay scenarios, two price risks and eight uncertainty intervals checked.')

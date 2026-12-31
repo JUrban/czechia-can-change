@@ -15,13 +15,17 @@ Pro první dvě situace ověřte předběžnou tržní konzultaci a její zachyc
 
 [Tři firmy, stejná cena, žádná smlouva](leky.md) sleduje nákupy šesti nemocnic v Moravskoslezském kraji. Projděte si [541 kategorií](categories.csv) a rozlište, co se dá zjistit z veřejného profilu a co musí lékárník doložit z jiného záznamu. [Reprodukce v Pythonu](https://github.com/JUrban/czechia-can-change/blob/main/research/procurement/profiles.py).
 
+[Kolik stojí pátý podpis](univerzita.md) ukazuje, jakou část ceny převáží jediná reference při nákupu úklidu na Univerzitě Karlově a kdo má zjistit, zda pracovníci dostali slíbenou mzdu. [Jak se uklidí na 150 procent](kontrola.md) postupuje od předběžné konzultace k výpočtu měsíčního snížení ceny v Jihomoravském kraji. [Řádky o platbách](payments.csv) · [Ověření dokumentů a výpočtů](https://github.com/JUrban/czechia-can-change/blob/main/research/procurement/cleaning.py).
+
 ## Co rozhodne o příštím nákupu
 
 [Zkouška pro budoucího vedoucího](porada.md) začíná dvacet minut před poradou na kraji. Proč stejný návrh vychází ekonomovi jako příležitost ušetřit 30 tisíc Kč a vedoucí provozu jako ztráta 18 tisíc? [Rozbor studie o české reformě](price.md) zkouší nejsilnější námitku proti doporučení sdílet zkušeného nákupčího. Dokáže takový člověk něco změnit tam, kde dnešní uspořádání vyhovuje dodavateli i zadavateli?
 
+[Druhý nákup už povede kolegyně](druhy.md) navrhuje, jak využít zkušenosti Plzeňského a Libereckého kraje i nabídku ministerstva. Vyzkoušejte ve čtyřech případech, zda někdo umí po odchodu poradce udělat obtížné rozhodnutí sám.
+
 ## Reproducing the file checks
 
-Run `python3 research/procurement/check.py` from the repository. The optional `--raw` check uses the local copies of the 77 documents and their text extracts. To acquire the listed public documents, use the repository collector with lxml, curl and pdftotext installed. The two compressed workbooks alone total about 148 MB. Use an empty cache to compare a fresh acquisition with the original fingerprints. Sources may change or become unavailable.
+Run `python3 research/procurement/check.py` from the repository. The optional `--raw` check uses the local copies of the 112 documents and their text extracts. To acquire the listed public documents, use the repository collector with openpyxl, lxml, curl and pdftotext installed. The two compressed workbooks alone total about 148 MB. Use an empty cache to compare a fresh acquisition with the original fingerprints. Sources may change or become unavailable.
 
 ```sh
 python3 -c 'import csv
@@ -30,6 +34,9 @@ for row in csv.DictReader(open("research/procurement/readings.csv")):
 python3 tools/collect.py /tmp/handbook-purchase-sources.txt
 python3 research/procurement/check.py --raw
 python3 research/procurement/profiles.py --raw
+python3 research/procurement/cleaning.py --raw
 ```
+
+The cleaning script independently reads the cell expressions, bounds and cached values, without executing workbook code. It reconstructs a hypothetical inspection and directly compares 41 profile rows with the saved snapshot. The hospital script compares category fields, keeping the labels in the original language. Both also run offline without the flag.
 
 The check reads all 129,370 and 198,334 data rows from the respective OpenData sheets and keeps the twelve rows belonging to three selected reference numbers. It checks column BH within each procedure. Matching the subject of one procedure with a lot in another still requires judgement. An unchanged PDF fingerprint verifies the version read, and a phrase match checks the locator. Neither verifies the legal reading, gives supplier costs or establishes why a firm stayed out. The same Czech decision is available as both webpage and PDF. Count that as one case.
