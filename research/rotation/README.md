@@ -1,6 +1,6 @@
 # Ten working days before a change of post
 
-First reading, 31 December 2026. A question for the Czech foreign minister, state secretary and officials responsible for preparing future directors. See the [15 records](readings.csv) and existing register entries [CZP, OFL197, TZH](../../evidence/sources.csv). Try the [forty-minute Czech exercise](stridani.md) on a change of staff between agreement and payment. Public documents only. We have no internal posting files, interviews or observation of a handover.
+Working papers, 31 December 2026. A question for the Czech foreign minister, state secretary and officials responsible for preparing future directors. See the [source register](readings.csv) and existing register entries [CZP, OFL197, TZH, CZPROCED](../../evidence/sources.csv). See also [the second refusal after a successful complaint](cesta.md) in Czech. Try the [forty-minute Czech exercise](stridani.md) on a change of staff between agreement and payment. Public documents only. We have no internal posting files, interviews or observation of a handover.
 
 **A minister wants to send a promising official abroad to learn. Who pays the price if the other person who remembers why an EU compromise was accepted leaves at the same time?** On return, what would make a manager put the official in charge of a team?
 
