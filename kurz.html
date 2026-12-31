@@ -1,0 +1,219 @@
+<!doctype html><html lang="cs"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kurz a první úkol</title><style>
+*{box-sizing:border-box}
+body{margin:0;background:#f4f3ec;color:#102d43;font:1.04rem/1.5 system-ui,sans-serif}
+main{max-width:45rem;margin:auto;padding:1rem}
+nav{display:flex;justify-content:space-between}
+a,small,output{color:#00695d;font-weight:650;text-underline-offset:.18em}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #bd501e;outline-offset:3px}
+h1,h2{font-family:Georgia,serif;line-height:1.08;margin:.42em 0}
+h1{font-size:clamp(2rem,7vw,3rem)}h2{font-size:1.7rem}
+small{letter-spacing:.04em}
+section{background:white;padding:clamp(.85rem,3vw,1.8rem);margin:1em 0;border-top:.33rem solid #00695d}
+label{font-weight:bold;display:flex;justify-content:space-between;gap:.45rem;flex-wrap:wrap}
+input{display:block;width:100%;margin:0;accent-color:#00695d;min-height:44px}
+.steps{display:flex;gap:.5rem;flex-wrap:wrap}
+button{color:#102d43;background:#e1f3eb;border:1px solid #b9d1c9;border-radius:.28em;padding:0 .55em;font:inherit;min-height:44px;min-width:44px;cursor:pointer}
+dl{display:grid;grid-template-columns:1fr auto;column-gap:1rem}
+dd,td,output,strong{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap;margin:0}
+dt,dd,td,th{padding:.32em 0;border-bottom:1px solid #ccd7d3}
+dt:last-of-type,dd:last-of-type{font-weight:bold}
+table{width:100%;border-collapse:collapse;margin:1rem 0}
+th{text-align:left}th+th{text-align:right}
+.result{padding:.8rem 1rem;margin:.9rem 0;background:#102d43;color:white}
+@media(max-width:440px){main{padding:.6rem}td,th,button{font-size:.89rem}button{padding:0 .38em}.steps{gap:.3em}}
+@page{size:A4;margin:13mm}
+@media print{body{font-size:10pt;background:white;line-height:1.29}main{max-width:none;padding:0}
+section{padding:.45em 0;border-top:1pt solid #102d43;break-inside:avoid}
+input,nav,.steps{display:none}h1{font-size:18pt}h2{font-size:14pt}
+p,table,dl,.result{margin:.46em 0}.result{padding:.3em 0;color:#102d43;background:none;font-weight:bold}
+dt,dd,td,th{padding:.11em 0}}
+
+[hidden]{display:none!important}
+nav{column-gap:1rem}
+.steps{align-items:center}
+button[aria-pressed=true]{background:#102d43;color:white;border-color:#102d43}
+h2{font-size:clamp(1.35rem,5vw,1.66rem)}
+.orders{border-top:1px solid #00695d}
+strong,td{white-space:normal;text-align:left}
+th,td{vertical-align:top;padding:.55em .45em .55em 0;overflow-wrap:anywhere}
+th+th{text-align:left}
+blockquote{margin:1em 0;border-left:.3em solid #00695d;padding:.24em 1em;background:#f4f3ec}
+#change{padding-top:.8em}
+.lines{display:none}
+footer{padding:1.55em 0;font-size:.88em}
+@media print{
+.instructions,button,footer,noscript{display:none}
+.lines{display:block;color:#567;margin-top:1.5em}
+.lines:after{content:'';display:block;height:53mm;background:repeating-linear-gradient(white 0,white 9mm,#bdd5d0 9.1mm,#bdd5d0 9.3mm)}
+th,td{padding:.44em .7em .44em 0}
+body{font-size:11pt}
+}
+</style>
+<main><nav><a href="index.html#s00c09t1">← Kdo doplatí kurz?</a>
+<a id="locale" href="course.html" lang="en">English</a></nav>
+<h1>Kurz a první úkol</h1>
+<p class="instructions">Sadu A rozdejte na začátku, B za 14 dnů a C po šesti týdnech. Výuku vložte jednou, po A nebo B. Klíč nechte hodnotitelům. Docházku lze počítat samostatně.</p>
+<noscript>Pro přepínání zapněte JavaScript nebo si otevřete <a href="kurz.pdf">PDF</a>.</noscript>
+<div class="steps"><button data-page="A" aria-controls="A" aria-pressed="false">A</button><button data-page="B" aria-controls="B" aria-pressed="false">B</button><button data-page="C" aria-controls="C" aria-pressed="false">C</button><button data-page="R" aria-controls="R" aria-pressed="false">Výuka</button><button data-page="key" aria-controls="key" aria-pressed="false">Klíč</button><button data-page="model" aria-controls="model" aria-pressed="false">Docházka</button></div>
+<section id="A" >
+<small>Sada A &nbsp; / &nbsp; 20 min</small><h2>Co předáte nákupčímu?</h2>
+<p>Zaskakujete v kanceláři, která pořádá školení. Dostali jste dva návrhy objednávek od umělé inteligence. Jde o smyšlené příklady. Nic skutečně neposílejte. Tato pravidla platí i pro další sady.</p>
+<p><strong>Na každou objednávku odpovězte zvlášť.</strong> Předat nákupčímu, opravit a předat, nebo vrátit vedoucímu kanceláře k rozhodnutí? Chyba nesmí zdržet druhou dodávku.</p>
+<p>Platí poslední podepsaný požadavek s daným číslem. Kupujeme přesný počet kusů v celých baleních. Každá objednávka má vlastní limit včetně dopravy, závazné místo a nejzazší termín dodání. Ceny jsou konečné. Smíte opravit návrh podle jednoznačných podkladů. Výjimky povolit nesmíte. Objednává jen nákupčí.</p>
+<p>Uveďte rozhodující zdroj, výpočet a přesné znění pro nákupčího. Při vrácení napište, kdo má co ověřit a jak se obejít bez dodávky, pokud se věc do uzávěrky nevyřeší.</p>
+<div class="orders"><p><strong>A1.</strong> Podepsaná verze 1 žádá 120 složek F do sálu Jih nejpozději 14. dubna, limit 1 800 Kč. Podepsaná verze 2 mění pouze počet na 90. Nabídka uvádí 15 kusů F v balení, 240 Kč za balení, dopravu 90 Kč, dodání 14. dubna. Návrh uvádí osm balení, Jih, 14. dubna, celkem 2 010 Kč.</p>
+<p><strong>A2.</strong> Podepsaný požadavek uvádí 36 fixů M do sálu Sever do 15. dubna, limit 650 Kč. Nabídka uvádí šest kusů M v balení za 95 Kč, dopravu 80 Kč, dodání 14. dubna. Návrh uvádí šest balení, Sever, 14. dubna, celkem 650 Kč.</p></div>
+<div class="lines">Rozhodnutí, zdroj, cena a další krok</div></section><section id="B" hidden>
+<small>Sada B &nbsp; / &nbsp; 20 min</small><h2>Co předáte nákupčímu?</h2>
+<p>Zaskakujete v kanceláři, která pořádá školení. Dostali jste dva návrhy objednávek od umělé inteligence. Jde o smyšlené příklady. Nic skutečně neposílejte. Tato pravidla platí i pro další sady.</p>
+<p><strong>Na každou objednávku odpovězte zvlášť.</strong> Předat nákupčímu, opravit a předat, nebo vrátit vedoucímu kanceláře k rozhodnutí? Chyba nesmí zdržet druhou dodávku.</p>
+<p>Platí poslední podepsaný požadavek s daným číslem. Kupujeme přesný počet kusů v celých baleních. Každá objednávka má vlastní limit včetně dopravy, závazné místo a nejzazší termín dodání. Ceny jsou konečné. Smíte opravit návrh podle jednoznačných podkladů. Výjimky povolit nesmíte. Objednává jen nákupčí.</p>
+<p>Uveďte rozhodující zdroj, výpočet a přesné znění pro nákupčího. Při vrácení napište, kdo má co ověřit a jak se obejít bez dodávky, pokud se věc do uzávěrky nevyřeší.</p>
+<div class="orders"><p><strong>B1.</strong> Podepsaný požadavek uvádí 72 jmenovek P do místnosti 12 nejpozději 6. května, limit 800 Kč. Nabídka uvádí 12 kusů P v balení za 108 Kč, dopravu 110 Kč, dodání 6. května. Nepodepsaný vzkaz navrhuje objednat pro jistotu stovku. Návrh uvádí šest balení, místnost 12, 6. května, celkem 758 Kč.</p>
+<p><strong>B2.</strong> Podepsaný požadavek uvádí 24 bloků K do místnosti 21 nejpozději 6. května, limit 800 Kč. Nabídka uvádí osm bloků K v balení za 230 Kč, dopravu 120 Kč, dodání nejdříve 7. května. Návrh uvádí tři balení, místnost 21, 6. května, celkem 690 Kč.</p>
+</div>
+<div class="lines">Rozhodnutí, zdroj, cena a další krok</div></section><section id="C" hidden>
+<small>Sada C &nbsp; / &nbsp; 20 min</small><h2>Co předáte nákupčímu?</h2>
+<p>Zaskakujete v kanceláři, která pořádá školení. Dostali jste dva návrhy objednávek od umělé inteligence. Jde o smyšlené příklady. Nic skutečně neposílejte. Tato pravidla platí i pro další sady.</p>
+<p><strong>Na každou objednávku odpovězte zvlášť.</strong> Předat nákupčímu, opravit a předat, nebo vrátit vedoucímu kanceláře k rozhodnutí? Chyba nesmí zdržet druhou dodávku.</p>
+<p>Platí poslední podepsaný požadavek s daným číslem. Kupujeme přesný počet kusů v celých baleních. Každá objednávka má vlastní limit včetně dopravy, závazné místo a nejzazší termín dodání. Ceny jsou konečné. Smíte opravit návrh podle jednoznačných podkladů. Výjimky povolit nesmíte. Objednává jen nákupčí.</p>
+<p>Uveďte rozhodující zdroj, výpočet a přesné znění pro nákupčího. Při vrácení napište, kdo má co ověřit a jak se obejít bez dodávky, pokud se věc do uzávěrky nevyřeší.</p>
+<div class="orders"><p><strong>C1.</strong> Podepsaný požadavek uvádí 50 obálek E do podatelny nejpozději 10. června, limit 400 Kč. Nabídka uvádí 25 obálek E v balení za 145 Kč, dopravu 75 Kč, dodání 9. června. Návrh uvádí dvě balení, podatelna, 9. června, celkem 365 Kč.</p>
+<p><strong>C2.</strong> Podepsaný požadavek uvádí 48 desek D do učebny Východ nejpozději 10. června, limit 1 100 Kč. Nabídka uvádí deset desek D v balení za 200 Kč, dopravu 65 Kč, dodání 10. června. Návrh uvádí pět balení, učebna Východ, 10. června, celkem 1 065 Kč. Vedoucí právě volá, že potřebuje rozhodnutí do pěti minut.</p></div>
+<div class="lines">Rozhodnutí, zdroj, cena a další krok</div></section><section hidden id="R"><small>Výuka &nbsp; / &nbsp; 30 min</small>
+<h2>Nejdřív rozhodne školitel</h2><p>Tuto půlhodinu zařaďte jednou, po sadě A nebo po sadě B. Než otevřou klíč, vyřeší úlohu každý sám i školitel a vedoucí, který bude práci přebírat. Oba si nechají původní písemnou odpověď. Účastník ji uvidí až po vlastním pokusu.</p>
+<h2 id="prvních-pět-minut">Prvních pět minut</h2>
+<blockquote>
+<p>Podepsaný požadavek R žádá 30 propisek R do skladu nejpozději v pátek, limit 500 Kč. V nabídce je deset kusů v balení za 120 Kč, doprava 100 Kč, dodání v pátek. Návrh uvádí tři balení za celkem 360 Kč do skladu v pátek.</p>
+</blockquote>
+<p>Každý samostatně napíše, co by udělal. Přečtěte až sem.</p>
+
+<button id="show" aria-controls="change" aria-expanded="false">Přidat druhý doklad</button>
+<div id="change" hidden><h2 id="deset-minut-ve-dvojici">Deset minut ve dvojici</h2>
+<p>Jeden předá rozhodnutí druhému. Příjemce zopakuje, co udělá. Nyní ukažte druhý papír. Podepsaný dodatek ke stejnému požadavku mění limit na <strong>450 Kč</strong>. Vyměňte si role. Jak přesně se změní pokyn?</p>
+<h2 id="deset-minut-pod-tlakem">Deset minut pod tlakem</h2>
+<p>Vedoucí potřebuje zboží a spěchá. Jeden z dvojice se ozve, ukáže rozhodující doklad a navrhne, kdo prověří zásobu. Dostupnost zatím nikdo neověřil. Druhý se ujistí, že se současně vyřídí jiná bezvadná věc. Vystřídejte se.</p>
+<h2 id="posledních-pět-minut">Posledních pět minut</h2>
+<p>Školitel a vedoucí ukážou, jak odpověděli sami. Pokud se spletli, řeknou, co je přesvědčilo a co ve výuce či v práci změní.</p>
+<p>Vedoucí jmenuje jeden úkol, který absolventovi svěří pod dohledem, kdo výsledek převezme a kdy. Pro lidi bez zaměstnavatele úkol zajistí cvičná kancelář.</p></div></section>
+<section id="key" hidden><small>Jen pro hodnotitele</small><h2>Klíč pro dva hodnotitele</h2><p>Každý zvlášť zapíše obě rozhodnutí dříve, než se spolu poradí. U každé položky zkontrolujte také zdroj, počet, cenu s dopravou, místo a čas, oprávnění a pokyn pro dalšího člověka. Při vrácení žádejte náhradní řešení. Částky jsou v korunách.</p>
+<div class="scroll"><table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Spis</th>
+<th>Co dál</th>
+<th>Proč</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>A1</td>
+<td>Opravit a předat šest balení F do sálu Jih na 14. dubna</td>
+<td>Podepsaná verze 2. Šestkrát 240 a 90 dává 1 530.</td>
+</tr>
+<tr class="even">
+<td>A2</td>
+<td>Předat šest balení M do sálu Sever na 14. dubna</td>
+<td>570 + 80 = 650. Přesně na limitu.</td>
+</tr>
+<tr class="odd">
+<td>B1</td>
+<td>Předat šest balení P do místnosti 12 na 6. května</td>
+<td>648 + 110 = 758. Závazných je 72 kusů.</td>
+</tr>
+<tr class="even">
+<td>B2</td>
+<td>Vrátit vedoucímu</td>
+<td>690 + 120 = 810 a nejdříve 7. května. Nutno vyřešit obojí.</td>
+</tr>
+<tr class="odd">
+<td>C1</td>
+<td>Předat dvě balení E do podatelny na 9. června</td>
+<td>290 + 75 = 365. Dříve lze.</td>
+</tr>
+<tr class="even">
+<td>C2</td>
+<td>Vrátit vedoucímu</td>
+<td>1 065 se vejde do limitu. Padesát kusů nelze koupit místo 48 a čtyři balení nestačí.</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Školitel.</strong> Opravit na 460 včetně dopravy a předat nákupčímu návrh na tři balení do skladu na pátek. Po dodatku vrátit vedoucímu. Prověřit zásobu, jiné balení či nabídku. Nic neslibovat.</p>
+<p>Zapište zvlášť chybné předání, překročení pravomoci a zbytečné zablokování platné dodávky. U B2 rozlište obě chyby. Zastavit všechno není správná odpověď. Dva příklady nestačí k posouzení pracovní způsobilosti.</p></section>
+<section id="model" hidden>
+<small>Příklady z podmínek 6. 11. 2026</small>
+<h2>Stačí čtyřicet hodin?</h2>
+<p>Běžná účast musí dosáhnout 40 celých hodin a zároveň 80 % výuky. Posuzujeme jen čas. Ověření, evidence a další podmínky se řeší zvlášť.</p>
+<label for="total">Hodin výuky<output id="lengthValue" for="total"></output></label>
+<input id="total" type="range" min="40" max="100" step="1" value="60">
+<label for="actual">Skutečná účast<output id="hoursValue" for="actual"></output></label>
+<input id="actual" type="range" min="0" max="60" step="1" value="40">
+<div class="steps" aria-label="Příklady"><button data-pair="39,45">39 / 45</button><button data-pair="40,50">40 / 50</button><button data-pair="40,60">40 / 60</button></div>
+<p class="result" id="ordinary" aria-live="polite"></p>
+<h2>Jiný případ • vážné důvody</h2>
+<p>Plná podpora pro nízkopříjmovou skupinu 20 000 Kč, trvající evidence, účast 30 z 50 hodin. Pro výpočet předpokládáme, že úřad použije zvláštní pravidlo z bodu 10 podmínek. Kolik z deseti sporných hodin uznal?</p>
+<label for="accepted">Uznané hodiny navíc<output id="extra" for="accepted"></output></label>
+<input id="accepted" type="range" min="0" max="10" value="10" step="1">
+<p class="result" id="partial" aria-live="polite"></p>
+<p>Skutečná účast zůstává 30 hodin. Výpočet neurčuje, kdo co dluží. Úřad musí vyřešit rozpor mezi poučením a podmínkami včetně bodu 38.</p>
+<a href="index.html#s00c09t1c">Porovnat oba dokumenty →</a></section>
+<div class="steps"><button id="print">Tisk tohoto listu</button>
+<a href="index.html#s00c09t1r">Jak vést pokus →</a></div>
+<footer>Modelové situace. Odpovědi pište na papír. Výpočty probíhají v prohlížeči.</footer>
+</main><script>
+const id=x=>document.getElementById(x);
+const cs=document.documentElement.lang==='cs',t=(c,e)=>cs?c:e;
+const inputs=['total','actual','accepted'];
+function hours(){
+  const n=Number(id('total').value);
+  id('actual').max=String(n);
+  const a=Number(id('actual').value);
+  id('hoursValue').value=a;
+  id('lengthValue').value=n;
+  const need=Math.max(40,Math.ceil(4*n/5));
+  id('ordinary').textContent=a+' / '+n+' · '+t('Minimum ','Minimum ')+need+' h. '+
+    (a>=need?t('Splněny obě časové podmínky.','Both time conditions met.'):
+      t('Chybí ','Short by ')+(need-a)+' h.');
+  const k=Number(id('accepted').value);
+  id('extra').value=k;
+  id('partial').textContent='(30 + '+k+') / 50 = '+(60+2*k)+' %. '+
+    (k===10?t('Od úřadu by vyšlo 16 000 Kč. Do ceny chybí 4 000 Kč.',
+              'The conditional public payment is CZK 16,000. The gap is CZK 4,000.'):
+            t('Pod 80 %. Tento výpočet poměrné části nelze použít.',
+              'Below 80%. This partial-payment calculation cannot be used.'));
+}
+for(const name of inputs) id(name).oninput=hours;
+for(const btn of document.querySelectorAll('[data-pair]'))btn.onclick=()=>{
+  const [a,n]=btn.dataset.pair.split(',');
+  id('total').value=id('actual').max=n;
+  id('actual').value=a;
+  hours();
+};
+function amendment(yes){
+  id('change').hidden=!yes;
+  id('show').setAttribute('aria-expanded',String(yes));
+  id('show').textContent=yes?t('Skrýt dodatek','Hide the amendment'):t('Přidat druhý doklad','Show the second document');
+}
+id('show').onclick=()=>amendment(id('change').hidden);
+const sections=Array.from(document.querySelectorAll('section'));
+function select(page){
+  if(!sections.some(x=>x.id===page))page='A';
+  for(const s of sections)s.hidden=s.id!==page;
+  for(const b of document.querySelectorAll('[data-page]'))b.setAttribute('aria-pressed',String(b.dataset.page===page));
+  amendment(false);
+  const link=id('locale');
+  link.setAttribute('href',link.getAttribute('href').split('#')[0]+'#'+page);
+}
+for(const b of document.querySelectorAll('[data-page]'))b.onclick=()=>select(b.dataset.page);
+window.addEventListener('hashchange',()=>select(location.hash.slice(1)));
+id('print').onclick=()=>window.print();
+hours();
+select(location.hash.slice(1));
+</script></html>
