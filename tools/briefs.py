@@ -46,7 +46,7 @@ def render(browser,doc,style,out,version):
             exercise=''
             if name in ('paty-tyden.pdf','week-five.pdf'):
                 action='Přepočítat rozvrh' if code=='c' else 'Recalculate cover'
-                exercise=f'<a href="{root}{name[:-3]}html">{action} ↗</a>'
+                exercise=f'<a style="text-decoration:underline" href="{root}{name[:-3]}html">{action}</a>'
             pages.append(f"""<article id="{k}" lang="{lang}" class="sheet paper">
 <div class="running"><a href="{root}">{site}</a>{exercise}<span>31. 12. 2026 · {version}</span></div>
 {contents}
