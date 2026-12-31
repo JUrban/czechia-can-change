@@ -40,6 +40,10 @@ Suppose a learner with full low-income support at CZK 20,000 attends 30 of 50 ho
 
 [When an unemployed graduate finds a job](netherlands.md) follows the 2022–23 STAP grant from registration to possible recovery. The interim and final studies answer different questions. The newer employer instrument buys a different promise again.
 
+## What should change on the next shift?
+
+[Teaching trial and budget](trial.md) · [Czech envelopes for the trainer and supervisor](porada.md) · [the eight decisions in numbers](desk.csv). Each learner has to deal with two proposals for an order. Keep the valid one moving while correcting or referring the other. The adult who teaches the course and the supervisor who will assign the work have to change their own decision after a signed amendment. The trial is a proposal. Correcting inconsistent advice should go ahead independently.
+
 ### Reproduce
 
 Run `python3 research/course-work/check.py` from the repository root. Add `--raw` with the original materials in the untracked cache. The test deliberately preserves the conflict in the retrieved documents. If the ministry corrects a file, register the new version and date before comparing it with this one.

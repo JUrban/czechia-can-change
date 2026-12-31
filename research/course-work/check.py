@@ -108,7 +108,38 @@ def peer_checks():
     assert all(s in form for s in ('gestart met', 'kosteloos', 'Handtekening deelnemer', 'Handtekening opleider/docent'))
 
 
+def desk():
+    rows = load('desk.csv')
+    assert set(rows) == {s + n for s in 'ABCR' for n in '12'}
+    obstacles = {}
+    for k, row in rows.items():
+        v = {field: int(value) for field, value in row.items() if field not in ('id', 'item', 'route')}
+        n, rest = divmod(v['signed_units'], v['pack'])
+        packs = n + bool(rest)
+        cost = packs * v['price_czk'] + v['freight_czk']
+        assert (packs, cost) == (v['checked_packs'], v['checked_total_czk'])
+        obstacles[k] = (bool(rest), cost > v['limit_czk'], v['offered_day'] > v['due_day'])
+        same = (v['draft_packs'], v['draft_total_czk'], v['draft_day']) == (packs, cost, v['offered_day'])
+        route = 'refer' if any(obstacles[k]) else 'pass' if same else 'correct'
+        assert row['route'] == route
+    assert {k: v for k, v in obstacles.items() if any(v)} == {
+        'B2': (False, True, True), 'C2': (True, False, False), 'R2': (False, True, False)}
+    assert all(sum(rows[k]['route'] == 'pass' for k in rows if k.startswith(s)) == 1 for s in 'ABC')
+    assert 8 * 240 + 90 == 2010 and 8 * 15 == 120
+    assert 6 * 95 + 80 == 650 and 5 * 10 > 48 > 4 * 10
+    assert 2 ** 2 == 4  # One of two teams in each of two settings
+    minutes = [16 * (15 + 3*20 + 30 + 15), 4 * (15 + 15 + 3*20 + 30),
+               4 * (15 + 30 + 15 + 4*15), 2 * 16 * 3 * 10, 12 * 60, 8 * 60]
+    assert minutes == [60 * h for h in (32, 8, 8, 16, 12, 8)]
+    hours = sum(minutes) // 60
+    repair = 2*4 + 2*2 + 2*2
+    assert [hours * rate for rate in (375, 750, 1125)] == [31500, 63000, 94500]
+    assert (hours + repair) * 750 == 75000 and repair * 750 == 12000
+    assert 42 * 8 == 3 * 16 * 7 and 41 * 8 < 3 * 16 * 7
+
+
 def run():
+    desk()
     count = examine()
     terms = load('terms.csv')
     assert set(terms) == {'QCD2', 'QCD3', 'QCD4', 'QCD5'}
@@ -137,7 +168,7 @@ def run():
                 else:
                     assert Fraction(actual + accepted, total) < Fraction(4, 5)
     assert [i for i in range(50) if 120 <= (15 - 6)*i <= 180] == list(range(14, 21))
-    print(count, 'sources, four documents, conflicting references and conditional examples checked.')
+    print(count, 'sources, four documents, conflicting references and conditional examples, eight decisions and trial budget checked.')
 
 
 if __name__ == '__main__':
