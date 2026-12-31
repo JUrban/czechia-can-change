@@ -42,6 +42,8 @@ def verify():
     assert [13*(45-minutes) for minutes in (0,20,45)]==[585,325,0]
     assert 78+25==103 and 36+4==40
     assert (4*45//60+2+1)*600==3600
+    assert date(2022,11,15)-date(2022,11,2)==timedelta(days=13)
+    assert datetime(2022,12,21,0,23)-datetime(2022,12,21)==timedelta(minutes=23)
     docs='\n'.join(p.read_text() for p in folder.glob('*.md'))
     for dest in re.findall(r'\]\(([^()]+)\)',docs):
         if not dest.startswith(('http','#')):
@@ -104,6 +106,15 @@ def raw():
     assert all(v in txt('LIB95') for v in ('13%','50 minutes','45 minutes','10,000','9,000','$1.5 million'))
     assert 'not submitting supporting documents' in txt('LIB96')
     assert 'four to six weeks once the necessary documents' in txt('LIB97')
+    from xml.etree import ElementTree as ET
+    titles=[v.text for v in ET.parse('.cache/LIB184').findall('.//{*}entry/{*}title')]
+    assert len(titles)==1000
+    assert {v.split(',')[0] for v in titles if v.endswith(', 23/182')}=={'ECLI:NL:CBB:2024:32','ECLI:NL:CBB:2024:920'}
+    assert '23 minuten' in txt('LIB158')
+    assert all(a in txt('LIB159') for a in ('2 november 2022','15 november 2022','professionele rechtshulpverlener'))
+    assert all(a in txt('LIB187') for a in ('ECLI:NL:CBB:2024:32','drie gevallen'))
+    assert 'Geylang Serai' in txt('LIB163') and 'not submitting supporting documents' in txt('LIB162')
+    assert '15 July 2026 to 20 June 2027' in txt('USGST')
     print('Checked',len(records),'source hashes, voting documents, forms, leaflets and operating details.')
 
 if __name__=='__main__':

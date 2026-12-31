@@ -7,6 +7,7 @@ Pracovní poznámky z 31. prosince 2026 k pomoci s digitálními službami, dáv
 - [Co se změnilo při hlasování č. 34](vybor.md). Stejný počet dnů ještě neznamená stejné datum. Porovnejte vládní návrh, důvody autora písemné změny, návrh hlasovacího postupu, stenozáznam, výsledek, zákon, formulář i poučení ochránce.
 - [Kopie v Brně](kopie.md). Rozlišme náklady člověka, povinnost úřadu a to, co vůbec víme o příčině chybného rozhodnutí.
 - [Nizozemské a singapurské zkušenosti, anglicky](peers.md). A Dutch visitor left without a completed form. In Singapore an officer may arrange another agency’s appointment. Which parts of the work count as a time saving?
+- [Kdy má smysl sepsat další podání](po-lhute.md). Co udělal soud pro pořadatele, který nakonec prohrál? Jak v Singapuru poznat, že se opozdí jen výplata?
 - [Prameny, místa v textu a kontrolní součty](readings.csv) · [Výpočty a kontroly](check.py).
 
 ### Co to mění na dřívějším doporučení
