@@ -161,6 +161,24 @@ def peers(raw):
         assert phrase in answer, phrase
 
 
+def pisek(raw):
+    from datetime import date
+    assert (date(2027,2,15) - date(2027,1,15)).days == 31
+    assert [40 - 18 - active for active in range(17)] == list(range(22,5,-1))
+    if raw:
+        for key, stamp in (('REL248','2023-06-23'),('REL256','2024-04-08')):
+            assert 'article:published_time" content="'+stamp in (CACHE/key).read_text()
+        from lxml import html
+        record=' '.join(html.fromstring((CACHE/'REL256').read_bytes().decode()).text_content().split())
+        for s in ('celkem 40 osob', '18 osob program', '16 míst','57 885 000'):
+            assert s in record, s
+        general=' '.join(raw_doc('REL252')[0].split())
+        assert '4 měsíce před termínem podání návrhu' in general
+        house=subprocess.check_output(['pdftotext','-raw',CACHE/'REL251','-']).decode()
+        assert 'čtyři měsíce před' in house and '22:00 do 6:00' in house
+    print('Checked Písek lead times, reports and 17 capacity scenarios.')
+
+
 def journeys(raw):
     assert sum([10,15,25,35,15]) == 100
     assert 20_000//2 - 8800 == 1200
@@ -215,3 +233,4 @@ if __name__ == '__main__':
     parole('--raw' in sys.argv)
     peers('--raw' in sys.argv)
     journeys('--raw' in sys.argv)
+    pisek('--raw' in sys.argv)

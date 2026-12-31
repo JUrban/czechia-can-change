@@ -1,6 +1,6 @@
 # V pátek po soudu
 
-Pracovní poznámky k justici, vězeňství a obcím, 31. prosince 2026. Podklady pro ověření hypotézy. Žádné rozhovory, pozorování provozu ani údaje o konkrétním propuštěném. [Prameny, místa v dokumentech a otisky](sources.csv) · [účty a kapacita](brno.csv) · [výpočet](check.py) · [Singapur a Nizozemsko](peers.md) · [Kdo zaplatí kterou cestu?](cesta.md)
+Pracovní poznámky k justici, vězeňství a obcím, 31. prosince 2026. Podklady pro ověření hypotézy. Žádné rozhovory, pozorování provozu ani údaje o konkrétním propuštěném. [Prameny, místa v dokumentech a otisky](sources.csv) · [účty a kapacita](brno.csv) · [výpočet](check.py) · [Singapur a Nizozemsko](peers.md) · [Kdo zaplatí kterou cestu?](cesta.md) · [Dva letáky z Písku](pisek.md)
 
 První krok pro vedení věznice a brněnský magistrát je levný. Vezměte tentýž smyšlený případ dvakrát. Člověk po propuštění nemůže domů, je soběstačný, do Brna dorazí v pátek jednou v 11.15 a podruhé ve 14.30. Kdo s ním dokáže domluvit bezpečný nocleh a co může skutečně slíbit? A co udělá, když první služba odmítne? Nechte odpovědět odděleně sociálního pracovníka věznice, kurátora a člověka ze směny v noclehárně. Zkouška patří na pracovní schůzku, ne na krizovou linku.
 
@@ -54,7 +54,7 @@ Po dobu čtyř týdnů by město mohlo se službami ověřit po směnách čas �
 
 Pokud směna bez potíží nabídne místo, ale zájemce se k ní nedostane, řešte cestu, čas nebo kontakt. Pokud opakovaně chybí vhodná místa i po ověření, má smysl nacenit dodatečnou kapacitu. Pokud stejnou překážku zjistíte u dalších lidí, přizvěte je k návrhu řešení. Přednost podle minulého uvěznění by mohla přenést náklady na jiného člověka. Čtyři týdny nestačí k závěru o zimě, celém roce nebo recidivě.
 
-Podrobněji k [výběru žádostí a jedenácti chybějícím případům](assessments.md). Spuštění z kořene repozitáře pomocí `python3 research/reentry/check.py`. Volba `--raw` navíc ověří otisky všech 44 dokumentů, přečte vybrané tabulky z místních původních PDF pomocí pdftotext a ověří pasáže ve formuláři a v metodice. Původní publikace patří jejich vydavatelům.
+Podrobněji k [výběru žádostí a jedenácti chybějícím případům](assessments.md). Spuštění z kořene repozitáře pomocí `python3 research/reentry/check.py`. Volba `--raw` navíc ověří otisky všech 50 dokumentů, přečte vybrané tabulky z místních původních PDF pomocí pdftotext a ověří pasáže ve formuláři a v metodice. Původní publikace patří jejich vydavatelům.
 Pro opakování kontroly po stažení repozitáře s nainstalovanými závislostmi projektu a Popplerem použijte následující příkazy. Změnu otisku původního dokumentu je třeba prověřit.
 
 ```sh
