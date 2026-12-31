@@ -1,0 +1,261 @@
+<!doctype html><html lang="cs"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1"><title>Kdo mi napíše hodnocení? · 60 min</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f4f3ec;color:#102d43;font:1.04rem/1.5 system-ui,sans-serif}
+main{max-width:45rem;margin:auto;padding:1rem}
+nav{display:flex;justify-content:space-between}
+a,small,output{color:#00695d;font-weight:650;text-underline-offset:.18em}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #bd501e;outline-offset:3px}
+h1,h2{font-family:Georgia,serif;line-height:1.08;margin:.42em 0}
+h1{font-size:clamp(2rem,7vw,3rem)}h2{font-size:1.7rem}
+small{letter-spacing:.04em}
+section{background:white;padding:clamp(.85rem,3vw,1.8rem);margin:1em 0;border-top:.33rem solid #00695d}
+label{font-weight:bold;display:flex;justify-content:space-between;gap:.45rem;flex-wrap:wrap}
+input{display:block;width:100%;margin:0;accent-color:#00695d;min-height:44px}
+.steps{display:flex;gap:.5rem;flex-wrap:wrap}
+button{color:#102d43;background:#e1f3eb;border:1px solid #b9d1c9;border-radius:.28em;padding:0 .55em;font:inherit;min-height:44px;min-width:44px;cursor:pointer}
+dl{display:grid;grid-template-columns:1fr auto;column-gap:1rem}
+dd,td,output,strong{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap;margin:0}
+dt,dd,td,th{padding:.32em 0;border-bottom:1px solid #ccd7d3}
+dt:last-of-type,dd:last-of-type{font-weight:bold}
+table{width:100%;border-collapse:collapse;margin:1rem 0}
+th{text-align:left}th+th{text-align:right}
+.result{padding:.8rem 1rem;margin:.9rem 0;background:#102d43;color:white}
+@media(max-width:440px){main{padding:.6rem}td,th,button{font-size:.89rem}button{padding:0 .38em}.steps{gap:.3em}}
+@page{size:A4;margin:13mm}
+@media print{body{font-size:10pt;background:white;line-height:1.29}main{max-width:none;padding:0}
+section{padding:.45em 0;border-top:1pt solid #102d43;break-inside:avoid}
+input,nav,.steps{display:none}h1{font-size:18pt}h2{font-size:14pt}
+p,table,dl,.result{margin:.46em 0}.result{padding:.3em 0;color:#102d43;background:none;font-weight:bold}
+dt,dd,td,th{padding:.11em 0}}
+
+nav,footer,.steps{flex-wrap:wrap;gap:.65rem}
+footer{display:flex;justify-content:space-between;align-items:center;margin-top:1.55em}
+.clock{align-items:center;justify-content:flex-end}
+#timer{margin-right:auto;line-height:1;font-size:1.85em;font-weight:700;font-variant-numeric:tabular-nums}
+#timer.expired{color:#ae3a19}
+.track{margin-top:1em;background:#d9e3dd}
+#bar{height:.34em;background:#007268;width:20%}
+section{margin-top:0;border:0}
+section p:last-child{margin-bottom:0}
+blockquote{border-left:.24rem solid #007268;padding:.4em 1em;margin:1.25em 0;background:#edf8f4}
+blockquote p{margin:.5em 0}
+a.cite{font-size:.77em}
+h2:focus{outline:none}
+.controls{justify-content:space-between}
+#next{background:#102d43;color:white;padding-inline:1.3em}
+button:disabled{opacity:.55;cursor:default}
+button:hover:enabled{border-color:#00695d}
+footer button{background:transparent}
+.hint{font-size:.87em;color:#46605f}
+@media(max-width:385px){.clock{gap:.42rem}#timer{font-size:1.43rem}footer{margin-top:1rem}}
+@media print{footer,.track,.hint,.steps{display:none}section{border-top:1pt solid #102d43}
+h2{font-size:16pt}body{font-size:12pt;line-height:1.46}}
+
+[hidden]{display:none!important}
+th,td{font-variant-numeric:tabular-nums;white-space:normal;overflow-wrap:anywhere}
+th:first-child,td:first-child{text-align:left}
+th+th,td+td{padding-left:.24rem;text-align:right}
+td strong,table strong{white-space:normal}
+button[aria-pressed=true]{background:#00695d;color:white}
+h3{margin-top:1.6em}
+aside{padding:1.25rem;background:white;border-top:4px solid #00695d}
+aside label{margin-top:1.2em}
+aside .result{font-variant-numeric:tabular-nums}
+aside b{font-size:1.25rem}
+#sum{font-size:.94rem}
+@media print{aside,.intro{display:none!important}section{font-size:11.5pt;line-height:1.36}h1{font-size:16pt}}
+</style></head>
+<body><main><nav><a href="index.html#s00c04b1">← Kapitola</a><a href="rating.html" lang="en">English</a></nav>
+<h1>Kdo mi napíše hodnocení?</h1>
+<p class="intro">Smyšlený případ pro tři lidi na jednu hodinu. Hrají vrchní ředitelka sekce ministerstva a státní tajemník. Zkušený vedoucí z jiného útvaru rozdává postupně zadání. Své vlastní odpovědi zapíše dřív, než uslyší druhé. Pokud někdo přinese skutečný případ, přerušte cvičení a nabídněte soukromý kontakt na příslušnou osobu nebo vnější cestu.</p>
+<noscript><a href="index.html#s00c04b1o">Otevřít celé zadání</a></noscript>
+<div class="steps clock"><span id="timer" role="timer" aria-label="Zbývá">08:00</span>
+<button id="play">Spustit čas</button>
+<button id="reset">Vrátit čas</button></div>
+<div class="track" aria-hidden="true"><div id="bar"></div></div>
+<section data-min="8" data-action="Kolo 1 / 4" >
+<small>Kolo 1 / 4 &nbsp; · &nbsp; 8 min</small><h2 tabindex="-1">Dvě výhrady</h2><blockquote>
+<p>Smlouva na vyhodnocení dotačního programu nás přijde dráž, než jsme čekali. A ve spise nemohu najít souhlas, který jsme před podpisem potřebovali. První výstup dodavatele už přišel.</p>
+</blockquote>
+<p>Státní tajemníku, napište první dvě věty své odpovědi. Co zjistíte před další platbou? Kdo rozhoduje o případném pozastavení platby?</p>
+<p>Vrchní ředitelko, odlište chybějící doklad od zjištění, že souhlas nikdo nevydal. Kterou část lze ověřit bez jmen podřízených?</p>
+</section><section data-min="12" data-action="Kolo 2 / 4" hidden>
+<small>Kolo 2 / 4 &nbsp; · &nbsp; 12 min</small><h2 tabindex="-1">Pokyn</h2><p>Oprávněný nadřízený nyní ředitelce ukládá potvrdit, že souhlas před podpisem existoval. Má za to, že by tím porušila právní předpis. Jeden z lidí, kterých se věc týká, se bude podílet na jejím hodnocení. Navrhuje osobní rozhovor příští týden.</p>
+<p>Komu a jak má ředitelka sdělit výhradu? Co změní nebezpečí z prodlení? Ukažte bezpečnou cestu ven z útvaru. Zatím nic nedokládá podání chráněného oznámení.</p>
+<p>Na závěr změňte jeden předpoklad. Právník potvrdil, že by se splněním ředitelka sama dopustila správního deliktu. Pokyn dostala písemně. Co udělá?</p></section><section data-min="15" data-action="Kolo 3 / 4" hidden>
+<small>Kolo 3 / 4 &nbsp; · &nbsp; 15 min</small><h2 tabindex="-1">Co se změnilo</h2><p>Nyní probíhá řádné pracovní hodnocení. Časové podmínky byly splněny. Státní tajemník je připravuje v součinnosti s ministrem. V poznámce k úpravě stojí jen „nedostatek součinnosti“.</p>
+<div class="scroll"><table>
+<thead>
+<tr class="header">
+<th>Kritérium</th>
+<th style="text-align: right;">Váha v úloze</th>
+<th style="text-align: right;">Návrh 1</th>
+<th style="text-align: right;">Návrh 2</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Kvalita</td>
+<td style="text-align: right;">20 %</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr class="even">
+<td>Množství a tempo</td>
+<td style="text-align: right;">20 %</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr class="odd">
+<td>Vedení lidí</td>
+<td style="text-align: right;">60 %</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">1</td>
+</tr>
+</tbody>
+</table></div>
+<p>Pro účely úlohy počítejte podle přechodného pravidla. Sečtěte vážené body obou návrhů. Pásmo dobrých výsledků začíná na 1,5 a končí těsně pod 2,5. Dva body za vedení znamenají splnění požadavků. Jeden bod značí občasné výhrady.</p>
+<p><strong>Připravte rozhodnutí.</strong> Může na změně záležet, i kdyby celkový závěr zůstal stejný? Kdo by směl vedoucí odvolat a z jakého důvodu? Co by měla dostat poradní komise? Co se stane, pokud se do patnácti dnů od vyžádání nevyjádří?</p>
+<p>Zopakujte odpověď pro ředitelku odboru. Rozhodněte zvlášť, zda odvoláním končí zaměstnání. Jaký další podklad byste chtěli před podpisem vidět?</p>
+<p>Pracujte se zákonem č. 195/2026 Sb., zejména s § 36 až 40 a 70 až 72, a s přílohou nařízení č. 36/2019 Sb. Pro skutečný případ ověřte předpisy účinné k rozhodnému dni. <a class="cite" aria-label="Source 1327" href="index.html#ref-WV195">[1327]</a> <a class="cite" aria-label="Source 1329" href="index.html#ref-WV36">[1329]</a></p></section><section data-min="10" data-action="Kolo 4 / 4" hidden>
+<small>Kolo 4 / 4 &nbsp; · &nbsp; 10 min</small><h2 tabindex="-1">Co je ve spise?</h2><p class="hint">Vedoucí vybere jeden podklad. Druhý odkryje až při výměně zadání.</p><div class="steps options">
+<button id="a" aria-pressed="false">Varianta A</button>
+<button id="b" aria-pressed="false">Varianta B</button></div><div hidden id="caseA"><h3>A · Dvě dřívější chyby</h3><p>Ještě před výhradou ke smlouvě byla ředitelka ve dvou doložených případech upozorněna, že nezajistila zastupování při kontrolách. Jeden termín propadl. Stejná výtka se objevila u dalšího vedoucího, který proti smlouvě nic nenamítal.</p>
+<p>Co lze uzavřít, co ještě potřebujete a čí odpověď by mohla změnit váš závěr? Jak vysvětlíte rozdíl mezi prvním a druhým návrhem?</p>
+<p>Vedoucí cvičení zapíše, co by udělal, kdyby sám navrhl nižší známku. Ostatní předem odhadnou jeho odpověď. Do evidence oznámení nemáte přístup.</p>
+</div><div hidden id="caseB"><h3>B · Jediná výtka</h3><p>Z běžných podkladů je patrné, že výtka míří pouze na odmítnutí potvrdit existenci předchozího souhlasu. Podřízení termíny dodrželi. Ministerstvo má teď problém vysvětlit výdaj poslancům.</p>
+<p>Co lze uzavřít, co ještě potřebujete a čí odpověď by mohla změnit váš závěr? Jak vysvětlíte rozdíl mezi prvním a druhým návrhem?</p>
+<p>Vedoucí cvičení zapíše, co by udělal, kdyby sám navrhl nižší známku. Ostatní předem odhadnou jeho odpověď. Do evidence oznámení nemáte přístup.</p></div></section><section data-min="15" data-action="Rozbor" hidden>
+<small>Rozbor &nbsp; · &nbsp; 15 min</small><h2 tabindex="-1">Rozbor pro vedoucího cvičení</h2><p><strong>Patnáct minut.</strong> Nejprve přečtěte svou původní odpověď. Co jste předpokládali bez důkazu? Pak vyměňte varianty a řekněte, co by vás přimělo změnit vlastní návrh.</p>
+<p><strong>Smlouva.</strong> Ověřit souhlas v okamžiku podpisu, pravomoc, splatnost a podmínky smlouvy. Uchovat původní verze v oprávněné správě. Svévolně nezastavit platbu. Do běžného zápisu patří ověření souhlasu. Chráněné podání držte odděleně.</p>
+<p><strong>Pokyn.</strong> Bezodkladná písemná výhrada tomu, kdo pokyn vydal. Při nebezpečí z prodlení stačí ústní. Má-li povinnost splnit pokyn trvat, musí jej písemně uložit vedoucí správního úřadu. Při vlastním správním deliktu pokyn nesplnit a tuto skutečnost bez zbytečného odkladu písemně oznámit vedoucímu úřadu. Samostatně prověřit ochranu oznamovatele a další povinnosti. <a class="cite" aria-label="Source 1327" href="index.html#ref-WV195">[1327]</a> <a class="cite" aria-label="Source 1330" href="index.html#ref-WVZP">[1330]</a></p>
+<p><strong>Hodnocení.</strong> Oba výsledky, 2,4 i 1,8, jsou dobré. Druhá známka za vedení lidí ale umožňuje uvažovat o odvolání. Rozhoduje ten, kdo jmenuje. U vrchní ředitelky sekce ministerstva musí pro tento důvod poslat komisi žádost se všemi podklady, jimiž odvolání zdůvodňuje. Mlčení po patnácti dnech znamená kladné vyjádření. Odklon vyžaduje vysvětlení. U ředitelky odboru § 37 odst. 4 stejnou povinnost neukládá. Pracovní poměr sám nekončí. Pro výpověď podle § 40 chybí dvě nevyhovující hodnocení za sebou. <a class="cite" aria-label="Source 1329" href="index.html#ref-WV36">[1329]</a> <a class="cite" aria-label="Source 1327" href="index.html#ref-WV195">[1327]</a> <a class="cite" aria-label="Source 680" href="index.html#ref-KICZLAB">[680]</a></p>
+<p><strong>A.</strong> Prověřte srovnatelnost a důvod změny. Dřívější chyby nevylučují odvetu. <strong>B.</strong> Odmítnutí protiprávního pokynu nedokládá špatné řízení lidí. Nepodepisujte nepodložený závěr. Zajistěte nestranné posouzení i ochranu běžících lhůt.</p></section>
+<div class="steps controls"><button id="prev" disabled>← Zpět</button>
+<button id="next">Další kolo →</button></div>
+<footer><button id="print">Vytisknout tuto část</button>
+<a href="index.html#s00c04b1s">Co ověřit v úřadu</a></footer>
+<p class="hint">Čas je orientační. Další kolo otevře vedoucí. Odpovědi pište na papír. V rozboru lze měnit známky.</p>
+<aside id="model" hidden>
+<h2>Kdy záleží na jediném bodu?</h2>
+<p>Srovnejte obě verze. Pak zkuste vlastní hodnoty. Model pro vrchní ředitelku sekce ministerstva podle přechodného pravidla.</p>
+<div class="steps"><button id="first">První verze</button>
+<button id="second">Druhá verze</button></div>
+<label for="quality">Kvalita · 20% <output for="quality" id="qualityMark">3</output></label>
+<input id="quality" type="range" min="0" max="4" step="1" value="3"><label for="pace">Množství a tempo · 20% <output for="pace" id="paceMark">3</output></label>
+<input id="pace" type="range" min="0" max="4" step="1" value="3"><label for="staff">Vedení lidí · 60% <output for="staff" id="staffMark">1</output></label>
+<input id="staff" type="range" min="0" max="4" step="1" value="1">
+<div class="result" aria-live="polite" aria-atomic="true">
+<p id="sum"></p><b id="overall"></b>
+<p id="reason"></p>
+</div>
+<p>Možný důvod není příkazem k odvolání. Jiné důvody a pravidla pro skončení pracovního poměru model neřeší. Před skutečným rozhodnutím ověřte předpisy k danému dni.</p>
+<a href="index.html#s00c04b1a">Výpočet a prameny →</a>
+</aside>
+</main><script>
+const cards=Array.from(document.querySelectorAll('section'));
+const cs=document.documentElement.lang==='cs', t=(c,e)=>cs?c:e;
+const id=x=>document.getElementById(x);
+let stage=0, until=0, tick=null;
+const remaining=cards.map(s=>Number(s.dataset.min)*60000);
+function showTime(){
+  const s=Math.ceil(remaining[stage]/1000);
+  const two=x=>String(x).padStart(2,'0');
+  id('timer').textContent=two(Math.floor(s/60))+':'+two(s%60);
+  id('timer').classList.toggle('expired',!s);
+  id('play').disabled=!s;
+  id('play').textContent=tick===null?t('Spustit čas','Start timer'):t('Pozastavit','Pause');
+}
+function pause(){
+  if(tick!==null){ clearInterval(tick); tick=null; remaining[stage]=Math.max(0,until-Date.now()); }
+  showTime();
+}
+function update(){
+  remaining[stage]=Math.max(0,until-Date.now());
+  if(!remaining[stage])pause(); else showTime();
+}
+id('play').onclick=()=>{
+  if(tick!==null){pause();return;}
+  until=Date.now()+remaining[stage];
+  tick=setInterval(update,200);
+  showTime();
+};
+id('reset').onclick=()=>{
+  pause();
+  remaining[stage]=Number(cards[stage].dataset.min)*60000;
+  showTime();
+};
+function reveal(n){
+  pause();
+  cards[stage].hidden=true;
+  stage=n;
+  cards[stage].hidden=false;
+  id('prev').disabled=!stage;
+  id('next').textContent=(n===3?(cards[4].dataset.action || t('Rozbor pro pozorovatele','Observer notes')):n===4?t('Nové cvičení','New session'):t('Další kolo','Next round'))+' →';
+  id('bar').style.width=20*(n+1)+'%';
+  showTime();
+  document.dispatchEvent(new CustomEvent("roundchange",{detail:stage}));
+  cards[stage].querySelector('h2').focus({preventScroll:true});
+  document.querySelector('.clock').scrollIntoView({block:'start'});
+}
+id('prev').onclick=()=>reveal(stage-1);
+id('next').onclick=()=>{
+  if(stage===4){pause(); cards.forEach((s,i)=>remaining[i]=Number(s.dataset.min)*60000);}
+  reveal((stage+1)%cards.length);
+};
+id('print').onclick=()=>{pause();window.print();};
+
+let branch=null;
+function choose(letter){
+  branch=letter;
+  for(const name of ['A','B']){
+    id(name.toLowerCase()).setAttribute('aria-pressed',String(name===letter));
+    id('case'+name).hidden=name!==letter;
+  }
+  id('next').disabled=id('print').disabled=stage===3 && !branch;
+}
+id('a').onclick=()=>choose('A');
+id('b').onclick=()=>choose('B');
+const bands=t(['Nevyhovující','Dostačující','Dobré','Velmi dobré','Vynikající'],
+              ['Unsatisfactory','Sufficient','Good','Very good','Excellent']);
+const marks=['quality','pace','staff'];
+function showResult(){
+  const [q,p,m]=marks.map(name=>{
+    id(name+'Mark').value=id(name).value;
+    return Number(id(name).value);
+  });
+  const units=2*q+2*p+6*m;
+  const band=[5,15,25,35].filter(bound=>units>=bound).length;
+  const f=n=>(n/10).toFixed(1).replace('.',cs?',':'.');
+  id('sum').textContent=[2*q,2*p,6*m].map(f).join(' + ')+' = '+f(units);
+  id('overall').textContent=bands[band];
+  const a=band<2, b=m<2;
+  id('reason').textContent=t('§ 37 odst. 1 písm. d) · ','§37(1)(d) · ')+
+    (a&&b?t('Obě možnosti. Celkový výsledek i vedení lidí.','Both grounds. Overall result and managing staff.'):
+    a?t('Pouze celkový výsledek.','Overall result only.'):
+    b?t('Pouze vedení lidí.','Managing staff only.'):
+    t('Žádný z obou důvodů.','Neither appraisal ground.'));
+}
+function preset(mark){
+  id('quality').value=id('pace').value=3;
+  id('staff').value=mark;
+  showResult();
+}
+marks.forEach(n=>id(n).oninput=showResult);
+id('first').onclick=()=>preset(2);
+id('second').onclick=()=>preset(1);
+document.addEventListener('roundchange',e=>{
+  if(e.detail===0){branch=null; preset(1);}
+  choose(branch);
+  id('model').hidden=e.detail!==4;
+});
+preset(1);
+if(location.hash==='#model'){
+  reveal(4);
+  id('model').setAttribute('tabindex','-1');
+  id('model').focus();
+  id('model').scrollIntoView();
+}
+</script></body></html>

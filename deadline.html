@@ -135,9 +135,10 @@ function reveal(n){
   stage=n;
   cards[stage].hidden=false;
   id('prev').disabled=!stage;
-  id('next').textContent=(n===3?t('Rozbor pro pozorovatele','Observer notes'):n===4?t('Nové cvičení','New session'):t('Další kolo','Next round'))+' →';
+  id('next').textContent=(n===3?(cards[4].dataset.action || t('Rozbor pro pozorovatele','Observer notes')):n===4?t('Nové cvičení','New session'):t('Další kolo','Next round'))+' →';
   id('bar').style.width=20*(n+1)+'%';
   showTime();
+  document.dispatchEvent(new CustomEvent("roundchange",{detail:stage}));
   cards[stage].querySelector('h2').focus({preventScroll:true});
   document.querySelector('.clock').scrollIntoView({block:'start'});
 }

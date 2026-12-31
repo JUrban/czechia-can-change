@@ -30,6 +30,8 @@ A [Czech screening pilot](clinical-return/README.md) gave different answers abou
 
 A [Czech funding dispute](appeals/README.md) changes the task for court administrators. Look at the first explanation the person acted on, often sent by another institution. A court form may already be too late. In the [Dutch case](appeals/netherlands.md), even offering a procedure did not give a would-be researcher the necessary legal interest. The [Singapore case](appeals/singapore.md) shows why the agency's own requests for more evidence belong with the last reply. Add a second attempt to the director assignment. Let the deputy handle a similar refusal with a different rule and explain why the first answer could now do harm. The [meeting script](appeals/porada.md) uses two competitions with the same delivery date.
 
+A [Czech appraisal](dissent/README.md) shows why even a satisfactory headline can leave room to penalise someone who raised an awkward question. Review the reason for the management mark in the next ordinary file, keeping reporting records separate. The [Singapore experience](dissent/singapore.md) suggests assessing how the teacher learns as well. In the [Dutch case](dissent/netherlands.md), the witnesses and correspondence a later inquiry obtained could not simply be added to the court file. Have a director identify who can lawfully preserve contemporaneous evidence before the first formal dispute. See the [trial](dissent/pilot.md).
+
 ## Where to look next
 
 These are research questions and suggested records. The list makes no claim that all records exist, are public or have been obtained. Each line names one decision on which the diagnosis could turn.

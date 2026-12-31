@@ -234,3 +234,11 @@ Three separate lists place a [Czech proposal for a centre in cybernetics and AI]
 A [Dutch grant case](appeals/netherlands.md) and [two Singapore property decisions](appeals/singapore.md) helped separate access to review from the substantive result. The revised leadership trial now includes a deputy who must act without the original director. The [teaching cases](appeals/porada.md) are invented. The dates are checked separately from the facts of the real cases.
 
 The source pages now show the access date of the materials on each page. The earlier edition displayed the edition date for all pages. The dated registry already distinguished the days of acquisition.
+
+## 31 December 2026 · A good rating
+
+An assessment can leave a manager in the same overall band and open a possible ground for removal. The [Czech worked example](dissent/README.md) uses the transitional calculation. An earlier legal regime governed the medicines regulator case. The two dates there and a different sequence in a restructuring show why one needs both the original proposal and the individual decision. Separate a timely objection, a protected filing and any claim against an employment decision.
+
+A [Singapore ministry](dissent/singapore.md) found an unexpected use for the time of its experienced managers. The [next exercise](dissent/porada.md) asks the instructor to commit to an answer before the novice speaks. Verify job practice afterwards, without opening protected reports or using the pilot for promotion. In the [Dutch case](dissent/netherlands.md) the late filing was refused. The November opinion advises the Supreme Court. The final ruling remains unverified.
+
+Links to standalone papers now sit beside the chapter titles on the bilingual guide. The direct calculation opens the final discussion. For teaching use the first round and choose one of two files before revealing the reasoning.
