@@ -1,5 +1,5 @@
 action,input,units,unit_czk,czk,year,payer
-firms,supplier award maximum,500,250000,125000000,annual,MPO
+firms,voucher review hours,112,600,67200,once,MPO
 people,monthly pay increase including ordinary contributions,3000,8028,24084000,annual,participating state authorities
 people,shared municipal teams,20,1500000,30000000,annual,participating associations
 costing,estimated loaded staff time in hours,7500,1000,7500000,annual,Chamber and government
