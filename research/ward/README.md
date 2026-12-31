@@ -65,6 +65,10 @@ Keep protected records with their lawful holders. Independently secure evidence 
 
 For a new director the decisive test comes a month later. Give the deputy a changed example in which the patient wanted to challenge the record, nobody used force and a support request went unanswered. Can the deputy find an independent route to hear it and identify which record, if any, would reveal the missed request? That matters even in a month with a perfect zero.
 
+## Read the comparison
+
+[Who saw it? Who repeated it?](supervisor.md) traces a contested observation in a Singapore court and a Dutch complaint that the police declined to hear. It proposes a second hearing for the deputy after the supervisor has left the room.
+
 ## When the hospital has not answered
 
 The [Czech regional note](kraj.md) gives the receiving clerk a test, a proposed correction for the public notice and a way to see what happened before the statutory clock for expert review began. [Regional series](regions.csv) transcribes the Health Ministry’s annex 9, charts 10, 12 and 13, for all complaints in that inquiry. Its timing data do not describe the police cases above. The enacted text, the optional legacy template and both language versions of the hospital instructions were checked separately. No patient files or private spreadsheets were used.

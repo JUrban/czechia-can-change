@@ -66,3 +66,18 @@ These are research questions and suggested records. The list makes no claim that
 ## What counts as progress
 
 A new chapter should change a recommendation, narrow it to the people and circumstances where it can work, or explain why a tempting intervention deserves rejection. Preserve the earlier judgement in Git and identify the evidence that changed it. Report only checks actually performed. A new dashboard or a fresh reporting burden requires an explicit case for the time it consumes.
+
+## The second hearing · 31 December 2026
+
+Across six decisions the useful question has become who could **change an earlier institutional answer**, and what happens to the person who tries. Give the candidate a real rule and a plausible answer from a respected predecessor. Make them check it before you tell them where the problem lies. Ask another official to repeat the reasoning without the first in the room. Include cases where the predecessor was right.
+
+|Earlier finding|What to change at the second hearing|What should survive|
+|---|---|---|
+|[A good rating](dissent/README.md)|The earlier file now contains a substantiated performance concern that predates a warning.|An independent check of chronology and grounds must work equally for the official and the manager.|
+|[An informal review](appeals/README.md)|Someone promises to reconsider a research complaint. A legal route may run out first.|Identify who can preserve the option, when and under which rule.|
+|[The training bill](course-work/cesko.md)|The attendance decision stands. A different party is asked to pay the gap.|Trace the distinct authority to recover the money and test the receiving workplace.|
+|[Consular handover](rotation/london.md)|The visit occurs before a birthday but filing may occur after it.|Check the actual filing event and the exception. Provide the family a usable next action.|
+|[Hospital complaint](ward/kraj.md)|The hospital never replies and the region asks for a copy of the reply.|Read the exception for silence. Keep the date of receipt visible even if a separate period begins at expert appointment.|
+|[Joint intervention](ward/supervisor.md)|A second witness appears. What looked like three witnesses before were three records of one assertion.|Change the assessment for genuinely new evidence. Preserve the independence of the accounts.|
+
+Do not use the cases as an exam bank with published correct answers. For supervised development, ask which fact the official would seek first, what they must do while waiting and who would have to cover their post. For evaluation, use a fresh decision in another service and give an independent reviewer the original evidence. Judge whether the family, applicant or staff member actually has a remedy. A good meeting can coexist with a bad result.
