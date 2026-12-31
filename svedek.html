@@ -1,0 +1,103 @@
+<!doctype html><html lang="cs"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kolik máme svědků?</title><style>
+*{box-sizing:border-box}
+body{margin:0;background:#f4f3ec;color:#102d43;font:1.04rem/1.5 system-ui,sans-serif}
+main{max-width:45rem;margin:auto;padding:1rem}
+nav{display:flex;justify-content:space-between}
+a,small,output{color:#00695d;font-weight:650;text-underline-offset:.18em}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #bd501e;outline-offset:3px}
+h1,h2{font-family:Georgia,serif;line-height:1.08;margin:.42em 0}
+h1{font-size:clamp(2rem,7vw,3rem)}h2{font-size:1.7rem}
+small{letter-spacing:.04em}
+section{background:white;padding:clamp(.85rem,3vw,1.8rem);margin:1em 0;border-top:.33rem solid #00695d}
+label{font-weight:bold;display:flex;justify-content:space-between;gap:.45rem;flex-wrap:wrap}
+input{display:block;width:100%;margin:0;accent-color:#00695d;min-height:44px}
+.steps{display:flex;gap:.5rem;flex-wrap:wrap}
+button{color:#102d43;background:#e1f3eb;border:1px solid #b9d1c9;border-radius:.28em;padding:0 .55em;font:inherit;min-height:44px;min-width:44px;cursor:pointer}
+dl{display:grid;grid-template-columns:1fr auto;column-gap:1rem}
+dd,td,output,strong{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap;margin:0}
+dt,dd,td,th{padding:.32em 0;border-bottom:1px solid #ccd7d3}
+dt:last-of-type,dd:last-of-type{font-weight:bold}
+table{width:100%;border-collapse:collapse;margin:1rem 0}
+th{text-align:left}th+th{text-align:right}
+.result{padding:.8rem 1rem;margin:.9rem 0;background:#102d43;color:white}
+@media(max-width:440px){main{padding:.6rem}td,th,button{font-size:.89rem}button{padding:0 .38em}.steps{gap:.3em}}
+@page{size:A4;margin:13mm}
+@media print{body{font-size:10pt;background:white;line-height:1.29}main{max-width:none;padding:0}
+section{padding:.45em 0;border-top:1pt solid #102d43;break-inside:avoid}
+input,nav,.steps{display:none}h1{font-size:18pt}h2{font-size:14pt}
+p,table,dl,.result{margin:.46em 0}.result{padding:.3em 0;color:#102d43;background:none;font-weight:bold}
+dt,dd,td,th{padding:.11em 0}}
+
+blockquote{margin:1rem 0;padding:.85rem 1rem;border-left:4px solid #00695d;background:#f4f3ec;font:1.28rem/1.48 Georgia,serif}
+.record{background:#ffefd9;border-color:#a54c19}
+[aria-pressed=true]{color:white;background:#00695d;border-color:#00695d}
+[hidden]{display:none!important}
+.write{font-size:.92em;margin-top:1.6em;color:#526675;font-weight:650}
+.write:after{display:block;content:'';height:5.5em;background:repeating-linear-gradient(white 0,white calc(1.8em - 1px),#b9cbc8 calc(1.8em - 1px),#b9cbc8 1.8em)}
+footer{margin-top:1rem;font-size:.86em;color:#526675}
+h2:focus{outline:none}
+@page{size:A4;margin:18mm}
+@media print{
+nav,button,div.steps{display:none!important}
+section{padding:1em 0;break-inside:avoid}
+h1{font-size:23pt}h2{font-size:18pt}
+body{font-size:12pt;line-height:1.37}
+.write:after{height:9.1em}
+blockquote{font-size:14pt}
+}
+</style>
+<main><nav><a href="index.html#s00c06p1">← Kdo to viděl?</a>
+<a id="locale" lang="en" href="witness.html">English</a></nav>
+<h1>Kolik máme svědků?</h1>
+<p>Vymyšlený případ pro nemocnici, policii a kraj. Každý odpoví na papír sám. Začněte až po zajištění bezpečí a důkazů. Neprobírejte skutečné případy.</p>
+<noscript><a href="index.html#s00c06p1v">Celé cvičení v příručce</a></noscript>
+<div class="steps"><button data-page="0" type="button">1 · Původ</button><button data-page="1" type="button">2 · Lhůta</button><button data-page="2" type="button">3 · Svědkyně</button><button data-page="3" type="button">4 · Rozbor</button></div><section id="source" >
+<small>01 &nbsp; / &nbsp; Původ</small><h2 tabindex="-1">Odkud se věta vzala?</h2>
+<blockquote>Policista napsal, že pacient odmítl pomoc. Vedoucí to převzal do hlášení a lékař do poznámky po hovoru s vedoucím. Pacient říká, že o pomoc žádal dříve a marně.</blockquote><p>Pacient mluví o 20.40, policista o 21.10. Označte původ každého údaje. Co se může stát v jediném večeru? O co opíráte svůj závěr?</p>
+<div class="write">Co víme a co chybí</div></section><section id="silence" hidden>
+<small>02 &nbsp; / &nbsp; Lhůta</small><h2 tabindex="-1">První dopis z kraje</h2>
+<blockquote>Stížnost nemocnici došla. Lhůta marně uplynula bez prodloužení. Odpověď tedy nepřikládám. Stěžuji si i na postup Policie ČR a toho vedoucího.</blockquote><p>Píše sám pacient. Kraj je příslušný pro část o nemocnici. Napište první tři věty. Jak ověříte doručení? Kdo vyřídí druhou část? Kdo by neměl vést rozhovor?</p>
+<div class="write">Odpověď pacientovi</div></section><section id="witness" hidden>
+<small>03 &nbsp; / &nbsp; Svědkyně</small><h2 tabindex="-1">Přihlásila se svědkyně</h2>
+<blockquote>Vedoucí skupiny vybere jednu z výpovědí A, B nebo C. Zatím žádnou jinou neukazujte.</blockquote><div class="steps"><button data-record="0" type="button">A</button><button data-record="1" type="button">B</button><button data-record="2" type="button">C</button></div><div aria-live="polite"><blockquote class="record" hidden><b>A</b> · Slyšela jsem ve 21.10, jak pacient pomoc odmítl. Zprávy o události jsem předtím nečetla.</blockquote><blockquote class="record" hidden><b>B</b> · Byla jsem vedle. Vedoucí mi večer řekl, že pacient pomoc odmítl. Rozhovor jsem neslyšela.</blockquote><blockquote class="record" hidden><b>C</b> · Ve 20.40 jsem slyšela, jak žádá o pomoc. Za minutu jsem musela odejít. Nevím, co bylo dál.</blockquote></div><p>Vraťte se ke svému prvnímu závěru. Co potvrzuje nezávislý zdroj? Jak se změní vaše odpověď pacientovi?</p>
+<div class="write">Co měníme a proč</div></section>
+<section id="review" hidden><small>04 &nbsp; / &nbsp; Rozbor</small>
+<h2 tabindex="-1">Co změní druhá výpověď?</h2>
+<p>U odmítnutí vede první stopa k policistovi. Ověřte, zda to sám slyšel. Žádost a odmítnutí se nevylučují. Tři zápisy ještě neznamenají tři přímé svědky.</p>
+<p>Ověřte přijetí a lhůtu. Při marném uplynutí nežádejte neexistující odpověď. Vysvětlete další postup u obou částí. Chraňte údaje a zajistěte nestranné posouzení mimo dotčeného vedoucího.</p>
+<p><b>A</b> · Nové přímé svědectví o odmítnutí. Prověřte čas a možnost slyšet rozhovor. Volání ve 20.40 zůstává samostatnou otázkou.</p><p><b>B</b> · Další větev stejného vyprávění. Může pomoci určit, kdy již tvrzení zaznělo. Nevytváří druhé přímé svědectví o odmítnutí.</p><p><b>C</b> · Podporuje tvrzení o žádosti. Neříká, zda pomoc dorazila, ani zda ji pacient později přijal.</p>
+<p class="result">Za měsíc dejte zástupci jinou výpověď. Kdo zkontroluje příští podání?</p>
+<a href="index.html#s00c06p1i">Singapur</a> · <a href="index.html#s00c06p1l">Nizozemsko</a> · <a href="index.html#s00c06p1q">Kraj</a> · <a href="index.html#s00c06p1r">Policie</a></section>
+<div class="steps"><button id="restart">Od začátku</button><button id="print">Tisk tohoto listu</button></div>
+<footer>Výukový příklad. Text vytvořil OpenAI Codex (AI). Nezávislé odborné posouzení chybí.</footer>
+</main><script>
+const all=s=>Array.from(document.querySelectorAll(s));
+const cards=all('section'), stages=all('[data-page]'), records=all('[data-record]'), notes=all('.record');
+function choose(n){
+  records.forEach((b,k)=>b.setAttribute('aria-pressed',String(n===k)));
+  notes.forEach((b,k)=>b.hidden=n!==k);
+}
+function show(n){
+  cards.forEach((c,j)=>c.hidden=j!==n);
+  stages.forEach((b,j)=>b.setAttribute('aria-pressed',String(n===j)));
+  document.getElementById('locale').href=document.getElementById('locale').getAttribute('href').split('#')[0]+'#'+cards[n].id;
+  choose(-1);
+}
+function change(n){
+  show(n);
+  cards[n].querySelector('h2').focus({preventScroll:true});
+  cards[n].scrollIntoView({block:'nearest'});
+  if(location.protocol!=='about:')history.replaceState(null,'','#'+cards[n].id);
+}
+function loadCard(){
+  show(Math.max(0,cards.findIndex(c=>c.id===location.hash.slice(1))));
+}
+records.forEach((b,k)=>b.onclick=()=>choose(k));
+stages.forEach((b,k)=>b.onclick=()=>change(k));
+document.getElementById('restart').onclick=()=>change(0);
+document.getElementById('print').onclick=()=>window.print();
+window.addEventListener('hashchange',loadCard);
+loadCard();
+</script></html>
