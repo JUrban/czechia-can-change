@@ -6,6 +6,8 @@ Zřizovatel má dvě školy a v první zítra nebude ředitel. Ředitelka druhé
 
 **Co by mohlo změnit odpověď.** Učitel s pracovní smlouvou na dobu neurčitou se po dočasném jmenování ředitelem školy může ocitnout bez práce. [Co se stane s mou smlouvou?](souhlas.md) rozlišuje tři situace, v nichž slovo „zastoupit“ nestačí. Pokud už zástupce máme, dejte mu [případ výstrahy před pádem světel](lights.md) s patnácti důvody odvolání ředitelky a třemi rozhodnutími vrcholných soudů.
 
+[Skutečná rozhodnutí v Praze 7 a ve Šlapanicích](rada.md) · [Kdo učí pátý týden?](tyden.md) · [Co už chystá MŠMT a jak zkoušet delegaci](podpora.md)
+
 ## Co se musí stát před příslibem
 
 **Nejdřív důvod.** V čele školy může být volné místo. Jindy řediteli brání v práci dlouhodobá překážka a má se vrátit. Jsou to různé případy podle § 166 odst. 10 a 11 školského zákona [RCS62]. V prvním lze na dobu do jmenování z konkursu jmenovat dočasného ředitele a konkurs je nutné vyhlásit bez zbytečného odkladu. Vedle toho zákon umožňuje jmenovat bez konkursu ředitele jiné školy stejného druhu téhož zřizovatele. Vyžaduje souhlas tohoto ředitele a školské rady přijímající školy. Zde předpokládejme dvě obecní základní školy s radami. Prověřte zákonné předpoklady. Podle § 166 odst. 10 písm. b) může zřizovatel ředitelku z dosavadního místa odvolat. Běh jejího nynějšího šestiletého období se tím nemění. Zjistěte, kdy skončí. Při dlouhodobé překážce je naopak možné vybrat v konkursu zástup na dobu překážky, nejdéle šest let, i opakovaně. Do té doby může zřizovatel někoho jmenovat bez konkursu.
@@ -51,4 +53,4 @@ Pro příští rozhodnutí potřebujeme vědět, zda se vhodný druhý člověk 
 
 ## Kontrola podkladů
 
-Spusťte z hlavního adresáře repozitáře `python3 research/heads/check.py`. Přepínač `--raw` navíc vyžaduje místní kopie podkladů v adresáři `.cache`. Kontroluje otisky 32 dokumentů, vybrané pasáže a vazby v singapurském rozpisu. Automatická kontrola neověřuje právní výklad. Jde o předběžnou rešerši mimo vydání 0.32.0.
+Spusťte z hlavního adresáře repozitáře `python3 research/heads/check.py`. Přepínač `--raw` navíc vyžaduje místní kopie podkladů v adresáři `.cache`. Kontroluje otisky 64 dokumentů, vybrané pasáže a vazby v singapurském rozpisu. Automatická kontrola neověřuje právní výklad. U dvou skenovaných zápisů z Prahy 7 vycházíme z četby obrazu stran, nikoliv z přepisu.
