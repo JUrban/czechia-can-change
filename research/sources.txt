@@ -1,4 +1,4 @@
-CZP|Chamber of Deputies · Ústava České republiky|Arts 15-18, 39-42, 45-50, 54, 67-68, 80-83, 87, 97-105. Constitutional allocation of powers.
+CZP|Chamber of Deputies · Ústava České republiky|Arts 15-18, 39-42, 45-50, 54, 63, 67-68, 80-83, 87, 97-105. Constitutional allocation of powers.
 CZPS|Chamber of Deputies · Act 90/1995 Sb.|Rules of procedure, §§86, 91-92, 94, 94a and 95. Check consolidated law before tabling. Also §§36–43, committee procedure and joint meetings.
 CZV|OECD · Public Governance Reviews, Czech Republic (2023)|pp. 26-27, ch. 3. Historical diagnosis of impact assessment and review.
 CZRL|European Commission · Czechia (17 July 2026)|Rule of Law Report, SWD(2026) 903, pp. 1–2, 5–6, 9, 14. Justice, integrity and consultation.
@@ -219,7 +219,7 @@ CZCORR|Transport Ministry · Yearbook, 6.5.3|Regional and national road deaths w
 CZROADACT|Act 13/1997 Sb. · Roads Act|Consolidation via Práce a mzda. §§9, 18g, 18m–n, 24 and 40. Use Act 178/2022 to check the transitional citation.
 CZOP178|Chamber of Deputies · Act 178/2022 Sb.|Collection part 83, 27 June 2022. Identifies the amendment to the Roads Act.
 CZROAD178|Act 178/2022 Sb. · Text via Sagit|Art. I points 14–16 and Art. II point 3. Assessment, detailed inspection, reporting cycle and first assessment in 2024.
-CZPROCED|Act 500/2004 Sb. · Administrative Procedure Code|Via Práce a mzda. §12 referral and notice. §§171–173 consultation, objections, reasons and effect.
+CZPROCED|Act 500/2004 Sb. · Administrative Procedure Code|Via Práce a mzda. §12 referral and notice. §§171–173 consultation, objections, reasons and effect. §175 complaints and redress.
 RMSKP1|Správa silnic Moravskoslezského kraje · Inspections|198/OI-Sl/25-Zah. PDF pp. 2–7, 11–12. District schedules, deadline, staffing, price ceiling and chainage.
 ROLOP1|ŘSD · Olomouc, 14PU-002217|PDF pp. 2–4 and 11. Deliverables, night visits, price, alternative works and indicative costs.
 RJIHP1|ŘSD · South Moravia, 03PU-003880|PDF pp. 2, 4–5. Four locations, call to perform, quoted total, rounded order amount and analytical tasks.
@@ -997,7 +997,7 @@ OF13|Advokátní deník · State health payments|5 November 2026. Original rate,
 OF14|Zdravé zprávy · VZP draft plan for 2027|30 November 2026. Report following board meeting, annual spending and projected surplus. Verify final approved plan.
 OFH76|Chamber of Deputies · Print 76, employment in state administration|Senate resolution 511, presidential return 17 September, Chamber vote 14 October and publication 22 October 2026.
 OFL195|State Employees Act 195/2026 Sb. via Práce a mzda|§§24–49, 58–61, 70–72, 95–97. Recruitment, renewal, probation, removal, orders, pay, examinations, appraisal and transition.
-OFL197|Companion Act 197/2026 Sb. via Práce a mzda|Part 54, Articles LXI–LXII, especially transition point 2, and commencement. Existing local office heads.
+OFL197|Companion Act 197/2026 Sb. via Práce a mzda|Part 54, Articles LXI–LXII, especially transition point 2, and commencement. Existing local office heads. Art LXXXIV pts 44–45 and XCII. Overseas handover.
 OFL312|Act 312/2002 Sb. on local officials via Práce a mzda|§§2, 11 and 12. Definition, council option, other employment and removal.
 OFUS|Czech Constitutional Court · Pending plenary cases|Entry Pl. ÚS 30/26. Check for decisions before acting.
 OFPL|Czech Constitutional Court · Senators’ application, Pl. ÚS 30/26|PDF pp. 1–2. Filing stamp 30 November 2026, requests concerning Part 54 and alternative narrower relief. Pleading only.
@@ -1069,7 +1069,7 @@ TUR|Noordegraaf et al. · Kwaliteit van mobiliteit|Utrecht, December 2020, pp. 1
 TZV|MV a Úřad vlády · Státní služba 2.0|December 2025, pp. 7–8 and 25–26. Supervisory workload, staff perceptions and interviews with political actors.
 TZW|Pohled úředníka/ce · Zpráva z průzkumu 2024|Pp. 2 and 19–20. Population, participation and constructive feedback. Anonymous responses.
 TZK|Úřad vlády · Akční plán pro rozvoj lidských zdrojů|Adoption on 29 June 2026 by government resolution 433. Preceding pilots and scope for 2026–29.
-TZH|Úřad vlády · Akční plán pro rozvoj lidských zdrojů, červen 2026|Printed pp. 23–24, 29–30 and 44–45. P1.6 selection, P2.1 development, P4.5 shared work on succession and rotation.
+TZH|Úřad vlády · Akční plán pro rozvoj lidských zdrojů, červen 2026|Printed pp. 23–24, 29–30 44–45 and 64. P1.6 selection, P2.1 development, P4.5 shared work on succession and rotation.
 PZA1|František Konečný · Zprávy a informace ČKAIT 2024/04|Jeden z mnoha konkrétních problémů. First-person professional account of the request to KHS and a grant at risk.
 PVN562|Frymburský zpravodaj · June 2024|p. 23, ČOV Přední Výtoň, mayor on planning and the intended 2025 grant.
 PVN566|Frymburský zpravodaj · September 2024|p. 12, ČOV Přední Výtoň. Mayor on retrieval at the building authority and help from Český Krumlov.
@@ -1376,3 +1376,55 @@ QCAR|Úřad práce ČR · Rekvalifikace v roce 2026|28 April 2026. Practical dig
 QCAEU|European Commission · AI Act Service Desk, Article 4|Consolidated text displayed as at 27 July 2026. Context, affected people, development measures and support for providers and deployers.
 QCSAI|European Commission · AI literacy, questions and answers|Updated 26 November 2026. Amendment, role-specific training and question on documentation and certificates. Interpretive guidance.
 QCGDL|European Data Protection Board · Data protection basics|Principles, special categories including health, lawful basis and consent. General guidance, no authority to reuse records.
+HCPN|Úřad vlády · Civil service news|Ten displayed items from 10 June to 17 December 2026. A limited check of public coverage only.
+HCA4|Úřad vlády · Invitation on the new Act|Posted 28 July 2026 for events on 9 and 11 September. Topic and intended participants.
+HC10|Diplomatická akademie MZV · Pro uchazeče|Entry requirements, six steps, duration and expected next call. Confirm conditions in the notice.
+HC21|Diplomatická akademie MZV · Reception of trainees|4 February 2026. Names the new and previous classes and describes the ministry and school roles.
+HC12|Diplomatická akademie MZV · The Jaroslav Šedivý class|12 August 2026. Seven graduates, course description and certification on 11 August.
+HC16|Foreign Service Act 150/2017 via Práce a mzda|§§3, 5, 10, 16–17, 32–39 and 56. Assistance, council, examination, appointment, bridging assignment, early dispatch and training.
+HC24|MZV · Právní předpisy v působnosti MZV|Legislative index. Distinguish decree 188/2017 on the programme from 187/2017 on verification.
+HC27|MZV · Decree 188/2017|Ministry record, effective 1 July 2017, and pointer to text as issued.
+HC33|Sagit · Decree 188/2017 as issued|Collection part 68 of 30 June 2017, §§1–3. Written and oral components. Historical text.
+HND195|Werken voor Nederland · Internationaal Beleidsmedewerker Buitenlandse Zaken|Opening recruitment restriction, transcript on negotiation and feedback, first placement, languages, terms and September 2027 notice.
+HND197|Werken voor Nederland · 2023 and 2024 intakes|Participant account of returning to the group for shared discussion. Recruitment material.
+HSD3|Singapore MFA · Diplomatic Academy|7 November 2025, Milestone programmes. First post, supervision, deputy and first mission leadership.
+HSD81|Singapore MFA · Kamar Faizal Bin Baharam|Challenging and deeply rewarding. Headquarters, Jakarta and Johor Bahru. Individual recollection.
+HNOEF|IOB · Wat maakt diplomatie succesvol?|January 2025, synthesis of ten evaluations. PDF p. 10, section 3.2, simultaneous rotations on EU files.
+HNL5|Hillebrandt and Hoppe · Wetgevingstransparantie in de Raad van de EU|Utrecht USBO study for IOB, pp. 36–37, including note 127, and 55–57. Continuity, legislative transparency, effort and follow-through.
+HCO419|Ombudsman · A consulate twice refused a sick child a travel document|16 August 2019. Complaint upheld, second refusal, intervention and July issue.
+HCO87|Ombudsman · Czech children abroad without travel documents|22 September 2017. German birth, two waits, limits of a single trip, staffing and legal change sought.
+HCO1522|Ombudsman · Documents for children born abroad|10 June 2008. VOP 3132/2007. Luxembourg, application of 1 February, October meeting and December assurance.
+HC3299|Travel Documents Act 329/1999 via Dostupný advokát|Text marked 1 July 2025. §§5(2), 6(5), 12, 15, 17, 21–22. Single journey, first passport and collection.
+HCMAT|Registers Act 301/2000 via Práce a mzda|§§3, 42–43. Brno-střed, routes to entry, proof at filing for a child under one.
+HCM414|Act 414/2023 via Sagit|Art I point 100 and art XI. Parent’s evidence alternative inserted from 1 January 2024.
+HCOBD|Citizenship Act 186/2013 via Dostupný advokát|Text marked 1 October 2025. §§4, 6–7, 41–42, 67. Acquisition, proof, certificate and access to registers.
+HCTR|Population Register Act 133/2000 via Práce a mzda|§10(3)–(4) and (12). Address at birth, special registry fallback and ending residence.
+HCK3|Czech embassy in London · Cestovní průkaz|8 January 2025. Single trip, consecutive paragraphs on long residence and urgency.
+HCK8|Czech embassy in London · UK birth registration|23 September 2026. British certificate, separate applications, forms, Prague 1, Brno and residence.
+HCFO|FI_MAT_98/4 · Žádost o zápis narození via London|Form linked from birth instructions, p. 3 of 4, item 2 A–B. Evidence for children under one.
+HCK2|Czech embassy in London · Passport and identity card|14 July 2026. Stated time, appointment, application for a child, collection.
+HCBER2|Czech embassy in Berlin · Issue of a Czech birth certificate|Citizenship paragraph after list of documents. When a certificate need not be obtained.
+HCOTT2|Czech embassy in Ottawa · Registration and first birth certificate|19 March 2026. Required documents, item 1. Alternative to child’s proof or request and questionnaire.
+HCSGP2|Czech embassy in Singapore · Resumption of passport services|2 November 2026. From 1 November. Anticipated appointment pressure.
+HCSGP3|Czech embassy in Singapore · Biometric passports|Minors, first passport, Czech birth certificate and number, doubts and collection.
+HNWW2543|NederlandWereldwijd · Registering a UK birth|Local registration, conversion in The Hague for people residing abroad, municipal registration on return.
+HNWW1575|NederlandWereldwijd · A passport for a child or baby abroad|Birth record, attendance, consent, emergency travel if no passport application is possible in that country.
+HNWW480|NederlandWereldwijd · Applying from the UK|Steps 1–6. Appointments, London and VFS, urgency, proof, old document and delivery.
+HNWW445|NederlandWereldwijd · Emergency documents in the UK|Loss. Separate passages on initial response, application and collection.
+HNDELAY|NederlandWereldwijd · Longer processing times|Undated notice. Appointment, production, peak, new system, capacity and documentation.
+HNBORDER|NederlandWereldwijd · Appointments at border municipalities|Two ways of checking documents. Schiphol row and no emergency passport there. Indicative waits change.
+HNBORDER2|NederlandWereldwijd · Applying at a border municipality|Steps 4–5. Personal application, processing and delivery depend on the local authority.
+HNOM869|Nationale ombudsman · Een paspoort vol verrassingen|Column of 21 November 2026. Schiphol, personal receipt, complaint, partial reimbursement offered.
+HNOCS|IOB 430 · De burger centraal? Consulaire dienstverlening in beweging 2011–2018|April 2019. Printed pp. 60–61, note 149 and §§5.3.2–3. Comma, time, supervision and support.
+HNOCR|Dutch BZ · De Staat van het Consulaire 2019|Reply on ch. 5, p. 48. Access to Comma, take-up and in-person teaching.
+HSCC1|Singapore ICA · Citizenship for a child born overseas|Local birth certificate, online filing and eligibility.
+HSLC6|Singapore High Commission London · Citizenship by descent or registration|6 November 2025. Online at ICA and advice on passport applications in tandem.
+HSGC3|Singapore ICA · Singapore citizenship application|Processing time for children born overseas to Singapore citizens. Complete files, possible delays.
+HSCC2|Singapore ICA · Singapore passport application|25 November 2026. Online application time vs overseas processing from ICA receipt and dispatch to mission.
+HSLC5|Singapore High Commission London · Apply for or renew a passport|12 February 2026. Paper channel, estimate, excluded days and physical attendance.
+HSCC3|Singapore ICA · Passport collection|General guidance for under-sixes and separate overseas mission section. Confirm arrangements locally.
+HSLC11|Singapore High Commission London · Lost passport|12 February 2026. Urgent return and one-time Document of Identity after loss.
+HSM1827|Singapore MHA · Consent to a minor’s passport application|4 February 2026. Ministerial account of the below-16 rule and its rationale.
+HSM2618|Singapore MHA · Waiting times in April to June|4 July 2022. Murali Pillai’s questions and minister’s answer 1–10. Queues, leave, appeals and service changes.
+HSM2772|Singapore MHA · Speeding up passport processing|4 July 2022. Dennis Tan Lip Fong’s question. Compare the ten paragraphs of the other answer.
+HSP5653|Singapore MFA · Situation in Bali|4 December 2017. Crisis Response Team at the airport from 27 November, airlines and local authorities.

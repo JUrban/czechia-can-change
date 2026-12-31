@@ -158,7 +158,8 @@ nav{display:none}
 }
 @media print{
 .cover h1{font-size:5.7em}
-.cover .issue{margin-top:3em}
+.cover .issue{margin-top:2em}
+.cover svg{margin:1em 0 .95em}
 .cover .credit{font-size:.95em}
 }
 .outline b{flex:none;white-space:nowrap}
@@ -169,7 +170,7 @@ nav{display:none}
 .paper .copy table{font-size:.865em}
 .guide .copy{font-size:.985em}
 .guide .copy>p{margin:.5em 0}
-.guide .outline{margin:.8em 0}
+.guide .outline{margin:.58em 0}
 .guide .outline>div{padding:.022em 0}
 .guide .copy>p:first-of-type{line-height:1.36}
 }
@@ -253,7 +254,15 @@ article[id*="06f1"] .scroll :is(td,th){overflow-wrap:anywhere;padding:.56em .32e
 .outline .dl{display:inline-flex;min-height:2em;align-items:center;margin-top:.32em}
 }
 @media print{
-.guide .outline>div{padding:.102em 0;gap:1.55em}
+.guide .outline>div{padding:.068em 0;gap:1.55em}
+.paper:is([id^="s00c10t1"],[id^="s00e10t1"]) .copy{font-size:12.85pt;line-height:1.53}
+:is(#s00c10t1s,#s00e10t1s).paper .copy{font-size:12.35pt;line-height:1.5}
 .paper:is([id^="s00c09t1"],[id^="s00e09t1"]) .copy{font-size:12.15pt;line-height:1.51}
 .paper:is([id^="s00c04b1"],[id^="s00e04b1"]) .copy{font-size:12.4pt;line-height:1.53}
+}
+:is([id^="s00c10t1"],[id^="s00e10t1"]) :is(td,th){text-align:left}
+:is(#s00c10t1s,#s00e10t1s) :is(td,th):not(:first-child){text-align:right;white-space:nowrap}
+@media screen and (max-width:530px){
+:is([id^="s00c10t1"],[id^="s00e10t1"]) :is(td,th){overflow-wrap:anywhere;padding:.6em .24em}
+:is([id^="s00c10t1"],[id^="s00e10t1"]) table{min-width:0;font-size:.88em}
 }
