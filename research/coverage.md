@@ -1,4 +1,4 @@
-# Editorial status after the prison release investigation, edition 0.36.0
+# Editorial status after the benefit appeals investigation, edition 0.37.0
 
 This is a work record. It distinguishes evidence already in the handbook from work still owed. No workstream has passed final legal, cost and editorial review.
 
@@ -6,6 +6,7 @@ The paired review files 00c and 00e start with the question of why Czechia trail
 
 |Decision that changes the earlier advice|Case|What could overturn the recommendation|
 |---|---|---|
+|Show the last day under both texts before voting. Check offline access to reasons and refusals with no appeal.|08s1, [Will a letter come?](desks/README.md)|Timely, understood notices and access in closed cases would shift priority to exceptional failures. If appointments are scarce, test a schedule change.|
 |Name a substitute who can act if the first offer fails. Find a lawful source for the fare. Test sudden and short releases.|04r1, [Friday after court](reentry/README.md)|Safe help may already be available off the published schedule. A shortage of suitable places requires a different remedy.|
 |Withhold the extra voucher allocation. Check what changed for the customer, the workshop and competing providers.|01v1, [orders](orders/README.md)|Buyers can specify a missing test, firms cannot otherwise purchase it, and verified gains justify support against the best alternative.|
 |Have a second team member replay entry and acceptance before inviting bids. Look at the first delivery when the expert has left.|04p1, [purchasing](procurement/README.md)|The proposed alternative has no capacity, a binding rule is needed or the real delay is on the buyer’s side at acceptance. Check original catalogues and live inspection files.|

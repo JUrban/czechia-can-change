@@ -303,6 +303,7 @@ article[id*="06f1"] .scroll :is(td,th){overflow-wrap:anywhere;padding:.56em .32e
 }
 @media print{
 .guide .copy{font-size:.884em}
+.paper:is([id^="s00c08s1"],[id^="s00e08s1"]) .copy{font-size:14.05pt;line-height:1.58}
 .paper:is([id^="s00c04r1"],[id^="s00e04r1"]) .copy{font-size:14.05pt;line-height:1.58}
 :is(#s00c04r1g,#s00e04r1g,#s00c04r1i,#s00e04r1i) :is(td,th):last-child{text-align:left;width:66%}
 .paper:is([id^="s00c04p1"],[id^="s00e04p1"]) .copy{font-size:13.05pt;line-height:1.55}
@@ -311,8 +312,8 @@ article[id*="06f1"] .scroll :is(td,th){overflow-wrap:anywhere;padding:.56em .32e
 :is(#s00c04p1n,#s00e04p1n) :is(td,th):last-child{text-align:left;width:44%}
 :is(#s00c04p1k,#s00e04p1k) :is(td,th):last-child{text-align:left}
 @media screen and (max-width:530px){
-:is([id^="s00c04p1"],[id^="s00e04p1"],[id^="s00c01v1"],[id^="s00e01v1"],[id^="s00c04r1"],[id^="s00e04r1"]) .scroll :is(td,th){padding:.55em .24em;overflow-wrap:anywhere;white-space:normal}
-:is([id^="s00c04p1"],[id^="s00e04p1"],[id^="s00c01v1"],[id^="s00e01v1"],[id^="s00c04r1"],[id^="s00e04r1"]) table{min-width:0;font-size:.84em}
+:is([id^="s00c04p1"],[id^="s00e04p1"],[id^="s00c01v1"],[id^="s00e01v1"],[id^="s00c04r1"],[id^="s00e04r1"],[id^="s00c08s1"],[id^="s00e08s1"]) .scroll :is(td,th){padding:.55em .24em;overflow-wrap:anywhere;white-space:normal}
+:is([id^="s00c04p1"],[id^="s00e04p1"],[id^="s00c01v1"],[id^="s00e01v1"],[id^="s00c04r1"],[id^="s00e04r1"],[id^="s00c08s1"],[id^="s00e08s1"]) table{min-width:0;font-size:.84em}
 }
 @media screen and (max-width:380px){
 :is(#s00c010a,#s00e010a) .scroll :is(td,th){padding:.55em .13em;white-space:normal}
