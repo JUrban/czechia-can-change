@@ -1,0 +1,13 @@
+workbook,row,id,procedure,date,record,item,label,contract_date,offers,supplier,notice
+BID179,128455,214845,293845,2020-12-18,Aankondiging opdracht,1,Noord,,,,BID192
+BID179,128456,214845,293845,2020-12-18,Aankondiging opdracht,2,Zuid,,,,BID192
+BID190,47641,262891,363441,2022-06-01,Aankondiging opdracht,1,Asiel en Bescherming 1,,,,BID196
+BID190,47642,262891,363441,2022-06-01,Aankondiging opdracht,2,Asiel en Bescherming 2,,,,BID196
+BID190,47643,262891,363441,2022-06-01,Aankondiging opdracht,4,Telefonisch tolken ten behoeve van de Medische dienst,,,,BID196
+BID190,47644,262891,363441,2022-06-01,Aankondiging opdracht,3,Regulier verblijf en Nederlanderschap en Dienstverlenen,,,,BID196
+BID190,63505,280352,293845,2022-11-22,Vroegtijdige beëindiging,,,,,,BID194
+BID190,63860,280784,388586,2022-11-27,Aankondiging opdracht,,,,,,BID200
+BID190,65102,282120,363441,2022-12-10,Aankondiging gegunde opdracht,4,4 - EA Tolkdienstverlening ten behoeve van de Immigratie- en Naturalisatiedienst,2022-11-25,2,Global Talk Netherlands BV,BID198
+BID190,65103,282120,363441,2022-12-10,Aankondiging gegunde opdracht,2,2 - EA Tolkdienstverlening ten behoeve van de Immigratie- en Naturalisatiedienst,2022-11-25,4,AVB Language Group B.V.,BID198
+BID190,65104,282120,363441,2022-12-10,Aankondiging gegunde opdracht,1,1 - EA Tolkdienstverlening ten behoeve van de Immigratie- en Naturalisatiedienst,2022-11-25,4,Global Talk Netherlands BV,BID198
+BID190,83167,302069,388586,2023-06-29,Aankondiging gegunde opdracht,,,2023-02-06,2,AVB Language Group B.V.,BID202
