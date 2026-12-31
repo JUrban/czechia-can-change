@@ -7,6 +7,8 @@ root='https://josefurban.eu/czechia-can-change/'
 def render(browser,doc,style,out,version):
     book=html.fromstring(doc)
     for code,lang,heading,site,review,name,keys in [
+        ('c','cs','Máme počkat?','Co může Česko změnit','Text vytvořil OpenAI Codex (AI). Nezávislé odborné posouzení chybí.','lhuta.pdf',['04j1']+['04j1'+s for s in 'abcdefghijklmnopq']),
+        ('e','en','Should we wait?','What Czechia can change','Written by OpenAI Codex (AI). Independent expert review is outstanding.','deadline.pdf',['04j1']+['04j1'+s for s in 'abcdefghijklmnopq']),
         ('c','cs','Proč Česko ztrácí a co s tím','Co může Česko změnit','Text vytvořil OpenAI Codex (AI). Nezávislé odborné posouzení chybí.','proc-cesko.pdf',['01']+['010'+s for s in 'abcdefghi']),
         ('c','cs','Kdo se ozve pacientce?','Co může Česko změnit','Text vytvořil OpenAI Codex (AI). Nezávislé odborné posouzení chybí.','pacientka.pdf',['06f1']+['06f1'+s for s in 'abcdefghijklmnopq']),
         ('e','en','Who calls the patient?','What Czechia can change','Written by OpenAI Codex (AI). Independent expert review is outstanding.','patient.pdf',['06f1']+['06f1'+s for s in 'abcdefghijklmnopq']),

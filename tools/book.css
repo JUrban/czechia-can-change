@@ -67,6 +67,7 @@ figcaption{font-size:.8em;font-weight:600}
 .ref p{font-size:.93em;margin:.17em 0 0;line-height:1.36}
 .ref span,.muted{color:var(--grey);font-size:.9em}
 .ref:target{background:#ffefd4}
+@media print{.references .ref{padding:.68em 0}}
 @media screen and (max-width:760px){
 .sheet{margin:8px auto;padding:24px 5vw}
 .running,.foot{font-size:.71em}
@@ -97,7 +98,7 @@ nav{display:none}
 .toc a{padding:.5em .2em}
 .issue{margin-top:7em}
 .cover h1{font-size:6.25em}
-.cover svg{margin:4.7em 0 3em}
+.cover svg{margin:3.35em 0 2.45em}
 .cover .subtitle{font-size:2em}
 }
 .tool{display:inline-block;background:var(--pale);color:var(--teal);font-weight:700;padding:.65rem 1rem;margin:0 0 1.3rem}
@@ -166,10 +167,11 @@ nav{display:none}
 .paper:is([id^="s00c04a1"],[id^="s00e04a1"]) .copy{font-size:12.4pt;line-height:1.53}
 .paper .copy h1{font-size:2.22em}
 .paper .copy table{font-size:.865em}
-.guide .copy{font-size:1em}
+.guide .copy{font-size:.985em}
 .guide .copy>p{margin:.5em 0}
 .guide .outline{margin:.8em 0}
-.guide .outline>div{padding:.047em 0}
+.guide .outline>div{padding:.022em 0}
+.guide .copy>p:first-of-type{line-height:1.36}
 }
 @media screen and (max-width:365px){
 :is(#s00c02,#s00e02) table{font-size:.71em}
@@ -235,6 +237,9 @@ nav{display:none}
 :is(#s00c06f1c,#s00e06f1c,#s00c06f1e,#s00e06f1e,#s00c06f1g,#s00e06f1g) col:first-child{width:30%!important}
 :is(#s00c06f1c,#s00e06f1c,#s00c06f1e,#s00e06f1e,#s00c06f1g,#s00e06f1g) col:last-child{width:70%!important}
 @media screen and (max-width:500px){
+:is(#s00c04j1a,#s00e04j1a) th:nth-child(2){min-width:3.85em}
+article[id*="04j1"] .scroll :is(td,th){padding:.55em .28em;overflow-wrap:anywhere}
+:is(#s00c04j1d,#s00e04j1d) .scroll :is(td,th),:is(#s00c04j1a,#s00e04j1a) .scroll :is(td,th):last-child{text-align:left}
 article[id*="06f1"] .scroll :is(td,th){overflow-wrap:anywhere;padding:.56em .32em}
 :is(#s00c06f1i,#s00e06f1i) tbody td{white-space:nowrap}
 }

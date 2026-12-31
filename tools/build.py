@@ -5,8 +5,8 @@ from urllib.parse import urlparse
 from decimal import Decimal as D, ROUND_HALF_UP
 from collections import defaultdict
 escape=html.escape
-date='31 December 2026'
-version='0.26.0'
+from datetime import date
+version='0.27.0'
 def rows(name):
     with open('evidence/'+name+'.csv') as f:return list(csv.DictReader(f))
 def f(value,places=2):
@@ -160,7 +160,7 @@ shutil.copy('research/care/README.md',out/'research/care-notes.md')
 shutil.copy('research/schools/README.md',out/'research/school-notes.md')
 shutil.copy('research/homes/README.md',out/'research/supply-notes.md')
 shutil.copy('research/media/README.md',out/'research/media-notes.md')
-for folder in ('research/labs','research/tax-amendment','research/clinical-return'):
+for folder in ('research/labs','research/tax-amendment','research/clinical-return','research/appeals'):
     (out/folder).mkdir(parents=True,exist_ok=True)
     for path in Path(folder).iterdir():
         if path.suffix in ('.md','.csv'):shutil.copy(path,out/path)
@@ -175,6 +175,9 @@ for i,sheet in enumerate(division.pages):
 import bonus
 for i,sheet in enumerate(bonus.pages):
     (out/sheet).write_text(bonus.render(i))
+import deadline
+for i,sheet in enumerate(deadline.pages):
+    (out/sheet).write_text(deadline.render(i,parts))
 from practice import render as practice_case
 practice_doc=practice_case(markdown)
 (out/'porada.html').write_text(practice_doc)
@@ -194,6 +197,9 @@ def page(key,category,label,title,contents,cls=''):
         name='English' if lang=='cs' else 'Česky'
         alternate=f'<a href="#s{pair}">{name} · {locations[pair]} →</a>'
     tool=''
+    if key.startswith(('00c04j1','00e04j1')) and key[3:] in ('04j1','04j1m','04j1n','04j1o','04j1p','04j1q'):
+        action='Otevřít cvičení po kolech' if lang=='cs' else 'Run the exercise one round at a time'
+        tool=f'<a class="tool" href="{deadline.pages[int(lang=="en")]}">{action} →</a>'
     if key.startswith(('00c06f1','00e06f1')) and key[3:] in ('06f1','06f1h','06f1i','06f1j','06f1q'):
         action='Co změní deset žen navíc?' if lang=='cs' else 'What difference do ten women make?'
         tool=f'<a class="tool" href="{bonus.pages[int(lang=="en")]}">{action} →</a>'
@@ -290,7 +296,7 @@ pages.append(f'''<article id="start" lang="cs" class="sheet cover"><div class="r
 <p class="subtitle" lang="en">What Czechia can change</p>
 <p class="choices"><a href="#s00c01">Čtyři rozhodnutí →</a><a href="#s00e01" lang="en">Four decisions →</a></p>
 {graphic()}
-<p class="covernote"><a href="proc-cesko.pdf">10 stran PDF ↓</a> &nbsp; / &nbsp; <a href="why-czechia.pdf" lang="en">10-page PDF ↓</a> &nbsp; / &nbsp; <a href="#guide">Obsah · Guide</a><br><a href="lide.pdf">Jak vychovat ředitele ↓</a> &nbsp; / &nbsp; <a href="leaders.pdf" lang="en">Developing directors ↓</a><br><a href="rizeni.pdf">Když žádost nedojde ↓</a> &nbsp; / &nbsp; <a href="permits.pdf" lang="en">Missing applications ↓</a><br><a href="tym.pdf">Kdo převezme tým ↓</a> &nbsp; / &nbsp; <a href="lab.pdf" lang="en">Who takes over the lab? ↓</a><br><a href="hlasovani.pdf">Po hlasování ↓</a> &nbsp; / &nbsp; <a href="vote.pdf" lang="en">After the vote ↓</a><br><a href="pacientka.pdf">Kdo se ozve pacientce? ↓</a> &nbsp; / &nbsp; <a href="patient.pdf" lang="en">Who calls the patient? ↓</a><br><a href="#s00c01a">14 rozhodnutí v kostce</a> &nbsp; / &nbsp; <a href="#s00e01a" lang="en">14 decisions at a glance</a></p>
+<p class="covernote"><a href="proc-cesko.pdf">10 stran PDF ↓</a> &nbsp; / &nbsp; <a href="why-czechia.pdf" lang="en">10-page PDF ↓</a> &nbsp; / &nbsp; <a href="#guide">Obsah · Guide</a><br><a href="lide.pdf">Jak vychovat ředitele ↓</a> &nbsp; / &nbsp; <a href="leaders.pdf" lang="en">Developing directors ↓</a><br><a href="rizeni.pdf">Když žádost nedojde ↓</a> &nbsp; / &nbsp; <a href="permits.pdf" lang="en">Missing applications ↓</a><br><a href="tym.pdf">Kdo převezme tým ↓</a> &nbsp; / &nbsp; <a href="lab.pdf" lang="en">Who takes over the lab? ↓</a><br><a href="hlasovani.pdf">Po hlasování ↓</a> &nbsp; / &nbsp; <a href="vote.pdf" lang="en">After the vote ↓</a><br><a href="pacientka.pdf">Kdo se ozve pacientce? ↓</a> &nbsp; / &nbsp; <a href="patient.pdf" lang="en">Who calls the patient? ↓</a><br><a href="lhuta.pdf">Máme počkat? ↓</a> &nbsp; / &nbsp; <a href="deadline.pdf" lang="en">Should we wait? ↓</a><br><a href="#s00c01a">14 rozhodnutí v kostce</a> &nbsp; / &nbsp; <a href="#s00e01a" lang="en">14 decisions at a glance</a></p>
 <p class="credit">Text a výpočty vytvořil OpenAI Codex (AI). Nezávislé odborné posouzení dosud chybí.<br><span lang="en">Written by OpenAI Codex (AI). Independent expert review is outstanding.</span><br>josefurban.eu &nbsp; · &nbsp; JUrban/czechia-can-change</p></div>
 <div class="foot"><a href="#contents">Příloha &nbsp; / &nbsp; Evidence annex →</a><span>31. 12. 2026</span></div></article>''')
 from math import ceil
@@ -306,7 +312,7 @@ for k,cat,label,title,body in review:
     outline+=f'<div><a lang="cs" href="#s{k}">{label.split(" · ")[0]} <b>{locations[k]}</b></a><a lang="en" href="#s{partner}">{english.split(" · ")[0]} <b>{locations[partner]}</b></a></div>'
 pages.append(f'''<article id="guide" class="sheet guide" lang="cs"><div class="running"><a href="#start">Co může Česko změnit</a><span>{version} &nbsp; · &nbsp; 31. 12. 2026</span></div>
 <div class="copy"><h1>Obsah &nbsp; / &nbsp; Reader’s guide</h1>
-<p><a href="proc-cesko.pdf">Proč Česko ztrácí · PDF na 10 stran</a> &nbsp; / &nbsp; <a href="why-czechia.pdf" lang="en">Explaining the gap · 10-page PDF</a><br><a href="lide.pdf">Jak vychovat ředitele · 16 stran</a> &nbsp; / &nbsp; <a href="leaders.pdf" lang="en">Developing directors · 16-page PDF</a><br><a href="rizeni.pdf">Když žádost nedojde · 12 stran</a> &nbsp; / &nbsp; <a href="permits.pdf" lang="en">Missing applications · 12-page PDF</a><br><a href="tym.pdf">Kdo převezme tým · 18 stran</a> &nbsp; / &nbsp; <a href="lab.pdf" lang="en">Who takes over the lab? · 18-page PDF</a><br><a href="hlasovani.pdf">Po hlasování · 18 stran</a> &nbsp; / &nbsp; <a href="vote.pdf" lang="en">After the vote · 18-page PDF</a><br><a href="pacientka.pdf">Kdo se ozve pacientce? · 18 stran</a> &nbsp; / &nbsp; <a href="patient.pdf" lang="en">Who calls the patient? · 18-page PDF</a></p>
+<p><a href="proc-cesko.pdf">Proč Česko ztrácí · PDF na 10 stran</a> &nbsp; / &nbsp; <a href="why-czechia.pdf" lang="en">Explaining the gap · 10-page PDF</a><br><a href="lide.pdf">Jak vychovat ředitele · 16 stran</a> &nbsp; / &nbsp; <a href="leaders.pdf" lang="en">Developing directors · 16-page PDF</a><br><a href="rizeni.pdf">Když žádost nedojde · 12 stran</a> &nbsp; / &nbsp; <a href="permits.pdf" lang="en">Missing applications · 12-page PDF</a><br><a href="tym.pdf">Kdo převezme tým · 18 stran</a> &nbsp; / &nbsp; <a href="lab.pdf" lang="en">Who takes over the lab? · 18-page PDF</a><br><a href="hlasovani.pdf">Po hlasování · 18 stran</a> &nbsp; / &nbsp; <a href="vote.pdf" lang="en">After the vote · 18-page PDF</a><br><a href="pacientka.pdf">Kdo se ozve pacientce? · 18 stran</a> &nbsp; / &nbsp; <a href="patient.pdf" lang="en">Who calls the patient? · 18-page PDF</a><br><a href="lhuta.pdf">Máme počkat? · 18 stran</a> &nbsp; / &nbsp; <a href="deadline.pdf" lang="en">Should we wait? · 18-page PDF</a></p>
 <div class="outline"><div><strong>Česky</strong><strong lang="en">English</strong></div>{outline}</div>
 <h2>Příloha &nbsp; / &nbsp; Evidence annex</h2>
 <p><a href="#contents">{len(annex)} krátkých kapitol / short chapters · {3+len(review)}</a> &nbsp; · &nbsp; <a href="#sdata">Data</a> &nbsp; · &nbsp; <a href="#snotes0">Prameny / References</a></p>
@@ -344,12 +350,17 @@ for n in range(groups):
     start=n*len(sources)//groups
     group=sources[start:(n+1)*len(sources)//groups]
     blocks=''
+    days={r['retrieved'] for r in group}
+    if len(days)==1:
+        accessed=date.fromisoformat(next(iter(days))).strftime('%d %B %Y')
     for r in group:
         link=escape(r['url'],quote=True)
         host=urlparse(r['url']).netloc.removeprefix('www.')
+        if len(days)>1:host+=' · '+escape(r['retrieved'])
         if r['id'] in contracts:host+=f' · <a href="{contracts[r["id"]]}">Official record</a>'
         blocks+=f'''<div class="ref" id="ref-{r['id']}"><b>{references[r['id']]}</b><div><a href="{link}">{escape(r['title'])}</a><p>{escape(r['locator'])} <span>{host}</span></p></div></div>'''
-    page('notes'+str(start),'Evidence',f'Sources {start+1:02d} to {start+len(group):02d}','Source notes',f'<p class="muted">Select a title to open its source. Accessed {date}.</p>'+blocks,'references')
+    access_label=f'Accessed {accessed}.' if len(days)==1 else 'Access dates follow each source.'
+    page('notes'+str(start),'Evidence',f'Sources {start+1:02d} to {start+len(group):02d}','Source notes',f'<p class="muted">Select a title to open its source. {access_label}</p>'+blocks,'references')
 style=Path('tools/book.css').read_text()
 doc=f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Co může Česko změnit · What Czechia can change</title><style>{style}</style></head>
 <body><nav aria-label="Handbook"><a href="#guide">Obsah</a><a href="#s00c01">Česky</a><a href="#s00e01">English</a><a href="find.html">Find</a><a href="#contents">Annex</a><a href="data.zip">Data</a><a href="handbook.pdf">PDF ↓</a></nav>
@@ -593,10 +604,11 @@ with sync_playwright() as pw:
     offer.check(browser,out)
     division.check(browser,out)
     bonus.check(browser,out)
+    deadline.check(browser,out)
     browser.close()
 from zipfile import ZipFile, ZIP_DEFLATED
 # Resolve the site contents only after data.zip is written, including on the first build.
-for name,files in [('site/data.zip',list(out.glob('evidence/*'))+list(out.glob('research/*.md'))+list(out.glob('research/defence/*'))+list(out.glob('research/longcare/*'))+list(out.glob('research/sequence/*'))+list(out.glob('research/officials/*'))+list(out.glob('research/causes/*'))+list(out.glob('research/leadership/*'))+list(out.glob('research/permit-decisions/*'))+list(out.glob('research/labs/*'))+list(out.glob('research/tax-amendment/*'))+list(out.glob('research/clinical-return/*'))),('output/github-pages.zip',out.rglob('*'))]:
+for name,files in [('site/data.zip',list(out.glob('evidence/*'))+list(out.glob('research/*.md'))+list(out.glob('research/defence/*'))+list(out.glob('research/longcare/*'))+list(out.glob('research/sequence/*'))+list(out.glob('research/officials/*'))+list(out.glob('research/causes/*'))+list(out.glob('research/leadership/*'))+list(out.glob('research/permit-decisions/*'))+list(out.glob('research/labs/*'))+list(out.glob('research/tax-amendment/*'))+list(out.glob('research/clinical-return/*'))+list(out.glob('research/appeals/*'))),('output/github-pages.zip',out.rglob('*'))]:
     with ZipFile(name,'w',compression=ZIP_DEFLATED) as z:
         for file in files:
             if file.is_file():z.write(file,file.relative_to(out))
